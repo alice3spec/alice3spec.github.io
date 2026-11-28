@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:43:20.461515+09:00",
+  "updated": "2026-11-29T07:48:15.980813+09:00",
   "feeds": {
     "kabu": [
       {
@@ -18,9 +18,9 @@
         "date": "2026-11-27T07:24:00+00:00"
       },
       {
-        "title": "シカゴ日経平均先物 大取終値比 140円高 （11月27日）(株探ニュース) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX01YaEpQT0htb3MxXzQ0UG9NOHpEMDMwMWRkNlE2T3MtbUF6bWpIc2Vnb1lHczJjeUE4NHZodk5BaFVkLWlrYndPbXpTYkZWRnYydnpHOXR2czBqQy1xa1lNWHBVTjZiWjVWSjVNUGdrT3JyV2ZzRXc5S1FTbUNMa3J4UHd2Rlk?oc=5",
-        "date": "2026-11-27T22:45:38+00:00"
+        "title": "今週の【早わかり株式市況】反発、半導体関連に買い戻し機運で5万8000円台回復(株探ニュース) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ3FpdjE2YThLMm5rWTRURmxIODFoMzhRMTJFaFlabDZwNldHd2RHZUVpdy1IUTY4SHA5YUE2VDg4Q1JEYWpOX19UYXhrUmxyR0pTalRIZEhtUS1TV3h6dlNqWjk4Y2RpTW5PMFdqcGpwRXh2aXJOS3ZFZk4wRnVVeFVTMFdEck0?oc=5",
+        "date": "2026-11-27T21:40:28+00:00"
       },
       {
         "title": "【日本市況】株式が続伸、配当再投資や業績期待－円は159円台前半 - Bloomberg.com",
@@ -29,9 +29,14 @@
         "body": "a04.txt"
       },
       {
-        "title": "今週の【早わかり株式市況】反発、半導体関連に買い戻し機運で5万8000円台回復 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QR2NkdlhNMFBNNktYYWEtbVEyZk1FS0lQeTZOM3RHMlRqZzlIZlRMM2hJUWU4ZXg2bUo2a2MzQXlkZkNmYXg4V3ZoZkpLQUswbEtSOG5QQzlERXJlcUZ5Sw?oc=5",
-        "date": "2026-11-27T21:40:00+00:00"
+        "title": "来週の株式相場に向けて＝日本株は「大底」を打ったのか、次はＦＯＭＣ巡る動向注視 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yX3FqU0ljZnRUX3pjenNyNlhKd2Q1c2FRNHp0d2lic0Z1dGJyQ1JyTkRCUDdGa3NaRVNDMkVHdVpPTFBVUXU1M29zMzRWa1dyZmdWeUlVNXVUMHVPOElSLQ?oc=5",
+        "date": "2026-11-27T08:47:00+00:00"
+      },
+      {
+        "title": "日経平均株価が続伸 終値は1211円高の5万8711円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WTktBaGduSjI3SWZ3bUdOU1FjWHJjaVZCaU5jcHY4VDY4STVlMnRYME5SRmxhZEM1NnFiVUkxUnNqUm5zWXZsT2tvVjgzUldTZTFTbldGTERucVdmMHdXZVJkQnRIdFhGZ2MycQ?oc=5",
+        "date": "2026-11-27T00:04:25+00:00"
       },
       {
         "title": "日本株、海外投資家が4週連続売り越し 1年8カ月ぶり - 日本経済新聞",
@@ -39,30 +44,25 @@
         "date": "2026-11-27T10:15:04+00:00"
       },
       {
-        "title": "三菱重工が反発、政策面で防衛事業への追い風（27日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95WHpPMVd3eml6T0k1Uk5vcmFDcTNTeTBrNkdPTC14XzU5cHNKU3hPQWpDMFNudllFMV9xMlA5WmQxZ2JUWm1PTEpwVjhxekFYWHVyOUtKOVVIeXUwRjAwVGNEZFlkVVA4M3Myaw?oc=5",
-        "date": "2026-11-27T07:30:00+00:00"
-      },
-      {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (11月27日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MbGQwSlcwNEJsUUxrY05kWHdMZ1VnajZSZ25GUzNlbERpeTF4YS1tLVpoQnVabDU2ZEFBTXBVUFNLSktqbWJlVkhteUxCZk5qZzN2Y01OY2xlYnVFdlYtUg?oc=5",
         "date": "2026-11-26T23:15:30+00:00"
       },
       {
+        "title": "シカゴ日本株先物概況・27日 日経平均先物は1625円高の5万8970円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJRWtWaHJpSDRuU2w4Rk45WTBldlZGeEZnZDRpckdkU1JTU05Mc3pNM1F3R25YWVNPOFlIRDNiRV9Qdkp0WlhwR2cxRDhRSWZoSGFHVjZnOHdBWEV6ekdTMmx2clNsekJNRjhOQg?oc=5",
+        "date": "2026-11-27T20:33:51+00:00"
+      },
+      {
+        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+        "date": "2026-11-28T16:15:09+00:00"
+      },
+      {
         "title": "２７日の株式相場見通し＝続伸、欧州株大幅高が支援材料に キオクシアに注目 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wem9IOW5rTjI0VXVINTJSUUpXTWZFMEExV01mR05FVWRhdGxWRFlIbVlJTWdXRXFNcHpLandldlRkZjVFSlJSUm9EOTN0NXh0STJ5OFVrdW54eHpYS3JJUA?oc=5",
         "date": "2026-11-26T23:00:00+00:00",
-        "body": "a09.txt"
-      },
-      {
-        "title": "日経平均株価、NYダウの続伸が追い風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1haHJ4NG1malJUMXdHSkVaeG1iRVVhc2J6cUJLdUNBcFhuV3NHeWxmWFB4azRnRWNZdUNQbDVQVmUtcUpjWXNXUHNxd1pJN3ROOWRhbDRRMFlLMk9hSk1Fd21QMHlLMGQtWjdaQw?oc=5",
-        "date": "2026-11-25T22:30:00+00:00"
-      },
-      {
-        "title": "東証14時 日経平均は上値追い続く 1100円超高 東エレクなど高い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zY3FxSm1FQm1IVGRFRG0tUjNZNWhYcmg0cnlkWmt5M25zbl9LdzJTMWJGVjRHb1M2UTV6bFAycV9ENzJiTDFEejAxNnVDR0NBLUw5X080ck4wNFZIV0hPaXItb0hkZmdqSWRVcA?oc=5",
-        "date": "2026-11-27T05:11:25+00:00"
+        "body": "a11.txt"
       }
     ],
     "ai": [
@@ -289,15 +289,15 @@
     ],
     "yahoo": [
       {
-        "title": "高市氏側 昨年企業Gから分散献金",
-        "link": "https://news.yahoo.co.jp/pickup/6604330?source=rss",
-        "date": "2026-11-28T12:15:29+00:00",
+        "title": "台湾統一地方選 与党が10県市確保",
+        "link": "https://news.yahoo.co.jp/pickup/6604358?source=rss",
+        "date": "2026-11-28T22:40:02+00:00",
         "body": "a48.txt"
       },
       {
-        "title": "政党収入 グッズ販売で数千万円も",
-        "link": "https://news.yahoo.co.jp/pickup/6604340?source=rss",
-        "date": "2026-11-28T13:49:15+00:00",
+        "title": "高市氏側 昨年企業Gから分散献金",
+        "link": "https://news.yahoo.co.jp/pickup/6604330?source=rss",
+        "date": "2026-11-28T12:15:29+00:00",
         "body": "a49.txt"
       },
       {
@@ -319,15 +319,15 @@
         "body": "a52.txt"
       },
       {
-        "title": "FA行使の広島・森下をSBが獲得へ",
-        "link": "https://news.yahoo.co.jp/pickup/6604352?source=rss",
-        "date": "2026-11-28T22:15:01+00:00",
+        "title": "上田綺世 圧巻バックヘッド弾",
+        "link": "https://news.yahoo.co.jp/pickup/6604357?source=rss",
+        "date": "2026-11-28T22:37:24+00:00",
         "body": "a53.txt"
       },
       {
-        "title": "M!LK山中柔太朗ドラマ初単独主演",
-        "link": "https://news.yahoo.co.jp/pickup/6604356?source=rss",
-        "date": "2026-11-28T22:27:46+00:00",
+        "title": "FA行使の広島・森下をSBが獲得へ",
+        "link": "https://news.yahoo.co.jp/pickup/6604352?source=rss",
+        "date": "2026-11-28T22:15:01+00:00",
         "body": "a54.txt"
       },
       {
@@ -339,8 +339,8 @@
     ]
   },
   "weather": {
-    "temp": 11.9,
-    "code": 1,
+    "temp": 12.0,
+    "code": 2,
     "max": 16.7,
     "min": 9.5,
     "hours": [
