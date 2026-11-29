@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:23:18.135537+09:00",
+  "updated": "2026-11-29T20:28:15.826446+09:00",
   "feeds": {
     "kabu": [
       {
@@ -29,11 +29,6 @@
         "date": "2026-11-27T00:18:00+00:00"
       },
       {
-        "title": "来週の株式相場に向けて＝日本株は「大底」を打ったのか、次はＦＯＭＣ巡る動向注視 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yX3FqU0ljZnRUX3pjenNyNlhKd2Q1c2FRNHp0d2lic0Z1dGJyQ1JyTkRCUDdGa3NaRVNDMkVHdVpPTFBVUXU1M29zMzRWa1dyZmdWeUlVNXVUMHVPOElSLQ?oc=5",
-        "date": "2026-11-27T08:47:00+00:00"
-      },
-      {
         "title": "三菱重工が反発、政策面で防衛事業への追い風（27日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95WHpPMVd3eml6T0k1Uk5vcmFDcTNTeTBrNkdPTC14XzU5cHNKU3hPQWpDMFNudllFMV9xMlA5WmQxZ2JUWm1PTEpwVjhxekFYWHVyOUtKOVVIeXUwRjAwVGNEZFlkVVA4M3Myaw?oc=5",
         "date": "2026-11-27T07:30:00+00:00"
@@ -47,7 +42,7 @@
         "title": "日経平均株価、欧州株の上昇が追い風（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wUXdMd2l5LV8xX2FfdjdGeXZpdU8tT053MUhUYnRReTBpSXdHSFpuVGVNMHVqUHFFenp0ckVvTlFNRWtoZnEwQUZpQWh2ZjBWSzMzaXlzN1p0a1pocFdBelZSVjIwOUJKZlNIcQ?oc=5",
         "date": "2026-11-26T22:30:00+00:00",
-        "body": "a08.txt"
+        "body": "a07.txt"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (11月27日記） - 株探",
@@ -55,14 +50,19 @@
         "date": "2026-11-26T23:15:30+00:00"
       },
       {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-11-29T09:40:23+00:00"
+        "title": "日本株相場、一本足打法から全員野球へ 年末高に期待 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85MWRja25neEtLbEl3cW55Mm5kaXJGMmtvMmo1QWhWbEs4VFpZejlZZjU5MFc1R2p5MU5WT1JpWEhrVE52M1RwOFhmcS1tcXdfdkUwX2k2UU83NVl3MXphTE5COVZrT2EydVcweGpmbHBwR19xWEFHR214dmVoUQ?oc=5",
+        "date": "2026-11-26T20:00:00+00:00"
       },
       {
         "title": "来週(11/30～12/4)の日経平均株価の予想レンジは､5万6000～6万500円！ AI･半導体株の底入れを見極めつつ、割安感のある建設･防衛･電力インフラに注目 - ダイヤモンド・オンライン",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjUlB0Y0xTbkF1dExiUmVSSTA1aC1EMEFCWWM5QV9BaGtEMWdjZXpGUnFuNnhDeGlvN19CRHVTRVJvRlFWdjh5V1V2TzRFVkRCRWFR?oc=5",
         "date": "2026-11-27T08:00:00+00:00"
+      },
+      {
+        "title": "日経平均株価、NYダウの続伸が追い風（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1haHJ4NG1malJUMXdHSkVaeG1iRVVhc2J6cUJLdUNBcFhuV3NHeWxmWFB4azRnRWNZdUNQbDVQVmUtcUpjWXNXUHNxd1pJN3ROOWRhbDRRMFlLMk9hSk1Fd21QMHlLMGQtWjdaQw?oc=5",
+        "date": "2026-11-25T22:30:00+00:00"
       }
     ],
     "ai": [
@@ -331,10 +331,9 @@
         "body": "a54.txt"
       },
       {
-        "title": "三田友梨佳アナ 第2子出産を発表",
-        "link": "https://news.yahoo.co.jp/pickup/6604449?source=rss",
-        "date": "2026-11-29T11:04:35+00:00",
-        "body": "a55.txt"
+        "title": "三田友梨佳アナ 第2子出産を報告",
+        "link": "https://news.yahoo.co.jp/pickup/6604453?source=rss",
+        "date": "2026-11-29T11:22:50+00:00"
       }
     ]
   },
