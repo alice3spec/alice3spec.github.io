@@ -1,172 +1,140 @@
-*   ### Bloomberg
+SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」_：_ _IT調査ピックアップ_
 
-Connecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world
+AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。
 
-### For Customers
+»2026年11月29日 08時00分 公開
 
-*   Bloomberg Anywhere Remote Login
-*   Software Updates
-*   Manage Products and Account Information
+[ITmedia]
 
-### Support
+印刷通知;)
 
-Americas+1 212 318 2000
+連載「IT調査ピックアップ」の新着をメールで通知見るPost;)Share;)シェア;)はてなブックマーク追加 www.itmedia.co.jp を Google で優先する ソースとして追加する
 
-EMEA+44 20 7330 7500
+この記事は 会員限定 です。会員登録すると全てご覧いただけます。
 
-Asia Pacific+65 6212 1000
+ITコンサルティングと調査を手掛けるアイ・ティ・アール（以下、ITR）は2026年11月26日、国内のソフトウェア／クラウドサービス市場の規模予測を発表した。企業向けのソフトウェア製品とクラウドサービスを147市場に分類し、500社以上のベンダーへの調査を基に、2023～2024年度の売上実績と2029年度までの売上予測を算出した。対象のクラウドサービスにはSaaSを含むが、プレスリリースではSaaS単独の市場規模は示していない。
 
-*   ### Company
+ITRの入谷光浩氏（取締役／プリンシパル・アナリスト）は、AIエージェントの台頭によって「SaaS終焉（しゅうえん）論」が取り沙汰されるようになったと指摘する。ITRは今回の発表で、AIがソフトウェア／クラウドサービス市場に与える影響にも言及した。では、ITRの市場予測はSaaS終焉論を裏付ける内容なのか。
 
-*   About
-*   Careers
-*   Inclusion at Bloomberg
-*   Tech at Bloomberg
-*   Philanthropy
-*   Sustainability
-*   Bloomberg Beta
+## AIはSaaSを含む市場の拡大を止めるのか？
 
-### Communications
+ITRは、SaaSを含む国内ソフトウェア／クラウドサービス市場が2029年度まで高い成長を続けると予測する。2024年度の市場規模は3兆6868億円で、前年度比15.1％増だった。同社は2025年度に同14.5％増、2026年度に同13.1％増と2桁の増加を見込み、2027年度以降も高い成長が続くとみる。
 
-*   Press Announcements
-*   Press Contacts
+2024～2029年度のCAGR（年平均成長率）は11.7％で、2029年度の市場規模は2024年度の約1.7倍に当たる6兆4170億円に達するとITRは予測している。市場規模はベンダーの売上金額を対象とし、3月期ベースで換算した値だ。2025年度以降は予測値となる。
 
-### Follow
+成長の要因としてITRが挙げるのは、基幹業務システムのモダナイゼーションやクラウド移行だ。AI活用に向けたデータ基盤の整備と、SaaSによる業務自動化の推進も市場全体の拡大を支えているという。
 
+AIモデルの開発・運用基盤やAIエージェント基盤、音声・画像認識AIなどを含むAI市場は、市場全体に占める構成比はまだ小さいものの、ITRは高い成長を見込んでいる。
+
+ITRは、AIの普及がAI市場以外の市場の拡大にもつながるとみている。営業・マーケティング支援ツールを含む顧客エンゲージメント市場と、コラボレーションツールを含むデジタルワークプレイス市場では、製品へのAI機能の組み込みが、既存顧客による機能の拡張や追加利用を促すという。AI活用に必要なデータの整備・統合や業務プロセスの自動化、システム間連携への需要も高まり、データ・アプリケーションプラットフォーム市場の成長を後押しすると同社は予測する。
+
+入谷氏は「生成AIやAIエージェントは、SaaSを終わらせるのではなく、その価値を再定義する。AIがSaaSやアプリケーションに組み込まれることで、企業内に蓄積されたデータやナレッジを活用し、意思決定や業務遂行をより高度に支援できるようになる」と述べ、こうした提供価値の拡大が市場成長の要因になるとの見方を示した。
+
+入谷氏は、AI機能の有無ではなく、顧客の業務にAIをどこまで深く組み込み、継続的な成果を生み出せるかが製品・サービスの競争力を左右すると指摘する。AIによる業務実行の監視や権限管理など、ガバナンスを支える仕組みを製品・サービスに組み込むことも求められるとした。
+
+ITRは、今回の予測の詳細を同日発刊の市場調査レポート『ITR Focus Report：国内ソフトウェア／クラウドサービス市場予測2025-2029』に掲載した。セキュリティツール市場を8つに区分した中分類別の予測は、同時に発刊した『ITR Focus Report：国内セキュリティツール市場予測2025-2029』に収録した。
+
+Copyright © ITmedia, Inc. All Rights Reserved.
+本記事は制作段階でChatGPT等の生成系AIサービスを利用していますが、文責は編集部に帰属します。
+
+advertisement
+
+### チェックしておきたい人気記事
+
+### 関連リンク
+
+*   プレスリリース
+
+次回の掲載をメールで受け取る
+
+77
+
+SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」
+
+76
+
+75
+
+74
+
+73
+
+過去の連載記事が 72 件あります;)
+
+Special PR
+
+## キーマンズネット 製品情報
+
+*   クラウドサービスの利用状況を可視化して制御する「次世代CASB 『Bitglass』」
+*   メール誤送信防止サービス導入後2年、データ流出は0件
+*   費用対効果に優れたロードバランサーでビジネスチャンスを拡大
+*   ITリソースへの権限の集中管理を実現「ID・アクセス管理 『Identity Governance & Administration』」
+*   安全なモバイル環境を確立「Wi-Fi制御/VPN利用の強制 秘文 Device Control」
+
+今、あなたにオススメ
+
+PR(ハーマンインターナショナル株式会社)
+
+PR(＠IT)
+
+PR(ITmedia エンタープライズ)
+
+検索
+
+## メールマガジンのお知らせ
+
+### 企業を変革するビジネス視点のメールマガジンを毎朝配信中!!
+
+*   [解約して1年以上の筆者にも届いた漏えい通知 「資産を持っている」「通院している」がひも付く日[連載＆事例記事]](https://mailmag.itmedia.co.jp/backnumbers/ep/20261127_0_5.html)
+*   [AI開発でハーネスとサンドボックスが必須になる仕組み、モデル性能の差が縮まる2028年の現実 [オルタナティブ・ブログ]](https://mailmag.itmedia.co.jp/backnumbers/ep/20261126_0_4.html)
+
+Special PR
+
+## アイティメディアからのお知らせ
+
+*   キャリア採用の応募を受け付けています
+
+Special PR
+
+## 注目のテーマ
+
+## 人気記事ランキング
+
+1.   SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」
+2.   運用担当者はなぜ離脱するのか？ “消耗の背景”に迫る調査結果が発表
+3.   ClaudeのMCP連携に新機能 スキルもMCP経由で提供、削除前の確認も
+4.   解約して1年以上の筆者にも届いた漏えい通知 「資産を持っている」「通院している」がひも付く日
+5.   ドローンいらず？ 飛行動画作成できる「Google Earth Studio」登場
+6.   AIリスク監査の実施、わずか5.7％ 内部監査が追い付かない「もう一つのリスク」とは？
+7.   退会者の免許証がなぜ7年残る？ 漏えいが問う“データの持ち方”
+8.   Metaの「Muse」を入れた人はClaudeをむしろ長く使う それでもAnthropicが警戒すべき理由
+9.   JTBが54社の会計を「標準機能95％」で統合 それでも「AIエージェントは全部は使えない」と言う理由
+10.   「コスト削減」の“次”の成果、どう設定する？ ビジネス変革に結び付けるための「期待の中身」
+
+11～30位はこちら»
+
+あなたにおすすめの記事 PR
+
+*   ご意見・ご感想
+*   リリース送付先
+*   広告に関するお問い合わせ
+*   メールマガジン
+*   Specialインデックス
+
+*   RSS
 *   Facebook
-*   Instagram
-*   LinkedIn
-*   YouTube
+*   X
 
-*   ### Products
+メディア一覧 | 公式SNS | 広告案内 | お問い合わせ | プライバシーポリシー | RSS | 運営会社 | 採用情報 | 推奨環境
 
-*   Bloomberg Professional Services
-*   Bloomberg Terminal
-*   Data
-*   Trading
-*   Risk
-*   Compliance
-*   Indices
+## ITmedia エンタープライズのおすすめ記事をお届けします
 
-### Industry Products
+通知を受け取る
 
-*   Bloomberg Law
-*   Bloomberg Tax
-*   Bloomberg Government
-*   BloombergNEF
+×
 
-*   ### Media
+✔
 
-*   Bloomberg Markets
-*   Bloomberg Technology
-*   Bloomberg Pursuits
-*   Bloomberg Politics
-*   Bloomberg Opinion
-*   Bloomberg Businessweek
-*   Bloomberg Live Conferences
-*   Bloomberg Radio
-*   Bloomberg Television
-*   News Bureaus
+## 通知登録完了
 
-### Media Services
-
-*   Bloomberg Media Distribution
-*   Advertising
-
-*   ### Company
-
-*   About
-*   Careers
-*   Inclusion at Bloomberg
-*   Tech at Bloomberg
-*   Philanthropy
-*   Sustainability
-*   Bloomberg Beta
-
-### Communications
-
-*   Press Announcements
-*   Press Contacts
-
-### Follow
-
-*   Facebook
-*   Instagram
-*   LinkedIn
-*   YouTube
-
-*   ### Products
-
-*   Bloomberg Professional Services
-*   Bloomberg Terminal
-*   Data
-*   Trading
-*   Risk
-*   Compliance
-*   Indices
-
-### Industry Products
-
-*   Bloomberg Law
-*   Bloomberg Tax
-*   Bloomberg Government
-*   BloombergNEF
-
-*   ### Media
-
-*   Bloomberg Markets
-*   Bloomberg Technology
-*   Bloomberg Pursuits
-*   Bloomberg Politics
-*   Bloomberg Opinion
-*   Bloomberg Businessweek
-*   Bloomberg Live Conferences
-*   Bloomberg Radio
-*   Bloomberg Television
-*   News Bureaus
-
-### Media Services
-
-*   Bloomberg Media Distribution
-*   Advertising
-
-*   ### Bloomberg
-
-Connecting decision makers to a dynamic network of information, people and ideas, Bloomberg quickly and accurately delivers business and financial information, news and insight around the world
-
-### For Customers
-
-*   Bloomberg Anywhere Remote Login
-*   Software Updates
-*   Manage Contracts and Orders
-
-### Support
-
-Americas+1 212 318 2000
-
-EMEA+44 20 7330 7500
-
-Asia Pacific+65 6212 1000
-
-Custom Search
-
-Sort by
-
-Relevance
-
-Date
-
-US Edition
-
-株式が続伸、配当再投資や業績期待
-
-Photographer: Kiyoshi Ota/Bloomberg
-
-2026年11月26日 at 19:18 GMT-5
-
-更新日時：
-2026年11月27日 at 1:49 GMT-5
-
-27日の日本市場では株式が続伸し、日経平均株価は約1200円（2.1%）上昇した。株価の割安感に着目した買いのほか、3月期決算企業の中間配当金の支払いに伴う配当再投資が支えとなった。円は対ドルで159円台前半で小動き、債券は中長期債が下落（金利は上昇）した。
-
-AI懸念や金融政策などの先行き不透明感がある中、幅広いセクターでの堅調な業績や株主還元の拡大などが買いの手がかりとなった。AI関連株もこれまでの株価調整で、割安感や需給の改善が意識されやすい。
+閉じる
