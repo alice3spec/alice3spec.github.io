@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:18:14.510029+09:00",
+  "updated": "2026-11-30T10:23:23.917548+09:00",
   "feeds": {
     "kabu": [
       {
@@ -28,6 +28,11 @@
         "date": "2026-11-29T22:48:16+00:00"
       },
       {
+        "title": "来週の株式相場に向けて＝日本株は「大底」を打ったのか、次はＦＯＭＣ巡る動向注視 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yX3FqU0ljZnRUX3pjenNyNlhKd2Q1c2FRNHp0d2lic0Z1dGJyQ1JyTkRCUDdGa3NaRVNDMkVHdVpPTFBVUXU1M29zMzRWa1dyZmdWeUlVNXVUMHVPOElSLQ?oc=5",
+        "date": "2026-11-27T08:47:00+00:00"
+      },
+      {
         "title": "シカゴ日本株先物概況・27日 日経平均先物は1625円高の5万8970円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJRWtWaHJpSDRuU2w4Rk45WTBldlZGeEZnZDRpckdkU1JTU05Mc3pNM1F3R25YWVNPOFlIRDNiRV9Qdkp0WlhwR2cxRDhRSWZoSGFHVjZnOHdBWEV6ekdTMmx2clNsekJNRjhOQg?oc=5",
         "date": "2026-11-27T20:33:51+00:00"
@@ -48,19 +53,14 @@
         "date": "2026-11-27T09:50:40+00:00"
       },
       {
-        "title": "日経平均株価、欧州株の上昇が追い風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wUXdMd2l5LV8xX2FfdjdGeXZpdU8tT053MUhUYnRReTBpSXdHSFpuVGVNMHVqUHFFenp0ckVvTlFNRWtoZnEwQUZpQWh2ZjBWSzMzaXlzN1p0a1pocFdBelZSVjIwOUJKZlNIcQ?oc=5",
-        "date": "2026-11-26T22:30:00+00:00"
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-11-29T16:12:19+00:00"
       },
       {
         "title": "金利のある世界」への移行では整合的とみる 野村證券・岡崎康平 | NOMURA ウェルスタイル - 野村證券",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Z1BwUEx3R2RIN3NDbUloYjQwYjdJV0tvbVZXNEpuUHI4dEktODlHNHhnYng0aUZBOUNibGQ3S3QtUENUUGRoTGtTNnNISHo0SmR6UUw4YUtoUDlkS0Jn?oc=5",
         "date": "2026-11-27T08:00:00+00:00"
-      },
-      {
-        "title": "日経平均、578円41銭高の5万9289円52銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXJPS3ctcnZZSS1jbVV4SlhkWlBmQmxVOC02THYwQVUtUzk2cVl6S191YmZfS3VaSktRTlFkSy1BOGtHN1hOUXJoR0FVQXBRYm9JTWNZQkswajlWZC1sd2JiSVJRVER0emRwTmxUcTZqYWxWUmpoRXFHbW11QkVmcVpKQVcyamM?oc=5",
-        "date": "2026-11-30T00:01:56+00:00"
       }
     ],
     "ai": [
@@ -454,7 +454,7 @@
     "rain": null
   },
   "index": {
-    "price": 59765.0,
+    "price": 59820.0,
     "prev": 58955.0,
     "points": [
       [
@@ -620,22 +620,29 @@
       ],
       [
         "11/30 10:05",
-        59795.0,
+        59820.0,
         59750.0,
-        59810.0,
+        59820.0,
         59715.0
       ],
       [
-        "11/30 10:08",
-        59765.0,
-        59765.0,
-        59765.0,
-        59765.0
+        "11/30 10:10",
+        59820.0,
+        59850.0,
+        59850.0,
+        59775.0
+      ],
+      [
+        "11/30 10:12",
+        59820.0,
+        59820.0,
+        59820.0,
+        59820.0
       ]
     ]
   },
   "gold": {
-    "price": 3710.2,
+    "price": 3705.1,
     "prev": 3679.9,
     "points": [
       [
@@ -801,22 +808,29 @@
       ],
       [
         "11/30 10:05",
-        3708.9,
+        3708.1,
         3722.9,
         3726.5,
-        3708.2
+        3707.1
       ],
       [
-        "11/30 10:08",
-        3710.2,
-        3710.2,
-        3710.2,
-        3710.2
+        "11/30 10:10",
+        3704.5,
+        3708.3,
+        3709.4,
+        3699.2
+      ],
+      [
+        "11/30 10:13",
+        3705.1,
+        3705.1,
+        3705.1,
+        3705.1
       ]
     ]
   },
   "fx": {
-    "price": 159.446,
+    "price": 159.462,
     "prev": 159.515
   },
   "topix": {
