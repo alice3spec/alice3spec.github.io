@@ -1,151 +1,57 @@
-米国営業「数千ドル使ってほぼ成果なし」だった製麺会社 突破口はまさかの“全米ラーメン店デジタルマップ”
+あるエンジニアのGoogleアカウントが突然停止。Googleが「不正を検知する自動システムの誤判定」と認める異例の対応に
 
-Share
+Nov 30,2026 19:20
 
-*   印刷する
+かみやまたくみ ( GIZMODO編集部 / 残響言語文法論 )
 
-ニッチ企業でもできる！IT活用で海外進出
+Googleアカウントを停止されたとするNoah Dunnagan氏の投稿 Image: @itsnoahd / X
 
-# 米国営業「数千ドル使ってほぼ成果なし」だった製麺会社 突破口はまさかの“全米ラーメン店デジタルマップ”
+止まると困りすぎるので、異議申し立ての仕方はうっすら知っておいていいのかも…。
 
-公開 2026年11月30日 13時00分
+クラウドサービス「Railway」のエンジニア、Noah Dunnagan氏のGoogleアカウントが一時停止され、その後復旧しました。この件は大きな注目を集め、Googleは乗っ取りや不正利用を検知する自動システムの誤判定だったとXで説明。異例の対応となりました。
 
-更新 2026年11月30日 14時45分
+## アカウント停止から復旧まで
 
-[ITmedia]
+> Sigh… my google account got banned. https://t.co/XuL12jcYjO
+>
+> — Noah (@itsnoahd) November 28, 2026
 
-印刷する連載新着通知を受け取るGoogleで優先するソースとして追加
+発端は、Dunnagan氏がGoogleアカウントの停止を知らせる画面をXに投稿したことです（この投稿のインプレッションは470万に達しています）。約6分後、同氏はGoogleのAIコーディングツール「Antigravity」を使おうとしたところ、アカウント全体が止まったと説明。続く返信では、本人確認を求められ、必要な情報を送信する前に停止されたと述べました。
 
-世界でも高い技術力を持つことで知られる日本企業。ニッチ分野で目立たないものの、高い技術や世界シェアを持つ企業は少なくない。ドイツの経営思想家のハーマン・サイモン氏はこうした企業を「隠れたチャンピオン」と定義し、経済産業省も「グローバルニッチトップ企業」として支援している。
+最初の投稿から約16時間半後、Dunnagan氏はアカウントが復旧したと報告しました。しばらく使っていなかったアカウントで、提供を受けた試用特典を有効にしたことが、不正を疑う判定につながったのではないかと説明しています。
 
-グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。この連載では、こうした企業のIT戦略をインタビューで深掘りする。
+Google広報はその後、今回の停止は自動システムの誤判定だと認めました。GeminiやAntigravityの利用が原因ではなかったと説明しています。両サービスの禁止事項に違反した場合は、事前に警告したうえで、該当サービスへのアクセスだけを止めるのが通常の対応だとしています。
 
-第19回はラーメンの麺や食材の製造・販売を手掛ける西山製麺（札幌市）を取り上げる。同社は、米国でラーメン屋のデジタルマップ作りに着手しようとしている。
+> Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions. First, what happened with @itsnoahd's account? This was a mistake on our part, and has nothing to do with AI usage. - We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access. - In rare cases, these protections trigger a “false positive.” - This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage. Did it have anything to do with usage of Gemini or Antigravity? No, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity. For Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account. Why do issues like this happen in the first place? - The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access. - False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process. What are you doing about this? - We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur. - We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow. It’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back. Keeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon.
+>
+> — News from Google (@NewsFromGoogle) November 30, 2026
 
-同社の大野卓也執行役員によれば、マップ制作は米国のラーメン業界ならではの事情を踏まえた営業活動に欠かせないという。聞き手は、海外進出する中小企業のブランディング支援などを手掛けるZenkenの本村丹努琉（もとむら・たつる）。
+## Googleアカウントが止まったらどうする？
 
-## 苦労した米国営業、突破口はまさかの……
+まず、ブラウザでGoogleアカウントにログインし、表示された停止理由と復旧手順を確認します。
 
-──事業の概要を教えてください
+SMS認証などの案内が表示されたら、画面の指示に従います。Googleによると、今回のような一時停止は通常、SMS認証で解決できるとのこと。Googleは利用者が自分で復旧できるケースを増やすため、SMS認証の対象を広げるとも述べており、スンダー・ピチャイCEOも同様のケースですぐに復旧できるようにすると発言しています。
 
-大野卓也執行役員（以下、大野執行役員）：当社は業務用麺やラーメンの食材の製造・販売を手掛けています。1953年に札幌市で創業しました。もともとはラーメンの屋台から始まった会社ですが、独自の多加水熟成製法のコシの強い卵入りちぢれ麺を開発。現在は約250人の従業員を抱え、国内外で約4500の飲食店に生麺や特注スープ、タレ、メンマなどを供給しています。
+認証で解決できない場合は、ログイン時に表示される「再審査請求を開始」から、復旧を申し立てられます。Googleの日本語ヘルプ「アカウントが無効です」によると、アカウントが無効になっていても一部のサービスのデータをダウンロードできる場合があります。
 
-グループ会社の西山食品でチャーシュー、餃子の皮も自社開発しており、ラーメン店は、麺とスープをワンストップで仕入れられます。麺や食材を供給するだけではなく、オリジナル麺やスープの共同開発、店舗ロゴやのれんの制作、SNSプロモーションも支援しています。
+Source: @itsnoahd (1, 2, 3, 4), @NewsFromGoogle, @sundarpichai, railway.com
 
-──国内外に多くの製麺会社がありますが、競合他社と比べた強みは
+Advertisement
 
-大野執行役員：当社の強みは、独自配合した高品質の特注麺です。米国、カナダで栽培された一等小麦のみを使用し、当社の札幌工場の地下約300mから汲み上げる良質な地下水で麺を作っています。社内に本格的な厨房施設の研究開発施設を持ち、メニュー開発の研究、新製品の開発や社員研修なども実施しています。
+Advertisement
 
-──海外でも日本のラーメンへの人気が高まっています。西山製麺は米国にも進出していますね
+Advertisement
 
-大野執行役員：16年に米ニューヨークに現地法人を設立し、進出しました。現在は東海岸を中心とした25店に麺や食材を供給していますが、今後、西海岸など全米に拡大する計画です。
+#NEOヘルスケア#NEO DIY#iPhone Duo#Nape Pro#ギズマート#サイバーセキュリティ#20 YEARS OF GIZMODO JAPAN
 
-──米国でもライバル企業は少なくないと思いますが、事業拡大する理由は
+### Ranking
 
-大野執行役員：米国でも美味しい麺を普及させたいというのが第一の理由です。個人的には米国で流通している麺の質は一部を除き、必ずしも高くないと感じています。グルテンフリーの麺など新しい需要も相次いでおり、当社にも引き合いが多く、生産が追いつくのか心配するほどです。それに加えて、米国は市場規模が大きく、単価も日本の数倍です。数年以内に米国での売上高は10倍に膨らむと期待しています。
+Daily
 
-──制作に着手するというラーメン屋のデジタルマップについて教えてください
+Weekly
 
-大野執行役員：全米のラーメン屋や日本食レストランのデジタルマップを制作したいと考えています。ラーメン業界は他の業界に比べてアナログで運営されている店舗が多いのが実情です。店舗情報がネットに出回っていないことも少なくなく、米国のどこにラーメン屋があって、どんな需要があるのかが分かりません。このため、従来は州ごとに出張してレンタカーを借り、ラーメン屋を探し回るなどアナログな営業をしていました。
+Monthly
 
-しかし、米国は日本の約26倍もの国土を持つ国です。ラーメン業界の状況も時々刻々変わります。アナログな方法では広大な国土を到底まわりきれません。このため「片道で5時間も車で走って、見つけたラーメン屋は一軒だけだった」「数千ドルを使って、ほとんど成果がない」といったことも少なくありませんでした。こうした状況を打開するため、全米のラーメン屋をデータベース化し、デジタルマップを制作。営業を効率化しようとしています。
+Amazon
 
-──具体的にはどのようにしてデジタルマップを制作するのですか
-
-大野執行役員：27年1月に製麺をテーマとしたマーケティングのサイトを米国で新設し、どの州にどのくらいのラーメン屋があって、どの程度の製麺のニーズがあるかなどを調べる予定です。検索エンジンにユーザーが入力したキーワードに連動して表示される「リスティング広告」を出し、どんな季節や時間帯にどの州のどの市区町村のユーザーが、マーケティングサイトをクリックしたのかを把握します。サイトの滞在時間や熟読率も調べ、ユーザーの熱心さも調べます。有力な潜在顧客の所在地やニーズを調べれば、広大な米国でも、新しいニーズの発見や開拓にもつながると考えています。
-
-──同じ米国でも地域ごとに麺のニーズが違うように思います。全米のラーメン店のデジタルマップを制作した後、どのように活用する計画ですか
-
-大野執行役員：営業計画を3段階ほどのフェーズに分け、最初の3カ月は需要の大きな州に集中営業し、次は市町村に集中営業するなど段階的に新規開拓をしていこうと考えています。日本人コミュニティーの情報誌との連携なども検討します。
-
-地域や店ごとに、麺の値段や質の許容度は変わってきます。それぞれの場所や店のニーズに応じて、細やかに対応していきたいと考えています。
-
-## 著者プロフィール：本村丹努琉 Zenken取締役
-
-通信機器販売やエネルギーコンサルティングなどのベンチャー企業3社で営業責任者として組織構築に従事。1人のカリスマだけに頼らない組織営業スタイルを確立し、収益増に貢献した。2009年に全研本社株式会社（現：Zenken株式会社）に入社し、ウェブマーケティングを担当する「バリューイノベーション事業部」（現：グローバルニッチトップ事業本部）の立ち上げに参画。コンテンツマーケティング黎明期から、オウンドメディアを基軸とした WEBブランディングを提唱し、14年間で約8000社のインサイドセールスを構築した。
-
-Copyright © ITmedia, Inc. All Rights Reserved.
-
-SNSでシェア
-
-コメントをすべて読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia NEWS アンカーデスクマガジン」の登録、もしくは ログインが必要です
-
-Special PR
-
-advertisement
-
-## ニッチ企業でもできる！IT活用で海外進出
-
-グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。この連載では、こうした企業のIT戦略をインタビューで深堀りする。
-
-## この記事の著者
-
-通信機器販売やエネルギーコンサルティングなどのベンチャー企業3社で営業責任者として組織構築に従事。1人のカリスマだけに頼らない組織営業スタイルを確立し、収益増に貢献した。2009年に全研本社株式会社（現：Zenken株式会社）に入社し、ウェブマーケティングを担当する「バリューイノベーション事業部」（現：グローバルニッチトップ事業本部）の立ち上げに参画。コンテンツマーケティング黎明期から、オウンドメディアを基軸とした WEBブランディングを提唱し、14年間で約8000社のインサイドセールスを構築した。
-
-## 関連記事
-
-今、あなたにオススメ
-
-PR(FINCHI on GOETHE)
-
-PR(ITmedia AI＋)
-
-PR(ITmedia ビジネスオンライン)
-
-Special PR
-
-こんなメディアも見られています
-
-ITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。
-
-メールマガジンを配信中
-
-メールマガジンを配信中
-
-国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。
-
-メールマガジン最新号
-
-ドンキのAI社員「近藤あい」が正式デビュー 販促POPや動画で活躍へ 運営元「すでに裏に20人ぐらいいる」京大がAI依存チェックリスト公開 「当てはまるものあれば、しばらくAI触らないで」
-
-Special PR
-
-本日の新着記事
-
-アクセスランキング
-
-1.   1 老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出
-2.   2「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで
-3.   3 顧客情報を守るため、売上15％の自社ECを閉店 ドールメーカーが明かした「決断」の背景
-4.   4 止まらないKARTE漏えい 契約終了後「削除されたはず」のデータ流出相次ぐ 「人的オペレーションと管理の不備」
-5.   5“新イギリス国旗”、2ちゃんねるデザインが人気
-6.   6 そばチェーン「ゆで太郎」は、なぜ個人情報を「持たない」と決めた？ 8年続いたバースデークラブ終了の理由を社長に聞いた
-7.   7「時給1280円～」「在宅勤務」 ローソンが募集する「アバターオペレーター」という謎のお仕事
-8.   8 AIでドーピングしたコンサルの実力は 使わない人材との能力差、BCG約500人で検証 Nature系列誌
-9.   9 聴覚障害の社員にスマートグラス支給 会話をリアルタイムに文字表示 ソフトバンク、連携アプリも独自開発
-10.   10 農水省の“クソダサ”ポスター話題 「AIよりよっぽど良い」の声も 担当者に狙いを聞いた
-
-ITmedia NEWS SNS
-
-インフォメーション
-
-注目情報をチェック
-
-*   メールマガジン
-*   Specialインデックス
-
-お問い合わせ
-
-*   ご意見・ご感想
-*   リリース送付先
-
-ITmediaNEWSをフォロー
-
-*   Facebook
-*   X（旧Twitter）
-*   RSS
-
-あなたにおすすめの記事 PR
-
-*   メディア一覧
-*   公
+1. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 56,3052. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 47,9873. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 92,7194. ロシアのスパイがシリコンバレーで逮捕。パランティア社員を尾行していた模様 Nov 29,2026 12
