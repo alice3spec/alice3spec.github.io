@@ -1,21 +1,11 @@
 {
-  "updated": "2026-11-30T15:08:28.111208+09:00",
+  "updated": "2026-11-30T15:13:17.750576+09:00",
   "feeds": {
     "kabu": [
       {
         "title": "日経平均、6万円台回復＝2週間ぶり―東京株式（時事通信） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HREJ1NkRJZXVOc2RMejRYQTdPSWJjWGp5d2VNSGFvOFdFbmtoVHNSb1d1RG53WXQwOWRYb2NZYTBzVFVkeGxiXzMyb09kOHZwRDdxYXdrN254dE50S0N4UHdpZ2lRWkRkRXREemFYVDdnTVhhQXIzYnptLTJiUlE?oc=5",
         "date": "2026-11-30T05:30:23+00:00"
-      },
-      {
-        "title": "日経平均の上げ幅が1300円突破(株探ニュース) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVVVBdWdvenExRF82TkVSaUQyVUt3TGktbnp6WDhZamVtWkZvQS02NTdBZGFtUHcxVVk1T3haUXpqZElpUlhpakxrdkVTcEMzQ1R3UGdQY1o1bThqWVFnejlqdTNKb3VxeFZTajFYVlF4eDlVTDA4dnlKczRUelR6dml0cmsxMXc?oc=5",
-        "date": "2026-11-30T05:16:35+00:00"
-      },
-      {
-        "title": "日経平均、1300円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTJKdHNTYUNOekx2US1KNHIwUnlZZHN5aDZWcTBDdmVsQnI3R3N5eFl5NE5hOEY5ZGktRktscW9DTmlKVC16d09mQmZ4WExlM1ZtSEF4aVJtSVVCdjB3N3NIX2lXWUdjTkpfaHlzQ3JISGlmMkMydk9ZTW9uZTF6TUJhSy1BRE0?oc=5",
-        "date": "2026-11-30T05:16:03+00:00"
       },
       {
         "title": "日経平均一時6万円回復 キオクシア連騰、AI慎重論なお - 日本経済新聞",
@@ -40,7 +30,8 @@
       {
         "title": "日経平均株価が続伸 午前終値は754円高の5万9465円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYS2l4Q2w2MWd0ZDBfTlRDSUpNR00wLVpYTTZwQjU1X2xHczA2ZTQybzFuOG93cmxTZk1NdTBuVC02bHJzTlRwZGJCMXUtUVlmNk1ueU9OSWhPNkFhcTM3Ry1JRHhCZV81TTkxRQ?oc=5",
-        "date": "2026-11-30T00:05:36+00:00"
+        "date": "2026-11-30T00:05:36+00:00",
+        "body": "a05.txt"
       },
       {
         "title": "日経平均株価、米株高が追い風 配当再投資も支え（先読み株式相場） - 日本経済新聞",
@@ -50,7 +41,18 @@
       {
         "title": "東証10時 日経平均が上げ拡大 一時1100円高 アドテストなどけん引 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PZ1hyOTBhbzFWbnN6a2daLUpKT0p5QzRCV0JOZTBWMHNuT29JWHkyems4SUxkQks5cFJPblc1dDFnQUZsRF9oR1VLOXEyRlA3VnFwRnFYTzczNWk5a0pXTnljRHlFc1F6blVrTg?oc=5",
-        "date": "2026-11-30T01:19:35+00:00"
+        "date": "2026-11-30T01:19:35+00:00",
+        "body": "a07.txt"
+      },
+      {
+        "title": "日経平均、933円48銭高の5万9644円59銭で始まる＝東京株式後場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTlZxWFZYVlJyQlNQU2VfeThFdnBjM1BPUTZrT2hIaXBDTXRZdzRHMzNaMWFQQ3ZHa3pVSFpHWENMYWdrYks2aWZEZmt1RERpc1VlcHJDTjFTbVB3cTk3QWtvV3F3bjQ3M1lNeVNRLTBGaDhEclhnekhLYVVtNGhYT1Rwc3BWUk0?oc=5",
+        "date": "2026-11-30T03:31:45+00:00"
+      },
+      {
+        "title": "【植木靖男の相場展望】 ─年末に向けて相場反転となるか？ - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WS2RKSUw5MU1HVGxKdFdYSFdwT0RFSVJjNWVwU3FiazZEZEJFdF9CZ1M4dzBVbzAwSDMybFF5NmJoTEVfQXl1ZVZuWmkxX3dvSnA2b0hfd21jWEdIZFJnag?oc=5",
+        "date": "2026-11-27T23:00:00+00:00"
       },
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
@@ -85,7 +87,8 @@
       {
         "title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
         "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
-        "date": "2026-11-30T02:00:49+00:00"
+        "date": "2026-11-30T02:00:49+00:00",
+        "body": "a15.txt"
       },
       {
         "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
@@ -140,7 +143,8 @@
       {
         "title": "米国営業「数千ドル使ってほぼ成果なし」だった製麺会社　突破口はまさかの“全米ラーメン店デジタルマップ”",
         "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003493/",
-        "date": "2026-11-30T05:45:38+00:00"
+        "date": "2026-11-30T05:45:38+00:00",
+        "body": "a24.txt"
       },
       {
         "title": "「RSA暗号がAIに破られた」うわさ拡散　平将明・元デジタル相、政府に「対応の準備を」",
@@ -271,12 +275,14 @@
       {
         "title": "2026年版の新型Kindle。読書に集中するなら最高の1台",
         "link": "https://www.gizmodo.jp/article/2611-kindle-2026-review/",
-        "date": "2026-11-30T02:45:00+00:00"
+        "date": "2026-11-30T02:45:00+00:00",
+        "body": "a46.txt"
       },
       {
         "title": "暖房能力は「そこそこ」。でも使いたい理由がある。トヨトミのレインボーストーブ",
         "link": "https://www.gizmodo.jp/article/2611-toyotomi-rainbow-stove-review/",
-        "date": "2026-11-30T02:35:00+00:00"
+        "date": "2026-11-30T02:35:00+00:00",
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
@@ -295,25 +301,24 @@
       {
         "title": "韓国の少子化 急回復の一方問題も",
         "link": "https://news.yahoo.co.jp/pickup/6604533?source=rss",
-        "date": "2026-11-30T04:55:03+00:00"
+        "date": "2026-11-30T04:55:03+00:00",
+        "body": "a50.txt"
+      },
+      {
+        "title": "横断歩道で夫婦はねられる 夫死亡",
+        "link": "https://news.yahoo.co.jp/pickup/6604548?source=rss",
+        "date": "2026-11-30T05:31:33+00:00"
       },
       {
         "title": "ベビーカー押す女性 事故で重体か",
         "link": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
         "date": "2026-11-30T03:45:44+00:00",
-        "body": "a51.txt"
+        "body": "a52.txt"
       },
       {
         "title": "JR磁気きっぷ終焉へ 特急券もQR",
         "link": "https://news.yahoo.co.jp/pickup/6604551?source=rss",
-        "date": "2026-11-30T05:56:51+00:00",
-        "body": "a52.txt"
-      },
-      {
-        "title": "餃子の王将が苦境 値上げでも減益",
-        "link": "https://news.yahoo.co.jp/pickup/6604547?source=rss",
-        "date": "2026-11-30T05:18:22+00:00",
-        "body": "a53.txt"
+        "date": "2026-11-30T05:56:51+00:00"
       },
       {
         "title": "無痛恋愛 川栄李奈主演でドラマ化",
@@ -447,7 +452,7 @@
     "rain": null
   },
   "index": {
-    "price": 60000.0,
+    "price": 59995.0,
     "prev": 58955.0,
     "points": [
       [
@@ -865,22 +870,29 @@
       ],
       [
         "11/30 14:55",
-        59985.0,
+        59990.0,
         60030.0,
         60050.0,
         59975.0
       ],
       [
-        "11/30 14:58",
-        60000.0,
-        60000.0,
-        60000.0,
-        60000.0
+        "11/30 15:00",
+        59990.0,
+        60005.0,
+        60010.0,
+        59980.0
+      ],
+      [
+        "11/30 15:03",
+        59995.0,
+        59995.0,
+        59995.0,
+        59995.0
       ]
     ]
   },
   "gold": {
-    "price": 3685.4,
+    "price": 3688.3,
     "prev": 3679.9,
     "points": [
       [
@@ -1298,22 +1310,29 @@
       ],
       [
         "11/30 14:55",
-        3687.4,
+        3689.8,
         3685.5,
-        3687.8,
+        3690.2,
         3683.7
       ],
       [
-        "11/30 14:58",
-        3685.4,
-        3685.4,
-        3685.4,
-        3685.4
+        "11/30 15:00",
+        3689.1,
+        3690.2,
+        3692.2,
+        3687.6
+      ],
+      [
+        "11/30 15:03",
+        3688.3,
+        3688.3,
+        3688.3,
+        3688.3
       ]
     ]
   },
   "fx": {
-    "price": 159.541,
+    "price": 159.547,
     "prev": 159.515
   },
   "topix": {
