@@ -1,40 +1,48 @@
-Googleが「不正を検知する自動システムの誤判定」と認める異例の対応。あるエンジニアのGoogleアカウントが突然停止→復旧
+Ankerの小型65W充電器が2,000円台。手のひらサイズでPCも急速充電
 
-Nov 30,2026 19:20
+Nov 30,2026 19:15 Buy PR
 
-かみやまたくみ ( GIZMODO編集部 / 残響言語文法論 )
+Image: Amazon
 
-Googleアカウントを停止されたとするNoah Dunnagan氏の投稿 Image: @itsnoahd / X
+こちらは｢かいサポ（お買いものサポーターチーム）｣が編集・執筆した記事です。
 
-止まると困りすぎるので、異議申し立ての仕方はうっすら知っておいていいのかも…。
+スマホにノートPC、タブレットまで。外出先で使うデバイスが増えると、充電器の持ち運びも悩みの種です。
 
-クラウドサービス「Railway」のエンジニア、Noah Dunnagan氏のGoogleアカウントが一時停止され、その後復旧しました。この件は大きな注目を集め、Googleは乗っ取りや不正利用を検知する自動システムの誤判定だったとXで説明。異例の対応となりました。
+Anker（アンカー）の65W GaN充電器「Nano II 65W」が「Amazonブラックフライデー」で40％オフのセール特価になっています。
 
-## アカウント停止から復旧まで
+■この記事で紹介している商品
 
-> Sigh… my google account got banned. https://t.co/XuL12jcYjO
->
-> — Noah (@itsnoahd) November 28, 2026
+2,690 円
 
-発端は、Dunnagan氏がGoogleアカウントの停止を知らせる画面をXに投稿したことです（この投稿のインプレッションは470万に達しています）。約6分後、同氏はGoogleのAIコーディングツール「Antigravity」を使おうとしたところ、アカウント全体が止まったと説明。続く返信では、本人確認を求められ、必要な情報を送信する前に停止されたと述べました。
+（40％オフ）
 
-最初の投稿から約16時間半後、Dunnagan氏はアカウントが復旧したと報告しました。しばらく使っていなかったアカウントで、提供を受けた試用特典を有効にしたことが、不正を疑う判定につながったのではないかと説明しています。
+PR
 
-Google広報はその後、今回の停止は自動システムの誤判定だと認めました。GeminiやAntigravityの利用が原因ではなかったと説明しています。両サービスの禁止事項に違反した場合は、事前に警告したうえで、該当サービスへのアクセスだけを止めるのが通常の対応だとしています。
+## 最大65Wを手のひらサイズに凝縮し、帰省や旅行の荷物にすっきり収納
 
-> Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions. First, what happened with @itsnoahd's account? This was a mistake on our part, and has nothing to do with AI usage. - We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access. - In rare cases, these protections trigger a “false positive.” - This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage. Did it have anything to do with usage of Gemini or Antigravity? No, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity. For Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account. Why do issues like this happen in the first place? - The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access. - False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process. What are you doing about this? - We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur. - We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow. It’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back. Keeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon.
->
-> — News from Google (@NewsFromGoogle) November 30, 2026
+本製品は最大65Wの高出力に対応しながら、約44×42×36mmのコンパクトサイズに収めたUSB-C充電器です。重さも約112gと軽量で、バッグのポケットやガジェットポーチに入れてもかさばりにくいのが魅力。窒化ガリウム（GaN）を採用した「GaN II」技術によって、小型化と高出力を両立しています。
 
-## Googleアカウントが止まったらどうする？
+### デスク周り商品の売れ筋３選
 
-まず、ブラウザでGoogleアカウントにログインし、表示された停止理由と復旧手順を確認します。
+一般的な60W出力以上の充電器に比べ、約60%小さく、折りたたみ式プラグで持ち運びに便利なのもうれしいポイントです。
 
-SMS認証などの案内が表示されたら、画面の指示に従います。Googleによると、今回のような一時停止は通常、SMS認証で解決できるとのこと。Googleは利用者が自分で復旧できるケースを増やすため、SMS認証の対象を広げるとも述べており、スンダー・ピチャイCEOも同様のケースですぐに復旧できるようにすると発言しています。
+USB Power Deliveryに対応し、最大20V・3.25Aで出力。スマホやタブレットはもちろん、USB-C充電に対応したノートPCにも使えます。
 
-認証で解決できない場合は、ログイン時に表示される「再審査請求を開始」から、復旧を申し立てられます。Googleの日本語ヘルプ「アカウントが無効です」によると、アカウントが無効になっていても一部のサービスのデータをダウンロードできる場合があります。
+年末年始の帰省や旅行を控え、持ち歩く充電器を見直すなら、65Wクラスの充電器が2,000円台で手に入るこのタイミングは狙い目です。
 
-Source: @itsnoahd (1, 2, 3, 4), @NewsFromGoogle, @sundarpichai, railway.com
+2,690 円
+
+（40％オフ）
+
+PR
+
+※商品を購入すると、売上の一部が販売プラットフォームよりメディアジーンに還元されることがあります。掲載されている情報は執筆時点の情報、または自動で更新されています。
+
+＞＞Ankerのアイテム一覧はこちら
+
+なお、上記の表示価格は2026年11月30日17時現在のもの。変更や売り切れの可能性もありますので、それぞれの販売ページでご確認ください。
+
+Source: 「Amazonブラックフライデー」
 
 Advertisement
 
@@ -54,4 +62,44 @@ Monthly
 
 Amazon
 
-1. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 56,9242. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 48,3073. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 93,4734. ロシアのスパイがシリコンバレーで逮捕。パランティア社員を尾行していた模様 Nov 29,2026 
+1. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 56,7292. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 48,2123. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 93,2694. ロシアのスパイがシリコンバレーで逮捕。パランティア社員を尾行していた模様 Nov 29,2026 12:30 11,4165. ポートが9つ、SSDも入るヤケクソ拡張性。9,000円台で「パーフェクトMac mini」が完成する Nov 28,2026 12:30 20,839
+
+1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,2632. ネジ止めすら不要。アンカー「Windows Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 109,2073. 三菱電機が「水道水とスマホの接続」に成功 Nov 24,2026 07:00 76,0534. 女子中学生が発明した「海底のゴミ箱」、マイクロプラの96%を生まれる前に食い止める Nov 24,2026 13:00 64,1115. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 56,729
+
+1. 地球に「第2の月」が誕生 Nov 10,2026 21:15 380,7772. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,2633. アプリから“火をつけられる”スマホが発売 Nov 9,2026 17:00 140,3454. Googleのデータセンター予定地、OK出す前に森がごっそり消えた。警察が捜査はじめる Nov 7,2026 17:30 133,4775. サム・アルトマン「バグ全部修正するのはもうムリ」 Nov 3,2026 18:00 132,682
+
+ブラックフライデーはこちら PR
+
+## Latest
+
+#NEOヘルスケア#NEO DIY#iPhone Duo#Nape Pro#ギズマート#サイバーセキュリティ#20 YEARS OF GIZMODO JAPAN
+
+### Ranking
+
+Daily
+
+Weekly
+
+Monthly
+
+Amazon
+
+1. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 56,7292. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 48,2123. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 93,2694. ロシアのスパイがシリコンバレーで逮捕。パランティア社員を尾行していた模様 Nov 29,2026 12:30 11,4165. ポートが9つ、SSDも入るヤケクソ拡張性。9,000円台で「パーフェクトMac mini」が完成する Nov 28,2026 12:30 20,839
+
+1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,2632. ネジ止めすら不要。アンカー「Windows Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 109,2073. 三菱電機が「水道水とスマホの接続」に成功 Nov 24,2026 07:00 76,0534. 女子中学生が発明した「海底のゴミ箱」、マイクロプラの96%を生まれる前に食い止める Nov 24,2026 13:00 64,1115. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 56,729
+
+1. 地球に「第2の月」が誕生 Nov 10,2026 21:15 380,7772. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,2633. アプリから“火をつけられる”スマホが発売 Nov 9,2026 17:00 140,3454. Googleのデータセンター予定地、OK出す前に森がごっそり消えた。警察が捜査はじめる Nov 7,2026 17:30 133,4775. サム・アルトマン「バグ全部修正するのはもうムリ」 Nov 3,2026 18:00 132,682
+
+ブラックフライデーはこちら PR
+
+## Review
+
+## Sale
+
+© 2026 Mediagene Inc.
+
+運営会社媒体資料のお問い合わせ
+
+プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
+
+FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail JapanSirabeeMachi-yaCoSTORYギズ屋台
