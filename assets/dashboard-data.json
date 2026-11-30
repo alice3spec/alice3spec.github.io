@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-30T14:13:30.861442+09:00",
+  "updated": "2026-11-30T14:18:24.844163+09:00",
   "feeds": {
     "kabu": [
-      {
-        "title": "14時の日経平均は1070円高の5万9781円、アドテストが247.03円押し上げ(株探ニュース) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2dwaWdJbTBDUnB2cC1kV01HTnJaMnFuZEpIdEdaNmhwSmlpSzFkZXh3UlJWc3pwY2dfTkVKei1BOTdDN1lGdzkzZXVwcEN0ejdRTHBRei1KSERNYmhzVnFwamJuQ2Q5TUxLdF9XNmRQY0JaQVhxQ1JPcXlUcHEzTTFCMi1jNjA?oc=5",
-        "date": "2026-11-30T05:01:45+00:00"
-      },
       {
         "title": "日経平均、1200円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcEc0dXN5a2hibEFnZW5iRG1IX205RnUtM1VBX0tTYTl4R1ZPSG00QlkwN1d2S3NpWjAxaVl0NlJob3p1amc4a3ZUaVhqZU5lTzVsX3JEaVJnem5EV2NPUGFTYVB4NlYtWk1MZGpQZF9QQlY5ZElqd184NUNENjR4dTQtV25tOFU?oc=5",
         "date": "2026-11-30T05:06:30+00:00"
+      },
+      {
+        "title": "14時の日経平均は1070円高の5万9781円、アドテストが247.03円押し上げ(株探ニュース) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2dwaWdJbTBDUnB2cC1kV01HTnJaMnFuZEpIdEdaNmhwSmlpSzFkZXh3UlJWc3pwY2dfTkVKei1BOTdDN1lGdzkzZXVwcEN0ejdRTHBRei1KSERNYmhzVnFwamJuQ2Q5TUxLdF9XNmRQY0JaQVhxQ1JPcXlUcHEzTTFCMi1jNjA?oc=5",
+        "date": "2026-11-30T05:01:45+00:00"
       },
       {
         "title": "日経平均の上げ幅が1200円突破(株探ニュース) - Yahoo!ファイナンス",
@@ -33,11 +33,6 @@
         "date": "2026-11-29T23:00:00+00:00"
       },
       {
-        "title": "【日本市況】株式が続伸、配当再投資や業績期待－円は159円台前半 - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lWi1kSlJGaUtSSFdGdUk4dUhTdkppQ3VMWkQ0WFZzTXVUYkZnb0NXbkpxZ1FSNlZYRFpCaVZQVC1NSG9mZzdFUzZVSXdvTDlUVVg1aGNEZENjMGJSalktTm02cHlsM0NFOTBHc0RRN1JUUHh5c1VF?oc=5",
-        "date": "2026-11-27T00:18:00+00:00"
-      },
-      {
         "title": "日経平均午前、一時1100円超高 キオクシア連騰でもAI慎重論 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5clJVUGs1WHF2V3dEd3J0WElGTlYycmdUWHNOX2VVdWZOSkNjX29sR1hEeHZGTUxkRlUweElyTm03a2xUaHVwX3RGOW1wNkVjTTQ1clRfSFBLN19ib1ZjSEhFdDIxMElWWlB4ZQ?oc=5",
         "date": "2026-11-30T03:00:44+00:00"
@@ -53,14 +48,19 @@
         "date": "2026-11-30T01:19:35+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-11-30T03:23:37+00:00"
+        "title": "伊藤智洋が読むマーケット・シナリオ【週間展望】 11月29日版 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HSnZiaHhzU2FWRkZZclMyVU1hcDV4LW9lbTBSQ3M0TDZVSE5fYUNqejVJUlhCeF9tLWY5Skc2Ul9ta2tMSGc5YXd4RmtYSEJiVW9GOUpveGdONVZ0djI5OQ?oc=5",
+        "date": "2026-11-29T04:39:20+00:00"
       },
       {
         "title": "３０日の株式相場見通し＝強調展開か、ＡＩ関連の戻り足が続くかどうかがカギ - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pblo5YnQzR1NGM0pITmtqajZ5SjR1Rlc5TWJ1a3VZV2hyLUhtVEZCakJ1b2tCdmFjQ216bE45dVpBNlpIZGNmQUVaLVBUMF9nSlV5OHdER2YxODZJczQyQw?oc=5",
         "date": "2026-11-30T04:30:10+00:00"
+      },
+      {
+        "title": "金利のある世界」への移行では整合的とみる 野村證券・岡崎康平 | NOMURA ウェルスタイル - 野村證券",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Z1BwUEx3R2RIN3NDbUloYjQwYjdJV0tvbVZXNEpuUHI4dEktODlHNHhnYng0aUZBOUNibGQ3S3QtUENUUGRoTGtTNnNISHo0SmR6UUw4YUtoUDlkS0Jn?oc=5",
+        "date": "2026-11-27T08:00:00+00:00"
       }
     ],
     "ai": [
@@ -336,7 +336,7 @@
     ]
   },
   "weather": {
-    "temp": 15.6,
+    "temp": 15.7,
     "code": 0,
     "max": 16.4,
     "min": 8.5,
@@ -453,7 +453,7 @@
     "rain": null
   },
   "index": {
-    "price": 59895.0,
+    "price": 59925.0,
     "prev": 58955.0,
     "points": [
       [
@@ -794,22 +794,29 @@
       ],
       [
         "11/30 14:00",
-        59900.0,
+        59915.0,
         59810.0,
-        59905.0,
+        59915.0,
         59810.0
       ],
       [
-        "11/30 14:03",
-        59895.0,
-        59895.0,
-        59895.0,
-        59895.0
+        "11/30 14:05",
+        59945.0,
+        59915.0,
+        59955.0,
+        59900.0
+      ],
+      [
+        "11/30 14:08",
+        59925.0,
+        59925.0,
+        59925.0,
+        59925.0
       ]
     ]
   },
   "gold": {
-    "price": 3701.8,
+    "price": 3700.5,
     "prev": 3679.9,
     "points": [
       [
@@ -1156,16 +1163,23 @@
         3700.0
       ],
       [
-        "11/30 14:03",
-        3701.8,
-        3701.8,
-        3701.8,
-        3701.8
+        "11/30 14:05",
+        3700.3,
+        3702.4,
+        3703.2,
+        3699.9
+      ],
+      [
+        "11/30 14:08",
+        3700.5,
+        3700.5,
+        3700.5,
+        3700.5
       ]
     ]
   },
   "fx": {
-    "price": 159.511,
+    "price": 159.52,
     "prev": 159.515
   },
   "topix": {
