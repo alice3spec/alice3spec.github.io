@@ -1,36 +1,48 @@
-Googleが「不正を検知する自動システムの誤判定」と認める異例の対応。あるエンジニアのGoogleアカウントが突然停止→復旧
+Googleが作った「鏡の中のインターネット」。AIエージェントを安全に育てます
 
-Nov 30,2026 19:20
+Nov 30,2026 19:30
 
-かみやまたくみ ( GIZMODO編集部 / 残響言語文法論 )
+ヤマダユウス型 ( GIZMODOライター )
 
-Googleアカウントを停止されたとするNoah Dunnagan氏の投稿 Image: @itsnoahd / X
+Image: Google
 
-止まると困りすぎるので、異議申し立ての仕方はうっすら知っておいていいのかも…。
+名前かっこよすぎる。奥義？
 
-クラウドサービス「Railway」のエンジニア、Noah Dunnagan氏のGoogleアカウントが一時停止され、その後復旧しました。この件は大きな注目を集め、Googleは乗っ取りや不正利用を検知する自動システムの誤判定だったとXで説明。異例の対応となりました。
+GoogleがChromeのAIエージェントをテストするため、偽のウェブ空間を作っていたことを明らかにしました。その名は「ミラー・ディメンション」。
 
-## アカウント停止から復旧まで
+いわく、現実世界でセキュリティリスクを生み出すことなく、現実的なオンライン環境でエージェントを安全にテストするための合成されたウェブ空間、とのこと。
 
-発端は、Dunnagan氏がGoogleアカウントの停止を知らせる画面をXに投稿したことです（この投稿のインプレッションは470万に達しています）。約6分後、同氏はGoogleのAIコーディングツール「Antigravity」を使おうとしたところ、アカウント全体が止まったと説明。続く返信では、本人確認を求められ、必要な情報を送信する前に停止されたと述べました。
+ChromeにはGeminiがウェブを操作してくれるauto browseという機能があります。とはいえ、開発中のエージェントを本物のネットで試すと、誤って買い物をしたり意図しない文章を投稿したりなどの影響も出かねません。そこでミラー・ディメンションです。
 
-最初の投稿から約16時間半後、Dunnagan氏はアカウントが復旧したと報告しました。しばらく使っていなかったアカウントで、提供を受けた試用特典を有効にしたことが、不正を疑う判定につながったのではないかと説明しています。
+## SNSも通販も銀行も、ぜーんぶ作り物
 
-Google広報はその後、今回の停止は自動システムの誤判定だと認めました。GeminiやAntigravityの利用が原因ではなかったと説明しています。両サービスの禁止事項に違反した場合は、事前に警告したうえで、該当サービスへのアクセスだけを止めるのが通常の対応だとしています。
+ミラー・ディメンションは、外部接続から隔離された環境にSNSや通販サイト、銀行の管理画面などを模したサイトを大量に並べたもの。いわば模擬試験場、箱庭です。エージェントはこのなかで活動します。
 
-> Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions. First, what happened with @itsnoahd's account? This was a mistake on our part, and has nothing to do with AI usage. - We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access. - In rare cases, these protections trigger a “false positive.” - This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage. Did it have anything to do with usage of Gemini or Antigravity? No, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity. For Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account. Why do issues like this happen in the first place? - The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access. - False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process. What are you doing about this? - We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur. - We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow. It’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back. Keeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon.
->
-> — News from Google (@NewsFromGoogle) November 30, 2026
+](https://media.loom-app.com/loom/2026/11/29/fc68b8fb-720a-435f-bdc3-2f3d0c94f171/original.jpg?w=800)
 
-## Googleアカウントが止まったらどうする？
+ミラー・ディメンションは外部から隔離されたサンドボックス内に存在する
 
-まず、ブラウザでGoogleアカウントにログインし、表示された停止理由と復旧手順を確認します。
+Image: Google
 
-SMS認証などの案内が表示されたら、画面の指示に従います。Googleによると、今回のような一時停止は通常、SMS認証で解決できるとのこと。Googleは利用者が自分で復旧できるケースを増やすため、SMS認証の対象を広げるとも述べており、スンダー・ピチャイCEOも同様のケースですぐに復旧できるようにすると発言しています。
+しかし、エージェントが銀行などのアドレスにアクセスしても、返ってくるのは作り物のサイト。さらに本物のChromeで動かすため、プロキシが専用の証明書をその場で発行してChromeに信用させるなど、かなり手の込んだ仕組みになっています。
 
-認証で解決できない場合は、ログイン時に表示される「再審査請求を開始」から、復旧を申し立てられます。Googleの日本語ヘルプ「アカウントが無効です」によると、アカウントが無効になっていても一部のサービスのデータをダウンロードできる場合があります。
+そしてこのサイトづくりもAI任せ。仕様を書くエージェント、コードを書くエージェント、出来をチェックするエージェントを組み合わせて量産したとのこと。
 
-Source: @itsnoahd (1, 2, 3, 4), @NewsFromGoogle, @sundarpichai, railway.com
+人間は最初と最後だけに関与し、探索・開発・検証まですべてエージェントがおこなう。
+
+Image: Google
+
+セキュリティ担当者1人あたり、1日に1,000件以上の攻撃テストを生み出せるようになり、手作業の30倍以上のペースになったそうな。まさにAIネット時代！
+
+## 仕込まれた罠に引っかからないか
+
+ミラー・ディメンションで活動するAIエージェントは、指示されたタスクをこなしつつ、ページに仕込まれた罠に引っかからないかを試されます。代表的なものが、間接プロンプトインジェクションです。
+
+これは、ウェブページの文章や画像などに人間からは見えないよう指示を隠し、エージェントに勝手な操作をさせようとする攻撃。ミラー・ディメンションでは、こうした攻撃にエージェントが耐えられるかを試しているわけです。
+
+いまのところエージェントがどれくらい攻撃を防げているのか、具体的な数字は公表されていません。"偽物の世界"で鍛えたAIが、広大な本物のネットでも通用するのか。その成果はこれからといったところでしょう。
+
+Source: Google, Digital Trends
 
 Advertisement
 
@@ -50,6 +62,44 @@ Monthly
 
 Amazon
 
-1. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 58,9182. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 48,9263. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 94,7624. ロシアのスパイがシリコンバレーで逮捕。パランティア社員を尾行していた模様 Nov 29,2026 12:30 11,4705. ポートが9つ、SSDも入るヤケクソ拡張性。9,000円台で「パーフェクトMac mini」が完成する Nov 28,2026 12:30 21,426
+1. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 96,0492. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 49,5083. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 60,5074. ポートが9つ、SSDも入るヤケクソ拡張性。9,000円台で「パーフェクトMac mini」が完成する Nov 28,2026 12:30 21,9345. 2026年版の新型Kindle。読書に集中するなら最高の1台 Nov 30,2026 11:45 6,950
 
-1. 深海生物「シェンロ
+1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,3882. ネジ止めすら不要。アンカー「Windows Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 109,4553. 三菱電機が「水道水とスマホの接続」に成功 Nov 24,2026 07:00 76,0854. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 96,0495. 女子中学生が発明した「海底のゴミ箱」、マイクロプラの96%を生まれる前に食い止める Nov 24,2026 13:00 64,145
+
+1. 地球に「第2の月」が誕生 Nov 10,2026 21:15 380,8032. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,3883. アプリから“火をつけられる”スマホが発売 Nov 9,2026 17:00 140,3654. Googleのデータセンター予定地、OK出す前に森がごっそり消えた。警察が捜査はじめる Nov 7,2026 17:30 133,4855. サム・アルトマン「バグ全部修正するのはもうムリ」 Nov 3,2026 18:00 132,695
+
+ブラックフライデーはこちら PR
+
+## Latest
+
+#NEOヘルスケア#NEO DIY#iPhone Duo#Nape Pro#ギズマート#サイバーセキュリティ#20 YEARS OF GIZMODO JAPAN
+
+### Ranking
+
+Daily
+
+Weekly
+
+Monthly
+
+Amazon
+
+1. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 96,0492. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 49,5083. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 60,5074. ポートが9つ、SSDも入るヤケクソ拡張性。9,000円台で「パーフェクトMac mini」が完成する Nov 28,2026 12:30 21,9345. 2026年版の新型Kindle。読書に集中するなら最高の1台 Nov 30,2026 11:45 6,950
+
+1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,3882. ネジ止めすら不要。アンカー「Windows Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 109,4553. 三菱電機が「水道水とスマホの接続」に成功 Nov 24,2026 07:00 76,0854. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 96,0495. 女子中学生が発明した「海底のゴミ箱」、マイクロプラの96%を生まれる前に食い止める Nov 24,2026 13:00 64,145
+
+1. 地球に「第2の月」が誕生 Nov 10,2026 21:15 380,8032. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,3883. アプリから“火をつけられる”スマホが発売 Nov 9,2026 17:00 140,3654. Googleのデータセンター予定地、OK出す前に森がごっそり消えた。警察が捜査はじめる Nov 7,2026 17:30 133,4855. サム・アルトマン「バグ全部修正するのはもうムリ」 Nov 3,2026 18:00 132,695
+
+ブラックフライデーはこちら PR
+
+## Review
+
+## Sale
+
+© 2026 Mediagene Inc.
+
+運営会社媒体資料のお問い合わせ
+
+プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
+
+FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail JapanSirabeeMachi-yaCoSTORYギズ屋台
