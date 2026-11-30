@@ -1,66 +1,40 @@
-Amazonの宅配ドローン、お隣さん家に墜落。シャンプーを買っただけなのに…
+Googleが「不正を検知する自動システムの誤判定」と認める異例の対応。あるエンジニアのGoogleアカウントが突然停止→復旧
 
-Nov 30,2026 19:15
+Nov 30,2026 19:20
 
-Photo: Jim Brennan / WXYZ
+かみやまたくみ ( GIZMODO編集部 / 残響言語文法論 )
 
-注文したシャンプーはちゃんと届いたんです。なのに…
+Googleアカウントを停止されたとするNoah Dunnagan氏の投稿 Image: @itsnoahd / X
 
-11月20日、アメリカのミシガン州でAmazon（アマゾン）の配送ドローンが、シャンプーを住宅の裏庭に届けた直後に墜落しました。
+止まると困りすぎるので、異議申し立ての仕方はうっすら知っておいていいのかも…。
 
-落ちたのは、注文した人のお隣さんの車庫の屋根です…。
+クラウドサービス「Railway」のエンジニア、Noah Dunnagan氏のGoogleアカウントが一時停止され、その後復旧しました。この件は大きな注目を集め、Googleは乗っ取りや不正利用を検知する自動システムの誤判定だったとXで説明。異例の対応となりました。
 
-## 初めてのドローン配送でまさかの事故
+## アカウント停止から復旧まで
 
-地元メディアのWXYZによると、シャンプーを注文した夫婦は、いつもどおり配送トラックが来ると思っていたそうです。ところが、届いた通知にはドローンで7分後に到着するとの案内が。
+> Sigh… my google account got banned. https://t.co/XuL12jcYjO
+>
+> — Noah (@itsnoahd) November 28, 2026
 
-夫婦にとっては初めてのドローン配送でした。
+発端は、Dunnagan氏がGoogleアカウントの停止を知らせる画面をXに投稿したことです（この投稿のインプレッションは470万に達しています）。約6分後、同氏はGoogleのAIコーディングツール「Antigravity」を使おうとしたところ、アカウント全体が止まったと説明。続く返信では、本人確認を求められ、必要な情報を送信する前に停止されたと述べました。
 
-夫のジム・ブレナンさんは、せっかくなので、スマホで動画を撮ろうと外に出ました。職場や感謝祭の集まりで話のネタにするつもりだったそうです。
+最初の投稿から約16時間半後、Dunnagan氏はアカウントが復旧したと報告しました。しばらく使っていなかったアカウントで、提供を受けた試用特典を有効にしたことが、不正を疑う判定につながったのではないかと説明しています。
 
-ところが、配達を終えたドローンの真上には光ファイバーケーブルがありました。
+Google広報はその後、今回の停止は自動システムの誤判定だと認めました。GeminiやAntigravityの利用が原因ではなかったと説明しています。両サービスの禁止事項に違反した場合は、事前に警告したうえで、該当サービスへのアクセスだけを止めるのが通常の対応だとしています。
 
-ブレナンさんによると、ドローンは上昇する際に光ファイバーケーブルに接触し、プロペラが1つ外れてしまったといいます。バランスを崩したドローンは隣家の車庫の屋根に墜落。
+> Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions. First, what happened with @itsnoahd's account? This was a mistake on our part, and has nothing to do with AI usage. - We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access. - In rare cases, these protections trigger a “false positive.” - This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage. Did it have anything to do with usage of Gemini or Antigravity? No, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity. For Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account. Why do issues like this happen in the first place? - The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access. - False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process. What are you doing about this? - We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process for addressing them if they occur. - We are significantly expanding the use of SMS verification in situations like this, so that even more suspensions can be resolved by the user directly. This change will start rolling out tomorrow. It’s important to note that if your account is ever temporarily locked, we do not delete your emails, photos, or files. Upon successfully verifying your account or appealing, you will get full access to your account back. Keeping everyone’s Google account safe is important, especially with the increase in security issues online. We’re always refining our systems to reduce the risk of false positives, and speed up recovery efforts. Our teams are on it, working 24/7, and we’ll have more to share soon.
+>
+> — News from Google (@NewsFromGoogle) November 30, 2026
 
-屋根と電線の間に挟まってしまい、回収には電力会社の協力まで必要になりました。幸い、けが人はいませんでした。
+## Googleアカウントが止まったらどうする？
 
-ドローンの回収作業に集まった関係者
+まず、ブラウザでGoogleアカウントにログインし、表示された停止理由と復旧手順を確認します。
 
-Photo: Jim Brennan / WXYZ
+SMS認証などの案内が表示されたら、画面の指示に従います。Googleによると、今回のような一時停止は通常、SMS認証で解決できるとのこと。Googleは利用者が自分で復旧できるケースを増やすため、SMS認証の対象を広げるとも述べており、スンダー・ピチャイCEOも同様のケースですぐに復旧できるようにすると発言しています。
 
-Advertisement
+認証で解決できない場合は、ログイン時に表示される「再審査請求を開始」から、復旧を申し立てられます。Googleの日本語ヘルプ「アカウントが無効です」によると、アカウントが無効になっていても一部のサービスのデータをダウンロードできる場合があります。
 
-## 機体だけで約35kgの配送ドローン
-
-Amazonのドローン配送サービス「Prime Air」は、シャンプーや化粧品、医薬品、電子機器など、重さ約2.3kgまでの対象商品を最短30分で届けてくれます。
-
-使用されている配送ドローン「MK30」にはカメラやセンサーが搭載されていて、飛行中に障害物を見つけて自動で回避する機能があります。
-
-庭に置かれたトランポリンや、洗濯物を干すためのロープなど、衛星画像には写っていない障害物にも対応できる設計だそうです。
-
-実はAmazonは2019年の時点で、低空を飛ぶドローンにとって、電線の検知は特に難しい課題のひとつだと説明していました。
-
-庭に向けて高度を下げるときも、配達後に上昇するときも、画像認識技術で電線を見つけて避けられるように開発を進めてきたのです。
-
-今年8月には、アメリカのテキサス州でAmazonのドローンが荷物を庭のプールに落としてしまうなんてこともありました。
-
-今回、なぜケーブルを避けられなかったのか。CNNによると、米連邦航空局（FAA）が調査を行なっているそうです。
-
-## お隣さんにはAmazonギフトカード
-
-Amazonによると、今年はすでに数十万個の荷物をドローンで届けており、こうした事故は極めてまれだそうです。
-
-被害を受けたお隣さんによると、Amazonは屋根の修理を支援すると申し出たほか、100ドル分（約1万6000円）のAmazonギフトカードも渡してくれたとのこと。
-
-ギフトカードはありがたいでしょうけど、まずは屋根を直してもらわないと…。
-
-Source: WXYZ, CNN, Amazon, Amazon
-
-5,000 円
-
-PR
-
-※商品を購入すると、売上の一部が販売プラットフォームよりメディアジーンに還元されることがあります。掲載されている情報は執筆時点の情報、または自動で更新されています。
+Source: @itsnoahd (1, 2, 3, 4), @NewsFromGoogle, @sundarpichai, railway.com
 
 Advertisement
 
@@ -80,44 +54,4 @@ Monthly
 
 Amazon
 
-1. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 58,1442. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 48,7013. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 94,3344. ロシアのスパイがシリコンバレーで逮捕。パランティア社員を尾行していた模様 Nov 29,2026 12:30 11,4485. ポートが9つ、SSDも入るヤケクソ拡張性。9,000円台で「パーフェクトMac mini」が完成する Nov 28,2026 12:30 21,259
-
-1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,3012. ネジ止めすら不要。アンカー「Windows Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 109,2863. 三菱電機が「水道水とスマホの接続」に成功 Nov 24,2026 07:00 76,0624. 女子中学生が発明した「海底のゴミ箱」、マイクロプラの96%を生まれる前に食い止める Nov 24,2026 13:00 64,1215. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 58,144
-
-1. 地球に「第2の月」が誕生 Nov 10,2026 21:15 380,7852. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,3013. アプリから“火をつけられる”スマホが発売 Nov 9,2026 17:00 140,3504. Googleのデータセンター予定地、OK出す前に森がごっそり消えた。警察が捜査はじめる Nov 7,2026 17:30 133,4785. サム・アルトマン「バグ全部修正するのはもうムリ」 Nov 3,2026 18:00 132,686
-
-ブラックフライデーはこちら PR
-
-## Latest
-
-#NEOヘルスケア#NEO DIY#iPhone Duo#Nape Pro#ギズマート#サイバーセキュリティ#20 YEARS OF GIZMODO JAPAN
-
-### Ranking
-
-Daily
-
-Weekly
-
-Monthly
-
-Amazon
-
-1. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 58,1442. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 48,7013. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 94,3344. ロシアのスパイがシリコンバレーで逮捕。パランティア社員を尾行していた模様 Nov 29,2026 12:30 11,4485. ポートが9つ、SSDも入るヤケクソ拡張性。9,000円台で「パーフェクトMac mini」が完成する Nov 28,2026 12:30 21,259
-
-1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,3012. ネジ止めすら不要。アンカー「Windows Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 109,2863. 三菱電機が「水道水とスマホの接続」に成功 Nov 24,2026 07:00 76,0624. 女子中学生が発明した「海底のゴミ箱」、マイクロプラの96%を生まれる前に食い止める Nov 24,2026 13:00 64,1215. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 58,144
-
-1. 地球に「第2の月」が誕生 Nov 10,2026 21:15 380,7852. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 196,3013. アプリから“火をつけられる”スマホが発売 Nov 9,2026 17:00 140,3504. Googleのデータセンター予定地、OK出す前に森がごっそり消えた。警察が捜査はじめる Nov 7,2026 17:30 133,4785. サム・アルトマン「バグ全部修正するのはもうムリ」 Nov 3,2026 18:00 132,686
-
-ブラックフライデーはこちら PR
-
-## Review
-
-## Sale
-
-© 2026 Mediagene Inc.
-
-運営会社媒体資料のお問い合わせ
-
-プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
-
-FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail JapanSirabeeMachi-yaCoSTORYギズ屋台
+1. ゴムバンド並みに軽く、布のようになめらか。Apple Watch「チタニウムミラネーゼループ」は最高の純正バンドです Nov 28,2026 22:30 57,9972. 「鍵付きカラビナ」自転車の二重ロックにちょうど良すぎる。軽くてコンパクト、活用ほかにも Nov 29,2026 17:35 48,6713. 沖ノ鳥島の南東、海底に横たわる巨大な“ゴジラ”。東京都の約3倍、「地質遺産100選」に認定 Nov 29,2026 20:00 94,2394. ロシアのスパイがシリコンバレーで逮捕。パランティア社員を尾行していた模様 Nov 29,2026 
