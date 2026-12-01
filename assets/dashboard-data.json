@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:28:21.489086+09:00",
+  "updated": "2026-12-01T17:33:14.610973+09:00",
   "feeds": {
     "kabu": [
       {
@@ -24,16 +24,6 @@
         "body": "a03.txt"
       },
       {
-        "title": "【日本市況】株小動き、米ハイテク高支えもフアン氏証言警戒－債券安 - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2TXdZYlJTWlZGWGlsQ2NFaVdnVFkyem1Gd1lTUTRrMFpuMlRGLXlwRmxVaWItLUd2RXZ6alRHajRGdkZHVTNWVTJUU00tYlgxMXY3aUpVOWNCWkV5dGIyandHelhYTXJiUTI2X2ZRN1FuazYyZC1J?oc=5",
-        "date": "2026-12-01T00:45:00+00:00"
-      },
-      {
-        "title": "日経平均、285円10銭高の6万0355円85銭で終了＝東京株式（時事通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MOWpSSkprUXV5dFNQZ09YWmYwLVoyYjRXLVg0ZVFUX1NyenV1WHZhZHh1dElQeklpN0tpcHBVSUw0Q3R6b2xsTFluN2piTWtwdlBMWVg3SkVqQ2RrcDhpeWlyU19iTWZreld0U212aWRVRVBJVjlrbGNjbzhld2M?oc=5",
-        "date": "2026-12-01T07:00:22+00:00"
-      },
-      {
         "title": "日経平均終値285円高、売買交錯のAI株が映す迷い イビデン上昇は支え - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RZ2ZnVzFXZ0JQYzVpOTFNdkg1SXo0OTNFV3lmSDhyOGtSaGstRzhCbWl5VXVSOC05VUtxRGpzRDlmV1ktYklER3RJYkFTVHRlVnNPTm1RcFZTVFZMTDI0ckxZU2tRbnc3YXNvMw?oc=5",
         "date": "2026-12-01T02:53:53+00:00"
@@ -42,6 +32,11 @@
         "title": "日経平均株価、AI半導体市場巡る不透明感拭えず（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yOWtzaHJ5TTZMbUpCcmo2MUl0MFM2T3NWUVh3RlFUQXluTUhJYm5BalBoUk14RENYZjNfanFKVnQ1WDBtYlp5U21Gb3dJektDQ1Z0cVh0WUZWcDJXQ3NWOEN3Mk44cTJvX25BaA?oc=5",
         "date": "2026-11-30T23:04:25+00:00"
+      },
+      {
+        "title": "日経平均、285円10銭高の6万0355円85銭で終了＝東京株式（時事通信） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MOWpSSkprUXV5dFNQZ09YWmYwLVoyYjRXLVg0ZVFUX1NyenV1WHZhZHh1dElQeklpN0tpcHBVSUw0Q3R6b2xsTFluN2piTWtwdlBMWVg3SkVqQ2RrcDhpeWlyU19iTWZreld0U212aWRVRVBJVjlrbGNjbzhld2M?oc=5",
+        "date": "2026-12-01T07:00:22+00:00"
       },
       {
         "title": "日経平均株価は半導体やAI関連株主導で25日線突破を狙った動きに／オープニングコメント - 株探",
@@ -54,14 +49,19 @@
         "date": "2026-12-01T00:09:28+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-01T03:28:58+00:00"
+        "title": "明日の株式相場に向けて＝ＡＩ・半導体株逆襲の号砲は現（うつつ）か幻か - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wWXhOdWlrM2w0RlhnX0xCUnM3b1F6c0N4VjAtWEdSUmkzakxta1kzRUxlcldEOWhadW53OGUtWmhjNVNET2J2OE53RDJnd01OLVFsN29rdG93YnpndHptdQ?oc=5",
+        "date": "2026-11-30T08:40:00+00:00"
       },
       {
         "title": "株価 小幅な値動き - NHKニュース",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBua0JoSkdSempQQWR5b3dDcFVSOFdYc2V3R19JWGc0TUV3OExjOVU4MzZtLU1hSE51Y2tCd0pLWHlqVGJkR0hQbjg3N2lfaHRqc3VPMUtLbjhEMnZ5NXcw?oc=5",
         "date": "2026-12-01T04:16:00+00:00"
+      },
+      {
+        "title": "日経平均は続伸、米ハイテク株高で買い戻し継続／相場概況(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHdPYnhhd3NWUk0xamp3c3ZVeDdUd3d2UU4tb2VqNmd3TDFDQVJTN09lcktqbjg3RTQ3Y2VYSXdqN3dyTGE3TE5iZ3dLVk9UZHdOVVVMQmlHX25qckpZbXhHU2dQRGg3YnVhVnl0U20wWkVKT1doYTk4WUF0Rm04a1ZXOFpEbzg?oc=5",
+        "date": "2026-12-01T06:46:40+00:00"
       }
     ],
     "ai": [
@@ -269,12 +269,14 @@
       {
         "title": "Apple Watch Series 10をUltra 4に乗り換え。結果として、大満足でした",
         "link": "https://www.gizmodo.jp/article/2611-apple-watch-series-10-to-ultra-4-review/",
-        "date": "2026-12-01T03:15:00+00:00"
+        "date": "2026-12-01T03:15:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "このモバイルバッテリー、AirPodsサイズでケーブル2本内蔵。ちょい足し充電の最適解では",
         "link": "https://www.gizmodo.jp/article/twelve-south-powerclip-review/",
-        "date": "2026-12-01T03:00:00+00:00"
+        "date": "2026-12-01T03:00:00+00:00",
+        "body": "a46.txt"
       },
       {
         "title": "スキーでもブーツでもない。雪上を自由に移動できる「COMBO SKI」",
@@ -296,22 +298,20 @@
         "body": "a49.txt"
       },
       {
+        "title": "馬喰町駅の事件前 男は母に電話",
+        "link": "https://news.yahoo.co.jp/pickup/6604692?source=rss",
+        "date": "2026-12-01T08:13:22+00:00"
+      },
+      {
         "title": "宝飾店強殺 中国籍の男に無期懲役",
         "link": "https://news.yahoo.co.jp/pickup/6604688?source=rss",
         "date": "2026-12-01T07:41:40+00:00",
-        "body": "a50.txt"
+        "body": "a51.txt"
       },
       {
         "title": "阿波市の前市長 詐欺疑いで再逮捕",
         "link": "https://news.yahoo.co.jp/pickup/6604684?source=rss",
-        "date": "2026-12-01T07:20:28+00:00",
-        "body": "a51.txt"
-      },
-      {
-        "title": "イプシロンS 来年2月打ち上げへ",
-        "link": "https://news.yahoo.co.jp/pickup/6604681?source=rss",
-        "date": "2026-12-01T06:49:10+00:00",
-        "body": "a52.txt"
+        "date": "2026-12-01T07:20:28+00:00"
       },
       {
         "title": "JR四ツ谷駅 人気の除草ヤギ返還",
@@ -334,7 +334,7 @@
     ]
   },
   "weather": {
-    "temp": 18.8,
+    "temp": 18.7,
     "code": 0,
     "max": 19.2,
     "min": 14.7,
@@ -451,7 +451,7 @@
     "rain": null
   },
   "index": {
-    "price": 60550.0,
+    "price": 60570.0,
     "prev": 59895.0,
     "points": [
       [
@@ -1191,22 +1191,29 @@
       ],
       [
         "12/01 17:15",
-        60550.0,
+        60555.0,
         60530.0,
         60590.0,
         60530.0
       ],
       [
-        "12/01 17:18",
+        "12/01 17:20",
+        60555.0,
         60550.0,
-        60550.0,
-        60550.0,
+        60585.0,
         60550.0
+      ],
+      [
+        "12/01 17:23",
+        60570.0,
+        60570.0,
+        60570.0,
+        60570.0
       ]
     ]
   },
   "gold": {
-    "price": 3670.3,
+    "price": 3671.5,
     "prev": 3653.2,
     "points": [
       [
@@ -1953,22 +1960,29 @@
       ],
       [
         "12/01 17:15",
-        3670.0,
+        3671.6,
         3670.3,
-        3671.2,
+        3671.9,
         3669.5
       ],
       [
-        "12/01 17:18",
-        3670.3,
-        3670.3,
-        3670.3,
-        3670.3
+        "12/01 17:20",
+        3670.8,
+        3671.6,
+        3673.7,
+        3670.8
+      ],
+      [
+        "12/01 17:23",
+        3671.5,
+        3671.5,
+        3671.5,
+        3671.5
       ]
     ]
   },
   "fx": {
-    "price": 159.814,
+    "price": 159.807,
     "prev": 159.552
   },
   "topix": {
