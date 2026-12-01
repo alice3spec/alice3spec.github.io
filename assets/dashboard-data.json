@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:58:15.255389+09:00",
+  "updated": "2026-12-01T16:03:32.474871+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,34 +8,25 @@
         "date": "2026-11-30T00:09:42+00:00"
       },
       {
+        "title": "日経平均は続伸、米ハイテク株高で買い戻し継続／相場概況(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHdPYnhhd3NWUk0xamp3c3ZVeDdUd3d2UU4tb2VqNmd3TDFDQVJTN09lcktqbjg3RTQ3Y2VYSXdqN3dyTGE3TE5iZ3dLVk9UZHdOVVVMQmlHX25qckpZbXhHU2dQRGg3YnVhVnl0U20wWkVKT1doYTk4WUF0Rm04a1ZXOFpEbzg?oc=5",
+        "date": "2026-12-01T06:46:40+00:00"
+      },
+      {
         "title": "日経平均、285円10銭高の6万0355円85銭で終了＝東京株式(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSktLZGhVbFZFSWNRM2pYTk5NTG9ibTBZM1R2aV9lSXNPTUp3MXhqaUpfMXBBRmEtSzZseV9XSE9BR3FIaUN4S3V4bWhybDdPdXp5N0Z3ZUtadG1fbURTbGlfZUJsQVl2YmtGRHo2ckFydzk1dG9FNG50WTI1ekUwbFVlS1VOWWM?oc=5",
         "date": "2026-12-01T06:31:29+00:00"
       },
       {
-        "title": "日経平均は続伸、米ハイテク株高で買い戻し継続／相場概況 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zd3NKcHoyeUtEa2tXZFNLUng4eDlIVEEydDhRR2VVZzI2TW9aUmFFa3JRTU9wWDhtX2Uwb0MzNnFmenAxWmhEV3lreUQ1dFJ0REtZXzcyMWFKS1VfMEYyZUZR?oc=5",
-        "date": "2026-12-01T06:46:40+00:00"
-      },
-      {
-        "title": "【日本市況】株小動き、米ハイテク高支えもフアン氏証言警戒－債券安 - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2TXdZYlJTWlZGWGlsQ2NFaVdnVFkyem1Gd1lTUTRrMFpuMlRGLXlwRmxVaWItLUd2RXZ6alRHajRGdkZHVTNWVTJUU00tYlgxMXY3aUpVOWNCWkV5dGIyandHelhYTXJiUTI2X2ZRN1FuazYyZC1J?oc=5",
-        "date": "2026-12-01T00:45:00+00:00"
-      },
-      {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月1日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5dW9QbV94T2d2NzlvZldXTUhsM0NCdldkcXBGdkJ6VXdEa01Vay1XOThBZHhNSjgwdzB0RFVFYU9fTDYtR0U0ZzVlc2ZGZ0dyMnJWamYxNDlZbDFtVHNNRQ?oc=5",
-        "date": "2026-11-30T23:14:59+00:00"
+        "date": "2026-11-30T23:14:59+00:00",
+        "body": "a03.txt"
       },
       {
         "title": "日経平均株価、AI半導体市場巡る不透明感拭えず（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yOWtzaHJ5TTZMbUpCcmo2MUl0MFM2T3NWUVh3RlFUQXluTUhJYm5BalBoUk14RENYZjNfanFKVnQ1WDBtYlp5U21Gb3dJektDQ1Z0cVh0WUZWcDJXQ3NWOEN3Mk44cTJvX25BaA?oc=5",
         "date": "2026-11-30T23:04:25+00:00"
-      },
-      {
-        "title": "日経平均終値6万円回復 キオクシア連騰、AI慎重論なお - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5clJVUGs1WHF2V3dEd3J0WElGTlYycmdUWHNOX2VVdWZOSkNjX29sR1hEeHZGTUxkRlUweElyTm03a2xUaHVwX3RGOW1wNkVjTTQ1clRfSFBLN19ib1ZjSEhFdDIxMElWWlB4ZQ?oc=5",
-        "date": "2026-11-30T03:00:44+00:00"
       },
       {
         "title": "東証14時 日経平均は再び強含む 投機的な先物買いが継続 - 日本経済新聞",
@@ -48,19 +39,29 @@
         "date": "2026-11-30T23:24:37+00:00"
       },
       {
+        "title": "日経平均終値6万円回復 キオクシア連騰、AI慎重論なお - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5clJVUGs1WHF2V3dEd3J0WElGTlYycmdUWHNOX2VVdWZOSkNjX29sR1hEeHZGTUxkRlUweElyTm03a2xUaHVwX3RGOW1wNkVjTTQ1clRfSFBLN19ib1ZjSEhFdDIxMElWWlB4ZQ?oc=5",
+        "date": "2026-11-30T03:00:44+00:00"
+      },
+      {
         "title": "イビデン株が大幅高 2兆円の大型投資報道を好感（30日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIcWZKclE3LXNGd1B3M0JKcmxvTHZXenVHeUxQRXZXMk1yU3BzRFEteDBTblRibzg3N3YxVjZ4NjRQcF9KS29pZnJXWjFWMFRMU25YamJTb2ZKUVU2bWZidlBOX3ZMYWlhRko5dQ?oc=5",
         "date": "2026-11-30T07:34:37+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-01T03:28:58+00:00"
+        "title": "日経平均、小反落で始まる 戻り待ちの売りが先行 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wRU5CNWxNcDkydUFNREVsbF9DRXEwRXBoSzVyTFJwU0V1S3JYcUh2dWlYSUtpMXo5aGpZR0MxOTQtN0VIZGNWZDNPZDBSQTV6RmxNVGZuMVNqZjNienI0cXFBX25rWC1NejU3OQ?oc=5",
+        "date": "2026-12-01T00:09:28+00:00"
       },
       {
         "title": "株価 小幅に値上がり - NHKニュース",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBua0JoSkdSempQQWR5b3dDcFVSOFdYc2V3R19JWGc0TUV3OExjOVU4MzZtLU1hSE51Y2tCd0pLWHlqVGJkR0hQbjg3N2lfaHRqc3VPMUtLbjhEMnZ5NXcw?oc=5",
         "date": "2026-12-01T04:16:43+00:00"
+      },
+      {
+        "title": "（朝）米国市場は3指数揃って上昇　ハイテク株を中心に買いが集まり相場全体に波及する展開 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZnQxQk5zV05XY0gtVk9RSkdCVHpsQWd5RGs5TWNFMkExV2FnU2laLURJSWM4ZDVyZi1qaFdLS3J1WVdrazJHY25Sa2FHNVc1RklWQtIBV0FVX3lxTE5TOVl4MUpYT3BLUjNxb3M1SkttMGRSUExWRzNUZWM5a21TdDZvTG1LckZ6TFJLM29ITUc0OG8xYW1wekVPWkViVnh4Qks3Q0syT2xYN040WQ?oc=5",
+        "date": "2026-11-30T23:21:00+00:00"
       }
     ],
     "ai": [
@@ -343,11 +344,6 @@
     "min": 14.7,
     "hours": [
       {
-        "time": "2026-12-01T15:00",
-        "temp": 19.0,
-        "code": 0
-      },
-      {
         "time": "2026-12-01T16:00",
         "temp": 18.9,
         "code": 0
@@ -366,84 +362,89 @@
         "time": "2026-12-01T19:00",
         "temp": 17.3,
         "code": 0
+      },
+      {
+        "time": "2026-12-01T20:00",
+        "temp": 16.1,
+        "code": 0
       }
     ],
     "hours3": [
       {
-        "time": "2026-12-01T15:00",
-        "temp": 19.0,
+        "time": "2026-12-01T16:00",
+        "temp": 18.9,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-01T18:00",
-        "temp": 18.5,
+        "time": "2026-12-01T19:00",
+        "temp": 17.3,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-01T21:00",
-        "temp": 15.3,
+        "time": "2026-12-01T22:00",
+        "temp": 15.0,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-02T00:00",
-        "temp": 14.7,
+        "time": "2026-12-02T01:00",
+        "temp": 14.5,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-02T03:00",
-        "temp": 14.2,
+        "time": "2026-12-02T04:00",
+        "temp": 13.9,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-02T06:00",
-        "temp": 13.6,
+        "time": "2026-12-02T07:00",
+        "temp": 13.5,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-02T09:00",
-        "temp": 14.7,
+        "time": "2026-12-02T10:00",
+        "temp": 15.4,
         "code": 0,
         "mm": 0.0
       }
     ],
     "pop3": [
       {
-        "time": "2026-12-01T15:00",
+        "time": "2026-12-01T16:00",
         "pop": 0
       },
       {
-        "time": "2026-12-01T18:00",
+        "time": "2026-12-01T19:00",
         "pop": 0
       },
       {
-        "time": "2026-12-01T21:00",
+        "time": "2026-12-01T22:00",
         "pop": 0
       },
       {
-        "time": "2026-12-02T00:00",
+        "time": "2026-12-02T01:00",
         "pop": 0
       },
       {
-        "time": "2026-12-02T03:00",
+        "time": "2026-12-02T04:00",
         "pop": 0
       },
       {
-        "time": "2026-12-02T06:00",
+        "time": "2026-12-02T07:00",
         "pop": 0
       },
       {
-        "time": "2026-12-02T09:00",
-        "pop": 0
+        "time": "2026-12-02T10:00",
+        "pop": 1
       },
       {
-        "time": "2026-12-02T12:00",
-        "pop": 4
+        "time": "2026-12-02T13:00",
+        "pop": 7
       }
     ],
     "tomorrow": {
@@ -454,7 +455,7 @@
     "rain": null
   },
   "index": {
-    "price": 60390.0,
+    "price": 60455.0,
     "prev": 59895.0,
     "points": [
       [
@@ -1068,22 +1069,29 @@
       ],
       [
         "12/01 15:45",
-        60410.0,
+        60425.0,
         60375.0,
-        60410.0,
+        60425.0,
         60365.0
       ],
       [
-        "12/01 15:48",
-        60390.0,
-        60390.0,
-        60390.0,
-        60390.0
+        "12/01 15:50",
+        60455.0,
+        60410.0,
+        60460.0,
+        60410.0
+      ],
+      [
+        "12/01 15:53",
+        60455.0,
+        60455.0,
+        60455.0,
+        60455.0
       ]
     ]
   },
   "gold": {
-    "price": 3672.2,
+    "price": 3668.6,
     "prev": 3653.2,
     "points": [
       [
@@ -1704,22 +1712,29 @@
       ],
       [
         "12/01 15:45",
-        3671.8,
+        3670.7,
         3667.7,
         3673.1,
         3667.5
       ],
       [
-        "12/01 15:48",
-        3672.2,
-        3672.2,
-        3672.2,
-        3672.2
+        "12/01 15:50",
+        3669.4,
+        3670.7,
+        3671.9,
+        3667.8
+      ],
+      [
+        "12/01 15:53",
+        3668.6,
+        3668.6,
+        3668.6,
+        3668.6
       ]
     ]
   },
   "fx": {
-    "price": 159.946,
+    "price": 159.963,
     "prev": 159.552
   },
   "topix": {
