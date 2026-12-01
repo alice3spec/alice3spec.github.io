@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:38:23.300212+09:00",
+  "updated": "2026-12-02T06:43:19.596134+09:00",
   "feeds": {
     "kabu": [
       {
@@ -54,14 +54,14 @@
         "date": "2026-12-01T07:28:00+00:00"
       },
       {
-        "title": "日経平均先物、大取の夜間取引で上昇 860円高の6万1230円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xQTV5WGJTNTAzYWh5Y0hDdGszcldjYldxVnRqdlFiX2tjRUdHNTI1TnFQaU03UE1OQzFlRGRSbHJ0c255OFZKeGFuR3dGSzRhc0pfNFd3aGxPN2UzU0ExYVNDV0VnR2V3eUptQw?oc=5",
-        "date": "2026-12-01T21:11:35+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-01T15:52:43+00:00"
       },
       {
-        "title": "日経平均株価、米株高が追い風 配当再投資も支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFT016eVJ2VTN4dUxQSzZOckV4eG5jTVN1VTZmT3llOW9MNDlQbkVnYlFkSkxuVFpDamJvMVRPQ1RBaHQwZTE5dW0tSVhIZmFPWEZKNmVZZjhPMkdzemE5b2MzcnExU1pyNGVVQw?oc=5",
-        "date": "2026-11-29T22:30:00+00:00"
+        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+        "date": "2026-12-01T18:19:24+00:00"
       }
     ],
     "ai": [
@@ -306,27 +306,27 @@
         "body": "a50.txt"
       },
       {
-        "title": "飼い犬を埋め置き去り疑い 男逮捕",
-        "link": "https://news.yahoo.co.jp/pickup/6604732?source=rss",
-        "date": "2026-12-01T14:15:06+00:00",
-        "body": "a51.txt"
-      },
-      {
         "title": "子の上半身のみ子宮から出し手術",
         "link": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
         "date": "2026-12-01T09:34:27+00:00",
-        "body": "a52.txt"
+        "body": "a51.txt"
       },
       {
         "title": "長谷川あかり氏 流行語入りに驚き",
         "link": "https://news.yahoo.co.jp/pickup/6604726?source=rss",
         "date": "2026-12-01T13:20:04+00:00",
-        "body": "a53.txt"
+        "body": "a52.txt"
       },
       {
         "title": "U-17W杯 日本が韓国に完封勝利",
         "link": "https://news.yahoo.co.jp/pickup/6604737?source=rss",
         "date": "2026-12-01T21:20:03+00:00",
+        "body": "a53.txt"
+      },
+      {
+        "title": "俳優マイケル・ケイン氏死去 報道",
+        "link": "https://news.yahoo.co.jp/pickup/6604738?source=rss",
+        "date": "2026-12-01T21:37:41+00:00",
         "body": "a54.txt"
       },
       {
@@ -2351,7 +2351,7 @@
     ]
   },
   "gold": {
-    "price": 3630.2,
+    "price": 3630.8,
     "prev": 3653.2,
     "points": [
       [
@@ -4239,22 +4239,29 @@
       ],
       [
         "12/02 06:25",
-        3630.0,
+        3630.1,
         3629.2,
         3630.6,
         3628.8
       ],
       [
-        "12/02 06:28",
-        3630.2,
-        3630.2,
-        3630.2,
-        3630.2
+        "12/02 06:30",
+        3630.8,
+        3630.8,
+        3631.0,
+        3630.0
+      ],
+      [
+        "12/02 06:33",
+        3630.8,
+        3630.8,
+        3630.8,
+        3630.8
       ]
     ]
   },
   "fx": {
-    "price": 160.857,
+    "price": 160.844,
     "prev": 159.552
   },
   "topix": {
