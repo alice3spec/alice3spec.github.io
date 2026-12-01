@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:43:24.649581+09:00",
+  "updated": "2026-12-01T12:48:16.557864+09:00",
   "feeds": {
     "kabu": [
       {
@@ -49,19 +49,19 @@
         "date": "2026-11-30T23:24:37+00:00"
       },
       {
-        "title": "日経平均、383円66銭高の6万0454円41銭で終了＝東京株式前場（時事通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1INWtON2d6cUNQYld1cU4xc2dmaWx2N0duVUQyQ3BIUVZFTUgxUndJMm1MaHdkV0FBYjNKcGJJQ2tnTFNhX3pTOW9SVDhvUTFIR3dLdUxaZEVYR3lzNE5jRXVMT3IwSXQ0M3lOdFZVSGJmc2VGNklwSmRxa2U1ckU?oc=5",
-        "date": "2026-12-01T03:00:15+00:00"
-      },
-      {
-        "title": "日経平均株価の指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
-        "date": "2026-11-30T21:23:35+00:00"
+        "title": "明日の株式相場に向けて＝ＡＩ・半導体株逆襲の号砲は現（うつつ）か幻か - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wWXhOdWlrM2w0RlhnX0xCUnM3b1F6c0N4VjAtWEdSUmkzakxta1kzRUxlcldEOWhadW53OGUtWmhjNVNET2J2OE53RDJnd01OLVFsN29rdG93YnpndHptdQ?oc=5",
+        "date": "2026-11-30T08:40:00+00:00"
       },
       {
         "title": "（朝）米国市場は3指数揃って上昇　ハイテク株を中心に買いが集まり相場全体に波及する展開 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZnQxQk5zV05XY0gtVk9RSkdCVHpsQWd5RGs5TWNFMkExV2FnU2laLURJSWM4ZDVyZi1qaFdLS3J1WVdrazJHY25Sa2FHNVc1RklWQtIBV0FVX3lxTE5TOVl4MUpYT3BLUjNxb3M1SkttMGRSUExWRzNUZWM5a21TdDZvTG1LckZ6TFJLM29ITUc0OG8xYW1wekVPWkViVnh4Qks3Q0syT2xYN040WQ?oc=5",
         "date": "2026-11-30T23:21:00+00:00"
+      },
+      {
+        "title": "日経平均株価は続伸 午前終値383円高の6万0454円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QeVlldHJfUU1ocEIwVnkxZG01NDNXREtNMlV2NUc3NFBUY0hkNDMzVzdSQlJnNTRGYzJibDRnTDhNZW1Oei1QMnpaR3lFVkFqRF90WnM1WFpTQ1ZUdy1HcUJvLXpHZW1VaWRKYw?oc=5",
+        "date": "2026-12-01T00:08:04+00:00"
       }
     ],
     "ai": [
@@ -222,7 +222,8 @@
       {
         "title": "Apple Watch Series 10をUltra 4に乗り換え。結果として、大満足でした",
         "link": "https://www.gizmodo.jp/article/2611-apple-watch-series-10-to-ultra-4-review/",
-        "date": "2026-12-01T03:15:00+00:00"
+        "date": "2026-12-01T03:15:00+00:00",
+        "body": "a37.txt"
       },
       {
         "title": "このモバイルバッテリー、AirPodsサイズでケーブル2本内蔵。ちょい足し充電の最適解では",
@@ -327,15 +328,15 @@
         "date": "2026-12-01T03:22:22+00:00"
       },
       {
-        "title": "小池徹平 所属事務所の退所を報告",
-        "link": "https://news.yahoo.co.jp/pickup/6604639?source=rss",
-        "date": "2026-11-30T23:40:43+00:00",
+        "title": "RAD野田 俳優業エージェント契約",
+        "link": "https://news.yahoo.co.jp/pickup/6604667?source=rss",
+        "date": "2026-12-01T03:42:43+00:00",
         "body": "a55.txt"
       }
     ]
   },
   "weather": {
-    "temp": 18.9,
+    "temp": 19.0,
     "code": 0,
     "max": 19.2,
     "min": 15.3,
@@ -452,7 +453,7 @@
     "rain": null
   },
   "index": {
-    "price": 60460.0,
+    "price": 60440.0,
     "prev": 59895.0,
     "points": [
       [
@@ -835,22 +836,29 @@
       ],
       [
         "12/01 12:30",
-        60480.0,
+        60450.0,
         60600.0,
         60605.0,
-        60455.0
+        60450.0
       ],
       [
-        "12/01 12:33",
+        "12/01 12:35",
+        60430.0,
+        60450.0,
         60460.0,
-        60460.0,
-        60460.0,
-        60460.0
+        60400.0
+      ],
+      [
+        "12/01 12:38",
+        60440.0,
+        60440.0,
+        60440.0,
+        60440.0
       ]
     ]
   },
   "gold": {
-    "price": 3644.2,
+    "price": 3648.2,
     "prev": 3653.2,
     "points": [
       [
@@ -1233,22 +1241,29 @@
       ],
       [
         "12/01 12:30",
-        3646.3,
+        3645.3,
         3641.3,
-        3646.5,
+        3647.9,
         3641.2
       ],
       [
-        "12/01 12:33",
-        3644.2,
-        3644.2,
-        3644.2,
-        3644.2
+        "12/01 12:35",
+        3648.0,
+        3645.1,
+        3648.6,
+        3641.1
+      ],
+      [
+        "12/01 12:38",
+        3648.2,
+        3648.2,
+        3648.2,
+        3648.2
       ]
     ]
   },
   "fx": {
-    "price": 159.698,
+    "price": 159.679,
     "prev": 159.552
   },
   "topix": {
