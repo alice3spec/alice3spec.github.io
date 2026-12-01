@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:28:15.615814+09:00",
+  "updated": "2026-12-02T02:33:23.418872+09:00",
   "feeds": {
     "kabu": [
       {
@@ -54,14 +54,14 @@
         "date": "2026-12-01T02:53:53+00:00"
       },
       {
-        "title": "（まとめ）日経平均は一時下落も最終的に285円高の60,355円で続伸　エヌビディアCEOへの聞き取り調査に注目 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qSjZCdVdTd2lkSVB0VkREWEptMlR5UHU2cFJGQ1drSWw0Yjlrc1F1b2JkTDM4VDY5WTF5cW1na0VQOHRJVW9TZy13TjN6cVFzOVFsd9IBV0FVX3lxTFA2TURxQ0RveG5wcGxDNWN1V0FZRHRUVEY2TzN5QmhPRzdVYzdIOWZLYXlBOHFuYl9mSXBSLVk0THhjbWtFaW5fVHFQai1KTlZ6VHMtaU1Ubw?oc=5",
-        "date": "2026-12-01T07:28:00+00:00"
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-01T11:01:16+00:00"
       },
       {
-        "title": "日経平均株価、米株高が追い風 配当再投資も支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFT016eVJ2VTN4dUxQSzZOckV4eG5jTVN1VTZmT3llOW9MNDlQbkVnYlFkSkxuVFpDamJvMVRPQ1RBaHQwZTE5dW0tSVhIZmFPWEZKNmVZZjhPMkdzemE5b2MzcnExU1pyNGVVQw?oc=5",
-        "date": "2026-11-29T22:30:00+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-01T09:34:49+00:00"
       }
     ],
     "ai": [
@@ -338,7 +338,7 @@
     ]
   },
   "weather": {
-    "temp": 14.4,
+    "temp": 14.3,
     "code": 0,
     "max": 17.2,
     "min": 13.4,
@@ -455,7 +455,7 @@
     "rain": null
   },
   "index": {
-    "price": 60910.0,
+    "price": 60950.0,
     "prev": 59895.0,
     "points": [
       [
@@ -1986,22 +1986,29 @@
       ],
       [
         "12/02 02:15",
-        60920.0,
+        60915.0,
         60905.0,
         60965.0,
         60900.0
       ],
       [
-        "12/02 02:18",
-        60910.0,
-        60910.0,
-        60910.0,
-        60910.0
+        "12/02 02:20",
+        60945.0,
+        60905.0,
+        60960.0,
+        60885.0
+      ],
+      [
+        "12/02 02:23",
+        60950.0,
+        60950.0,
+        60950.0,
+        60950.0
       ]
     ]
   },
   "gold": {
-    "price": 3631.0,
+    "price": 3626.4,
     "prev": 3653.2,
     "points": [
       [
@@ -3539,26 +3546,33 @@
       ],
       [
         "12/02 02:15",
-        3629.5,
+        3627.9,
         3635.6,
         3635.6,
-        3628.9
+        3627.6
       ],
       [
-        "12/02 02:18",
-        3631.0,
-        3631.0,
-        3631.0,
-        3631.0
+        "12/02 02:20",
+        3626.3,
+        3628.1,
+        3628.4,
+        3624.5
+      ],
+      [
+        "12/02 02:23",
+        3626.4,
+        3626.4,
+        3626.4,
+        3626.4
       ]
     ]
   },
   "fx": {
-    "price": 160.578,
+    "price": 160.565,
     "prev": 159.552
   },
   "topix": {
-    "price": 138.695,
+    "price": 138.52,
     "prev": 137.92
   },
   "ver": "v62"
