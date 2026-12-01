@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T20:08:22.616300+09:00",
+  "updated": "2026-12-01T20:13:18.418883+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "日経平均、続伸で始まる 一時900円高 米AI半導体株高で - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03enlLSnVDTzdmSTd6eGpNTFFTcUxET05KUDd4LW9GWGZZZG03NWdQamFEZGhwazdGNzlRV0JGUUg3Vk56VkJoWE5Gbm1RUHp2cF9GOVp4MjU1dUotX3luM2NKazZ5VDRKNFZ1bw?oc=5",
-        "date": "2026-11-30T00:09:42+00:00"
+        "title": "東証10時 日経平均が上げ拡大 一時1100円高 アドテストなどけん引 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PZ1hyOTBhbzFWbnN6a2daLUpKT0p5QzRCV0JOZTBWMHNuT29JWHkyems4SUxkQks5cFJPblc1dDFnQUZsRF9oR1VLOXEyRlA3VnFwRnFYTzczNWk5a0pXTnljRHlFc1F6blVrTg?oc=5",
+        "date": "2026-11-30T01:19:35+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝材料株に躍動気配、個人マネーの新たな主戦場を追う - 株探",
@@ -29,6 +29,11 @@
         "date": "2026-12-01T04:16:00+00:00"
       },
       {
+        "title": "オルカン・S&P500・NASDAQ100・日経225は何ヵ月で高値回復？ 下落時こそ積立投資を - SBI証券",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQakw4NC1qSUJVUDlzeVdGOGNZQW1GcFI4MjZFYm5OZUQteEtXQTNYNVNLT3k4Z0p5OGFCcnJKVlk5VC1MNDkxemZ6d3hlN192YWoxdTFVS1BOUGlCR0xTbU9tczVDWWVCY3lhWDQyVFRTajliaFQxUE1QM0hJdmtXUEswaTk?oc=5",
+        "date": "2026-11-30T02:24:42+00:00"
+      },
+      {
         "title": "１日の株式相場見通し＝上昇一服か、米半導体株高もファンＣＥＯの聴取を前に様子見 - みんかぶ",
         "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PeE42T0FQSzBEd2JJQlA0U0s3WjJIeUozaThhcXJ2QmlHSVVHVE9EclFEU20tdlY2TXdwYmNDSkpycmlWNXc?oc=5",
         "date": "2026-11-30T23:00:00+00:00"
@@ -49,11 +54,6 @@
         "date": "2026-12-01T07:30:00+00:00"
       },
       {
-        "title": "日経平均終値285円高、売買交錯のAI株が映す迷い イビデン上昇は支え - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RZ2ZnVzFXZ0JQYzVpOTFNdkg1SXo0OTNFV3lmSDhyOGtSaGstRzhCbWl5VXVSOC05VUtxRGpzRDlmV1ktYklER3RJYkFTVHRlVnNPTm1RcFZTVFZMTDI0ckxZU2tRbnc3YXNvMw?oc=5",
-        "date": "2026-12-01T02:53:53+00:00"
-      },
-      {
         "title": "東証大引け 日経平均は4日続伸 配当再投資や先物買いが押し上げ - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzZ1aHJMU3U5Q3BIcUE0ajhmRnZfOC1CaHZoaTdfZk1mbWU4TV9zREFGS09adU1RSWRCZ3BjTTUwTUVWbUFWWWx3dUljNU13eWdVcF9lZ1ZRcTA1SDl0ZS1Kd3phbGE4NnE2ZQ?oc=5",
         "date": "2026-12-01T06:46:54+00:00"
@@ -61,7 +61,7 @@
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-01T06:34:02+00:00"
+        "date": "2026-12-01T09:34:49+00:00"
       }
     ],
     "ai": [
@@ -214,71 +214,72 @@
     ],
     "gadget": [
       {
-        "title": "軽自動車の静粛性、DIYで改善できるか？ Amazonベーシックの防音シートを試してみた",
-        "link": "https://www.gizmodo.jp/article/2612-amazon-soundproofing-sheet-review/",
-        "date": "2026-12-01T11:00:00+00:00"
-      },
-      {
         "title": "SpaceXのスターリンク、イランによるアメリカ攻撃に使われていた？ イーロン・マスクは全否定",
         "link": "https://www.gizmodo.jp/article/spacex-starlink-iran-attack/",
-        "date": "2026-12-01T10:45:00+00:00"
+        "date": "2026-12-01T10:45:00+00:00",
+        "body": "a36.txt"
       },
       {
         "title": "結局こればかり着てしまう。モンベルのインナーダウンは、10年間ずっと一軍",
         "link": "https://www.gizmodo.jp/article/2612-montbell-inner-down-review/",
         "date": "2026-12-01T10:30:00+00:00",
-        "body": "a38.txt"
+        "body": "a37.txt"
       },
       {
         "title": "13インチiPad Airを「ノートPC化」、充電もペアリングも不要なキーボードケース",
         "link": "https://www.gizmodo.jp/article/2611-ipad-air-13-logicool-keyboard-review/",
         "date": "2026-12-01T10:15:00+00:00",
-        "body": "a39.txt"
+        "body": "a38.txt"
       },
       {
         "title": "めんどうなシーン設定も“会話で”作れるスマートリモコン。SwitchBotから登場",
         "link": "https://www.gizmodo.jp/article/switchbot-hub-4/",
         "date": "2026-12-01T10:00:00+00:00",
-        "body": "a40.txt"
+        "body": "a39.txt"
       },
       {
         "title": "AIにも自家発電してもらいましょう。海の上で",
         "link": "https://www.gizmodo.jp/article/2612-nvidia-gpu-ocean-datacenter-powerbuoy/",
-        "date": "2026-12-01T09:30:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-01T09:30:00+00:00"
       },
       {
         "title": "CIOの2WAY充電器が半額以下の過去最安。外出先でもケーブルいらず",
         "link": "https://www.gizmodo.jp/article/cio-smartcoby-dual-apple-watch-charger/",
-        "date": "2026-12-01T09:15:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-01T09:15:00+00:00"
       },
       {
         "title": "編集部が愛してやまない「ドレッシング」を集めました",
         "link": "https://www.gizmodo.jp/article/favorite-dressing-amazon/",
-        "date": "2026-12-01T09:00:00+00:00"
+        "date": "2026-12-01T09:00:00+00:00",
+        "body": "a42.txt"
       },
       {
         "title": "暖冬=スウェットが着たくなる。買い増ししたい「お手頃スウェット」",
         "link": "https://www.gizmodo.jp/article/2612-cotton-sweat-1700-yen/",
-        "date": "2026-12-01T08:00:00+00:00",
-        "body": "a44.txt"
+        "date": "2026-12-01T08:00:00+00:00"
       },
       {
         "title": "HUAWEIの新型スマートウォッチにApple Watchの未来を見る",
         "link": "https://www.gizmodo.jp/article/2612-huawei-watch-air-apple-watch-future/",
-        "date": "2026-12-01T07:35:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-01T07:35:00+00:00"
       },
       {
         "title": "ソファーでPC作業もゲームも。究極のめんどくさがり向けの開閉式デスク",
         "link": "https://www.gizmodo.jp/article/saloon-desk_sofa_work_gaming/",
-        "date": "2026-12-01T06:30:00+00:00"
+        "date": "2026-12-01T06:30:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "「こんな使い方したかった」な左手デバイスが過去最安値",
         "link": "https://www.gizmodo.jp/article/2612-tourbox-elite-plus-black-friday/",
-        "date": "2026-12-01T06:15:00+00:00"
+        "date": "2026-12-01T06:15:00+00:00",
+        "body": "a46.txt"
+      },
+      {
+        "title": "僕にAirPros Proを二軍落ちさせた怪物。「Liberty 5 Pro Max」が20％OFF、最安値だ！",
+        "link": "https://www.gizmodo.jp/article/2612-anker-soundcore-liberty-5-pro-max/",
+        "date": "2026-12-01T06:00:00+00:00",
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
@@ -450,7 +451,7 @@
     "rain": null
   },
   "index": {
-    "price": 60815.0,
+    "price": 60875.0,
     "prev": 59895.0,
     "points": [
       [
@@ -1449,22 +1450,29 @@
       ],
       [
         "12/01 19:55",
-        60815.0,
+        60825.0,
         60825.0,
         60825.0,
         60780.0
       ],
       [
-        "12/01 19:57",
-        60815.0,
-        60815.0,
-        60815.0,
-        60815.0
+        "12/01 20:00",
+        60865.0,
+        60825.0,
+        60890.0,
+        60825.0
+      ],
+      [
+        "12/01 20:03",
+        60875.0,
+        60875.0,
+        60875.0,
+        60875.0
       ]
     ]
   },
   "gold": {
-    "price": 3679.4,
+    "price": 3678.8,
     "prev": 3653.2,
     "points": [
       [
@@ -2470,22 +2478,29 @@
       ],
       [
         "12/01 19:55",
-        3679.6,
+        3679.4,
         3680.3,
         3680.3,
         3678.1
       ],
       [
-        "12/01 19:58",
-        3679.4,
-        3679.4,
-        3679.4,
-        3679.4
+        "12/01 20:00",
+        3680.6,
+        3679.7,
+        3681.0,
+        3678.4
+      ],
+      [
+        "12/01 20:03",
+        3678.8,
+        3678.8,
+        3678.8,
+        3678.8
       ]
     ]
   },
   "fx": {
-    "price": 159.774,
+    "price": 159.787,
     "prev": 159.552
   },
   "topix": {
