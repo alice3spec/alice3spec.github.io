@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:03:32.474871+09:00",
+  "updated": "2026-12-01T16:08:25.608482+09:00",
   "feeds": {
     "kabu": [
       {
@@ -54,14 +54,14 @@
         "date": "2026-12-01T00:09:28+00:00"
       },
       {
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-01T03:28:58+00:00"
+      },
+      {
         "title": "株価 小幅に値上がり - NHKニュース",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBua0JoSkdSempQQWR5b3dDcFVSOFdYc2V3R19JWGc0TUV3OExjOVU4MzZtLU1hSE51Y2tCd0pLWHlqVGJkR0hQbjg3N2lfaHRqc3VPMUtLbjhEMnZ5NXcw?oc=5",
         "date": "2026-12-01T04:16:43+00:00"
-      },
-      {
-        "title": "（朝）米国市場は3指数揃って上昇　ハイテク株を中心に買いが集まり相場全体に波及する展開 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZnQxQk5zV05XY0gtVk9RSkdCVHpsQWd5RGs5TWNFMkExV2FnU2laLURJSWM4ZDVyZi1qaFdLS3J1WVdrazJHY25Sa2FHNVc1RklWQtIBV0FVX3lxTE5TOVl4MUpYT3BLUjNxb3M1SkttMGRSUExWRzNUZWM5a21TdDZvTG1LckZ6TFJLM29ITUc0OG8xYW1wekVPWkViVnh4Qks3Q0syT2xYN040WQ?oc=5",
-        "date": "2026-11-30T23:21:00+00:00"
       }
     ],
     "ai": [
@@ -300,10 +300,9 @@
         "body": "a49.txt"
       },
       {
-        "title": "ホームドアない駅を選んだ 男供述",
-        "link": "https://news.yahoo.co.jp/pickup/6604669?source=rss",
-        "date": "2026-12-01T04:06:24+00:00",
-        "body": "a50.txt"
+        "title": "宮内庁 なぜ皇族「定年」に慎重か",
+        "link": "https://news.yahoo.co.jp/pickup/6604657?source=rss",
+        "date": "2026-12-01T06:28:00+00:00"
       },
       {
         "title": "住宅で20代女性死亡 知人を聴取",
@@ -455,7 +454,7 @@
     "rain": null
   },
   "index": {
-    "price": 60455.0,
+    "price": 60510.0,
     "prev": 59895.0,
     "points": [
       [
@@ -1076,22 +1075,29 @@
       ],
       [
         "12/01 15:50",
-        60455.0,
+        60450.0,
         60410.0,
         60460.0,
         60410.0
       ],
       [
-        "12/01 15:53",
-        60455.0,
-        60455.0,
-        60455.0,
-        60455.0
+        "12/01 15:55",
+        60520.0,
+        60450.0,
+        60525.0,
+        60450.0
+      ],
+      [
+        "12/01 15:58",
+        60510.0,
+        60510.0,
+        60510.0,
+        60510.0
       ]
     ]
   },
   "gold": {
-    "price": 3668.6,
+    "price": 3671.2,
     "prev": 3653.2,
     "points": [
       [
@@ -1719,22 +1725,29 @@
       ],
       [
         "12/01 15:50",
-        3669.4,
+        3670.2,
         3670.7,
         3671.9,
         3667.8
       ],
       [
-        "12/01 15:53",
-        3668.6,
-        3668.6,
-        3668.6,
-        3668.6
+        "12/01 15:55",
+        3672.0,
+        3670.1,
+        3673.1,
+        3670.1
+      ],
+      [
+        "12/01 15:58",
+        3671.2,
+        3671.2,
+        3671.2,
+        3671.2
       ]
     ]
   },
   "fx": {
-    "price": 159.963,
+    "price": 159.923,
     "prev": 159.552
   },
   "topix": {
