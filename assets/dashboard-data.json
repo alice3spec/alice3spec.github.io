@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:04:02.529886+09:00",
+  "updated": "2026-12-02T08:08:27.292356+09:00",
   "feeds": {
     "kabu": [
       {
@@ -213,75 +213,71 @@
     ],
     "gadget": [
       {
+        "title": "【Claude】次期FableやOpusの登場が遅れるかも？",
+        "link": "https://www.gizmodo.jp/article/2612-claude-next-model-delay-safety/",
+        "date": "2026-12-01T23:00:00+00:00",
+        "body": "a36.txt"
+      },
+      {
         "title": "AI、すでに「生命」説。子孫が残せるらしい",
         "link": "https://www.gizmodo.jp/article/2612-ai-life-evolution-generation/",
-        "date": "2026-12-01T22:30:00+00:00",
-        "body": "a36.txt"
+        "date": "2026-12-01T22:30:00+00:00"
       },
       {
         "title": "もうケーブルが絡まらない。Ankerの収納式バッテリーでバッグもスッキリ",
         "link": "https://www.gizmodo.jp/article/303820-amazon-anker-power-bank-2612/",
-        "date": "2026-12-01T22:15:00+00:00",
-        "body": "a37.txt"
+        "date": "2026-12-01T22:15:00+00:00"
       },
       {
         "title": "Samsungも二足歩行ロボ開発中らしい。折りたたみスマホの技術を採用、来年のCESでお披露目か？",
         "link": "https://www.gizmodo.jp/article/samsung-humanoid-robot-hr-ces-2027/",
-        "date": "2026-12-01T22:00:00+00:00",
-        "body": "a38.txt"
+        "date": "2026-12-01T22:00:00+00:00"
       },
       {
         "title": "かつて世界最大だった南極最古の氷山が崩壊寸前",
         "link": "https://www.gizmodo.jp/article/antarcticas-oldest-largest-iceberg-is-turning-an-ominous-blue-color-emy/",
         "date": "2026-12-01T14:00:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "【和田ラヂヲ】20周年だというのに［ジャンピン ジャック ガジェット ep.73］",
         "link": "https://www.gizmodo.jp/article/jumping-jacks-gadget-73/",
         "date": "2026-12-01T13:30:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "山崎実業のホコリ防止カバーで、洗濯機の排水口掃除が激変",
         "link": "https://www.gizmodo.jp/article/2612-amazon-yamazaki-hokori/",
         "date": "2026-12-01T13:15:00+00:00",
-        "body": "a41.txt"
+        "body": "a42.txt"
       },
       {
         "title": "愛ガジェットがあの頃へタイムスリップ。ボンダイ・ブルーのケースがチョベリグ！",
         "link": "https://www.gizmodo.jp/article/2612-bondi-blue-spigen-case/",
         "date": "2026-12-01T13:00:00+00:00",
-        "body": "a42.txt"
+        "body": "a43.txt"
       },
       {
         "title": "まいにち飲める、編集部がすきな飲み物まとめ",
         "link": "https://www.gizmodo.jp/article/2612-favorite-drinks/",
         "date": "2026-12-01T12:30:00+00:00",
-        "body": "a43.txt"
+        "body": "a44.txt"
       },
       {
         "title": "モニター下にシンデレラフィット。高解像度タッチモニターは20％OFFのうちに",
         "link": "https://www.gizmodo.jp/article/2612-corsair-xeneon-edge/",
         "date": "2026-12-01T12:00:00+00:00",
-        "body": "a44.txt"
+        "body": "a45.txt"
       },
       {
         "title": "そこでゲームするんですか!? 液晶付きPC冷却ファン",
         "link": "https://www.gizmodo.jp/article/2612-swafan-ultra-120-game-fan/",
-        "date": "2026-12-01T11:30:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-01T11:30:00+00:00"
       },
       {
         "title": "軽自動車の静粛性、DIYで改善できるか？ Amazonベーシックの防音シートを試してみた",
         "link": "https://www.gizmodo.jp/article/2612-amazon-soundproofing-sheet-review/",
         "date": "2026-12-01T11:00:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "SpaceXのスターリンク、イランによるアメリカ攻撃に使われていた？ イーロン・マスクは全否定",
-        "link": "https://www.gizmodo.jp/article/spacex-starlink-iran-attack/",
-        "date": "2026-12-01T10:45:00+00:00",
         "body": "a47.txt"
       }
     ],
@@ -306,7 +302,8 @@
       {
         "title": "嵐山の料理店経営者 脱税疑い告発",
         "link": "https://news.yahoo.co.jp/pickup/6604743?source=rss",
-        "date": "2026-12-01T22:50:00+00:00"
+        "date": "2026-12-01T22:50:00+00:00",
+        "body": "a51.txt"
       },
       {
         "title": "長谷川あかり氏 流行語入りに驚き",
@@ -4335,7 +4332,7 @@
     ]
   },
   "fx": {
-    "price": 160.806,
+    "price": 160.808,
     "prev": 159.552
   },
   "topix": {
