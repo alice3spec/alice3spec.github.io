@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:28:25.043498+09:00",
+  "updated": "2026-12-01T19:33:18.371472+09:00",
   "feeds": {
     "kabu": [
       {
@@ -13,9 +13,9 @@
         "date": "2026-11-30T23:14:59+00:00"
       },
       {
-        "title": "日経平均寄与度ランキング（大引け）～日経平均は4日続伸、ソフトバンクGやTDKが2銘柄で約161円分押し上げ(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0o5emt2SGtHMk95c3pFUkI5dkpzN0hwMXFjTzVtbnBmNzh6MkYwcnUxQWFvTGdLU3JSMjVyU3Y5cXEzUzJoUjhZbWNfYnE0OUJFMHZUTndMUHlvZDV5M3pWM3dmZ3RSaU81eF8ydFcwMURPQnlOSENJMXZNZXFoQmJEc09vR1E?oc=5",
-        "date": "2026-12-01T07:21:41+00:00"
+        "title": "日経平均、285円10銭高の6万0355円85銭で終了＝東京株式（時事通信） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MOWpSSkprUXV5dFNQZ09YWmYwLVoyYjRXLVg0ZVFUX1NyenV1WHZhZHh1dElQeklpN0tpcHBVSUw0Q3R6b2xsTFluN2piTWtwdlBMWVg3SkVqQ2RrcDhpeWlyU19iTWZreld0U212aWRVRVBJVjlrbGNjbzhld2M?oc=5",
+        "date": "2026-12-01T07:00:22+00:00"
       },
       {
         "title": "株価 小幅な値動き - NHKニュース",
@@ -43,14 +43,14 @@
         "date": "2026-12-01T02:53:53+00:00"
       },
       {
-        "title": "日経平均、285円10銭高の6万0355円85銭で終了＝東京株式（時事通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MOWpSSkprUXV5dFNQZ09YWmYwLVoyYjRXLVg0ZVFUX1NyenV1WHZhZHh1dElQeklpN0tpcHBVSUw0Q3R6b2xsTFluN2piTWtwdlBMWVg3SkVqQ2RrcDhpeWlyU19iTWZreld0U212aWRVRVBJVjlrbGNjbzhld2M?oc=5",
-        "date": "2026-12-01T07:00:22+00:00"
-      },
-      {
         "title": "日経平均株価は半導体やAI関連株主導で25日線突破を狙った動きに／オープニングコメント - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56ZHRVcWhHcC1hTHRROVFBRnZkSmlRZTlpX3lCRjhINndvVi1aRjZhSzhQbmZXQUhJRHpTVE1LNG52b1ZaLWx3MEZOWUN2Ui0yU0RfcUpreTNCczkwVDBBdA?oc=5",
         "date": "2026-11-30T23:24:37+00:00"
+      },
+      {
+        "title": "東証14時 日経平均は再び強含む 投機的な先物買いが継続 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50STR3bDJfMEpaR0VkeHA0OFRvWjh3RXowRVViTFhKTEVrS1NtcmxwV0ZjYkNJRDVybV9zdm5BZVhOZXdEaTdDR1JYVFB0Sy1pN3pvbkJicHl3Sjl6a3dqbVVycnp3eW9HcXFZaA?oc=5",
+        "date": "2026-12-01T05:13:08+00:00"
       },
       {
         "title": "東証大引け 日経平均は4日続伸 配当再投資や先物買いが押し上げ - 日本経済新聞",
@@ -58,9 +58,9 @@
         "date": "2026-12-01T06:46:54+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-01T06:34:02+00:00"
+        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅広げる - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6c0RSUDYzdXcycHJXNXdhV3dvbmJoVWo4WVJnMWJNRm9DdjJ0MWlvUkg5czlpZjJBM3EtdWVKSHdPczVxWUdFSEh3dUQ5OXFvYmc?oc=5",
+        "date": "2026-12-01T09:31:28+00:00"
       }
     ],
     "ai": [
@@ -213,21 +213,28 @@
     ],
     "gadget": [
       {
+        "title": "13インチiPad Airを「ノートPC化」、充電もペアリングも不要なキーボードケース",
+        "link": "https://www.gizmodo.jp/article/2611-ipad-air-13-logicool-keyboard-review/",
+        "date": "2026-12-01T10:15:00+00:00",
+        "body": "a36.txt"
+      },
+      {
         "title": "“いつもの言葉”で家電が動く。SwitchBot「ハブ4」との暮らしはこんな感じ",
         "link": "https://www.gizmodo.jp/article/switchbot-hub-4/",
         "date": "2026-12-01T10:00:00+00:00",
-        "body": "a36.txt"
+        "body": "a37.txt"
       },
       {
         "title": "AIにも自家発電してもらいましょう。海の上で",
         "link": "https://www.gizmodo.jp/article/2612-nvidia-gpu-ocean-datacenter-powerbuoy/",
         "date": "2026-12-01T09:30:00+00:00",
-        "body": "a37.txt"
+        "body": "a38.txt"
       },
       {
         "title": "CIOの2WAY充電器が半額以下の過去最安。外出先でもケーブルいらず",
         "link": "https://www.gizmodo.jp/article/cio-smartcoby-dual-apple-watch-charger/",
-        "date": "2026-12-01T09:15:00+00:00"
+        "date": "2026-12-01T09:15:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "編集部が愛してやまない「ドレッシング」を集めました",
@@ -238,47 +245,42 @@
         "title": "暖冬=スウェットが着たくなる。買い増ししたい「お手頃スウェット」",
         "link": "https://www.gizmodo.jp/article/2612-cotton-sweat-1700-yen/",
         "date": "2026-12-01T08:00:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "HUAWEIの新型スマートウォッチにApple Watchの未来を見る",
         "link": "https://www.gizmodo.jp/article/2612-huawei-watch-air-apple-watch-future/",
-        "date": "2026-12-01T07:35:00+00:00"
+        "date": "2026-12-01T07:35:00+00:00",
+        "body": "a42.txt"
       },
       {
         "title": "ソファーでPC作業もゲームも。究極のめんどくさがり向けの開閉式デスク",
         "link": "https://www.gizmodo.jp/article/saloon-desk_sofa_work_gaming/",
         "date": "2026-12-01T06:30:00+00:00",
-        "body": "a42.txt"
+        "body": "a43.txt"
       },
       {
         "title": "「こんな使い方したかった」な左手デバイスが過去最安値",
         "link": "https://www.gizmodo.jp/article/2612-tourbox-elite-plus-black-friday/",
         "date": "2026-12-01T06:15:00+00:00",
-        "body": "a43.txt"
+        "body": "a44.txt"
       },
       {
         "title": "僕にAirPros Proを二軍落ちさせた怪物。「Liberty 5 Pro Max」が20％OFF、最安値だ！",
         "link": "https://www.gizmodo.jp/article/2612-anker-soundcore-liberty-5-pro-max/",
-        "date": "2026-12-01T06:00:00+00:00",
-        "body": "a44.txt"
+        "date": "2026-12-01T06:00:00+00:00"
       },
       {
         "title": "知ってた？ Amazon Nowでもブラックフライデーやってます（更新中）",
         "link": "https://www.gizmodo.jp/article/2612-amazon-now-black-friday/",
         "date": "2026-12-01T05:20:00+00:00",
-        "body": "a45.txt"
+        "body": "a46.txt"
       },
       {
         "title": "Amazonの配達員向けにスマートグラス採用で、｢職場監視｣がエスカレート？",
         "link": "https://www.gizmodo.jp/article/amazon_smart-glasses_surveillance/",
         "date": "2026-12-01T04:30:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "昨日の友は今日の敵。OpenAIが｢営業秘密を盗まれた｣とAppleを反訴",
-        "link": "https://www.gizmodo.jp/article/2612-openai-sues-apple-trade-secrets/",
-        "date": "2026-12-01T04:00:00+00:00"
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
@@ -332,7 +334,7 @@
     ]
   },
   "weather": {
-    "temp": 17.0,
+    "temp": 16.7,
     "code": 0,
     "max": 19.2,
     "min": 14.7,
@@ -449,7 +451,7 @@
     "rain": null
   },
   "index": {
-    "price": 60675.0,
+    "price": 60680.0,
     "prev": 59895.0,
     "points": [
       [
@@ -1398,16 +1400,23 @@
         60655.0
       ],
       [
-        "12/01 19:18",
-        60675.0,
-        60675.0,
-        60675.0,
-        60675.0
+        "12/01 19:20",
+        60680.0,
+        60665.0,
+        60685.0,
+        60645.0
+      ],
+      [
+        "12/01 19:22",
+        60680.0,
+        60680.0,
+        60680.0,
+        60680.0
       ]
     ]
   },
   "gold": {
-    "price": 3680.3,
+    "price": 3679.1,
     "prev": 3653.2,
     "points": [
       [
@@ -2357,22 +2366,29 @@
       ],
       [
         "12/01 19:15",
-        3679.7,
+        3679.4,
         3679.8,
         3681.2,
-        3678.5
+        3678.3
       ],
       [
-        "12/01 19:18",
-        3680.3,
-        3680.3,
-        3680.3,
-        3680.3
+        "12/01 19:20",
+        3679.9,
+        3679.3,
+        3679.9,
+        3677.1
+      ],
+      [
+        "12/01 19:23",
+        3679.1,
+        3679.1,
+        3679.1,
+        3679.1
       ]
     ]
   },
   "fx": {
-    "price": 159.767,
+    "price": 159.748,
     "prev": 159.552
   },
   "topix": {
