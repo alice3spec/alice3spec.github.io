@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:53:27.234081+09:00",
+  "updated": "2026-12-01T16:58:23.394763+09:00",
   "feeds": {
     "kabu": [
       {
@@ -13,14 +13,14 @@
         "date": "2026-12-01T07:00:22+00:00"
       },
       {
-        "title": "日経平均は続伸、米ハイテク株高で買い戻し継続／相場概況 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEN2xQeGtacXp2RkpZd3RVd0FkMEEzLUEwS0lSc1locE9HM3F3TkNHN25zTXhRWlQyWnBQNlhTMURzRzFiclNPdEh2cXdqM3B3UUE?oc=5",
-        "date": "2026-12-01T06:46:40+00:00"
-      },
-      {
         "title": "日経平均寄与度ランキング（大引け）～日経平均は4日続伸、ソフトバンクGやTDKが2銘柄で約161円分押し上げ(フィスコ) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb0o5emt2SGtHMk95c3pFUkI5dkpzN0hwMXFjTzVtbnBmNzh6MkYwcnUxQWFvTGdLU3JSMjVyU3Y5cXEzUzJoUjhZbWNfYnE0OUJFMHZUTndMUHlvZDV5M3pWM3dmZ3RSaU81eF8ydFcwMURPQnlOSENJMXZNZXFoQmJEc09vR1E?oc=5",
         "date": "2026-12-01T07:21:41+00:00"
+      },
+      {
+        "title": "日経平均は4日続伸、米株高受け幅広く物色 後半一進一退に(ロイター) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHp5MWk3TlRESmV1NmRGT3lIUU8wT1RxQXpaU3h3eVpSeXRCR3hYMjhFbDRfbGFRa3UwZ0J0RzV2TVJJQUJ6VFVzWWU2VjdWWWNtcS1hbVVhVUphU2ZmNTBtNEdjWmR6QkR6Tk9EQzI5S005cUFfWG10ZllhN3g0Q2gxRnowRHc?oc=5",
+        "date": "2026-12-01T07:22:42+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月1日記） - 株探",
@@ -38,14 +38,14 @@
         "date": "2026-12-01T02:53:53+00:00"
       },
       {
+        "title": "日経平均は続伸、米ハイテク株高で買い戻し継続／相場概況(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSHdPYnhhd3NWUk0xamp3c3ZVeDdUd3d2UU4tb2VqNmd3TDFDQVJTN09lcktqbjg3RTQ3Y2VYSXdqN3dyTGE3TE5iZ3dLVk9UZHdOVVVMQmlHX25qckpZbXhHU2dQRGg3YnVhVnl0U20wWkVKT1doYTk4WUF0Rm04a1ZXOFpEbzg?oc=5",
+        "date": "2026-12-01T06:46:40+00:00"
+      },
+      {
         "title": "日経平均株価は半導体やAI関連株主導で25日線突破を狙った動きに／オープニングコメント - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56ZHRVcWhHcC1hTHRROVFBRnZkSmlRZTlpX3lCRjhINndvVi1aRjZhSzhQbmZXQUhJRHpTVE1LNG52b1ZaLWx3MEZOWUN2Ui0yU0RfcUpreTNCczkwVDBBdA?oc=5",
         "date": "2026-11-30T23:24:37+00:00"
-      },
-      {
-        "title": "日経平均、小反落で始まる 戻り待ちの売りが先行 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wRU5CNWxNcDkydUFNREVsbF9DRXEwRXBoSzVyTFJwU0V1S3JYcUh2dWlYSUtpMXo5aGpZR0MxOTQtN0VIZGNWZDNPZDBSQTV6RmxNVGZuMVNqZjNienI0cXFBX25rWC1NejU3OQ?oc=5",
-        "date": "2026-12-01T00:09:28+00:00"
       },
       {
         "title": "日経平均終値6万円回復 キオクシア連騰、AI慎重論なお - 日本経済新聞",
@@ -53,14 +53,14 @@
         "date": "2026-11-30T03:00:44+00:00"
       },
       {
-        "title": "株価 小幅な値動き - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBua0JoSkdSempQQWR5b3dDcFVSOFdYc2V3R19JWGc0TUV3OExjOVU4MzZtLU1hSE51Y2tCd0pLWHlqVGJkR0hQbjg3N2lfaHRqc3VPMUtLbjhEMnZ5NXcw?oc=5",
-        "date": "2026-12-01T04:16:00+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-01T03:28:58+00:00"
       },
       {
-        "title": "（朝）米国市場は3指数揃って上昇　ハイテク株を中心に買いが集まり相場全体に波及する展開 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZnQxQk5zV05XY0gtVk9RSkdCVHpsQWd5RGs5TWNFMkExV2FnU2laLURJSWM4ZDVyZi1qaFdLS3J1WVdrazJHY25Sa2FHNVc1RklWQtIBV0FVX3lxTE5TOVl4MUpYT3BLUjNxb3M1SkttMGRSUExWRzNUZWM5a21TdDZvTG1LckZ6TFJLM29ITUc0OG8xYW1wekVPWkViVnh4Qks3Q0syT2xYN040WQ?oc=5",
-        "date": "2026-11-30T23:21:00+00:00"
+        "title": "前場に注目すべき3つのポイント～日経平均株価は半導体やAI関連株主導で25日線突破を狙った動きに - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zenQyUEM4TWVNLTlwRFJGanBJeF9iR0phaERILUlnWE4xRmJFNmsyeWdMWFVYVTU4eEU1ekF0cHhVVFF4Mi0zdWxkQi1VanNpU2FyUTZCRWxiekVDQi13cQ?oc=5",
+        "date": "2026-12-01T05:30:15+00:00"
       }
     ],
     "ai": [
@@ -267,7 +267,8 @@
       {
         "title": "このモバイルバッテリー、AirPodsサイズでケーブル2本内蔵。ちょい足し充電の最適解では",
         "link": "https://www.gizmodo.jp/article/twelve-south-powerclip-review/",
-        "date": "2026-12-01T03:00:00+00:00"
+        "date": "2026-12-01T03:00:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "スキーでもブーツでもない。雪上を自由に移動できる「COMBO SKI」",
@@ -450,7 +451,7 @@
     "rain": null
   },
   "index": {
-    "price": 60530.0,
+    "price": 60550.0,
     "prev": 59895.0,
     "points": [
       [
@@ -1085,22 +1086,29 @@
       ],
       [
         "12/01 16:40",
-        60540.0,
+        60530.0,
         60485.0,
         60540.0,
         60485.0
       ],
       [
-        "12/01 16:43",
-        60530.0,
-        60530.0,
-        60530.0,
-        60530.0
+        "12/01 16:45",
+        60560.0,
+        60550.0,
+        60560.0,
+        60465.0
+      ],
+      [
+        "12/01 16:48",
+        60550.0,
+        60550.0,
+        60550.0,
+        60550.0
       ]
     ]
   },
   "gold": {
-    "price": 3673.2,
+    "price": 3671.6,
     "prev": 3653.2,
     "points": [
       [
@@ -1742,22 +1750,29 @@
       ],
       [
         "12/01 16:40",
-        3674.0,
+        3672.8,
         3673.5,
         3674.6,
         3672.4
       ],
       [
-        "12/01 16:43",
-        3673.2,
-        3673.2,
-        3673.2,
-        3673.2
+        "12/01 16:45",
+        3672.4,
+        3673.0,
+        3674.1,
+        3669.7
+      ],
+      [
+        "12/01 16:48",
+        3671.6,
+        3671.6,
+        3671.6,
+        3671.6
       ]
     ]
   },
   "fx": {
-    "price": 159.776,
+    "price": 159.738,
     "prev": 159.552
   },
   "topix": {
