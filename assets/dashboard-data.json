@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:43:19.596134+09:00",
+  "updated": "2026-12-02T06:48:19.654863+09:00",
   "feeds": {
     "kabu": [
       {
@@ -44,24 +44,24 @@
         "date": "2026-11-30T23:14:59+00:00"
       },
       {
-        "title": "日経平均終値285円高、売買交錯のAI株が映す迷い イビデン上昇は支え - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RZ2ZnVzFXZ0JQYzVpOTFNdkg1SXo0OTNFV3lmSDhyOGtSaGstRzhCbWl5VXVSOC05VUtxRGpzRDlmV1ktYklER3RJYkFTVHRlVnNPTm1RcFZTVFZMTDI0ckxZU2tRbnc3YXNvMw?oc=5",
-        "date": "2026-12-01T02:53:53+00:00"
-      },
-      {
         "title": "（まとめ）日経平均は一時下落も最終的に285円高の60,355円で続伸　エヌビディアCEOへの聞き取り調査に注目 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qSjZCdVdTd2lkSVB0VkREWEptMlR5UHU2cFJGQ1drSWw0Yjlrc1F1b2JkTDM4VDY5WTF5cW1na0VQOHRJVW9TZy13TjN6cVFzOVFsd9IBV0FVX3lxTFA2TURxQ0RveG5wcGxDNWN1V0FZRHRUVEY2TzN5QmhPRzdVYzdIOWZLYXlBOHFuYl9mSXBSLVk0THhjbWtFaW5fVHFQai1KTlZ6VHMtaU1Ubw?oc=5",
         "date": "2026-12-01T07:28:00+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-01T15:52:43+00:00"
+        "title": "日経平均終値285円高、売買交錯のAI株が映す迷い イビデン上昇は支え - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RZ2ZnVzFXZ0JQYzVpOTFNdkg1SXo0OTNFV3lmSDhyOGtSaGstRzhCbWl5VXVSOC05VUtxRGpzRDlmV1ktYklER3RJYkFTVHRlVnNPTm1RcFZTVFZMTDI0ckxZU2tRbnc3YXNvMw?oc=5",
+        "date": "2026-12-01T02:53:53+00:00"
       },
       {
-        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
-        "date": "2026-12-01T18:19:24+00:00"
+        "title": "日経平均先物、大取の夜間取引で上昇 860円高の6万1230円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xQTV5WGJTNTAzYWh5Y0hDdGszcldjYldxVnRqdlFiX2tjRUdHNTI1TnFQaU03UE1OQzFlRGRSbHJ0c255OFZKeGFuR3dGSzRhc0pfNFd3aGxPN2UzU0ExYVNDV0VnR2V3eUptQw?oc=5",
+        "date": "2026-12-01T21:11:35+00:00"
+      },
+      {
+        "title": "日経平均株価、米株高が追い風 配当再投資も支え（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFT016eVJ2VTN4dUxQSzZOckV4eG5jTVN1VTZmT3llOW9MNDlQbkVnYlFkSkxuVFpDamJvMVRPQ1RBaHQwZTE5dW0tSVhIZmFPWEZKNmVZZjhPMkdzemE5b2MzcnExU1pyNGVVQw?oc=5",
+        "date": "2026-11-29T22:30:00+00:00"
       }
     ],
     "ai": [
@@ -455,7 +455,7 @@
     "rain": null
   },
   "index": {
-    "price": 61180.0,
+    "price": 61185.0,
     "prev": 59895.0,
     "points": [
       [
@@ -2342,16 +2342,30 @@
         61180.0
       ],
       [
-        "12/02 06:27",
-        61180.0,
-        61180.0,
-        61180.0,
-        61180.0
+        "12/02 06:30",
+        61155.0,
+        61160.0,
+        61160.0,
+        61155.0
+      ],
+      [
+        "12/02 06:35",
+        61185.0,
+        61165.0,
+        61185.0,
+        61165.0
+      ],
+      [
+        "12/02 06:35",
+        61185.0,
+        61185.0,
+        61185.0,
+        61185.0
       ]
     ]
   },
   "gold": {
-    "price": 3630.8,
+    "price": 3631.3,
     "prev": 3653.2,
     "points": [
       [
@@ -4246,22 +4260,29 @@
       ],
       [
         "12/02 06:30",
-        3630.8,
+        3630.5,
         3630.8,
         3631.0,
         3630.0
       ],
       [
-        "12/02 06:33",
-        3630.8,
-        3630.8,
-        3630.8,
-        3630.8
+        "12/02 06:35",
+        3631.5,
+        3630.3,
+        3631.9,
+        3630.3
+      ],
+      [
+        "12/02 06:38",
+        3631.3,
+        3631.3,
+        3631.3,
+        3631.3
       ]
     ]
   },
   "fx": {
-    "price": 160.844,
+    "price": 160.841,
     "prev": 159.552
   },
   "topix": {
