@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T20:03:21.705945+09:00",
+  "updated": "2026-12-01T20:08:22.616300+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "東証大引け 日経平均は4日続伸 配当再投資や先物買いが押し上げ - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzZ1aHJMU3U5Q3BIcUE0ajhmRnZfOC1CaHZoaTdfZk1mbWU4TV9zREFGS09adU1RSWRCZ3BjTTUwTUVWbUFWWWx3dUljNU13eWdVcF9lZ1ZRcTA1SDl0ZS1Kd3phbGE4NnE2ZQ?oc=5",
-        "date": "2026-12-01T06:46:54+00:00"
+        "title": "日経平均、続伸で始まる 一時900円高 米AI半導体株高で - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03enlLSnVDTzdmSTd6eGpNTFFTcUxET05KUDd4LW9GWGZZZG03NWdQamFEZGhwazdGNzlRV0JGUUg3Vk56VkJoWE5Gbm1RUHp2cF9GOVp4MjU1dUotX3luM2NKazZ5VDRKNFZ1bw?oc=5",
+        "date": "2026-11-30T00:09:42+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝材料株に躍動気配、個人マネーの新たな主戦場を追う - 株探",
@@ -29,6 +29,11 @@
         "date": "2026-12-01T04:16:00+00:00"
       },
       {
+        "title": "１日の株式相場見通し＝上昇一服か、米半導体株高もファンＣＥＯの聴取を前に様子見 - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1PeE42T0FQSzBEd2JJQlA0U0s3WjJIeUozaThhcXJ2QmlHSVVHVE9EclFEU20tdlY2TXdwYmNDSkpycmlWNXc?oc=5",
+        "date": "2026-11-30T23:00:00+00:00"
+      },
+      {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月1日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5dW9QbV94T2d2NzlvZldXTUhsM0NCdldkcXBGdkJ6VXdEa01Vay1XOThBZHhNSjgwdzB0RFVFYU9fTDYtR0U0ZzVlc2ZGZ0dyMnJWamYxNDlZbDFtVHNNRQ?oc=5",
         "date": "2026-11-30T23:14:59+00:00"
@@ -39,29 +44,24 @@
         "date": "2026-11-30T23:04:25+00:00"
       },
       {
+        "title": "ソフトバンクGが続伸、アンソロピック急伸が波及（1日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUGxYeThHdmJDbmxVMVlYOHZZMkxKaE0wRE5sV1JQR1VGOG1mTWlUaWw0c2R1eFJlZVhOZk02bkhteWtpblM5MFlLWnZTRWNaOVkyQzd3bldLVGJycDctdFQycEptaXdHTnhEeg?oc=5",
+        "date": "2026-12-01T07:30:00+00:00"
+      },
+      {
         "title": "日経平均終値285円高、売買交錯のAI株が映す迷い イビデン上昇は支え - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RZ2ZnVzFXZ0JQYzVpOTFNdkg1SXo0OTNFV3lmSDhyOGtSaGstRzhCbWl5VXVSOC05VUtxRGpzRDlmV1ktYklER3RJYkFTVHRlVnNPTm1RcFZTVFZMTDI0ckxZU2tRbnc3YXNvMw?oc=5",
         "date": "2026-12-01T02:53:53+00:00"
       },
       {
-        "title": "日経平均株価は半導体やAI関連株主導で25日線突破を狙った動きに／オープニングコメント - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56ZHRVcWhHcC1hTHRROVFBRnZkSmlRZTlpX3lCRjhINndvVi1aRjZhSzhQbmZXQUhJRHpTVE1LNG52b1ZaLWx3MEZOWUN2Ui0yU0RfcUpreTNCczkwVDBBdA?oc=5",
-        "date": "2026-11-30T23:24:37+00:00"
+        "title": "東証大引け 日経平均は4日続伸 配当再投資や先物買いが押し上げ - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XUzZ1aHJMU3U5Q3BIcUE0ajhmRnZfOC1CaHZoaTdfZk1mbWU4TV9zREFGS09adU1RSWRCZ3BjTTUwTUVWbUFWWWx3dUljNU13eWdVcF9lZ1ZRcTA1SDl0ZS1Kd3phbGE4NnE2ZQ?oc=5",
+        "date": "2026-12-01T06:46:54+00:00"
       },
       {
-        "title": "明日の株式相場に向けて＝ＡＩ・半導体株逆襲の号砲は現（うつつ）か幻か - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wWXhOdWlrM2w0RlhnX0xCUnM3b1F6c0N4VjAtWEdSUmkzakxta1kzRUxlcldEOWhadW53OGUtWmhjNVNET2J2OE53RDJnd01OLVFsN29rdG93YnpndHptdQ?oc=5",
-        "date": "2026-11-30T08:40:00+00:00"
-      },
-      {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅広げる - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6c0RSUDYzdXcycHJXNXdhV3dvbmJoVWo4WVJnMWJNRm9DdjJ0MWlvUkg5czlpZjJBM3EtdWVKSHdPczVxWUdFSEh3dUQ5OXFvYmc?oc=5",
-        "date": "2026-12-01T09:31:28+00:00"
-      },
-      {
-        "title": "（まとめ）日経平均は一時下落も最終的に285円高の60,355円で続伸　エヌビディアCEOへの聞き取り調査に注目 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qSjZCdVdTd2lkSVB0VkREWEptMlR5UHU2cFJGQ1drSWw0Yjlrc1F1b2JkTDM4VDY5WTF5cW1na0VQOHRJVW9TZy13TjN6cVFzOVFsd9IBV0FVX3lxTFA2TURxQ0RveG5wcGxDNWN1V0FZRHRUVEY2TzN5QmhPRzdVYzdIOWZLYXlBOHFuYl9mSXBSLVk0THhjbWtFaW5fVHFQai1KTlZ6VHMtaU1Ubw?oc=5",
-        "date": "2026-12-01T07:28:00+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-01T06:34:02+00:00"
       }
     ],
     "ai": [
@@ -232,7 +232,8 @@
       {
         "title": "13インチiPad Airを「ノートPC化」、充電もペアリングも不要なキーボードケース",
         "link": "https://www.gizmodo.jp/article/2611-ipad-air-13-logicool-keyboard-review/",
-        "date": "2026-12-01T10:15:00+00:00"
+        "date": "2026-12-01T10:15:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "めんどうなシーン設定も“会話で”作れるスマートリモコン。SwitchBotから登場",
@@ -243,7 +244,8 @@
       {
         "title": "AIにも自家発電してもらいましょう。海の上で",
         "link": "https://www.gizmodo.jp/article/2612-nvidia-gpu-ocean-datacenter-powerbuoy/",
-        "date": "2026-12-01T09:30:00+00:00"
+        "date": "2026-12-01T09:30:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "CIOの2WAY充電器が半額以下の過去最安。外出先でもケーブルいらず",
@@ -331,14 +333,14 @@
     ]
   },
   "weather": {
-    "temp": 16.1,
+    "temp": 16.0,
     "code": 0,
     "max": 19.2,
-    "min": 14.7,
+    "min": 14.8,
     "hours": [
       {
         "time": "2026-12-01T20:00",
-        "temp": 16.1,
+        "temp": 16.0,
         "code": 0
       },
       {
@@ -353,25 +355,25 @@
       },
       {
         "time": "2026-12-01T23:00",
-        "temp": 14.7,
+        "temp": 14.8,
         "code": 0
       },
       {
         "time": "2026-12-02T00:00",
-        "temp": 14.7,
+        "temp": 14.8,
         "code": 0
       }
     ],
     "hours3": [
       {
         "time": "2026-12-01T20:00",
-        "temp": 16.1,
+        "temp": 16.0,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2026-12-01T23:00",
-        "temp": 14.7,
+        "temp": 14.8,
         "code": 0,
         "mm": 0.0
       },
@@ -383,7 +385,7 @@
       },
       {
         "time": "2026-12-02T05:00",
-        "temp": 13.7,
+        "temp": 13.8,
         "code": 0,
         "mm": 0.0
       },
@@ -401,7 +403,7 @@
       },
       {
         "time": "2026-12-02T14:00",
-        "temp": 16.7,
+        "temp": 16.9,
         "code": 1,
         "mm": 0.0
       }
@@ -442,13 +444,13 @@
     ],
     "tomorrow": {
       "code": 2,
-      "max": 16.7,
+      "max": 16.9,
       "min": 13.5
     },
     "rain": null
   },
   "index": {
-    "price": 60800.0,
+    "price": 60815.0,
     "prev": 59895.0,
     "points": [
       [
@@ -1446,16 +1448,23 @@
         60790.0
       ],
       [
-        "12/01 19:53",
-        60800.0,
-        60800.0,
-        60800.0,
-        60800.0
+        "12/01 19:55",
+        60815.0,
+        60825.0,
+        60825.0,
+        60780.0
+      ],
+      [
+        "12/01 19:57",
+        60815.0,
+        60815.0,
+        60815.0,
+        60815.0
       ]
     ]
   },
   "gold": {
-    "price": 3680.1,
+    "price": 3679.4,
     "prev": 3653.2,
     "points": [
       [
@@ -2454,22 +2463,29 @@
       ],
       [
         "12/01 19:50",
-        3681.1,
+        3680.0,
         3679.5,
-        3681.2,
+        3681.6,
         3677.9
       ],
       [
-        "12/01 19:53",
-        3680.1,
-        3680.1,
-        3680.1,
-        3680.1
+        "12/01 19:55",
+        3679.6,
+        3680.3,
+        3680.3,
+        3678.1
+      ],
+      [
+        "12/01 19:58",
+        3679.4,
+        3679.4,
+        3679.4,
+        3679.4
       ]
     ]
   },
   "fx": {
-    "price": 159.748,
+    "price": 159.774,
     "prev": 159.552
   },
   "topix": {
