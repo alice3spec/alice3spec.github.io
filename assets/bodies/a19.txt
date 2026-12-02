@@ -1,113 +1,122 @@
-NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場
+本連載では、「SwiftUI」の基本的なプログラミングができる読者を対象に、「Swift」から「Apple Intelligence」の機能を利用する方法を、サンプルを作成しながら説明します。
 
-Share
+対象読者をSwiftUIの基本的な事柄が分かる方としている関係上、SwiftUIの基本仕様や「Xcode」の使い方については、必要に応じて説明を省略します。Swift自体の説明も十分でない場合がありますので、適宜、末尾の参考資料なども参照してください。
 
-*   印刷する
+Apple Intelligenceは、AppleがiPhoneやiPad、Macなどに提供している生成AI機能の総称です。同機能では、OSに組み込まれたAIモデルを利用して文章の生成や要約などの処理ができます。
 
-# NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場（1/2 ページ）
+Apple IntelligenceはiOS 18などで導入され、文章の書き直しや要約、通知やメールの整理、「Siri」の機能強化など、さまざまな場面でAIを活用できるようになりました。
 
-公開 2026年12月02日 16時56分
+アプリ開発では、Apple Intelligenceを支える言語モデルをSwiftから利用できる「Foundation Models framework」が提供されています。これにより、AIモデルを外部サービスとして個別に用意することなく、Appleが提供するフレームワークを通じて、アプリにAI機能を組み込めます。
 
-[ITmedia]
+Foundation Models frameworkで利用できるオンデバイスモデルは、iPhoneやiPad、Macなどの端末内でAI処理を実行します。このように、端末内で処理を行う方式を「オンデバイスAI」といいます。
 
-印刷するGoogleで優先するソースとして追加
+従来の生成AIサービスでは、入力した文章などをインターネット経由で外部のサーバに送り、そこでAIに処理してもらう方式が一般的でした。一方、オンデバイスAIでは、端末内のAIモデルを使って処理するので、AIモデルへの問い合わせにインターネット接続が不要で、入力した情報を外部のAIサーバに送信せずに処理できます。通信環境の影響を受けにくく、プライバシーにも配慮しやすいというメリットがあります。
 
-1.   1
-2.   2
+ただし、Apple Intelligenceの全ての処理が端末内で完結するわけではありません。より高度な処理が必要な場合には、「Private Cloud Compute」（PCC）というAppleのクラウド基盤を利用することがあります。機能によっては「ChatGPT」との連携も利用できます。
 
-米NVIDIAは12月1日（現地時間）、微細な遺伝情報を捉え「がんの新たな原因を解明する」という医療・生物学分野向けのオープンモデル「CodonFM 5B」や、エージェント向けの高効率モデル「Nemotron 4 Super」、同社初の意思決定モデル「Nemotron 3.5 Decision」など新たなオープンモデルを複数発表した。
+まとめると、Apple Intelligenceをアプリ開発に活用する主なメリットは、次の2点です。
 
-今回新たに発表したモデルは以下の4つ。
+*   SwiftからAppleが提供するフレームワークを通じてAI機能を利用できる
+*   文章生成や要約などの多くの処理を端末内で実行でき、通信やプライバシーに関する制約を抑えやすい
 
-*   Nemotron 4 Super： 2027年初頭に登場予定とされる「Nemotron 4」モデル群の第1弾（今後、「Ultra」と「Lightning」が発表予定）。コーディングやナレッジワークにおいて同クラス最高の効率性を実現するとうたう。企業が独自データで事後学習して利用することを想定している
-*   Nemotron 3.5 Decision： Nemotronファミリー初の意思決定モデル。パラメータ数は80億で、運用コストを抑えつつ意思決定タスクを任せられるという。12月中旬にリリース予定
-*   CodonFM 5B： 医療・生物学分野向けのオープンモデル。従来モデルからパラメータ数を5倍に拡張し、微細な遺伝情報を捉え「がんの新たな原因を解明する」としている。既に利用可能
-*   Kumo Transaction： 金融・小売業界向けのオープンモデル。企業が独自データでカスタマイズすることで、疑わしい取引パターンの特定や需要予測が可能としている。今週中に公開予定
+## SwiftからApple Intelligenceを利用する3つの代表的な仕組み
 
-NVIDIAはこれらのモデルや周辺ツールにより、ソフトウェアや金融、ロボティクス、ヘルスケアなどの分野で「米国の技術的リーダーシップを推進する」としている。
+SwiftアプリからApple Intelligenceに関連する機能を利用する場合、実装したい機能に応じて使用するフレームワークやAPIが異なります。「AIに文章を作ってもらいたい」「Siriから自分のアプリを操作したい」「画像を生成したい」といった目的に応じて適切な仕組みを選びます。ここでは、代表的な3つの仕組みを紹介します。
 
-1.   1
-2.   2
+### 【1】Foundation Models framework
 
-Copyright © ITmedia, Inc. All Rights Reserved.
+Foundation Models frameworkは、Appleが提供する言語モデルをSwiftから利用するためのフレームワークです。「質問に対する回答を生成する」「長い文章を要約する」「テキストや画像の内容を理解する」といったAI機能をアプリに組み込めます。
 
-SNSでシェア
+開発者はSwiftからプロンプト（AIへの指示や質問）を渡し、AIが生成した結果を受け取ることができます。対応する言語モデルを利用することで、文章の生成や理解などの処理をアプリ内で実現できます。
 
-関連リンク
+### 【2】App Intents framework
 
-*   プレスリリース
+App Intents frameworkは、アプリの機能やデータをOSの他の機能から利用できるようにする仕組みです。AIモデルそのものを呼び出すのではなく、アプリが提供する操作や情報を、Apple IntelligenceやSiri、「ショートカット」などから利用できるようにします。
 
-コメントをすべて読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia AI＋メールマガジン」の登録、もしくは ログインが必要です
+例えば、家計簿アプリで「今日の支出を登録して」とSiriに話し掛けたときに、アプリの「支出を登録する」という機能を呼び出せるようにするといった使い方ができます。アプリが管理する予定や写真、文書などの情報を、システムから検索、利用できるようにすることもできます。
 
-Special PR
+このように、App Intents frameworkは、アプリの機能やデータをOSの機能と連携させるための仕組みです。
 
-## 関連記事
+### 【3】Image Playground
 
-Special PR
+Image Playgroundは、Appleが提供する画像生成機能をアプリから利用するためのフレームワークです。
 
-こんなメディアも見られています
+例えば、「宇宙を飛ぶ猫」「海辺を走る犬」といった画像の内容を指定し、画像を生成できます。開発者が独自の画像生成AIモデルを用意する必要はなく、Image Playgroundが提供するシステムの画面をアプリから呼び出して利用できます。生成した画像は、アプリのコンテンツに組み込むことができます。
 
-ITmedia AI＋に関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。
+3つのフレームワークの概要をまとめると、次の表のようになります。
 
-メールマガジンを配信中
+SwiftからApple Intelligenceを利用する3つの代表的な仕組み
+| フレームワーク | 概要 |
+| --- | --- |
+| Foundation Models | アプリの中でAIに文章生成や推論をさせる |
+| App Intents | Apple IntelligenceやSiriから自分のアプリを操作できるようにする |
+| Image Playground | アプリの中から画像生成機能を利用する |
+|  |
 
-メールマガジンを配信中
+今回の記事では、この中でも特に分かりやすい「Foundation Modelsによる文章生成」と「Image Playgroundによる画像生成」を、のSwiftコードを使って試してみます。
 
-国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。
+## アプリからApple Intelligenceの機能を利用する
 
-メールマガジン最新号
+具体的なサンプルを作成し、SwiftからApple Intelligenceの機能を利用する方法を確認してみましょう。以降では、説明を簡潔にするため、文脈に応じてApple Intelligenceの機能や言語モデルを単に「AI」と呼ぶことがあります。
 
-ChatGPTが登場して4年が過ぎましたジェンスン・フアン氏、NVIDIAのCEOに復帰 マスク氏「誤りは正された」 AI企業代表のコメントまとめ／“革ジャン”復帰などAI業界の地殻変動
+なお、サンプルを実行する際は、対応する実機を使用してください。シミュレーターでは、利用できる機能や実行条件が実機と異なる場合があります。
 
-Special PR
+### 文章を生成する機能を利用する
 
-よく見られているカテゴリー
+Foundation Models frameworkを使って、AIに文章を生成してもらう簡単な例を見てみましょう。このサンプルでは、テキストフィールドに質問を入力して「AIに聞く」ボタンを押すと、AIモデルが回答を生成し、画面に表示します。
 
-*   意思決定支援
-*   研究動向
+import SwiftUI
+import FoundationModels  // ----- 【1】
+struct FoundationModelsDemoView: View {
+@State private var prompt = "SwiftUIの魅力を一文で教えて" // ユーザーが入力する質問
+@State private var result = ""                        // AIからの回答を入れる変数
+@State private var isGenerating = false               // 生成中フラグ
+var body: some View {
+VStack(spacing: 20) {
+TextField("プロンプト", text: $prompt)
+.textFieldStyle(.roundedBorder)
+Button(isGenerating ? "生成中..." : "AIに聞く") {
+Task {
+await generate()
+}
+}
+// 生成中や未入力時にはボタンを無効化
+.disabled(isGenerating || prompt.isEmpty)
+Text(result)
+}
+.padding()
+}
+// AIへプロンプトを送信して回答を受け取る関数
+private func generate() async {
+isGenerating = true
+defer { isGenerating = false } // 処理が終わったら必ず生成中フラグをfalseに
+do {
+// AIセッションを作成  【2】
+let session = LanguageModelSession(
+instructions: "簡潔に日本語で答えてください。"
+)
+// AIに質問を投げてレスポンスを待つ 【3】
+let response = try await session.respond(to: prompt)
+result = response.content
+} catch {
+// エラー発生時にはエラーメッセージを表示
+result = error.localizedDescription
+}
+}
+}
 
-アクセスランキング
+リスト1 FoundationModelsDemoView.swift
 
-1.   1「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末
-2.   2 今年の新語大賞は「ギュられる」 例文：私の仕事もギュられそうだ
-3.   3 MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？
-4.   4 Metaのたまごっちのような「Muse Charm」、299ドルで発売
-5.   5 Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に
-6.   6 AIがコードを書く時代に、なぜエンジニアを増やす？ Agodaが「下請け開発」を拒絶する理由
-7.   7 NVIDIAのGPU、レンタル価格が最大40％下落 AI半導体「供給過剰」なぜ起きた？
-8.   8 Sakana AIがモバイルアプリを配信 現行機能は無料 有料プランの提供も予定
-9.   9 みずほFGが構想する「数千体のAIエージェント」、アクセス権限から利用コストまでをどう管理？
-10.   10 AIモデリングもできる無償3D CAD「SolidCraft」を試してみた！
+最初にFoundationModelsフレームワークをimportします【1】。Foundation Models frameworkのLanguageModelSessionクラスは、言語モデルとのやりとりを管理するセッションを表します。AIに質問を送り、回答を受け取る際に使用します【2】。
 
-Special PR
+セッションは、次のように生成します。
 
-ITmedia AI＋ SNS
+let session = LanguageModelSession(
+instructions: ％AIがどう振る舞うかを指示する文章％
+)
 
-インフォメーション
+instructionsには、AIにどのように応答してほしいかを指定します。この例では、簡潔な日本語で回答するように指示しています。
 
-注目情報をチェック
+セッションを生成した後は、respond(to:)メソッドを使ってAIに質問や指示を送り、その回答を受け取ります。to引数には、AIに実行してほしい作業や質問を記述した文章（プロンプト）を指定します【3】。
 
-*   メールマガジン
-*   Specialインデックス
-
-お問い合わせ
-
-*   ご意見・ご感想
-*   リリース送付先
-
-ITmedia AI＋をフォロー
-
-*   X（旧Twitter）
-*   RSS
-
-あなたにおすすめの記事 PR
-
-*   メディア一覧
-*   公式SNS
-*   広告案内
-*   お問い合わせ
-*   プライバシーポリシー
-*   RSS
-*   運営会社
-*   採用情報
-*   推奨環境
+respond(to:)メソッドは非同期処理であり、エラーが発生する可能性もあるので、try awaitを使って呼び出し
