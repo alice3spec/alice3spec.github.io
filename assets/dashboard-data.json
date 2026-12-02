@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:23:21.813360+09:00",
+  "updated": "2026-12-02T09:28:19.293393+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,14 +8,14 @@
         "date": "2026-12-01T06:46:54+00:00"
       },
       {
-        "title": "日経平均、1100円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeWtRUGJCd2h1RUVVMmxOWUhiZG93YnNQbV9PMjl2M3FDbGtDNHp1NUVSRzlHdHhIaVpCLVJaY3NfSThnWFRSSUI1X3RzaXVoZFJ2Ql9jSE8wX3VxRlY1a0FQTFlrdUljbXIyXzlQdGJTY29pZUFOWVAtLVQwQ2tpS2tTXzFRbFk?oc=5",
-        "date": "2026-12-02T00:15:48+00:00"
-      },
-      {
         "title": "日経平均は５日続伸スタートで６万１０００円台回復、半導体株買い続く＝２日寄り付き(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUdOd3ZpczVFUWxhODJQQ0ZMWlVnb20wcF9JY3R5VlVzQ1pPcTdqQ2RJRnMtQjFJNERfb0doOFlWc1ZZZEhFb1pibzdlNS1YX1I2ZkhUOEVYTGgzNHc5b0E0azFUaHdPMTdZSUhFRFlDaHJfbjJRMjJYbS1hZ3dnTXBORXNPUG8?oc=5",
         "date": "2026-12-02T00:14:48+00:00"
+      },
+      {
+        "title": "日経平均、1100円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeWtRUGJCd2h1RUVVMmxOWUhiZG93YnNQbV9PMjl2M3FDbGtDNHp1NUVSRzlHdHhIaVpCLVJaY3NfSThnWFRSSUI1X3RzaXVoZFJ2Ql9jSE8wX3VxRlY1a0FQTFlrdUljbXIyXzlQdGJTY29pZUFOWVAtLVQwQ2tpS2tTXzFRbFk?oc=5",
+        "date": "2026-12-02T00:15:48+00:00"
       },
       {
         "title": "日経平均、1000円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
@@ -455,7 +455,7 @@
     "rain": null
   },
   "index": {
-    "price": 61415.0,
+    "price": 61480.0,
     "prev": 61175.0,
     "points": [
       [
@@ -558,22 +558,29 @@
       ],
       [
         "12/02 09:10",
-        61395.0,
+        61485.0,
         61195.0,
-        61420.0,
+        61485.0,
         61175.0
       ],
       [
-        "12/02 09:13",
-        61415.0,
-        61415.0,
-        61415.0,
-        61415.0
+        "12/02 09:15",
+        61440.0,
+        61485.0,
+        61545.0,
+        61435.0
+      ],
+      [
+        "12/02 09:18",
+        61480.0,
+        61480.0,
+        61480.0,
+        61480.0
       ]
     ]
   },
   "gold": {
-    "price": 3619.5,
+    "price": 3622.0,
     "prev": 3632.0,
     "points": [
       [
@@ -676,22 +683,29 @@
       ],
       [
         "12/02 09:10",
-        3619.3,
+        3619.7,
         3621.1,
         3621.3,
         3618.6
       ],
       [
-        "12/02 09:13",
-        3619.5,
-        3619.5,
-        3619.5,
-        3619.5
+        "12/02 09:15",
+        3620.3,
+        3619.7,
+        3623.8,
+        3619.1
+      ],
+      [
+        "12/02 09:18",
+        3622.0,
+        3622.0,
+        3622.0,
+        3622.0
       ]
     ]
   },
   "fx": {
-    "price": 160.766,
+    "price": 160.77,
     "prev": 160.776
   },
   "topix": {
