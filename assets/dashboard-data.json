@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:38:22.313716+09:00",
+  "updated": "2026-12-03T14:43:27.127347+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,9 +9,9 @@
         "body": "a00.txt"
       },
       {
-        "title": "日経平均VIは低下、株価大幅高で警戒感は緩和 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02YlRPZ3VORG5NZEE0eDcyajlqU0NsUVJIeGJBVVVtN094Nm5xakpNU0FWeEwxY3VSOGdIbkZZTjVZdXJGX3BNSnQxQ1FCQzlZYXhNWk5CN0F0SUlaSWdKTg?oc=5",
-        "date": "2026-12-03T05:17:33+00:00"
+        "title": "日経平均、1100円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFk0aTlfV25sNklmRm5wVFl0eHgwN2pxdTczaktsMTN2eDBja2hhc1Y1UklsMk9pUWZzbDFVUU5HVjhOTE9kSTJLMGRwLVJZQXFubVRBcnA3eXBMWlZlb1BwOHQ0cnRLMVZjVllxZl9xMUVPTVpPSTlWXzZEX2RKZDIxTm93bk0?oc=5",
+        "date": "2026-12-03T03:51:13+00:00"
       },
       {
         "title": "日経平均、893円39銭高の6万1526円12銭で始まる＝東京株式後場(時事通信) - Yahoo!ファイナンス",
@@ -28,11 +28,6 @@
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfM3RPVElUQUFpSXZHM2FXZ0NEUlhvTEZYcXkzZnN6SnVDNDVEOUdvMzUyaGhLSXBvVmxwVEVWdVNzNThUOVQ0V0xlMkNMR2VSeDlvVzdsdmp2NG0tVm8w?oc=5",
         "date": "2026-12-02T03:11:41+00:00",
         "body": "a04.txt"
-      },
-      {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で伸び悩む - みんかぶ",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkc05jVFh1RUN6YWsyWkhVcGljc3p4dFpkUXdWOWlLWHhwblR2MGhWb21KYWNEb0RMWHF4V0Z0MDYwT2NZUnc?oc=5",
-        "date": "2026-12-02T03:31:31+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月3日記） - 株探",
@@ -55,36 +50,45 @@
         "date": "2026-12-02T08:30:00+00:00"
       },
       {
-        "title": "【市況】 日経平均の上げ幅が900円突破 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pczFGZGZDaWVTYjl1MkZOck1KcTlkRFJsd25xY2dIdFBaeU55YTRLQ09xUGdybU1SWWtqUXZxSEgyYV9VcnRYaDdXWkpoRncwVm96WjNCLW9NV24zNmJ3Mg?oc=5",
-        "date": "2026-12-03T03:33:02+00:00"
+        "title": "株価指数先物【昼】 52週線が下値支持線として意識されロング優勢に - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zeElITjdQSlpFS09YRUxjRWgxUkppSTJFZERPcFNLTnJmWkhMQkNIaVBlUE1lVTBSNmVRMDgxZ3VhdlU0NUI0VVpwMDM5Ymw3SE5fT0FHSE1wX1JBTUlBeQ?oc=5",
+        "date": "2026-12-03T02:52:26+00:00"
       },
       {
         "title": "日経平均株価、午前終値835円高の6万1468円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85bXJyX2ZMODFlRUwyTmZrWXdsYzFJMi1kR2o2VnI0bU1Ublo2RjZCOTR4cVh6ZTBUUjBsY3NsNlctOERIYTlLZjc1ejIzc3dNckJJNHJpcGs1amx4bmR0eWt3NUVpSFBjZE16Qw?oc=5",
         "date": "2026-12-03T00:04:04+00:00"
+      },
+      {
+        "title": "日経平均、835円76銭高の6万1468円49銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeVVEMlhfYV9kZUY4OHJnWTI2ZERFeWlKcU5GS0hhSjljN2I4NGxhTV9HM0VYbTFEcUlENm5SQ1UzWW9haTJ4eC1wN2lJUmhhSVNMTm9MdjBsUWFCMFBveVc1LVY4V0NqdnZuOGx2NTMyYVJ5QUJxYkdMRERQQTJHaURRNUJHUkU?oc=5",
+        "date": "2026-12-03T02:31:53+00:00"
       }
     ],
     "ai": [
       {
         "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
-        "date": "2026-12-03T05:00:00+00:00"
+        "date": "2026-12-03T05:00:00+00:00",
+        "body": "a12.txt"
       },
       {
         "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-        "date": "2026-12-03T04:06:27+00:00"
+        "date": "2026-12-03T04:06:27+00:00",
+        "body": "a13.txt"
       },
       {
         "title": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
-        "date": "2026-12-03T04:01:53+00:00"
+        "date": "2026-12-03T04:01:53+00:00",
+        "body": "a14.txt"
       },
       {
         "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-        "date": "2026-12-03T03:00:00+00:00"
+        "date": "2026-12-03T03:00:00+00:00",
+        "body": "a15.txt"
       },
       {
         "title": "OpenAI「dots」をPlusプラン全ユーザーが利用可能に",
@@ -118,7 +122,8 @@
       {
         "title": "半導体開発サイクルを半減へ　アプライドマテリアルズが「EPIC」で挑む革新",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html",
-        "date": "2026-12-02T22:30:00+00:00"
+        "date": "2026-12-02T22:30:00+00:00",
+        "body": "a21.txt"
       },
       {
         "title": "ソニーは「プロ文系」、NECは「異動できる人」を重宝　AI時代に必須な“小さな学び直し”",
@@ -155,8 +160,7 @@
       {
         "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-        "date": "2026-12-03T03:00:00+00:00",
-        "body": "a27.txt"
+        "date": "2026-12-03T03:00:00+00:00"
       },
       {
         "title": "不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
@@ -251,7 +255,8 @@
       {
         "title": "KODAKの「魅せる」忘れ物防止タグ。愛着が湧きすぎて、これ自体を絶対なくしたくない",
         "link": "https://www.gizmodo.jp/article/kodak-slidetag-review/",
-        "date": "2026-12-03T03:15:00+00:00"
+        "date": "2026-12-03T03:15:00+00:00",
+        "body": "a43.txt"
       },
       {
         "title": "秒で見つかる、上手に仕舞える。デスク散らかり派には「トレーになって一覧できる ペンケース 」が効く",
@@ -291,40 +296,38 @@
         "body": "a49.txt"
       },
       {
+        "title": "ロシア 北朝鮮との関係悪化を否定",
+        "link": "https://news.yahoo.co.jp/pickup/6604917?source=rss",
+        "date": "2026-12-03T05:22:19+00:00"
+      },
+      {
+        "title": "フアンCEO NVIDIA離れ寂しかった",
+        "link": "https://news.yahoo.co.jp/pickup/6604914?source=rss",
+        "date": "2026-12-03T05:19:49+00:00",
+        "body": "a51.txt"
+      },
+      {
         "title": "シマノ会長 島野容三さんが死去",
         "link": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
         "date": "2026-12-03T03:10:31+00:00",
-        "body": "a50.txt"
-      },
-      {
-        "title": "免許証 様式改定かたるメール注意",
-        "link": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
-        "date": "2026-12-03T02:52:45+00:00",
-        "body": "a51.txt"
+        "body": "a52.txt"
       },
       {
         "title": "つのだじろう氏死去 喉頭がんとは",
         "link": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
         "date": "2026-12-03T03:10:12+00:00",
-        "body": "a52.txt"
+        "body": "a53.txt"
       },
       {
-        "title": "小惑星に有機リン酸エステル 初",
-        "link": "https://news.yahoo.co.jp/pickup/6604904?source=rss",
-        "date": "2026-12-03T03:49:00+00:00",
-        "body": "a53.txt"
+        "title": "沢口愛華が引退 念願の会社勤め",
+        "link": "https://news.yahoo.co.jp/pickup/6604920?source=rss",
+        "date": "2026-12-03T05:33:03+00:00",
+        "body": "a54.txt"
       },
       {
         "title": "野田義治氏死去 山田まりやが追悼",
         "link": "https://news.yahoo.co.jp/pickup/6604909?source=rss",
-        "date": "2026-12-03T04:41:47+00:00",
-        "body": "a54.txt"
-      },
-      {
-        "title": "中川翔子 つのだじろうさんを追悼",
-        "link": "https://news.yahoo.co.jp/pickup/6604893?source=rss",
-        "date": "2026-12-03T02:51:00+00:00",
-        "body": "a55.txt"
+        "date": "2026-12-03T04:41:47+00:00"
       }
     ]
   },
@@ -449,7 +452,7 @@
     }
   },
   "index": {
-    "price": 61665.0,
+    "price": 61645.0,
     "prev": 61125.0,
     "points": [
       [
@@ -699,22 +702,29 @@
       ],
       [
         "12/03 14:25",
-        61675.0,
+        61635.0,
         61695.0,
         61695.0,
-        61660.0
+        61630.0
       ],
       [
-        "12/03 14:28",
-        61665.0,
-        61665.0,
-        61665.0,
-        61665.0
+        "12/03 14:30",
+        61645.0,
+        61620.0,
+        61670.0,
+        61620.0
+      ],
+      [
+        "12/03 14:33",
+        61645.0,
+        61645.0,
+        61645.0,
+        61645.0
       ]
     ]
   },
   "gold": {
-    "price": 3674.1,
+    "price": 3678.6,
     "prev": 3686.1,
     "points": [
       [
@@ -971,22 +981,29 @@
       ],
       [
         "12/03 14:25",
-        3673.6,
+        3671.4,
         3676.3,
         3676.3,
-        3673.2
+        3671.3
       ],
       [
-        "12/03 14:28",
-        3674.1,
-        3674.1,
-        3674.1,
-        3674.1
+        "12/03 14:30",
+        3678.2,
+        3671.7,
+        3680.7,
+        3670.5
+      ],
+      [
+        "12/03 14:33",
+        3678.6,
+        3678.6,
+        3678.6,
+        3678.6
       ]
     ]
   },
   "fx": {
-    "price": 160.957,
+    "price": 160.965,
     "prev": 160.762
   },
   "topix": {
