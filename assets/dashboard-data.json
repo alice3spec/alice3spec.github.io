@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:18:19.510800+09:00",
+  "updated": "2026-12-04T02:23:22.191643+09:00",
   "feeds": {
     "kabu": [
       {
@@ -55,14 +55,14 @@
         "date": "2026-12-03T03:33:02+00:00"
       },
       {
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-03T11:40:03+00:00"
+      },
+      {
         "title": "東証大引け 日経平均6日続伸 6万1000円台回復 AI関連に見直し買い - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1b1Y4QXRJdVFMUW1GNlhkTl9JTzg3c28zdEtqbnh6WlVZVVBsVF9qQzdMbmNmanhCd2t0TVlqRzBiVE5DMXYybi1DX3BMYXV2Z1RuTGdaUWtRVU51Qnpnb2dJUldEQ1czS0M5bQ?oc=5",
         "date": "2026-12-03T06:52:15+00:00"
-      },
-      {
-        "title": "日経平均、米株高が追い風 円安も輸出関連の支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GMmY0QmZNUTZTUW9nRFdlbjA5RE5aS2o0S1JrQnVvY2pqVlFENVd5ZUppbDloSWI2SmFtY0JyUUh5QTJCQWkxZm9tQktnTEZ1R1QxTmZJOUF3QzFXM3pPeGcwaTFpYWdBS3VRVQ?oc=5",
-        "date": "2026-12-01T22:30:14+00:00"
       }
     ],
     "ai": [
@@ -456,7 +456,7 @@
     "rain": null
   },
   "index": {
-    "price": 61830.0,
+    "price": 61750.0,
     "prev": 61125.0,
     "points": [
       [
@@ -1973,22 +1973,29 @@
       ],
       [
         "12/04 02:05",
-        61830.0,
+        61820.0,
         61850.0,
         61850.0,
         61795.0
       ],
       [
-        "12/04 02:08",
-        61830.0,
-        61830.0,
-        61830.0,
-        61830.0
+        "12/04 02:10",
+        61755.0,
+        61810.0,
+        61810.0,
+        61735.0
+      ],
+      [
+        "12/04 02:13",
+        61750.0,
+        61750.0,
+        61750.0,
+        61750.0
       ]
     ]
   },
   "gold": {
-    "price": 3765.1,
+    "price": 3769.8,
     "prev": 3686.1,
     "points": [
       [
@@ -3512,26 +3519,33 @@
       ],
       [
         "12/04 02:05",
-        3766.7,
+        3769.0,
         3765.7,
-        3767.3,
+        3769.2,
         3762.9
       ],
       [
-        "12/04 02:08",
-        3765.1,
-        3765.1,
-        3765.1,
-        3765.1
+        "12/04 02:10",
+        3768.8,
+        3768.9,
+        3769.8,
+        3768.0
+      ],
+      [
+        "12/04 02:13",
+        3769.8,
+        3769.8,
+        3769.8,
+        3769.8
       ]
     ]
   },
   "fx": {
-    "price": 160.8,
+    "price": 160.782,
     "prev": 160.762
   },
   "topix": {
-    "price": 138.605,
+    "price": 138.82,
     "prev": 139.87
   },
   "ver": "v62"
