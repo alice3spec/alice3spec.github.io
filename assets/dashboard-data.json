@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:39:00.478134+09:00",
+  "updated": "2026-12-03T22:43:48.665106+09:00",
   "feeds": {
     "kabu": [
       {
@@ -59,9 +59,9 @@
         "date": "2026-12-03T09:31:43+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-03T11:40:03+00:00"
+        "title": "東証大引け 日経平均6日続伸 6万1000円台回復 AI関連に見直し買い - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1b1Y4QXRJdVFMUW1GNlhkTl9JTzg3c28zdEtqbnh6WlVZVVBsVF9qQzdMbmNmanhCd2t0TVlqRzBiVE5DMXYybi1DX3BMYXV2Z1RuTGdaUWtRVU51Qnpnb2dJUldEQ1czS0M5bQ?oc=5",
+        "date": "2026-12-03T06:52:15+00:00"
       }
     ],
     "ai": [
@@ -215,7 +215,8 @@
       {
         "title": "太陽65億個分の超巨大ブラックホール、120億年の時を経て人類に発見される",
         "link": "https://www.gizmodo.jp/article/supermassive_black-hole_6-5-billion_solar_masses/",
-        "date": "2026-12-03T13:30:00+00:00"
+        "date": "2026-12-03T13:30:00+00:00",
+        "body": "a36.txt"
       },
       {
         "title": "カット野菜を買うの、もうやめる。とんかつ屋の千切りキャベツを再現するピーラー",
@@ -237,12 +238,14 @@
       {
         "title": "1時間に約60個の流れ星。12月14日深夜、今年のふたご座流星群はスゴイんです",
         "link": "https://www.gizmodo.jp/article/2612-gemini-meteorshower-2023-december/",
-        "date": "2026-12-03T12:00:00+00:00"
+        "date": "2026-12-03T12:00:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "今年のSpotify「振り返り機能」、好みがそっくりのユーザーを見つけてくれたりする",
         "link": "https://www.gizmodo.jp/article/2612-spotify-wrapped-audio-twin/",
-        "date": "2026-12-03T11:10:00+00:00"
+        "date": "2026-12-03T11:10:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "読んでから、自分がちょっと変わった。ギズモード編集部員が影響を受けた5冊",
@@ -252,7 +255,8 @@
       {
         "title": "編集部が影響を受けたマンガ9選",
         "link": "https://www.gizmodo.jp/article/2612-editorial-recommended-manga-9/",
-        "date": "2026-12-03T10:30:00+00:00"
+        "date": "2026-12-03T10:30:00+00:00",
+        "body": "a43.txt"
       },
       {
         "title": "ブラックフライデーでワークチェア探し。Amazon以外にも36％オフの選択肢が",
@@ -274,7 +278,8 @@
       {
         "title": "非常時に電気が使える安心感。0円から始められる蓄電池「auでんち」",
         "link": "https://www.gizmodo.jp/article/audenchi/",
-        "date": "2026-12-03T08:00:00+00:00"
+        "date": "2026-12-03T08:00:00+00:00",
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
@@ -1655,13 +1660,20 @@
       ],
       [
         "12/03 22:25",
-        60875.0,
+        60880.0,
         60860.0,
         60880.0,
         60855.0
       ],
       [
-        "12/03 22:28",
+        "12/03 22:30",
+        60875.0,
+        60860.0,
+        60905.0,
+        60825.0
+      ],
+      [
+        "12/03 22:33",
         60875.0,
         60875.0,
         60875.0,
@@ -1670,7 +1682,7 @@
     ]
   },
   "gold": {
-    "price": 3791.3,
+    "price": 3792.6,
     "prev": 3686.1,
     "points": [
       [
@@ -2892,16 +2904,23 @@
         3790.0
       ],
       [
-        "12/03 22:29",
-        3791.3,
-        3791.3,
-        3791.3,
-        3791.3
+        "12/03 22:30",
+        3789.9,
+        3794.1,
+        3794.9,
+        3782.3
+      ],
+      [
+        "12/03 22:33",
+        3792.6,
+        3792.6,
+        3792.6,
+        3792.6
       ]
     ]
   },
   "fx": {
-    "price": 160.364,
+    "price": 160.349,
     "prev": 160.762
   },
   "topix": {
