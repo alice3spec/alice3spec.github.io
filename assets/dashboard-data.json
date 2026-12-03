@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:18:15.852205+09:00",
+  "updated": "2026-12-03T12:23:15.372873+09:00",
   "feeds": {
     "kabu": [
       {
@@ -40,11 +40,6 @@
         "date": "2026-12-02T23:13:19+00:00"
       },
       {
-        "title": "日経平均前引け 続伸 835円高の6万1468円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KZmRER3YtdUp4U1BXaGRYMVV0ZmdKNUh4TVRQeDA3QjBvMWU2bTdjUGl6THNkT1p0ajBnWVZxYXMtc0JnUFVON01fWWNHNUo2RVJXbHU2Q2w2RkkyMUI0Q19sNkhoX1k4eTRabg?oc=5",
-        "date": "2026-12-03T02:37:56+00:00"
-      },
-      {
         "title": "３日の株式相場見通し＝続伸、買い戻しの動き継続か - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZndHWm9fWkNlYlFIYUdwVE5RRE84dkpGTWx3VmVHeW1Qd1l4cWQtbEZfazRGdzF6VWl0S2VYQWtsbFg0OHV0LWlrdDctRV91LWtRaWVnUGg0OGswa0xlaA?oc=5",
         "date": "2026-12-02T23:00:00+00:00"
@@ -55,14 +50,19 @@
         "date": "2026-12-02T22:30:00+00:00"
       },
       {
-        "title": "日経平均株価の指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
-        "date": "2026-12-03T00:03:01+00:00"
+        "title": "日経平均前引け 続伸 835円高の6万1468円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KZmRER3YtdUp4U1BXaGRYMVV0ZmdKNUh4TVRQeDA3QjBvMWU2bTdjUGl6THNkT1p0ajBnWVZxYXMtc0JnUFVON01fWWNHNUo2RVJXbHU2Q2w2RkkyMUI0Q19sNkhoX1k4eTRabg?oc=5",
+        "date": "2026-12-03T02:37:56+00:00"
       },
       {
         "title": "日経平均株価、午前終値835円高の6万1468円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85bXJyX2ZMODFlRUwyTmZrWXdsYzFJMi1kR2o2VnI0bU1Ublo2RjZCOTR4cVh6ZTBUUjBsY3NsNlctOERIYTlLZjc1ejIzc3dNckJJNHJpcGs1amx4bmR0eWt3NUVpSFBjZE16Qw?oc=5",
         "date": "2026-12-03T00:04:04+00:00"
+      },
+      {
+        "title": "日経平均、835円76銭高の6万1468円49銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeVVEMlhfYV9kZUY4OHJnWTI2ZERFeWlKcU5GS0hhSjljN2I4NGxhTV9HM0VYbTFEcUlENm5SQ1UzWW9haTJ4eC1wN2lJUmhhSVNMTm9MdjBsUWFCMFBveVc1LVY4V0NqdnZuOGx2NTMyYVJ5QUJxYkdMRERQQTJHaURRNUJHUkU?oc=5",
+        "date": "2026-12-03T02:31:53+00:00"
       }
     ],
     "ai": [
@@ -195,7 +195,8 @@
       {
         "title": "Sakana AIのAIチャットがスマホアプリに　無料で利用可能、有料プランも予定",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003655/",
-        "date": "2026-12-02T15:12:20+00:00"
+        "date": "2026-12-02T15:12:20+00:00",
+        "body": "a33.txt"
       },
       {
         "title": "メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動　第1弾はトレカの価値を調べるツールなど",
@@ -212,40 +213,31 @@
     ],
     "gadget": [
       {
-        "title": "秒で見つかる、上手に仕舞える。デスク散らかり派には「トレーになって一覧できる ペンケース 」が効く",
-        "link": "https://www.gizmodo.jp/article/2612-kokuyo-tray-pencil-case/",
-        "date": "2026-12-03T03:00:00+00:00",
-        "body": "a36.txt"
-      },
-      {
         "title": "今、密かに起きている「Windows離れ」。“思ったより快適な移住先”とは？",
         "link": "https://www.gizmodo.jp/article/2611-windows-to-linux-migration/",
-        "date": "2026-12-03T02:35:00+00:00",
-        "body": "a37.txt"
+        "date": "2026-12-03T02:35:00+00:00"
       },
       {
         "title": "ソースネクスト初のスマートウォッチ。今なら4,980円で買えるぞ",
         "link": "https://www.gizmodo.jp/article/2612-sourcenext-smartwatch-dgp-bsw02/",
         "date": "2026-12-03T02:15:00+00:00",
-        "body": "a38.txt"
+        "body": "a37.txt"
       },
       {
         "title": "キーボードの下、空いてますよ。3,420円でデスクの収納力アップ",
         "link": "https://www.gizmodo.jp/article/2612-loe-keyboard-desk-organizer/",
         "date": "2026-12-03T02:00:00+00:00",
-        "body": "a39.txt"
+        "body": "a38.txt"
       },
       {
         "title": "天気予報ならぬ「ヒグマ予報」はじまる。NTTがドローン飛ばして監視します",
         "link": "https://www.gizmodo.jp/article/2612-higuma-forecast-ntt-drone/",
-        "date": "2026-12-03T00:15:00+00:00",
-        "body": "a40.txt"
+        "date": "2026-12-03T00:15:00+00:00"
       },
       {
         "title": "左右分割の名門ZSA、ついにワイヤレスへ。バッテリー交換も簡単です",
         "link": "https://www.gizmodo.jp/article/2612-zsa-wireless-voyager/",
-        "date": "2026-12-02T23:45:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-02T23:45:00+00:00"
       },
       {
         "title": "ChatGPTで今いちばんラクができる機能「Dots」がPlusユーザーにも開放",
@@ -256,31 +248,33 @@
         "title": "生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される",
         "link": "https://www.gizmodo.jp/article/2612-ai-generated-animated-film-academy-awards/",
         "date": "2026-12-02T23:30:00+00:00",
-        "body": "a43.txt"
+        "body": "a42.txt"
       },
       {
         "title": "触手が生えるスマートウォッチを作った猛者、現る",
         "link": "https://www.gizmodo.jp/article/smartwatch_with_tentacle/",
-        "date": "2026-12-02T23:00:00+00:00",
-        "body": "a44.txt"
+        "date": "2026-12-02T23:00:00+00:00"
       },
       {
         "title": "組み立て不要。 サンワの昇降デスク・天板角度で理想の姿勢をキープ",
         "link": "https://www.gizmodo.jp/article/2612-amazon-sanwadirect-standingdesk100erd055-ksv/",
-        "date": "2026-12-02T22:15:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-02T22:15:00+00:00"
       },
       {
         "title": "ゲームボーイのカセットを音楽カセットに変えるスピーカー、ついに販売スタート",
         "link": "https://www.gizmodo.jp/article/2612-retro-song-bird-gameboy-speaker/",
         "date": "2026-12-02T22:00:00+00:00",
-        "body": "a46.txt"
+        "body": "a45.txt"
       },
       {
         "title": "脱・ミシュランマン。パタゴニアの「完全防水ダウン」は、スーツもいけるのに吹雪も完封する",
         "link": "https://www.gizmodo.jp/article/2611-patagonia-jackson-glacier-jacket-review/",
-        "date": "2026-12-02T14:00:00+00:00",
-        "body": "a47.txt"
+        "date": "2026-12-02T14:00:00+00:00"
+      },
+      {
+        "title": "洗い物までラクになる。冬の朝に欲しい8,000円台の自動スープメーカー「Ninja SOUPi」",
+        "link": "https://www.gizmodo.jp/article/2612-ninja-soupi-soup-maker/",
+        "date": "2026-12-02T13:30:00+00:00"
       }
     ],
     "yahoo": [
@@ -317,7 +311,8 @@
       {
         "title": "米グーグルがDC新設 2.7兆円投資",
         "link": "https://news.yahoo.co.jp/pickup/6604886?source=rss",
-        "date": "2026-12-03T02:18:23+00:00"
+        "date": "2026-12-03T02:18:23+00:00",
+        "body": "a53.txt"
       },
       {
         "title": "巨人・浅野翔吾 育成選手で再出発",
@@ -454,7 +449,7 @@
     }
   },
   "index": {
-    "price": 61530.0,
+    "price": 61520.0,
     "prev": 61125.0,
     "points": [
       [
@@ -802,22 +797,29 @@
       ],
       [
         "12/03 12:05",
-        61530.0,
+        61515.0,
         61535.0,
-        61535.0,
-        61530.0
+        61550.0,
+        61515.0
       ],
       [
-        "12/03 12:07",
-        61530.0,
-        61530.0,
-        61530.0,
-        61530.0
+        "12/03 12:10",
+        61520.0,
+        61525.0,
+        61535.0,
+        61520.0
+      ],
+      [
+        "12/03 12:12",
+        61520.0,
+        61520.0,
+        61520.0,
+        61520.0
       ]
     ]
   },
   "gold": {
-    "price": 3696.7,
+    "price": 3693.2,
     "prev": 3686.1,
     "points": [
       [
@@ -1165,22 +1167,29 @@
       ],
       [
         "12/03 12:05",
-        3695.5,
+        3696.2,
         3692.3,
         3697.5,
         3691.8
       ],
       [
-        "12/03 12:08",
-        3696.7,
-        3696.7,
-        3696.7,
-        3696.7
+        "12/03 12:10",
+        3691.3,
+        3695.4,
+        3696.3,
+        3690.0
+      ],
+      [
+        "12/03 12:13",
+        3693.2,
+        3693.2,
+        3693.2,
+        3693.2
       ]
     ]
   },
   "fx": {
-    "price": 160.796,
+    "price": 160.821,
     "prev": 160.762
   },
   "topix": {
