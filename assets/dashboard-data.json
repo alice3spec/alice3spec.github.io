@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:03:15.481393+09:00",
+  "updated": "2026-12-04T10:08:18.861213+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,51 +8,25 @@
         "date": "2026-12-04T00:05:36+00:00"
       },
       {
+        "title": "日経平均、6万2000円台回復＝1カ月ぶり―東京株式（時事通信） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzLUlKXzFGWHJrQ2xzWFNIN2NXMjZmZTVlM3hOWWtKQzBwQ1VPRjRhY1B0NTctY3hKWlAzTUxxSDd6YU94RDctb2RVVlpyUFktZkF2WTVFNmFneUFoX0Rhd2dsQXE1dFp3cUY4WWRVbThZaHFZVzF2NVdtQVVYQlk?oc=5",
+        "date": "2026-12-04T01:00:26+00:00"
+      },
+      {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
         "date": "2026-12-03T23:05:54+00:00",
-        "body": "a01.txt"
+        "body": "a02.txt"
       },
       {
-        "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
-        "date": "2026-12-03T22:33:42+00:00"
+        "title": "【2027年の日本株相場展望】日経平均7万5000円へ。上昇が加速するのは2027年後半 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSFd3dmRoMTdmb2MxZWFXczRESEhLWDZ1NVVUSy0xaU1lUGRnQkQ0c1pGNXNCNXRSbmxGT2hrSTREcVJFR3MzX1hjRU1RYXpReWgzY9IBV0FVX3lxTFBnLTI1bk44NV9TaWJ0cFdxSUpJX0RGWER1UnY3YUo0U1hIaUhxaU1UQ2pzcDFsWkNXM1BrajQtY183QXh1Xy1uSlVCVjU4M1NDYm9kWk9NMA?oc=5",
+        "date": "2026-12-02T23:05:00+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-03T17:37:47+00:00"
-      },
-      {
-        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
-        "date": "2026-12-03T23:00:00+00:00",
-        "body": "a04.txt"
-      },
-      {
-        "title": "東証寄り付き 日経平均は続伸、一時300円高 キオクシアなど高い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWlOV0UtNkd4OHR0VUd3bEhhRjR3bDVqSldBdUVIOUI2dnhUUzZwMndZbUpIUzZndjNudTh0TDdOS0U0RlRSUmc1VDZUeE1YY1loWTJiVWQ3ZWQ1eGQzTWJkVDNrZ01TR2NLWA?oc=5",
-        "date": "2026-12-04T00:23:43+00:00"
-      },
-      {
-        "title": "日経平均は65円高、寄り後はもみ合い(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVNhWmF2dkZLU2NKaHpsTzVOZElZbmNZV19QVldrRlhKTHhmcmI3MWk2bTlmYTNPS3dCQ0lBZ0FpMEpSbHZlWjRfRUdYVjdtU0xqdFF3akZwcFJ1TDBVUlFvTFFDNkJyaHRieUd0aHZEbjljTkhjLW1FZkg5TzE4ZUdFWno5Y28?oc=5",
-        "date": "2026-12-04T00:05:48+00:00"
-      },
-      {
-        "title": "３日の株式相場見通し＝続伸、買い戻しの動き継続か - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZndHWm9fWkNlYlFIYUdwVE5RRE84dkpGTWx3VmVHeW1Qd1l4cWQtbEZfazRGdzF6VWl0S2VYQWtsbFg0OHV0LWlrdDctRV91LWtRaWVnUGg0OGswa0xlaA?oc=5",
-        "date": "2026-12-03T10:30:12+00:00"
-      },
-      {
-        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
-        "date": "2026-12-03T21:26:44+00:00"
-      },
-      {
-        "title": "シカゴ日本株先物概況・3日 日経平均先物は635円高の6万1785円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mRXZiZ2ZIWTFTdHVtUGYydTZ6UnBVeU92SmVHcXJfRUQ4RFZHQmxmQ3hqYmxXSW5jTTNIVGNfRmZJa0ZyaDVnOU9JcWlzUzlVMEVSekx6N1F0Ui1sY0FFM0hXVE1jMEVZNVFxTw?oc=5",
-        "date": "2026-12-03T22:59:33+00:00"
+        "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBrejYzRG9OampPTTNxSzFYdEdOWXlXcHU5dG1Wa21veUFHWFpmcHhOVWpGaGZtWmVuMWdQSEtxZnBHSlRWa3RDZ1czdXAtSUJEU2FrUjFKMFR1b251SFhOTHFNcFZSMXVOcWlRS05uakl4Ty15aEdXMS1ZeVVsUzNzckNKUVU?oc=5",
+        "date": "2026-12-03T22:43:37+00:00"
       },
       {
         "title": "日経平均、27年3月末に6万7000円 みずほ証券の弘中孝明氏 - 日本経済新聞",
@@ -60,156 +34,174 @@
         "date": "2026-12-03T19:00:00+00:00"
       },
       {
-        "title": "日経平均、米株高が追い風 円安も輸出関連の支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GMmY0QmZNUTZTUW9nRFdlbjA5RE5aS2o0S1JrQnVvY2pqVlFENVd5ZUppbDloSWI2SmFtY0JyUUh5QTJCQWkxZm9tQktnTEZ1R1QxTmZJOUF3QzFXM3pPeGcwaTFpYWdBS3VRVQ?oc=5",
-        "date": "2026-12-01T22:30:14+00:00"
+        "title": "３日の株式相場見通し＝続伸、買い戻しの動き継続か - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZndHWm9fWkNlYlFIYUdwVE5RRE84dkpGTWx3VmVHeW1Qd1l4cWQtbEZfazRGdzF6VWl0S2VYQWtsbFg0OHV0LWlrdDctRV91LWtRaWVnUGg0OGswa0xlaA?oc=5",
+        "date": "2026-12-03T10:30:12+00:00",
+        "body": "a06.txt"
+      },
+      {
+        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
+        "date": "2026-12-03T23:00:00+00:00"
+      },
+      {
+        "title": "日経平均VIは低下、株価大幅高で警戒感は緩和 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02YlRPZ3VORG5NZEE0eDcyajlqU0NsUVJIeGJBVVVtN094Nm5xakpNU0FWeEwxY3VSOGdIbkZZTjVZdXJGX3BNSnQxQ1FCQzlZYXhNWk5CN0F0SUlaSWdKTg?oc=5",
+        "date": "2026-12-03T05:17:33+00:00"
+      },
+      {
+        "title": "明日の株式相場に向けて＝ＡＩ逆襲相場の「死角」と材料株祭りの「勝算」 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PR21EeW8waVVWaGRmaDJ1cGJRY0F2T0Uyc0FBd1FXSEFMOHgxdl8tMTBFWkpvYlhIeEhWMFBLanluU081T0JqdzBIMFNlQ3Rkc1FmQ0pRLXYwOTFHd2pSbw?oc=5",
+        "date": "2026-12-02T08:30:00+00:00"
+      },
+      {
+        "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
+        "date": "2026-12-03T22:33:42+00:00",
+        "body": "a10.txt"
+      },
+      {
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-03T17:37:47+00:00"
       }
     ],
     "ai": [
       {
+        "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
+        "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+        "date": "2026-12-04T00:34:36+00:00",
+        "body": "a12.txt"
+      },
+      {
         "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
         "date": "2026-12-03T23:00:00+00:00",
-        "body": "a12.txt"
+        "body": "a13.txt"
       },
       {
         "title": "「無視してはならない」――Cloudflare CEOが警鐘　OpenAI、Googleら8社が「ポスト量子暗号」への早期移行を支持",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003708/",
-        "date": "2026-12-03T23:00:00+00:00",
-        "body": "a13.txt"
+        "date": "2026-12-03T23:00:00+00:00"
       },
       {
         "title": "鉄道データをどう守り、AIの変更をどう追う？　Autodesk最高信頼責任者に聞く",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news005.html",
         "date": "2026-12-03T23:00:00+00:00",
-        "body": "a14.txt"
+        "body": "a15.txt"
       },
       {
         "title": "ChatGPTでSalesforceの業務フローを実行　権限や承認はどうなる？",
         "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
         "date": "2026-12-03T22:00:00+00:00",
-        "body": "a15.txt"
+        "body": "a16.txt"
       },
       {
         "title": "ロボティクス開発の3要件とは、AMDはフィジカルAIにオープンな開発基盤で対応",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news063.html",
-        "date": "2026-12-03T22:00:00+00:00",
-        "body": "a16.txt"
+        "date": "2026-12-03T22:00:00+00:00"
       },
       {
         "title": "OpenAI次世代モデルは「宇宙で最も賢い存在」に？　サム・アルトマンが予測する“2027年に起きること”",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003709/",
-        "date": "2026-12-03T22:00:00+00:00",
-        "body": "a17.txt"
+        "date": "2026-12-03T22:00:00+00:00"
       },
       {
         "title": "雑な指示でもOK　Claude Codeを自分だけの「常駐エージェント」にするには？",
         "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003684/",
-        "date": "2026-12-03T22:00:00+00:00",
-        "body": "a18.txt"
+        "date": "2026-12-03T22:00:00+00:00"
       },
       {
         "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
         "date": "2026-12-03T08:44:05+00:00",
-        "body": "a19.txt"
+        "body": "a20.txt"
       },
       {
         "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
         "date": "2026-12-03T05:00:00+00:00",
-        "body": "a20.txt"
+        "body": "a21.txt"
       },
       {
         "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-        "date": "2026-12-03T04:06:27+00:00",
-        "body": "a21.txt"
+        "date": "2026-12-03T04:06:27+00:00"
       },
       {
         "title": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
         "date": "2026-12-03T04:01:53+00:00",
-        "body": "a22.txt"
-      },
-      {
-        "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-        "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-        "date": "2026-12-03T03:00:00+00:00",
         "body": "a23.txt"
       }
     ],
     "it": [
       {
+        "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
+        "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+        "date": "2026-12-04T00:34:36+00:00"
+      },
+      {
         "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
-        "date": "2026-12-03T23:00:00+00:00",
-        "body": "a24.txt"
+        "date": "2026-12-03T23:00:00+00:00"
       },
       {
         "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト　主要5モデルのミス再発率は最大3割",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
-        "date": "2026-12-03T23:00:00+00:00",
-        "body": "a25.txt"
+        "date": "2026-12-03T23:00:00+00:00"
       },
       {
         "title": "NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める　トランプ大統領はSNSで擁護",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
         "date": "2026-12-03T22:48:30+00:00",
-        "body": "a26.txt"
+        "body": "a27.txt"
       },
       {
         "title": "カット割りもカメラワークも自由自在？　AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
         "date": "2026-12-03T10:00:06+00:00",
-        "body": "a27.txt"
+        "body": "a28.txt"
       },
       {
         "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
         "date": "2026-12-03T08:34:37+00:00",
-        "body": "a28.txt"
+        "body": "a29.txt"
       },
       {
         "title": "韓国で広がる「AI眼鏡」不正受験　レンタル業者の正体は高校生　1カ月で26万円の収入　ソウルからヨボセヨ",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
         "date": "2026-12-03T04:20:00+00:00",
-        "body": "a29.txt"
+        "body": "a30.txt"
       },
       {
         "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
         "date": "2026-12-03T04:06:27+00:00",
-        "body": "a30.txt"
+        "body": "a31.txt"
       },
       {
         "title": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点　その狙いは",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
         "date": "2026-12-03T03:35:56+00:00",
-        "body": "a31.txt"
+        "body": "a32.txt"
       },
       {
         "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-        "date": "2026-12-03T03:00:00+00:00",
-        "body": "a32.txt"
+        "date": "2026-12-03T03:00:00+00:00"
       },
       {
         "title": "不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
         "date": "2026-12-03T02:46:17+00:00",
-        "body": "a33.txt"
+        "body": "a34.txt"
       },
       {
         "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に　モバイルアプリも刷新",
         "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
         "date": "2026-12-03T01:59:29+00:00",
-        "body": "a34.txt"
-      },
-      {
-        "title": "「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか",
-        "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
-        "date": "2026-12-03T01:34:37+00:00",
         "body": "a35.txt"
       }
     ],
@@ -455,7 +447,7 @@
     "rain": null
   },
   "index": {
-    "price": 62140.0,
+    "price": 62055.0,
     "prev": 61760.0,
     "points": [
       [
@@ -502,15 +494,15 @@
       ],
       [
         "12/04 08:30",
-        61700.0,
-        61795.0,
+        61730.0,
+        61785.0,
         61800.0,
-        61700.0
+        61720.0
       ],
       [
         "12/04 08:35",
         61655.0,
-        61715.0,
+        61725.0,
         61725.0,
         61655.0
       ],
@@ -524,7 +516,7 @@
       [
         "12/04 08:45",
         61750.0,
-        61690.0,
+        61680.0,
         61805.0,
         61680.0
       ],
@@ -545,7 +537,7 @@
       [
         "12/04 09:00",
         61675.0,
-        61880.0,
+        61855.0,
         62000.0,
         61660.0
       ],
@@ -614,28 +606,35 @@
       ],
       [
         "12/04 09:50",
-        62140.0,
+        62110.0,
         62105.0,
         62165.0,
         62105.0
       ],
       [
-        "12/04 09:52",
-        62140.0,
-        62140.0,
-        62140.0,
-        62140.0
+        "12/04 09:55",
+        62025.0,
+        62120.0,
+        62120.0,
+        62010.0
+      ],
+      [
+        "12/04 09:58",
+        62055.0,
+        62055.0,
+        62055.0,
+        62055.0
       ]
     ]
   },
   "gold": {
-    "price": 3766.5,
+    "price": 3767.2,
     "prev": 3758.8,
     "points": [
       [
         "12/04 08:00",
         3756.8,
-        3759.1,
+        3763.0,
         3763.0,
         3750.9
       ],
@@ -656,7 +655,7 @@
       [
         "12/04 08:15",
         3754.9,
-        3755.3,
+        3755.0,
         3757.6,
         3752.2
       ],
@@ -676,7 +675,7 @@
       ],
       [
         "12/04 08:30",
-        3751.4,
+        3752.6,
         3757.7,
         3757.7,
         3751.3
@@ -684,9 +683,9 @@
       [
         "12/04 08:35",
         3751.8,
-        3751.5,
-        3752.8,
-        3750.9
+        3751.6,
+        3751.9,
+        3751.3
       ],
       [
         "12/04 08:40",
@@ -718,7 +717,7 @@
       ],
       [
         "12/04 09:00",
-        3757.2,
+        3757.7,
         3752.8,
         3759.8,
         3752.8
@@ -733,7 +732,7 @@
       [
         "12/04 09:10",
         3762.6,
-        3760.8,
+        3761.3,
         3764.2,
         3760.5
       ],
@@ -746,7 +745,7 @@
       ],
       [
         "12/04 09:20",
-        3761.1,
+        3761.3,
         3762.7,
         3764.6,
         3759.6
@@ -768,7 +767,7 @@
       [
         "12/04 09:35",
         3759.8,
-        3761.8,
+        3761.9,
         3762.7,
         3759.0
       ],
@@ -788,22 +787,29 @@
       ],
       [
         "12/04 09:50",
-        3765.0,
+        3766.1,
         3762.0,
         3766.5,
         3760.6
       ],
       [
-        "12/04 09:53",
-        3766.5,
-        3766.5,
-        3766.5,
-        3766.5
+        "12/04 09:55",
+        3766.3,
+        3766.0,
+        3767.9,
+        3764.8
+      ],
+      [
+        "12/04 09:58",
+        3767.2,
+        3767.2,
+        3767.2,
+        3767.2
       ]
     ]
   },
   "fx": {
-    "price": 160.948,
+    "price": 160.977,
     "prev": 160.823
   },
   "topix": {
