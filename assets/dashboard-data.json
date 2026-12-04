@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:38:16.418406+09:00",
+  "updated": "2026-12-05T07:43:13.192105+09:00",
   "feeds": {
     "kabu": [
       {
@@ -84,7 +84,8 @@
       {
         "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
-        "date": "2026-12-04T07:00:00+00:00"
+        "date": "2026-12-04T07:00:00+00:00",
+        "body": "a14.txt"
       },
       {
         "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
@@ -101,7 +102,8 @@
       {
         "title": "始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
         "link": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
-        "date": "2026-12-04T04:30:00+00:00"
+        "date": "2026-12-04T04:30:00+00:00",
+        "body": "a17.txt"
       },
       {
         "title": "富士通が「フルスクラッチ国産モデル」を開発　性能は「Gemma 4 26B A4Bと同等以上」",
@@ -112,7 +114,8 @@
       {
         "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
-        "date": "2026-12-04T02:00:00+00:00"
+        "date": "2026-12-04T02:00:00+00:00",
+        "body": "a19.txt"
       },
       {
         "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
@@ -129,7 +132,8 @@
       {
         "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
-        "date": "2026-12-04T00:34:36+00:00"
+        "date": "2026-12-04T00:34:36+00:00",
+        "body": "a22.txt"
       },
       {
         "title": "「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
@@ -234,7 +238,8 @@
       {
         "title": "牛乳パックみたい。でも、ちゃんと持ち歩きたくなる。CMF初のポータブルスピーカー",
         "link": "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/",
-        "date": "2026-12-04T14:15:00+00:00"
+        "date": "2026-12-04T14:15:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "カラビナの弱点を220円で解決。ダイソーならどこにでも吊るせます",
@@ -245,7 +250,8 @@
       {
         "title": "スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先",
         "link": "https://www.gizmodo.jp/article/2612-super-el-nino-atmospheric-river-california/",
-        "date": "2026-12-04T13:00:00+00:00"
+        "date": "2026-12-04T13:00:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "Qi2・ケーブル内蔵・スタンド。EcoFlowのぜんぶ入りモバ充が、1,690円という狂気の価格で販売中",
@@ -256,7 +262,8 @@
       {
         "title": "Meta、AIを主軸にハードの開発に意欲。スマホやスマートウォッチも？",
         "link": "https://www.gizmodo.jp/article/meta-ai-hardware-development-smartphone/",
-        "date": "2026-12-04T12:45:00+00:00"
+        "date": "2026-12-04T12:45:00+00:00",
+        "body": "a43.txt"
       },
       {
         "title": "光るロゴ×ネオンカラー。ジャスティン・ビーバー「SKYLRK」からY2Kな有線イヤホン登場",
