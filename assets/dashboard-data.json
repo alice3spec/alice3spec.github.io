@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:03:10.157894+09:00",
+  "updated": "2026-12-05T07:08:15.910830+09:00",
   "feeds": {
     "kabu": [
       {
@@ -59,7 +59,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-04T15:38:38+00:00"
+        "date": "2026-12-04T17:35:28+00:00"
       },
       {
         "title": "シカゴ日本株先物概況・4日 日経平均先物は1635円安の6万0150円 - 日本経済新聞",
@@ -217,75 +217,75 @@
     ],
     "gadget": [
       {
+        "title": "メルセデス・ベンツ、車載システムをMetaスマートグラス対応へ。スマートグラスのオーディオを活用",
+        "link": "https://www.gizmodo.jp/article/2612-mercedes-benz-meta-smart-glasses/",
+        "date": "2026-12-04T22:00:00+00:00",
+        "body": "a36.txt"
+      },
+      {
         "title": "今年9月発売の「Apple Watch Series 12」が、もう1万円オフだなんて…！",
         "link": "https://www.gizmodo.jp/article/2611-apple-watch-series-12-amazon-sale/",
         "date": "2026-12-04T21:15:00+00:00",
-        "body": "a36.txt"
+        "body": "a37.txt"
       },
       {
         "title": "牛乳パックみたい。でも、ちゃんと持ち歩きたくなる。CMF初のポータブルスピーカー",
         "link": "https://www.gizmodo.jp/article/2612-cmf-speaker-s-review/",
         "date": "2026-12-04T14:15:00+00:00",
-        "body": "a37.txt"
+        "body": "a38.txt"
       },
       {
         "title": "カラビナの弱点を220円で解決。ダイソーならどこにでも吊るせます",
         "link": "https://www.gizmodo.jp/article/2612-daiso-hook-belt-carabiner/",
         "date": "2026-12-04T14:00:00+00:00",
-        "body": "a38.txt"
+        "body": "a39.txt"
       },
       {
         "title": "スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先",
         "link": "https://www.gizmodo.jp/article/2612-super-el-nino-atmospheric-river-california/",
         "date": "2026-12-04T13:00:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "Qi2・ケーブル内蔵・スタンド。EcoFlowのぜんぶ入りモバ充が、1,690円という狂気の価格で販売中",
         "link": "https://www.gizmodo.jp/article/ecoflow-rapid5000-power-bank/",
         "date": "2026-12-04T12:45:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "Meta、AIを主軸にハードの開発に意欲。スマホやスマートウォッチも？",
         "link": "https://www.gizmodo.jp/article/meta-ai-hardware-development-smartphone/",
         "date": "2026-12-04T12:45:00+00:00",
-        "body": "a41.txt"
+        "body": "a42.txt"
       },
       {
         "title": "光るロゴ×ネオンカラー。ジャスティン・ビーバー「SKYLRK」からY2Kな有線イヤホン登場",
         "link": "https://www.gizmodo.jp/article/skylrk-justin-bieber-wired-earphones/",
         "date": "2026-12-04T12:30:00+00:00",
-        "body": "a42.txt"
+        "body": "a43.txt"
       },
       {
         "title": "11年目を迎えたMUTEK.JP。今年のベストアクトを語らせてほしい",
         "link": "https://www.gizmodo.jp/article/mutek-jp-2026-best-acts/",
         "date": "2026-12-04T12:15:00+00:00",
-        "body": "a43.txt"
+        "body": "a44.txt"
       },
       {
         "title": "編集部員たちが忘れられない映画",
         "link": "https://www.gizmodo.jp/article/editors_memorable_movies/",
         "date": "2026-12-04T12:00:00+00:00",
-        "body": "a44.txt"
+        "body": "a45.txt"
       },
       {
         "title": "ポッケに入るPC。TENKU PICO 5にAIエージェントを常駐させたい",
         "link": "https://www.gizmodo.jp/article/2612-tenku-pico-5-ai-pc/",
         "date": "2026-12-04T11:40:00+00:00",
-        "body": "a45.txt"
+        "body": "a46.txt"
       },
       {
         "title": "声を出さずにAIと話せる、4.5gの奥歯クリップ",
         "link": "https://www.gizmodo.jp/article/invisispeech-tooth-silent-speech/",
         "date": "2026-12-04T11:30:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "ガザから伝え続けた記者たちの記録。『インサイド・ガザ 封鎖の内側から』来日インタビュー",
-        "link": "https://www.gizmodo.jp/article/movie_inside-gaza_interview/",
-        "date": "2026-12-04T11:15:00+00:00",
         "body": "a47.txt"
       }
     ],
@@ -461,7 +461,7 @@
     }
   },
   "index": {
-    "price": 60060.0,
+    "price": 60055.0,
     "prev": 61760.0,
     "points": [
       [
@@ -2379,20 +2379,27 @@
         "12/05 06:50",
         60070.0,
         60000.0,
-        60070.0,
+        60085.0,
         60000.0
       ],
       [
-        "12/05 06:53",
+        "12/05 06:55",
         60060.0,
-        60060.0,
-        60060.0,
-        60060.0
+        60065.0,
+        60090.0,
+        60045.0
+      ],
+      [
+        "12/05 06:58",
+        60055.0,
+        60055.0,
+        60055.0,
+        60055.0
       ]
     ]
   },
   "gold": {
-    "price": 3817.4,
+    "price": 3819.6,
     "prev": 3758.8,
     "points": [
       [
@@ -4315,17 +4322,24 @@
       ],
       [
         "12/05 06:50",
-        3819.8,
+        3820.4,
         3815.8,
-        3819.8,
+        3820.9,
         3815.7
       ],
       [
-        "12/05 06:53",
-        3817.4,
-        3817.4,
-        3817.4,
-        3817.4
+        "12/05 06:55",
+        3820.1,
+        3819.6,
+        3821.8,
+        3818.8
+      ],
+      [
+        "12/05 06:58",
+        3819.6,
+        3819.6,
+        3819.6,
+        3819.6
       ]
     ]
   },
