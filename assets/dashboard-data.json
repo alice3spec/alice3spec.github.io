@@ -1,27 +1,12 @@
 {
-  "updated": "2026-12-04T09:28:16.924562+09:00",
+  "updated": "2026-12-04T09:33:13.020237+09:00",
   "feeds": {
     "kabu": [
-      {
-        "title": "東証前引け 日経平均は続伸 一時1400円高、米ハイテク株高でAI・半導体株に買い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hTTFWQ0pHVXlpTDdSNWJuckxZRHZ0RUVEeTd3bk1IZEhselVPN2ljeGFzYVJ0akxyVVlFNzJSOGRNTUtvWDJRVE1mMTJzVERReTVhTmZsRVJ1aTFuZjJTTG93Vnc3ZGgyck9pbw?oc=5",
-        "date": "2026-12-02T02:55:53+00:00"
-      },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
         "date": "2026-12-03T23:05:54+00:00",
-        "body": "a01.txt"
-      },
-      {
-        "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBrejYzRG9OampPTTNxSzFYdEdOWXlXcHU5dG1Wa21veUFHWFpmcHhOVWpGaGZtWmVuMWdQSEtxZnBHSlRWa3RDZ1czdXAtSUJEU2FrUjFKMFR1b251SFhOTHFNcFZSMXVOcWlRS05uakl4Ty15aEdXMS1ZeVVsUzNzckNKUVU?oc=5",
-        "date": "2026-12-03T22:43:37+00:00"
-      },
-      {
-        "title": "【2027年の日本株相場展望】日経平均7万5000円へ。上昇が加速するのは2027年後半 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSFd3dmRoMTdmb2MxZWFXczRESEhLWDZ1NVVUSy0xaU1lUGRnQkQ0c1pGNXNCNXRSbmxGT2hrSTREcVJFR3MzX1hjRU1RYXpReWgzY9IBV0FVX3lxTFBnLTI1bk44NV9TaWJ0cFdxSUpJX0RGWER1UnY3YUo0U1hIaUhxaU1UQ2pzcDFsWkNXM1BrajQtY183QXh1Xy1uSlVCVjU4M1NDYm9kWk9NMA?oc=5",
-        "date": "2026-12-02T23:05:00+00:00"
+        "body": "a00.txt"
       },
       {
         "title": "日経平均株価、上げ幅一時300円超 米半導体株高で - 日本経済新聞",
@@ -29,9 +14,15 @@
         "date": "2026-12-04T00:05:36+00:00"
       },
       {
-        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
-        "date": "2026-12-03T23:00:00+00:00"
+        "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBrejYzRG9OampPTTNxSzFYdEdOWXlXcHU5dG1Wa21veUFHWFpmcHhOVWpGaGZtWmVuMWdQSEtxZnBHSlRWa3RDZ1czdXAtSUJEU2FrUjFKMFR1b251SFhOTHFNcFZSMXVOcWlRS05uakl4Ty15aEdXMS1ZeVVsUzNzckNKUVU?oc=5",
+        "date": "2026-12-03T22:43:37+00:00",
+        "body": "a02.txt"
+      },
+      {
+        "title": "（まとめ）日経平均は977円高の61,609円　AI・半導体株が堅調 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iVXdkRWlEUG8tdnUyOU5mMkQ4V3VhU2d2VVd1Y09kTFlFTXNva0NidG4tc1FRaXNTb2hhbDRMbmp1MG5SLVdGd2swX1dSV1VIS1RvMNIBV0FVX3lxTE5IbGJRbXlWQVZ2dkJqY2V6Ul9idFdqVF9HMHFBV1dMZzEtYWNUUm5zOVd6S0llaUtIOThoNzI2VVFkaXpTdkg3NmE2dDNlWlptcWp2VzU0SQ?oc=5",
+        "date": "2026-12-03T07:26:00+00:00"
       },
       {
         "title": "日経平均、27年3月末に6万7000円 みずほ証券の弘中孝明氏 - 日本経済新聞",
@@ -39,9 +30,15 @@
         "date": "2026-12-03T19:00:00+00:00"
       },
       {
+        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
+        "date": "2026-12-03T23:00:00+00:00"
+      },
+      {
         "title": "３日の株式相場見通し＝続伸、買い戻しの動き継続か - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZndHWm9fWkNlYlFIYUdwVE5RRE84dkpGTWx3VmVHeW1Qd1l4cWQtbEZfazRGdzF6VWl0S2VYQWtsbFg0OHV0LWlrdDctRV91LWtRaWVnUGg0OGswa0xlaA?oc=5",
-        "date": "2026-12-03T10:30:12+00:00"
+        "date": "2026-12-03T10:30:12+00:00",
+        "body": "a06.txt"
       },
       {
         "title": "古河電工が反発、Googleのデータセンター大型投資受け（3日の株式市場） - 日本経済新聞",
@@ -54,15 +51,20 @@
         "date": "2026-12-03T05:17:33+00:00"
       },
       {
+        "title": "日経平均株価、NYダウ上昇が支え（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUUx6ZEtjanZ0TmdtaXFDcmwxWUJrb3BHZWdvT0FZTF9YOEJUaUNjLXZOSW8wRUlDNzl1b0tBdWx3NDY0RXFsNzhERUIzT2pwc1Z5VGkxc1I3Y0g0bUVweC13cVVBdkdfbmxtQg?oc=5",
+        "date": "2026-12-02T22:30:00+00:00"
+      },
+      {
         "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
         "date": "2026-12-03T22:33:42+00:00",
         "body": "a10.txt"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-03T17:37:47+00:00"
+        "title": "東証寄り付き 日経平均は続伸、一時300円高 キオクシアなど高い - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWlOV0UtNkd4OHR0VUd3bEhhRjR3bDVqSldBdUVIOUI2dnhUUzZwMndZbUpIUzZndjNudTh0TDdOS0U0RlRSUmc1VDZUeE1YY1loWTJiVWQ3ZWQ1eGQzTWJkVDNrZ01TR2NLWA?oc=5",
+        "date": "2026-12-04T00:23:43+00:00"
       }
     ],
     "ai": [
@@ -217,7 +219,8 @@
       {
         "title": "初・ノートPC冷却スタンド。重めのゲーム中でも効果を感じました",
         "link": "https://www.gizmodo.jp/article/2611-amazon-laptop-cooling-stand-review/",
-        "date": "2026-12-04T00:15:00+00:00"
+        "date": "2026-12-04T00:15:00+00:00",
+        "body": "a36.txt"
       },
       {
         "title": "『機動戦士ガンダム』のハロ、本当に宇宙を目指します",
@@ -263,12 +266,14 @@
       {
         "title": "太陽65億個分の超巨大ブラックホール、120億年の時を経て人類に発見される",
         "link": "https://www.gizmodo.jp/article/supermassive_black-hole_6-5-billion_solar_masses/",
-        "date": "2026-12-03T13:30:00+00:00"
+        "date": "2026-12-03T13:30:00+00:00",
+        "body": "a44.txt"
       },
       {
         "title": "カット野菜を買うの、もうやめる。とんかつ屋の千切りキャベツを再現するピーラー",
         "link": "https://www.gizmodo.jp/article/2612-amazon-nonojicabbagepmax-qjj/",
-        "date": "2026-12-03T13:15:00+00:00"
+        "date": "2026-12-03T13:15:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "デスク裏を守護る100W×3の怪物。3連巻取り式ケーブル、その名は「ケルベロス」",
@@ -335,7 +340,7 @@
     ]
   },
   "weather": {
-    "temp": 12.1,
+    "temp": 12.3,
     "code": 0,
     "max": 16.5,
     "min": 11.2,
@@ -452,7 +457,7 @@
     "rain": null
   },
   "index": {
-    "price": 61695.0,
+    "price": 61785.0,
     "prev": 61760.0,
     "points": [
       [
@@ -562,22 +567,29 @@
       ],
       [
         "12/04 09:15",
-        61675.0,
+        61720.0,
         61680.0,
-        61730.0,
+        61735.0,
         61650.0
       ],
       [
-        "12/04 09:18",
-        61695.0,
-        61695.0,
-        61695.0,
-        61695.0
+        "12/04 09:20",
+        61825.0,
+        61735.0,
+        61835.0,
+        61705.0
+      ],
+      [
+        "12/04 09:23",
+        61785.0,
+        61785.0,
+        61785.0,
+        61785.0
       ]
     ]
   },
   "gold": {
-    "price": 3763.4,
+    "price": 3762.0,
     "prev": 3758.8,
     "points": [
       [
@@ -687,22 +699,29 @@
       ],
       [
         "12/04 09:15",
-        3762.1,
+        3763.1,
         3762.3,
         3766.3,
         3761.9
       ],
       [
-        "12/04 09:18",
-        3763.4,
-        3763.4,
-        3763.4,
-        3763.4
+        "12/04 09:20",
+        3761.0,
+        3762.7,
+        3764.6,
+        3759.6
+      ],
+      [
+        "12/04 09:23",
+        3762.0,
+        3762.0,
+        3762.0,
+        3762.0
       ]
     ]
   },
   "fx": {
-    "price": 160.864,
+    "price": 160.868,
     "prev": 160.823
   },
   "topix": {
