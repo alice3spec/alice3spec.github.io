@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:43:13.192105+09:00",
+  "updated": "2026-12-05T07:48:11.891506+09:00",
   "feeds": {
     "kabu": [
       {
@@ -65,7 +65,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-04T20:30:18+00:00"
+        "date": "2026-12-04T17:35:28+00:00"
       }
     ],
     "ai": [
@@ -286,7 +286,8 @@
       {
         "title": "ポッケに入るPC。TENKU PICO 5にAIエージェントを常駐させたい",
         "link": "https://www.gizmodo.jp/article/2612-tenku-pico-5-ai-pc/",
-        "date": "2026-12-04T11:40:00+00:00"
+        "date": "2026-12-04T11:40:00+00:00",
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
@@ -305,7 +306,8 @@
       {
         "title": "建設業界の退職金上乗せへ 厚労省",
         "link": "https://news.yahoo.co.jp/pickup/6605081?source=rss",
-        "date": "2026-12-04T22:32:01+00:00"
+        "date": "2026-12-04T22:32:01+00:00",
+        "body": "a50.txt"
       },
       {
         "title": "備蓄米の保管 3年に短縮する方針",
@@ -340,7 +342,7 @@
     ]
   },
   "weather": {
-    "temp": 10.7,
+    "temp": 10.8,
     "code": 0,
     "max": 16.0,
     "min": 10.6,
