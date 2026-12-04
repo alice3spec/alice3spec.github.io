@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T22:53:18.210734+09:00",
+  "updated": "2026-12-04T22:58:41.814750+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "東証14時 日経平均堅調 1100円高 AI半導体株に買い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oS3o5RGp6cDBPWFNmczhJRnEydDI1eERad3V6VkVXN3JVWUY2eUNMY1pRZ1RBR0JhZ0tMNFJVcjQ4azRtYW9iaTVnSy1zQmlCTTdaUFM5ZlY5dTNnWXJVbEFzeGhRdkFjWW5UWA?oc=5",
-        "date": "2026-12-03T05:19:08+00:00"
+        "title": "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+        "date": "2026-12-04T02:55:47+00:00"
       },
       {
         "title": "来週の株式相場に向けて＝ＡＩ関連株の行方探る展開、ＦＯＭＣからも目離せず - 株探",
@@ -29,11 +29,6 @@
         "date": "2026-12-03T06:39:34+00:00"
       },
       {
-        "title": "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
-        "date": "2026-12-04T02:55:47+00:00"
-      },
-      {
         "title": "日経平均株価、7日ぶり反落 終値は1665円安の5万9944円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UzlTcXJvVnlaM09BSGdUM2VzLWc5YzBtNTVid04wZEFFRGpFUXB3LVZiaTBMWFZOTzFyZ2FZc0JjWnVfT25oN2FJSzlSc3gyLWZFOVRtTE4tU3ZGdFd0UzJVcV9rM0EzTkdHZQ?oc=5",
         "date": "2026-12-04T00:05:36+00:00"
@@ -49,19 +44,24 @@
         "date": "2026-12-04T09:31:46+00:00"
       },
       {
+        "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBrejYzRG9OampPTTNxSzFYdEdOWXlXcHU5dG1Wa21veUFHWFpmcHhOVWpGaGZtWmVuMWdQSEtxZnBHSlRWa3RDZ1czdXAtSUJEU2FrUjFKMFR1b251SFhOTHFNcFZSMXVOcWlRS05uakl4Ty15aEdXMS1ZeVVsUzNzckNKUVU?oc=5",
+        "date": "2026-12-03T22:43:37+00:00"
+      },
+      {
         "title": "2027年の日経平均「後半に戻り試す」「年末7万3000円」 株価座談会 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NeHlJNXlOb0MyaXdXay1nN3YzOG1jQ196bG1Tcm9JMzdMLWo5aUJ4SzN3OWJUZmhnTWJ3WmVNRHFEcHlTU1FnV29oaWhiU1Q1X3lwSE5lWmtWRENJbzFWUnlUMk5QenpxMTZNYQ?oc=5",
         "date": "2026-12-04T02:00:53+00:00"
       },
       {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-04T09:47:23+00:00"
-      },
-      {
         "title": "TBSが上場来高値に接近、利益上振れや還元強化で（4日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNZTU0UHF1UkIyTm5hQmdDQnFHZVBQbDRxbGxPQVgzS214YUZjZEplQ2JueklsMlQwT0MzM3FtSnlqSFc2a1VWRVV6TG1PNU5MdTFTaEhmQ3BZQTctT3V0bm5vMjdjU2lrNmp4bQ?oc=5",
         "date": "2026-12-04T07:30:00+00:00"
+      },
+      {
+        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
+        "date": "2026-12-04T10:30:16+00:00"
       }
     ],
     "ai": [
@@ -294,9 +294,9 @@
         "body": "a48.txt"
       },
       {
-        "title": "LINEヤフーで情報流出 最長7年",
-        "link": "https://news.yahoo.co.jp/pickup/6605057?source=rss",
-        "date": "2026-12-04T12:19:34+00:00",
+        "title": "6-8日 西日本中心に雨量多い予報",
+        "link": "https://news.yahoo.co.jp/pickup/6605072?source=rss",
+        "date": "2026-12-04T13:52:05+00:00",
         "body": "a49.txt"
       },
       {
@@ -308,7 +308,8 @@
       {
         "title": "尹氏に懲役23年 平壌へ無人機投入",
         "link": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
-        "date": "2026-12-04T11:20:21+00:00"
+        "date": "2026-12-04T11:20:21+00:00",
+        "body": "a51.txt"
       },
       {
         "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
@@ -317,15 +318,16 @@
         "body": "a52.txt"
       },
       {
-        "title": "ルネサスがシャープ亀山第2買収へ",
-        "link": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
-        "date": "2026-12-04T09:22:50+00:00",
+        "title": "共同通信記者が市職員に暴力行為",
+        "link": "https://news.yahoo.co.jp/pickup/6605069?source=rss",
+        "date": "2026-12-04T13:36:52+00:00",
         "body": "a53.txt"
       },
       {
-        "title": "共同通信記者が市職員に暴力行為",
-        "link": "https://news.yahoo.co.jp/pickup/6605069?source=rss",
-        "date": "2026-12-04T13:36:52+00:00"
+        "title": "企業などパスキー導入 国内120超",
+        "link": "https://news.yahoo.co.jp/pickup/6605071?source=rss",
+        "date": "2026-12-04T13:44:31+00:00",
+        "body": "a54.txt"
       },
       {
         "title": "ウイカ 妊娠したのは双子と明かす",
@@ -453,7 +455,7 @@
     "rain": null
   },
   "index": {
-    "price": 60700.0,
+    "price": 60675.0,
     "prev": 61760.0,
     "points": [
       [
@@ -1683,22 +1685,29 @@
       ],
       [
         "12/04 22:40",
-        60690.0,
+        60765.0,
         60715.0,
-        60730.0,
+        60765.0,
         60645.0
       ],
       [
-        "12/04 22:43",
-        60700.0,
-        60700.0,
-        60700.0,
-        60700.0
+        "12/04 22:45",
+        60650.0,
+        60750.0,
+        60775.0,
+        60650.0
+      ],
+      [
+        "12/04 22:48",
+        60675.0,
+        60675.0,
+        60675.0,
+        60675.0
       ]
     ]
   },
   "gold": {
-    "price": 3733.2,
+    "price": 3732.3,
     "prev": 3758.8,
     "points": [
       [
@@ -2935,22 +2944,29 @@
       ],
       [
         "12/04 22:40",
-        3730.8,
+        3733.2,
         3728.3,
         3737.3,
         3722.1
       ],
       [
-        "12/04 22:43",
-        3733.2,
-        3733.2,
-        3733.2,
-        3733.2
+        "12/04 22:45",
+        3731.0,
+        3731.5,
+        3735.6,
+        3722.5
+      ],
+      [
+        "12/04 22:48",
+        3732.3,
+        3732.3,
+        3732.3,
+        3732.3
       ]
     ]
   },
   "fx": {
-    "price": 160.557,
+    "price": 160.636,
     "prev": 160.823
   },
   "topix": {
