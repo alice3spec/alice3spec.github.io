@@ -1,12 +1,27 @@
 {
-  "updated": "2026-12-04T09:33:13.020237+09:00",
+  "updated": "2026-12-04T09:38:10.498225+09:00",
   "feeds": {
     "kabu": [
+      {
+        "title": "東証前引け 日経平均は続伸 一時1400円高、米ハイテク株高でAI・半導体株に買い - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hTTFWQ0pHVXlpTDdSNWJuckxZRHZ0RUVEeTd3bk1IZEhselVPN2ljeGFzYVJ0akxyVVlFNzJSOGRNTUtvWDJRVE1mMTJzVERReTVhTmZsRVJ1aTFuZjJTTG93Vnc3ZGgyck9pbw?oc=5",
+        "date": "2026-12-02T02:55:53+00:00"
+      },
+      {
+        "title": "日経平均、6万2000円台回復＝1カ月ぶり―東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYklBZjdxR2FxcmJ1WXlGV2ZoOTlNTDNnRnpFZzRBQmVzQ2diNkVESDFGWjZPeGJHZFFjUm5pM2FMdFpMWDRxTzlidzhyZUlvajJGSVI4Zl8xOXZZS2RzZEkwQUlma3FFeEk3ZHRiU0ttTjNQZ3VOYUV4TnRRX0NiR2RySFZoXzg?oc=5",
+        "date": "2026-12-04T00:36:02+00:00"
+      },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
         "date": "2026-12-03T23:05:54+00:00",
-        "body": "a00.txt"
+        "body": "a02.txt"
+      },
+      {
+        "title": "【2027年の日本株相場展望】日経平均7万5000円へ。上昇が加速するのは2027年後半 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSFd3dmRoMTdmb2MxZWFXczRESEhLWDZ1NVVUSy0xaU1lUGRnQkQ0c1pGNXNCNXRSbmxGT2hrSTREcVJFR3MzX1hjRU1RYXpReWgzY9IBV0FVX3lxTFBnLTI1bk44NV9TaWJ0cFdxSUpJX0RGWER1UnY3YUo0U1hIaUhxaU1UQ2pzcDFsWkNXM1BrajQtY183QXh1Xy1uSlVCVjU4M1NDYm9kWk9NMA?oc=5",
+        "date": "2026-12-02T23:05:00+00:00"
       },
       {
         "title": "日経平均株価、上げ幅一時300円超 米半導体株高で - 日本経済新聞",
@@ -17,17 +32,12 @@
         "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBrejYzRG9OampPTTNxSzFYdEdOWXlXcHU5dG1Wa21veUFHWFpmcHhOVWpGaGZtWmVuMWdQSEtxZnBHSlRWa3RDZ1czdXAtSUJEU2FrUjFKMFR1b251SFhOTHFNcFZSMXVOcWlRS05uakl4Ty15aEdXMS1ZeVVsUzNzckNKUVU?oc=5",
         "date": "2026-12-03T22:43:37+00:00",
-        "body": "a02.txt"
+        "body": "a05.txt"
       },
       {
-        "title": "（まとめ）日経平均は977円高の61,609円　AI・半導体株が堅調 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iVXdkRWlEUG8tdnUyOU5mMkQ4V3VhU2d2VVd1Y09kTFlFTXNva0NidG4tc1FRaXNTb2hhbDRMbmp1MG5SLVdGd2swX1dSV1VIS1RvMNIBV0FVX3lxTE5IbGJRbXlWQVZ2dkJqY2V6Ul9idFdqVF9HMHFBV1dMZzEtYWNUUm5zOVd6S0llaUtIOThoNzI2VVFkaXpTdkg3NmE2dDNlWlptcWp2VzU0SQ?oc=5",
-        "date": "2026-12-03T07:26:00+00:00"
-      },
-      {
-        "title": "日経平均、27年3月末に6万7000円 みずほ証券の弘中孝明氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zcjJfb1hUV0w4eXNQSWtPX3Z0bE9jYmhRMWFhcl9sZlpWd2U2OTl0R05Jc2hFZlhrRm9qNmpjeDN1dzZfb3NIdkR5c2ZZWENNMEFUVkk1MGhoZWlDUnhGM0dhdlJjWFg0X0Zqcw?oc=5",
-        "date": "2026-12-03T19:00:00+00:00"
+        "title": "日経平均、300円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDFZNUJKVnBNZExuNHdLZ2hsd1JLS1BENGdXQURoZzJ3ZUNNVXd3bzJBNjRKM2JPbUxZT2RZamZ4VHYzQTNxZDBkZzFkaEowaUZDcWg1c1ZPZXhlay13ek5uMWdpUHItenBYOFZQMXlEbjFPUnNNSlVNZ2lEOEZBVWFOZklEeVk?oc=5",
+        "date": "2026-12-04T00:03:45+00:00"
       },
       {
         "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
@@ -35,25 +45,15 @@
         "date": "2026-12-03T23:00:00+00:00"
       },
       {
+        "title": "日経平均、27年3月末に6万7000円 みずほ証券の弘中孝明氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zcjJfb1hUV0w4eXNQSWtPX3Z0bE9jYmhRMWFhcl9sZlpWd2U2OTl0R05Jc2hFZlhrRm9qNmpjeDN1dzZfb3NIdkR5c2ZZWENNMEFUVkk1MGhoZWlDUnhGM0dhdlJjWFg0X0Zqcw?oc=5",
+        "date": "2026-12-03T19:00:00+00:00"
+      },
+      {
         "title": "３日の株式相場見通し＝続伸、買い戻しの動き継続か - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZndHWm9fWkNlYlFIYUdwVE5RRE84dkpGTWx3VmVHeW1Qd1l4cWQtbEZfazRGdzF6VWl0S2VYQWtsbFg0OHV0LWlrdDctRV91LWtRaWVnUGg0OGswa0xlaA?oc=5",
         "date": "2026-12-03T10:30:12+00:00",
-        "body": "a06.txt"
-      },
-      {
-        "title": "古河電工が反発、Googleのデータセンター大型投資受け（3日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTGk3MWh3bDJyRXViWXdTUG5uank3MmhCanJBR1RsOGdVZzFaNDk3VUtIRzdnWnBYVVE2NlJ1VGNqME1XdXBialRwMVZTQTNKeV9jX0Q4SGEtVHZ0RUdKV0xYX1c1cWhEMkhmUw?oc=5",
-        "date": "2026-12-03T07:30:00+00:00"
-      },
-      {
-        "title": "日経平均VIは低下、株価大幅高で警戒感は緩和 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02YlRPZ3VORG5NZEE0eDcyajlqU0NsUVJIeGJBVVVtN094Nm5xakpNU0FWeEwxY3VSOGdIbkZZTjVZdXJGX3BNSnQxQ1FCQzlZYXhNWk5CN0F0SUlaSWdKTg?oc=5",
-        "date": "2026-12-03T05:17:33+00:00"
-      },
-      {
-        "title": "日経平均株価、NYダウ上昇が支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUUx6ZEtjanZ0TmdtaXFDcmwxWUJrb3BHZWdvT0FZTF9YOEJUaUNjLXZOSW8wRUlDNzl1b0tBdWx3NDY0RXFsNzhERUIzT2pwc1Z5VGkxc1I3Y0g0bUVweC13cVVBdkdfbmxtQg?oc=5",
-        "date": "2026-12-02T22:30:00+00:00"
+        "body": "a09.txt"
       },
       {
         "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
@@ -62,9 +62,9 @@
         "body": "a10.txt"
       },
       {
-        "title": "東証寄り付き 日経平均は続伸、一時300円高 キオクシアなど高い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWlOV0UtNkd4OHR0VUd3bEhhRjR3bDVqSldBdUVIOUI2dnhUUzZwMndZbUpIUzZndjNudTh0TDdOS0U0RlRSUmc1VDZUeE1YY1loWTJiVWQ3ZWQ1eGQzTWJkVDNrZ01TR2NLWA?oc=5",
-        "date": "2026-12-04T00:23:43+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-03T17:37:47+00:00"
       }
     ],
     "ai": [
@@ -217,82 +217,77 @@
     ],
     "gadget": [
       {
+        "title": "ママは分身ロボット。未来のスナックが京都に本日オープン",
+        "link": "https://www.gizmodo.jp/article/2612-bunshin-robot-snack-kyoto/",
+        "date": "2026-12-04T00:30:00+00:00"
+      },
+      {
         "title": "初・ノートPC冷却スタンド。重めのゲーム中でも効果を感じました",
         "link": "https://www.gizmodo.jp/article/2611-amazon-laptop-cooling-stand-review/",
-        "date": "2026-12-04T00:15:00+00:00",
-        "body": "a36.txt"
+        "date": "2026-12-04T00:15:00+00:00"
       },
       {
         "title": "『機動戦士ガンダム』のハロ、本当に宇宙を目指します",
         "link": "https://www.gizmodo.jp/article/2612-gundam-haro-iss-space/",
         "date": "2026-12-04T00:10:00+00:00",
-        "body": "a37.txt"
+        "body": "a38.txt"
       },
       {
         "title": "ロボットが「ちらっ」と横目で見る。人工筋肉がここまで進化していた",
         "link": "https://www.gizmodo.jp/article/2612-artificial-muscle-robot-movement/",
         "date": "2026-12-03T23:30:00+00:00",
-        "body": "a38.txt"
+        "body": "a39.txt"
       },
       {
         "title": "鶏唐揚げ4個とごはんで300kcal。脂質4g未満のプロテイン唐揚げ、もはやフードテック",
         "link": "https://www.gizmodo.jp/article/2612-protein-karaage-review/",
-        "date": "2026-12-03T23:00:00+00:00"
+        "date": "2026-12-03T23:00:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "サンワダイレクトの超小型カーチャージャー。出っ張りほぼゼロなフラット設計",
         "link": "https://www.gizmodo.jp/article/2611-amazon-sanwadirect-carcharger2port-dhx/",
         "date": "2026-12-03T22:15:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "3COINSのスマート家電。アプリでオン／オフ・管理できる電源タップが40％オフ",
         "link": "https://www.gizmodo.jp/article/3coins-smart-power-tap/",
-        "date": "2026-12-03T22:00:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-03T22:00:00+00:00"
       },
       {
         "title": "これを選べばOK。Apple Watchのコスパ最強モデルが15%オフ",
         "link": "https://www.gizmodo.jp/article/2611-apple-watch-se-3-discount/",
-        "date": "2026-12-03T21:15:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-03T21:15:00+00:00"
       },
       {
         "title": "スーファミ、“透明な箱だけ”になる。カセット挿すだけのミニマル互換機",
         "link": "https://www.gizmodo.jp/article/2612-epilogue-sn-operator-snes-cartridge-reader/",
-        "date": "2026-12-03T14:00:00+00:00",
-        "body": "a43.txt"
+        "date": "2026-12-03T14:00:00+00:00"
       },
       {
         "title": "太陽65億個分の超巨大ブラックホール、120億年の時を経て人類に発見される",
         "link": "https://www.gizmodo.jp/article/supermassive_black-hole_6-5-billion_solar_masses/",
-        "date": "2026-12-03T13:30:00+00:00",
-        "body": "a44.txt"
+        "date": "2026-12-03T13:30:00+00:00"
       },
       {
         "title": "カット野菜を買うの、もうやめる。とんかつ屋の千切りキャベツを再現するピーラー",
         "link": "https://www.gizmodo.jp/article/2612-amazon-nonojicabbagepmax-qjj/",
         "date": "2026-12-03T13:15:00+00:00",
-        "body": "a45.txt"
+        "body": "a46.txt"
       },
       {
         "title": "デスク裏を守護る100W×3の怪物。3連巻取り式ケーブル、その名は「ケルベロス」",
         "link": "https://www.gizmodo.jp/article/2612-cio-retractable-usb-c-cable-cerberus/",
         "date": "2026-12-03T13:00:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "ちょっとナメていた骨伝導。「Shokz OpenRun Air 2」で降参しました",
-        "link": "https://www.gizmodo.jp/article/shokz_openrun-air-2_review/",
-        "date": "2026-12-03T12:30:00+00:00",
         "body": "a47.txt"
       }
     ],
     "yahoo": [
       {
-        "title": "議会事務局 蔵内氏ら巡る文書偽造",
-        "link": "https://news.yahoo.co.jp/pickup/6604979?source=rss",
-        "date": "2026-12-03T22:17:12+00:00",
+        "title": "福岡県議会事務局が文書偽造 証言",
+        "link": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
+        "date": "2026-12-04T00:35:24+00:00",
         "body": "a48.txt"
       },
       {
@@ -320,10 +315,9 @@
         "body": "a52.txt"
       },
       {
-        "title": "カープ戦力外の小園 ロッテ入団へ",
-        "link": "https://news.yahoo.co.jp/pickup/6604975?source=rss",
-        "date": "2026-12-03T21:08:30+00:00",
-        "body": "a53.txt"
+        "title": "ロッテ 小園海斗の獲得を正式発表",
+        "link": "https://news.yahoo.co.jp/pickup/6604995?source=rss",
+        "date": "2026-12-04T00:31:55+00:00"
       },
       {
         "title": "コナン特報映像 山崎さんの声使用",
@@ -340,77 +334,77 @@
     ]
   },
   "weather": {
-    "temp": 12.3,
+    "temp": 12.6,
     "code": 0,
     "max": 16.5,
-    "min": 11.2,
+    "min": 11.7,
     "hours": [
       {
         "time": "2026-12-04T09:00",
-        "temp": 11.9,
+        "temp": 12.2,
         "code": 0
       },
       {
         "time": "2026-12-04T10:00",
-        "temp": 12.6,
+        "temp": 13.0,
         "code": 0
       },
       {
         "time": "2026-12-04T11:00",
-        "temp": 13.1,
+        "temp": 13.6,
         "code": 0
       },
       {
         "time": "2026-12-04T12:00",
-        "temp": 13.4,
+        "temp": 13.9,
         "code": 0
       },
       {
         "time": "2026-12-04T13:00",
-        "temp": 13.6,
+        "temp": 14.2,
         "code": 0
       }
     ],
     "hours3": [
       {
         "time": "2026-12-04T09:00",
-        "temp": 11.9,
+        "temp": 12.2,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2026-12-04T12:00",
-        "temp": 13.4,
+        "temp": 13.9,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2026-12-04T15:00",
-        "temp": 14.5,
+        "temp": 15.0,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2026-12-04T18:00",
-        "temp": 15.8,
+        "temp": 16.2,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2026-12-04T21:00",
-        "temp": 15.5,
+        "temp": 15.9,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2026-12-05T00:00",
-        "temp": 16.1,
+        "temp": 16.3,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2026-12-05T03:00",
-        "temp": 15.4,
+        "temp": 15.9,
         "code": 0,
         "mm": 0.0
       }
@@ -450,14 +444,14 @@
       }
     ],
     "tomorrow": {
-      "code": 2,
-      "max": 16.1,
-      "min": 10.0
+      "code": 3,
+      "max": 16.3,
+      "min": 10.4
     },
     "rain": null
   },
   "index": {
-    "price": 61785.0,
+    "price": 61840.0,
     "prev": 61760.0,
     "points": [
       [
@@ -574,22 +568,29 @@
       ],
       [
         "12/04 09:20",
-        61825.0,
+        61885.0,
         61735.0,
-        61835.0,
+        61885.0,
         61705.0
       ],
       [
-        "12/04 09:23",
-        61785.0,
-        61785.0,
-        61785.0,
-        61785.0
+        "12/04 09:25",
+        61925.0,
+        61875.0,
+        61930.0,
+        61825.0
+      ],
+      [
+        "12/04 09:28",
+        61840.0,
+        61840.0,
+        61840.0,
+        61840.0
       ]
     ]
   },
   "gold": {
-    "price": 3762.0,
+    "price": 3756.3,
     "prev": 3758.8,
     "points": [
       [
@@ -706,22 +707,29 @@
       ],
       [
         "12/04 09:20",
-        3761.0,
+        3761.1,
         3762.7,
         3764.6,
         3759.6
       ],
       [
-        "12/04 09:23",
-        3762.0,
-        3762.0,
-        3762.0,
-        3762.0
+        "12/04 09:25",
+        3756.1,
+        3761.0,
+        3761.3,
+        3755.3
+      ],
+      [
+        "12/04 09:28",
+        3756.3,
+        3756.3,
+        3756.3,
+        3756.3
       ]
     ]
   },
   "fx": {
-    "price": 160.868,
+    "price": 160.892,
     "prev": 160.823
   },
   "topix": {
