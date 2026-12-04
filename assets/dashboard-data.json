@@ -1,32 +1,22 @@
 {
-  "updated": "2026-12-04T09:03:12.325054+09:00",
+  "updated": "2026-12-04T09:08:11.170934+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "東証大引け 日経平均6日続伸 6万1000円台回復 AI関連に見直し買い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1b1Y4QXRJdVFMUW1GNlhkTl9JTzg3c28zdEtqbnh6WlVZVVBsVF9qQzdMbmNmanhCd2t0TVlqRzBiVE5DMXYybi1DX3BMYXV2Z1RuTGdaUWtRVU51Qnpnb2dJUldEQ1czS0M5bQ?oc=5",
-        "date": "2026-12-03T06:52:15+00:00"
+        "title": "日経平均、300円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDFZNUJKVnBNZExuNHdLZ2hsd1JLS1BENGdXQURoZzJ3ZUNNVXd3bzJBNjRKM2JPbUxZT2RZamZ4VHYzQTNxZDBkZzFkaEowaUZDcWg1c1ZPZXhlay13ek5uMWdpUHItenBYOFZQMXlEbjFPUnNNSlVNZ2lEOEZBVWFOZklEeVk?oc=5",
+        "date": "2026-12-04T00:03:45+00:00"
+      },
+      {
+        "title": "日経平均、52円76銭高の6万1662円66銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXhBRS1ybXJKY2dGc2szY1EzcV9sZ3BTUHNCY280bUhNcDlROVlHajgxNEdvRFpMUlVWWi1EYzBHZ3JTeXlVOEYyZ0x6Z1l5NFVoX0VCVExpTTJFMHZUU3hCTndSOS1hejZxaWVzMlBpakNwR21iQW1Hck9mV2RNeHdUNkllRzQ?oc=5",
+        "date": "2026-12-04T00:02:16+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
         "date": "2026-12-03T23:05:54+00:00",
-        "body": "a01.txt"
-      },
-      {
-        "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBrejYzRG9OampPTTNxSzFYdEdOWXlXcHU5dG1Wa21veUFHWFpmcHhOVWpGaGZtWmVuMWdQSEtxZnBHSlRWa3RDZ1czdXAtSUJEU2FrUjFKMFR1b251SFhOTHFNcFZSMXVOcWlRS05uakl4Ty15aEdXMS1ZeVVsUzNzckNKUVU?oc=5",
-        "date": "2026-12-03T22:43:37+00:00"
-      },
-      {
-        "title": "【2027年の日本株相場展望】日経平均7万5000円へ。上昇が加速するのは2027年後半 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSFd3dmRoMTdmb2MxZWFXczRESEhLWDZ1NVVUSy0xaU1lUGRnQkQ0c1pGNXNCNXRSbmxGT2hrSTREcVJFR3MzX1hjRU1RYXpReWgzY9IBV0FVX3lxTFBnLTI1bk44NV9TaWJ0cFdxSUpJX0RGWER1UnY3YUo0U1hIaUhxaU1UQ2pzcDFsWkNXM1BrajQtY183QXh1Xy1uSlVCVjU4M1NDYm9kWk9NMA?oc=5",
-        "date": "2026-12-02T23:05:00+00:00"
-      },
-      {
-        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
-        "date": "2026-12-03T23:00:00+00:00"
+        "body": "a02.txt"
       },
       {
         "title": "日経平均、27年3月末に6万7000円 みずほ証券の弘中孝明氏 - 日本経済新聞",
@@ -34,10 +24,24 @@
         "date": "2026-12-03T19:00:00+00:00"
       },
       {
+        "title": "東証大引け 日経平均6日続伸 6万1000円台回復 AI関連に見直し買い - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1b1Y4QXRJdVFMUW1GNlhkTl9JTzg3c28zdEtqbnh6WlVZVVBsVF9qQzdMbmNmanhCd2t0TVlqRzBiVE5DMXYybi1DX3BMYXV2Z1RuTGdaUWtRVU51Qnpnb2dJUldEQ1czS0M5bQ?oc=5",
+        "date": "2026-12-03T06:52:15+00:00"
+      },
+      {
+        "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBrejYzRG9OampPTTNxSzFYdEdOWXlXcHU5dG1Wa21veUFHWFpmcHhOVWpGaGZtWmVuMWdQSEtxZnBHSlRWa3RDZ1czdXAtSUJEU2FrUjFKMFR1b251SFhOTHFNcFZSMXVOcWlRS05uakl4Ty15aEdXMS1ZeVVsUzNzckNKUVU?oc=5",
+        "date": "2026-12-03T22:43:37+00:00"
+      },
+      {
+        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
+        "date": "2026-12-03T23:00:00+00:00"
+      },
+      {
         "title": "３日の株式相場見通し＝続伸、買い戻しの動き継続か - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZndHWm9fWkNlYlFIYUdwVE5RRE84dkpGTWx3VmVHeW1Qd1l4cWQtbEZfazRGdzF6VWl0S2VYQWtsbFg0OHV0LWlrdDctRV91LWtRaWVnUGg0OGswa0xlaA?oc=5",
-        "date": "2026-12-03T10:30:12+00:00",
-        "body": "a06.txt"
+        "date": "2026-12-03T10:30:12+00:00"
       },
       {
         "title": "日経平均VIは低下、株価大幅高で警戒感は緩和 - 株探",
@@ -45,15 +49,9 @@
         "date": "2026-12-03T05:17:33+00:00"
       },
       {
-        "title": "明日の株式相場に向けて＝ＡＩ逆襲相場の「死角」と材料株祭りの「勝算」 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PR21EeW8waVVWaGRmaDJ1cGJRY0F2T0Uyc0FBd1FXSEFMOHgxdl8tMTBFWkpvYlhIeEhWMFBLanluU081T0JqdzBIMFNlQ3Rkc1FmQ0pRLXYwOTFHd2pSbw?oc=5",
-        "date": "2026-12-02T08:30:00+00:00"
-      },
-      {
-        "title": "シカゴ日経平均先物 大取終値比 400円高 （12月2日）(株探ニュース) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaVRkc1Z2VVUzSTlPbVk0cjdXbFFjTDd0TThjb2pTWmtKaGNMRXNZbU5JZ19UUWZlSGNOUkI0Tnh0M0xxVGdmNTBnNjh4WkdidHNjT0FVZWJHUC1kalZhT1E2MzM0aEpYRXRUZDUwdkg5b0M4Q25LT2wtWVo1QkJEYW9IRDhhcnM?oc=5",
-        "date": "2026-12-02T22:44:26+00:00",
-        "body": "a09.txt"
+        "title": "【2027年の日本株相場展望】日経平均7万5000円へ。上昇が加速するのは2027年後半 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSFd3dmRoMTdmb2MxZWFXczRESEhLWDZ1NVVUSy0xaU1lUGRnQkQ0c1pGNXNCNXRSbmxGT2hrSTREcVJFR3MzX1hjRU1RYXpReWgzY9IBV0FVX3lxTFBnLTI1bk44NV9TaWJ0cFdxSUpJX0RGWER1UnY3YUo0U1hIaUhxaU1UQ2pzcDFsWkNXM1BrajQtY183QXh1Xy1uSlVCVjU4M1NDYm9kWk9NMA?oc=5",
+        "date": "2026-12-02T23:05:00+00:00"
       },
       {
         "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
@@ -61,9 +59,9 @@
         "date": "2026-12-03T22:33:42+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-03T17:37:47+00:00"
+        "title": "日経平均株価、NYダウ上昇が支え（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rUUx6ZEtjanZ0TmdtaXFDcmwxWUJrb3BHZWdvT0FZTF9YOEJUaUNjLXZOSW8wRUlDNzl1b0tBdWx3NDY0RXFsNzhERUIzT2pwc1Z5VGkxc1I3Y0g0bUVweC13cVVBdkdfbmxtQg?oc=5",
+        "date": "2026-12-02T22:30:00+00:00"
       }
     ],
     "ai": [
@@ -457,7 +455,7 @@
     "rain": null
   },
   "index": {
-    "price": 61815.0,
+    "price": 61785.0,
     "prev": 61760.0,
     "points": [
       [
@@ -504,15 +502,15 @@
       ],
       [
         "12/04 08:30",
-        61730.0,
-        61785.0,
+        61700.0,
+        61795.0,
         61800.0,
-        61720.0
+        61700.0
       ],
       [
         "12/04 08:35",
         61655.0,
-        61725.0,
+        61715.0,
         61725.0,
         61655.0
       ],
@@ -526,34 +524,41 @@
       [
         "12/04 08:45",
         61750.0,
-        61680.0,
+        61690.0,
         61805.0,
         61680.0
       ],
       [
         "12/04 08:50",
-        61770.0,
+        61760.0,
         61770.0,
         61845.0,
-        61750.0
+        61745.0
       ],
       [
-        "12/04 08:53",
-        61815.0,
-        61815.0,
-        61815.0,
-        61815.0
+        "12/04 08:55",
+        61835.0,
+        61765.0,
+        61840.0,
+        61765.0
+      ],
+      [
+        "12/04 08:58",
+        61785.0,
+        61785.0,
+        61785.0,
+        61785.0
       ]
     ]
   },
   "gold": {
-    "price": 3756.9,
+    "price": 3754.1,
     "prev": 3758.8,
     "points": [
       [
         "12/04 08:00",
         3756.8,
-        3763.0,
+        3759.1,
         3763.0,
         3750.9
       ],
@@ -574,7 +579,7 @@
       [
         "12/04 08:15",
         3754.9,
-        3755.0,
+        3755.3,
         3757.6,
         3752.2
       ],
@@ -594,7 +599,7 @@
       ],
       [
         "12/04 08:30",
-        3752.6,
+        3751.4,
         3757.7,
         3757.7,
         3751.3
@@ -602,9 +607,9 @@
       [
         "12/04 08:35",
         3751.8,
-        3751.6,
-        3751.9,
-        3751.3
+        3751.5,
+        3752.8,
+        3750.9
       ],
       [
         "12/04 08:40",
@@ -622,22 +627,29 @@
       ],
       [
         "12/04 08:50",
-        3758.1,
+        3755.0,
         3757.7,
         3759.4,
-        3756.9
+        3755.0
       ],
       [
-        "12/04 08:53",
-        3756.9,
-        3756.9,
-        3756.9,
-        3756.9
+        "12/04 08:55",
+        3752.5,
+        3754.6,
+        3754.7,
+        3752.1
+      ],
+      [
+        "12/04 08:58",
+        3754.1,
+        3754.1,
+        3754.1,
+        3754.1
       ]
     ]
   },
   "fx": {
-    "price": 160.879,
+    "price": 160.848,
     "prev": 160.823
   },
   "topix": {
