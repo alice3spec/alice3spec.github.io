@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T00:33:18.185903+09:00",
+  "updated": "2026-12-05T00:38:14.687820+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
-        "date": "2026-12-04T02:55:47+00:00"
+        "title": "東証14時 日経平均堅調 1100円高 AI半導体株に買い - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oS3o5RGp6cDBPWFNmczhJRnEydDI1eERad3V6VkVXN3JVWUY2eUNMY1pRZ1RBR0JhZ0tMNFJVcjQ4azRtYW9iaTVnSy1zQmlCTTdaUFM5ZlY5dTNnWXJVbEFzeGhRdkFjWW5UWA?oc=5",
+        "date": "2026-12-03T05:19:08+00:00"
       },
       {
         "title": "来週の株式相場に向けて＝ＡＩ関連株の行方探る展開、ＦＯＭＣからも目離せず - 株探",
@@ -21,6 +21,11 @@
         "title": "相場展望　12月3日号　米国株：➀エヌビディア証人発言は来年本番　②アンソロピックも様子見　日本株：➀海外短期投機筋　②AI・半導体関連株　の動向に注意 - 財経新聞",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KN3ljSmdQTWdTREFGX0tmaHZObEFKLWE3VzBFOFNlSDhLOVNOeWotTUY2SHdxYnFoemxDb2dQZUltQXJSZjYxeDFqT1VubXk2UHJGODR3dzczU1JObEtxZmVad9IBaEFVX3lxTE9qWVhHMC1ZcDlGOTRzOTBuZmRzM1B5cGVDb1JybVR2UEF3NzIyRTBkamtHR1BhdkpMNDVUd01lUHdZYlBZOUhwR2xnUk1MU0NTNXRPREVqT2s5bFZyZi16Z2w2NFYwamxJ?oc=5",
         "date": "2026-12-03T06:39:34+00:00"
+      },
+      {
+        "title": "日経平均終値1665円安、6万円割れ 「OpenAI苦戦」で半導体売り - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+        "date": "2026-12-04T02:55:47+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記） - 株探",
@@ -48,19 +53,14 @@
         "date": "2026-12-03T22:43:37+00:00"
       },
       {
-        "title": "【↓】日経平均 大引け｜ 7日ぶり急反落、AI関連が売られ6万円割れ (12月4日) - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zN0djOURUNFFwTGlZZ3JoSjd1QlFrUm9zdFBiV1ZtSkNEcHZxNDBkLVkxWEYweVJHWm5ScFJmWVBpSjJjdWVzNUtVdnkzQ1hiai1qU25yQkY3SHRmajh6bA?oc=5",
-        "date": "2026-12-04T07:32:05+00:00"
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-04T12:42:17+00:00"
       },
       {
-        "title": "（まとめ）日経平均は1,665円安の59,944円で7日ぶりに反落　今晩は米雇用統計 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ta0N0ZzJxSWRuak1sd0pvRThXVXdTNVZKMFdFUUtiTGdUM1c1N2lDYTlweW05Tk5lQjhxbDVIUWNzUjRhdU4zdmRtYXFZQzVxQnVFSNIBV0FVX3lxTE9wVU0yX1Utem5zelBGVXFTRUZuUVM3Q0xWbXphN24zYUtpbkhDbFFRZGlRVkhRY3pzVVlTUk1HV1BrMTBoemlUVTl1NzYxTlExVnp6LVRtNA?oc=5",
-        "date": "2026-12-04T07:27:00+00:00"
-      },
-      {
-        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
-        "date": "2026-12-04T10:30:16+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-04T11:03:34+00:00"
       }
     ],
     "ai": [
@@ -454,7 +454,7 @@
     "rain": null
   },
   "index": {
-    "price": 60140.0,
+    "price": 60095.0,
     "prev": 61760.0,
     "points": [
       [
@@ -1824,22 +1824,29 @@
       ],
       [
         "12/05 00:20",
-        60065.0,
+        60050.0,
         60215.0,
         60230.0,
-        60065.0
+        60050.0
       ],
       [
-        "12/05 00:23",
-        60140.0,
-        60140.0,
-        60140.0,
-        60140.0
+        "12/05 00:25",
+        60110.0,
+        60045.0,
+        60125.0,
+        60030.0
+      ],
+      [
+        "12/05 00:28",
+        60095.0,
+        60095.0,
+        60095.0,
+        60095.0
       ]
     ]
   },
   "gold": {
-    "price": 3741.6,
+    "price": 3741.3,
     "prev": 3758.8,
     "points": [
       [
@@ -3216,26 +3223,33 @@
       ],
       [
         "12/05 00:20",
-        3739.0,
+        3736.7,
         3748.0,
         3750.0,
-        3738.3
+        3736.2
       ],
       [
-        "12/05 00:23",
-        3741.6,
-        3741.6,
-        3741.6,
-        3741.6
+        "12/05 00:25",
+        3739.7,
+        3737.1,
+        3742.2,
+        3736.5
+      ],
+      [
+        "12/05 00:28",
+        3741.3,
+        3741.3,
+        3741.3,
+        3741.3
       ]
     ]
   },
   "fx": {
-    "price": 160.536,
+    "price": 160.541,
     "prev": 160.823
   },
   "topix": {
-    "price": 131.02,
+    "price": 131.14,
     "prev": 138.74
   },
   "ver": "v62"
