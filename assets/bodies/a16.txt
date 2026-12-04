@@ -1,30 +1,38 @@
-AWSとOpenAIが協力してFDEを展開へ
+自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ
 
 Share
 
 *   印刷する
 
-# AWSとOpenAIが協力してFDEを展開へ
+# 自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ
 
-公開 2026年12月04日 10時27分
+公開 2026年12月04日 10時41分
 
 [ITmedia]
 
 印刷するGoogleで優先するソースとして追加
 
-この記事は新野淳一氏のブログ「Publickey」に掲載された「AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ」（2026年12月3日掲載）を、ITmedia NEWS編集部で一部編集し、転載したものです。
+この記事は新野淳一氏のブログ「Publickey」に掲載された「「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ」（2026年12月4日掲載）を、ITmedia NEWS編集部で一部編集し、転載したものです。
 
-米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。
+米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、米OpenAIと米Anthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表、Anthropicに関する発表）
 
-12月2日未明（日本時間）に開催されたCEOキーノートでは、米OpenAIのサム・アルトマンCEOがゲストとして登場し、AWS CEOのマット・ガーマン氏と共にAWSとOpenAIの協業について発表しました。
+## AI Factoriesは顧客のデータセンターにAI基盤を構築する
 
-## AWSとOpenAIが協力してFDEを展開へ
+AWS AI Factoriesは1年前に発表されたサービスです。顧客のデータセンター内にAWSがAWS TrainiumプロセッサやNVIDIA GPUなどを含む最新のテクノロジーを備えたサーバ、ネットワーク、ストレージを持ち込んで高性能なAI基盤を構築し、AWSが運用まで行います。
 
-今回発表された協業では、OpenAIとAWSが協力して顧客と共にコードベースに向き合い、顧客のAWSアカウントにおいてコードの本番稼働までを支援する、いわゆる「Foward Deployed Engineering」を共同で展開することが発表されました。
+顧客はオンプレミスで稼働するAWSリージョンとしてデータを組織外に持ち出すことなく、Amazon EC2やAmazon Bedrock、Amazon SageMakerなどのAWSのサービスを用いてAIに関するシステム構築やサービスの利用が可能になります。
 
-また、今後はOpenAIのサイバー向けAIモデルについてOpenAI本家と同日にAWS Bedrockへも提供することが発表されました。次の最新AIモデルとなる「GPT 6.2 Cyber」もその対象となり、OpenAIの発表と同日にAWS Bedrockで利用可能になります。
+AWSは以前から顧客のデータセンターにAWSのクラウド基盤を持ち込むAWS Outpostsを提供していますが、AWS AI FactoriesはAWS Outpostsとは異なる、AI基盤にフォーカスした大規模なサービスとなります。
 
-そして対象となる顧客にはこれら最新のAIモデルを活用するために最大で2500万ドルのAWSクレジットが提供されます。
+## AI FactoriesでChatGPTとClaudeを提供
+
+今回発表されたのは、このAWS AI Factoriesの新サービスとして、AWSがOpenAIおよびAnthropicとの協業により、顧客のデータセンターにAWS AI Factoriesで構築したAI基盤の上で、Amazon Bedrockを用いてOpenAIとAnthropicのAIモデルを提供するというものです。
+
+AIモデルの運用も含めてAWSがマネージドサービスとして提供します。
+
+これにより顧客は自社データセンター内にデータを保ちながら、OpenAIのChatGPTやAnthropicのClaudeなどの強力なAIエージェントなどを利用できるようになります。
+
+AWS AI FactoriesでのOpenAIおよびAnthropicのAIモデルの提供は現在プレビュー版となっています。
 
 Copyright © ITmedia, Inc. All Rights Reserved.
 
@@ -38,9 +46,19 @@ SNSでシェア
 
 Special PR
 
+advertisement
+
 ## この記事の著者
 
 ## 関連記事
+
+今、あなたにオススメ
+
+PR(日経クロストレンドSpecial)
+
+PR(ITmedia ビジネスオンライン)
+
+PR(ITmedia AI＋)
 
 Special PR
 
@@ -67,17 +85,15 @@ Special PR
 1.   1「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」
 2.   2「AIを月200回使え、未達なら罰金」 社員5000人に義務付けた企業の結末
 3.   3 ビューカード会員の個人情報4838件漏えい 会員サイト「VIEW's NET」に不正アクセス、サービス停止
-4.   4 NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める トランプ大統領はSNSで擁護
-5.   5「ヒューマノイドのハッキングはWebよりもシャレにならない」 日本のロボットベンチャーがわざわざ独自チップを作った理由
+4.   4 米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告 AIによる暗号研究の進展受け
+5.   5 NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める トランプ大統領はSNSで擁護
 6.   6 カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す
-7.   7 不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか
-8.   8 米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告 AIによる暗号研究の進展受け
-9.   9 本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主要5モデルのミス再発率は最大3割
-10.   10「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査
+7.   7 本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主要5モデルのミス再発率は最大3割
+8.   8 不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか
+9.   9「AI社員」が作った資料、人の書類よりチェックが甘くなる？ ボストン大・BCGが管理職800人で実験
+10.   10「ヒューマノイドのハッキングはWebよりもシャレにならない」 日本のロボットベンチャーがわざわざ独自チップを作った理由
 
 ITmedia NEWS SNS
-
-> ITmedia News
 
 インフォメーション
 
@@ -108,3 +124,15 @@ ITmediaNEWSをフォロー
 *   運営会社
 *   採用情報
 *   推奨環境
+
+## ITmedia NEWS の最新記事をお届けします
+
+通知を受け取る
+
+×
+
+✔
+
+## 通知登録完了
+
+閉じる
