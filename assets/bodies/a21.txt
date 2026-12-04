@@ -46,9 +46,9 @@ advertisement
 
 PR(アメリカン・エキスプレス)
 
-PR(ITmedia ビジネスオンライン)
+PR(ITmedia AI＋)
 
-PR(ITmedia ビジネスオンライン)
+PR(＠IT)
 
 Special PR
 
@@ -84,8 +84,6 @@ Special PR
 10.   10 不正ログイン対策サービスに不正アクセス AOKIのネット通販で個人情報漏えいか
 
 ITmedia NEWS SNS
-
-> ITmedia News
 
 インフォメーション
 
