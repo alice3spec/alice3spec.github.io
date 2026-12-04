@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:18:16.745928+09:00",
+  "updated": "2026-12-04T10:23:15.375737+09:00",
   "feeds": {
     "kabu": [
       {
@@ -24,24 +24,19 @@
         "date": "2026-12-03T07:26:00+00:00"
       },
       {
-        "title": "日経平均、300円超高＝東京株式（時事通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5od2dIdm9qUkhXVm5iejlPVVkwU19NRTVjM0pQVzd4SkxmNUY5RHFxYVBON2xlclpOMnRubWtTcnBsOWVfNFBrYXpmQ2pibmFGZDdlZFAyS1N3Y0N4MlhmRjFvbFNoUWV3VlRseHRyQk5uZGNVTm9oR2U4eWJuQTQ?oc=5",
-        "date": "2026-12-04T00:30:15+00:00"
-      },
-      {
         "title": "日経平均、27年3月末に6万7000円 みずほ証券の弘中孝明氏 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zcjJfb1hUV0w4eXNQSWtPX3Z0bE9jYmhRMWFhcl9sZlpWd2U2OTl0R05Jc2hFZlhrRm9qNmpjeDN1dzZfb3NIdkR5c2ZZWENNMEFUVkk1MGhoZWlDUnhGM0dhdlJjWFg0X0Zqcw?oc=5",
         "date": "2026-12-03T19:00:00+00:00"
       },
       {
+        "title": "日経平均、300円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDFZNUJKVnBNZExuNHdLZ2hsd1JLS1BENGdXQURoZzJ3ZUNNVXd3bzJBNjRKM2JPbUxZT2RZamZ4VHYzQTNxZDBkZzFkaEowaUZDcWg1c1ZPZXhlay13ek5uMWdpUHItenBYOFZQMXlEbjFPUnNNSlVNZ2lEOEZBVWFOZklEeVk?oc=5",
+        "date": "2026-12-04T00:03:45+00:00"
+      },
+      {
         "title": "日経平均は65円高、寄り後はもみ合い(フィスコ) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVNhWmF2dkZLU2NKaHpsTzVOZElZbmNZV19QVldrRlhKTHhmcmI3MWk2bTlmYTNPS3dCQ0lBZ0FpMEpSbHZlWjRfRUdYVjdtU0xqdFF3akZwcFJ1TDBVUlFvTFFDNkJyaHRieUd0aHZEbjljTkhjLW1FZkg5TzE4ZUdFWno5Y28?oc=5",
         "date": "2026-12-04T00:05:48+00:00"
-      },
-      {
-        "title": "３日の株式相場見通し＝続伸、買い戻しの動き継続か - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qZndHWm9fWkNlYlFIYUdwVE5RRE84dkpGTWx3VmVHeW1Qd1l4cWQtbEZfazRGdzF6VWl0S2VYQWtsbFg0OHV0LWlrdDctRV91LWtRaWVnUGg0OGswa0xlaA?oc=5",
-        "date": "2026-12-03T10:30:12+00:00"
       },
       {
         "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
@@ -54,15 +49,20 @@
         "date": "2026-12-03T23:00:00+00:00"
       },
       {
+        "title": "古河電工が反発、Googleのデータセンター大型投資受け（3日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTGk3MWh3bDJyRXViWXdTUG5uank3MmhCanJBR1RsOGdVZzFaNDk3VUtIRzdnWnBYVVE2NlJ1VGNqME1XdXBialRwMVZTQTNKeV9jX0Q4SGEtVHZ0RUdKV0xYX1c1cWhEMkhmUw?oc=5",
+        "date": "2026-12-03T07:30:00+00:00"
+      },
+      {
         "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
         "date": "2026-12-03T22:33:42+00:00",
         "body": "a10.txt"
       },
       {
-        "title": "東証寄り付き 日経平均は続伸、一時300円高 キオクシアなど高い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkOWlOV0UtNkd4OHR0VUd3bEhhRjR3bDVqSldBdUVIOUI2dnhUUzZwMndZbUpIUzZndjNudTh0TDdOS0U0RlRSUmc1VDZUeE1YY1loWTJiVWQ3ZWQ1eGQzTWJkVDNrZ01TR2NLWA?oc=5",
-        "date": "2026-12-04T00:23:43+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-03T17:37:47+00:00"
       }
     ],
     "ai": [
@@ -456,7 +456,7 @@
     "rain": null
   },
   "index": {
-    "price": 62130.0,
+    "price": 62075.0,
     "prev": 61760.0,
     "points": [
       [
@@ -636,22 +636,29 @@
       ],
       [
         "12/04 10:05",
-        62130.0,
+        62095.0,
         62080.0,
         62130.0,
         62070.0
       ],
       [
-        "12/04 10:08",
-        62130.0,
-        62130.0,
-        62130.0,
-        62130.0
+        "12/04 10:10",
+        62075.0,
+        62125.0,
+        62125.0,
+        62075.0
+      ],
+      [
+        "12/04 10:12",
+        62075.0,
+        62075.0,
+        62075.0,
+        62075.0
       ]
     ]
   },
   "gold": {
-    "price": 3773.7,
+    "price": 3765.5,
     "prev": 3758.8,
     "points": [
       [
@@ -831,22 +838,29 @@
       ],
       [
         "12/04 10:05",
-        3776.3,
+        3776.0,
         3774.7,
-        3776.8,
+        3778.7,
         3771.0
       ],
       [
-        "12/04 10:08",
-        3773.7,
-        3773.7,
-        3773.7,
-        3773.7
+        "12/04 10:10",
+        3764.8,
+        3776.2,
+        3777.1,
+        3764.2
+      ],
+      [
+        "12/04 10:13",
+        3765.5,
+        3765.5,
+        3765.5,
+        3765.5
       ]
     ]
   },
   "fx": {
-    "price": 160.972,
+    "price": 160.94,
     "prev": 160.823
   },
   "topix": {
