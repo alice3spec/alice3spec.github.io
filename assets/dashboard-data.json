@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T18:58:10.349681+09:00",
+  "updated": "2026-12-04T19:03:18.659209+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
-        "date": "2026-12-04T02:55:47+00:00"
+        "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
+        "date": "2026-12-03T22:32:59+00:00"
       },
       {
         "title": "来週の株式相場に向けて＝ＡＩ関連株の行方探る展開、ＦＯＭＣからも目離せず - 株探",
@@ -14,9 +14,14 @@
         "body": "a01.txt"
       },
       {
-        "title": "４日の東京株式市場見通し＝米半導体株高を受け日経平均６万２０００円試す(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBrejYzRG9OampPTTNxSzFYdEdOWXlXcHU5dG1Wa21veUFHWFpmcHhOVWpGaGZtWmVuMWdQSEtxZnBHSlRWa3RDZ1czdXAtSUJEU2FrUjFKMFR1b251SFhOTHFNcFZSMXVOcWlRS05uakl4Ty15aEdXMS1ZeVVsUzNzckNKUVU?oc=5",
-        "date": "2026-12-03T22:43:37+00:00"
+        "title": "日経平均が後場急落、オープンＡＩ不振報道とトランプ氏発言で半導体株に売り(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWtCUmdsTmlhNUpvZEZUTGdCZjRxVENXNzREOUkzMG5heEUxaUgwTWlHeWtraVZfTFo3Ymx2OVl4cDNQb0dlM2lqQjBETzU1QmNFblhna28wSjhDbEJwZzhPaUMzRTRTRWFOc2p2ZnF6bndRMS14U2l3bm1VV0lhYmM0bjdEeTQ?oc=5",
+        "date": "2026-12-04T04:28:13+00:00"
+      },
+      {
+        "title": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+        "date": "2026-12-04T02:55:47+00:00"
       },
       {
         "title": "相場展望　12月3日号　米国株：➀エヌビディア証人発言は来年本番　②アンソロピックも様子見　日本株：➀海外短期投機筋　②AI・半導体関連株　の動向に注意 - 財経新聞",
@@ -24,19 +29,14 @@
         "date": "2026-12-03T06:39:34+00:00"
       },
       {
-        "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
-        "date": "2026-12-03T22:32:59+00:00"
+        "title": "日経平均株価、7日ぶり反落 終値は1665円安の5万9944円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UzlTcXJvVnlaM09BSGdUM2VzLWc5YzBtNTVid04wZEFFRGpFUXB3LVZiaTBMWFZOTzFyZ2FZc0JjWnVfT25oN2FJSzlSc3gyLWZFOVRtTE4tU3ZGdFd0UzJVcV9rM0EzTkdHZQ?oc=5",
+        "date": "2026-12-04T00:05:36+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
         "date": "2026-12-03T23:05:54+00:00"
-      },
-      {
-        "title": "日経平均株価、7日ぶり反落 終値は1665円安の5万9944円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41UzlTcXJvVnlaM09BSGdUM2VzLWc5YzBtNTVid04wZEFFRGpFUXB3LVZiaTBMWFZOTzFyZ2FZc0JjWnVfT25oN2FJSzlSc3gyLWZFOVRtTE4tU3ZGdFd0UzJVcV9rM0EzTkdHZQ?oc=5",
-        "date": "2026-12-04T00:05:36+00:00"
       },
       {
         "title": "東京株式（後場寄り付き）＝日経平均株価は下げ幅を拡大 - 株探",
@@ -54,9 +54,9 @@
         "date": "2026-12-04T02:00:53+00:00"
       },
       {
-        "title": "日経平均、1500円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQl9rU2ZwZGRDRlhiNWFJSG5rN0Z1MVdxYUkxblpyUThiVUZfaDVoakVGbGFqYXFsbWlDSXBKTUlOTXgwU2o1dkEwNExwUVV4cmRuMlNvN3RPczBmLTdveTB6SE4zNnplb2R0VU5QT2QtczVYOFpWQmkzczdmN0t1UndwRkI0NDg?oc=5",
-        "date": "2026-12-04T05:22:11+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-04T01:57:43+00:00"
       },
       {
         "title": "【↓】日経平均 大引け｜ 7日ぶり急反落、AI関連が売られ6万円割れ (12月4日) - 株探",
@@ -214,75 +214,69 @@
     ],
     "gadget": [
       {
+        "title": "身軽でいたいガジェット好きへ。「bitplay」のアイテムが実に理想的でした",
+        "link": "https://www.gizmodo.jp/article/2612-bitplay-review/",
+        "date": "2026-12-04T10:00:00+00:00"
+      },
+      {
         "title": "絶対今がイチバン安い。Creative Cloud Pro、58％OFF（6万円引き）は常軌を逸している…",
         "link": "https://www.gizmodo.jp/article/2612-creative-cloud-pro-sale-58-off/",
         "date": "2026-12-04T09:30:00+00:00",
-        "body": "a36.txt"
+        "body": "a37.txt"
       },
       {
         "title": "12倍ズームで庭の端まで寄れる。Anker新作の防犯カメラが6千円オフ",
         "link": "https://www.gizmodo.jp/article/2612-anker-eufy-solocame50-amazon-blackfriday/",
         "date": "2026-12-04T09:15:00+00:00",
-        "body": "a37.txt"
+        "body": "a38.txt"
       },
       {
         "title": "ここまでラクだとは…。3,680円のエレコムのバッテリー空気入れでタイヤ交換が苦じゃなくなった",
         "link": "https://www.gizmodo.jp/article/2612-elecom-battery-air-pump/",
-        "date": "2026-12-04T09:00:00+00:00",
-        "body": "a38.txt"
+        "date": "2026-12-04T09:00:00+00:00"
       },
       {
         "title": "在庫確保急いで！ UGREENのQi2対応ワイヤレス充電ステーション、驚愕の1,000円台",
         "link": "https://www.gizmodo.jp/article/2612-ugreen-qi2-wireless-charger-sale/",
         "date": "2026-12-04T08:30:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "荷物多め女子、AQUOS sense11と財布だけで街に放たれる",
         "link": "https://www.gizmodo.jp/article/aquos-sense11-walk/",
         "date": "2026-12-04T08:00:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "音質・安定性・持続力のメリット大。1,000円台からお迎えできる有線イヤホン3選＋1",
         "link": "https://www.gizmodo.jp/article/2612-best-budget-wired-earphones-amazon/",
-        "date": "2026-12-04T07:00:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-04T07:00:00+00:00"
       },
       {
         "title": "出張の荷物からケーブルが1本消える。UGREENの巻き取り式充電器が33%オフ",
         "link": "https://www.gizmodo.jp/article/2612-ugreen-nexode-100w-amazon-blackfriday/",
-        "date": "2026-12-04T06:15:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-04T06:15:00+00:00"
       },
       {
         "title": "メンツがガチすぎ。ビッグテックが｢ポスト量子暗号への移行｣を一斉に呼びかけ",
         "link": "https://www.gizmodo.jp/article/ba0fbbd2-e0e5-42ff-8c6b-0c97b70edb3c/",
         "date": "2026-12-04T06:15:00+00:00",
-        "body": "a43.txt"
+        "body": "a44.txt"
       },
       {
         "title": "ソニーの小さなUSB DAC。ウォークマン譲りの音質らしいぞ",
         "link": "https://www.gizmodo.jp/article/2612-sony-uab-c200-usb-dac/",
-        "date": "2026-12-04T06:00:00+00:00",
-        "body": "a44.txt"
+        "date": "2026-12-04T06:00:00+00:00"
       },
       {
         "title": "AIハッカーがPerplexityを攻撃。その狙いは、最新AIをタダで使える「マスターキー」",
         "link": "https://www.gizmodo.jp/article/2612-autonomous-ai-hacker-attacks-perplexity/",
-        "date": "2026-12-04T05:45:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-04T05:45:00+00:00"
       },
       {
         "title": "AI株の急落で「勝ち組」に急浮上した6銘柄。バークシャーは過去最高値を更新",
         "link": "https://www.gizmodo.jp/article/2611-ai-tech-stocks-rout-walmart-berkshire-buffett-defensive-investing-consumer-ety/",
         "date": "2026-12-04T05:35:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "レイトン教授が13年ぶりに帰ってくる。シリーズ最新作は12月10日発売",
-        "link": "https://www.gizmodo.jp/article/2612-layton-professor-new-world-of-steam-sale/",
-        "date": "2026-12-04T04:15:00+00:00",
         "body": "a47.txt"
       }
     ],
@@ -306,12 +300,6 @@
         "body": "a50.txt"
       },
       {
-        "title": "都ギフト8422万円分 不正利用被害",
-        "link": "https://news.yahoo.co.jp/pickup/6605044?source=rss",
-        "date": "2026-12-04T08:54:46+00:00",
-        "body": "a51.txt"
-      },
-      {
         "title": "横須賀市長が辞職願「心身限界」",
         "link": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
         "date": "2026-12-04T07:56:44+00:00"
@@ -319,8 +307,12 @@
       {
         "title": "熊谷の男女別学統合案 地元戸惑い",
         "link": "https://news.yahoo.co.jp/pickup/6605049?source=rss",
-        "date": "2026-12-04T09:20:13+00:00",
-        "body": "a53.txt"
+        "date": "2026-12-04T09:20:13+00:00"
+      },
+      {
+        "title": "楽天証券 情報漏れで被害補償検討",
+        "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+        "date": "2026-12-04T09:52:30+00:00"
       },
       {
         "title": "過熱する「NISAブーム」背景は",
@@ -336,16 +328,11 @@
     ]
   },
   "weather": {
-    "temp": 16.3,
+    "temp": 16.1,
     "code": 0,
     "max": 16.8,
     "min": 11.6,
     "hours": [
-      {
-        "time": "2026-12-04T18:00",
-        "temp": 16.8,
-        "code": 0
-      },
       {
         "time": "2026-12-04T19:00",
         "temp": 16.1,
@@ -365,83 +352,88 @@
         "time": "2026-12-04T22:00",
         "temp": 16.0,
         "code": 0
+      },
+      {
+        "time": "2026-12-04T23:00",
+        "temp": 16.3,
+        "code": 0
       }
     ],
     "hours3": [
       {
-        "time": "2026-12-04T18:00",
-        "temp": 16.8,
+        "time": "2026-12-04T19:00",
+        "temp": 16.1,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-04T21:00",
+        "time": "2026-12-04T22:00",
         "temp": 16.0,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-05T00:00",
-        "temp": 16.4,
+        "time": "2026-12-05T01:00",
+        "temp": 15.7,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-05T03:00",
-        "temp": 13.8,
+        "time": "2026-12-05T04:00",
+        "temp": 13.3,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-05T06:00",
-        "temp": 11.0,
+        "time": "2026-12-05T07:00",
+        "temp": 10.2,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-05T09:00",
-        "temp": 12.2,
+        "time": "2026-12-05T10:00",
+        "temp": 13.6,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-05T12:00",
-        "temp": 14.7,
+        "time": "2026-12-05T13:00",
+        "temp": 15.2,
         "code": 0,
         "mm": 0.0
       }
     ],
     "pop3": [
       {
-        "time": "2026-12-04T18:00",
+        "time": "2026-12-04T19:00",
         "pop": 0
       },
       {
-        "time": "2026-12-04T21:00",
+        "time": "2026-12-04T22:00",
         "pop": 0
       },
       {
-        "time": "2026-12-05T00:00",
+        "time": "2026-12-05T01:00",
         "pop": 0
       },
       {
-        "time": "2026-12-05T03:00",
+        "time": "2026-12-05T04:00",
         "pop": 0
       },
       {
-        "time": "2026-12-05T06:00",
+        "time": "2026-12-05T07:00",
         "pop": 0
       },
       {
-        "time": "2026-12-05T09:00",
+        "time": "2026-12-05T10:00",
         "pop": 0
       },
       {
-        "time": "2026-12-05T12:00",
+        "time": "2026-12-05T13:00",
         "pop": 0
       },
       {
-        "time": "2026-12-05T15:00",
+        "time": "2026-12-05T16:00",
         "pop": 0
       }
     ],
@@ -453,7 +445,7 @@
     "rain": null
   },
   "index": {
-    "price": 60210.0,
+    "price": 60205.0,
     "prev": 61760.0,
     "points": [
       [
@@ -1354,22 +1346,29 @@
       ],
       [
         "12/04 18:45",
-        60210.0,
+        60215.0,
         60220.0,
         60220.0,
         60205.0
       ],
       [
-        "12/04 18:47",
-        60210.0,
-        60210.0,
-        60210.0,
-        60210.0
+        "12/04 18:50",
+        60205.0,
+        60225.0,
+        60225.0,
+        60200.0
+      ],
+      [
+        "12/04 18:52",
+        60205.0,
+        60205.0,
+        60205.0,
+        60205.0
       ]
     ]
   },
   "gold": {
-    "price": 3663.3,
+    "price": 3662.2,
     "prev": 3758.8,
     "points": [
       [
@@ -2277,22 +2276,29 @@
       ],
       [
         "12/04 18:45",
-        3664.6,
+        3663.4,
         3662.3,
-        3664.6,
+        3665.2,
         3661.5
       ],
       [
-        "12/04 18:48",
-        3663.3,
-        3663.3,
-        3663.3,
-        3663.3
+        "12/04 18:50",
+        3662.1,
+        3662.8,
+        3663.8,
+        3660.4
+      ],
+      [
+        "12/04 18:53",
+        3662.2,
+        3662.2,
+        3662.2,
+        3662.2
       ]
     ]
   },
   "fx": {
-    "price": 161.043,
+    "price": 161.047,
     "prev": 160.823
   },
   "topix": {
