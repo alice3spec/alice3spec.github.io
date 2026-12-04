@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:38:14.346551+09:00",
+  "updated": "2026-12-05T05:43:18.209383+09:00",
   "feeds": {
     "kabu": [
       {
@@ -57,14 +57,14 @@
         "date": "2026-12-04T07:30:00+00:00"
       },
       {
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-04T17:35:28+00:00"
+      },
+      {
         "title": "東証後場寄り 日経平均急落、1200円安 米オープンAIの「増収苦戦」報道で - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVXNqTTdWZXpPN3E2TlFvUGJlQkVBYVZKeENDWmozd0J2OEt0dHVudEVVTGxYSFpIaTkzbjRIbVRTazhOSFprUjhYSkhDSy1USFJtRl93MUhfNENQRVZmeWpNTDdGRWxTa0Jkdg?oc=5",
         "date": "2026-12-04T04:03:25+00:00"
-      },
-      {
-        "title": "４日の株式相場見通し＝７連騰か、米ＳＯＸ高でＡＩ・半導体株への資金回帰が継続 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kN1lyVnBndHVZRnJVUDNaellyYmgyRlZZdS1XU0dmdnJUa0NMVEptd2xXWGZJeDBFQWt4OTE0LVB0MGl3MnJ0MzhYbEtOTG9hRDE3a2JPZUZBOWNMMU9XSg?oc=5",
-        "date": "2026-12-04T10:30:16+00:00"
       }
     ],
     "ai": [
@@ -461,7 +461,7 @@
     }
   },
   "index": {
-    "price": 59985.0,
+    "price": 60045.0,
     "prev": 61760.0,
     "points": [
       [
@@ -2260,20 +2260,27 @@
         "12/05 05:25",
         60020.0,
         59980.0,
-        60040.0,
+        60050.0,
         59940.0
       ],
       [
-        "12/05 05:28",
-        59985.0,
-        59985.0,
-        59985.0,
+        "12/05 05:30",
+        60070.0,
+        60020.0,
+        60085.0,
         59985.0
+      ],
+      [
+        "12/05 05:33",
+        60045.0,
+        60045.0,
+        60045.0,
+        60045.0
       ]
     ]
   },
   "gold": {
-    "price": 3805.8,
+    "price": 3805.1,
     "prev": 3758.8,
     "points": [
       [
@@ -4077,26 +4084,33 @@
       ],
       [
         "12/05 05:25",
-        3806.5,
+        3805.5,
         3807.8,
         3809.8,
-        3805.4
+        3805.3
       ],
       [
-        "12/05 05:28",
-        3805.8,
-        3805.8,
-        3805.8,
-        3805.8
+        "12/05 05:30",
+        3806.3,
+        3805.9,
+        3808.9,
+        3803.2
+      ],
+      [
+        "12/05 05:33",
+        3805.1,
+        3805.1,
+        3805.1,
+        3805.1
       ]
     ]
   },
   "fx": {
-    "price": 160.618,
+    "price": 160.615,
     "prev": 160.823
   },
   "topix": {
-    "price": 131.72,
+    "price": 131.59,
     "prev": 138.74
   },
   "ver": "v62"
