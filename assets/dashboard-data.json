@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T19:08:29.879266+09:00",
+  "updated": "2026-12-04T19:13:17.080838+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
-        "date": "2026-12-03T22:32:59+00:00"
+        "title": "東証14時 日経平均堅調 1100円高 AI半導体株に買い - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oS3o5RGp6cDBPWFNmczhJRnEydDI1eERad3V6VkVXN3JVWUY2eUNMY1pRZ1RBR0JhZ0tMNFJVcjQ4azRtYW9iaTVnSy1zQmlCTTdaUFM5ZlY5dTNnWXJVbEFzeGhRdkFjWW5UWA?oc=5",
+        "date": "2026-12-03T05:19:08+00:00"
       },
       {
         "title": "来週の株式相場に向けて＝ＡＩ関連株の行方探る展開、ＦＯＭＣからも目離せず - 株探",
@@ -54,14 +54,14 @@
         "date": "2026-12-04T02:00:53+00:00"
       },
       {
+        "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
+        "date": "2026-12-03T22:33:42+00:00"
+      },
+      {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
         "date": "2026-12-04T07:50:12+00:00"
-      },
-      {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-04T08:01:05+00:00"
       }
     ],
     "ai": [
@@ -148,12 +148,14 @@
       {
         "title": "109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
-        "date": "2026-12-04T09:41:36+00:00"
+        "date": "2026-12-04T09:41:36+00:00",
+        "body": "a25.txt"
       },
       {
         "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
-        "date": "2026-12-04T09:19:48+00:00"
+        "date": "2026-12-04T09:19:48+00:00",
+        "body": "a26.txt"
       },
       {
         "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
@@ -170,7 +172,8 @@
       {
         "title": "AWSとOpenAIが協力してFDEを展開へ",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
-        "date": "2026-12-04T05:08:28+00:00"
+        "date": "2026-12-04T05:08:28+00:00",
+        "body": "a29.txt"
       },
       {
         "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入　“パスキー乗っ取り”対策に",
@@ -193,12 +196,14 @@
       {
         "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる　「AIを活用した最先端の対策」後に再開へ",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
-        "date": "2026-12-04T02:38:47+00:00"
+        "date": "2026-12-04T02:38:47+00:00",
+        "body": "a33.txt"
       },
       {
         "title": "OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
         "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
-        "date": "2026-12-04T01:47:40+00:00"
+        "date": "2026-12-04T01:47:40+00:00",
+        "body": "a34.txt"
       },
       {
         "title": "自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
@@ -447,7 +452,7 @@
     "rain": null
   },
   "index": {
-    "price": 60215.0,
+    "price": 60250.0,
     "prev": 61760.0,
     "points": [
       [
@@ -1362,22 +1367,29 @@
       ],
       [
         "12/04 18:55",
-        60215.0,
+        60220.0,
         60225.0,
         60235.0,
         60205.0
       ],
       [
-        "12/04 18:58",
-        60215.0,
-        60215.0,
-        60215.0,
-        60215.0
+        "12/04 19:00",
+        60250.0,
+        60240.0,
+        60265.0,
+        60240.0
+      ],
+      [
+        "12/04 19:02",
+        60250.0,
+        60250.0,
+        60250.0,
+        60250.0
       ]
     ]
   },
   "gold": {
-    "price": 3661.7,
+    "price": 3662.0,
     "prev": 3758.8,
     "points": [
       [
@@ -2299,22 +2311,29 @@
       ],
       [
         "12/04 18:55",
-        3661.8,
+        3663.9,
         3661.9,
-        3663.0,
+        3664.0,
         3660.4
       ],
       [
-        "12/04 18:58",
-        3661.7,
-        3661.7,
-        3661.7,
-        3661.7
+        "12/04 19:00",
+        3661.4,
+        3663.9,
+        3665.3,
+        3661.0
+      ],
+      [
+        "12/04 19:03",
+        3662.0,
+        3662.0,
+        3662.0,
+        3662.0
       ]
     ]
   },
   "fx": {
-    "price": 161.013,
+    "price": 161.046,
     "prev": 160.823
   },
   "topix": {
