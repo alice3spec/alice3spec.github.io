@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:08:21.764801+09:00",
+  "updated": "2026-12-05T19:13:16.287351+09:00",
   "feeds": {
     "kabu": [
       {
@@ -23,21 +23,15 @@
         "date": "2026-12-02T23:05:00+00:00"
       },
       {
-        "title": "相場展望　12月3日号　米国株：➀エヌビディア証人発言は来年本番　②アンソロピックも様子見　日本株：➀海外短期投機筋　②AI・半導体関連株　の動向に注意 - 財経新聞",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KN3ljSmdQTWdTREFGX0tmaHZObEFKLWE3VzBFOFNlSDhLOVNOeWotTUY2SHdxYnFoemxDb2dQZUltQXJSZjYxeDFqT1VubXk2UHJGODR3dzczU1JObEtxZmVad9IBaEFVX3lxTE9qWVhHMC1ZcDlGOTRzOTBuZmRzM1B5cGVDb1JybVR2UEF3NzIyRTBkamtHR1BhdkpMNDVUd01lUHdZYlBZOUhwR2xnUk1MU0NTNXRPREVqT2s5bFZyZi16Z2w2NFYwamxJ?oc=5",
-        "date": "2026-12-03T06:39:34+00:00"
-      },
-      {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
-        "date": "2026-12-03T23:05:54+00:00",
-        "body": "a05.txt"
+        "date": "2026-12-03T23:05:54+00:00"
       },
       {
         "title": "東京株式（後場寄り付き）＝日経平均株価は下げ幅を拡大 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aTHlsb0N6bDVBcllTM0NHODlyTWdiX0tKZlVOcGpnSDFqWWNtS2tkREVyNEs3bkp3aVBwR0lUVnQ0aTE3RTYtV3VCZVFHVTFfakE?oc=5",
         "date": "2026-12-04T03:34:00+00:00",
-        "body": "a06.txt"
+        "body": "a05.txt"
       },
       {
         "title": "明日の株式相場に向けて＝ヘッジファンド損失回避で再始動のモメンタム相場 - 株探",
@@ -53,6 +47,11 @@
         "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
         "date": "2026-12-03T22:32:59+00:00"
+      },
+      {
+        "title": "東証後場寄り 日経平均急落、1200円安 米オープンAIの「増収苦戦」報道で - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVXNqTTdWZXpPN3E2TlFvUGJlQkVBYVZKeENDWmozd0J2OEt0dHVudEVVTGxYSFpIaTkzbjRIbVRTazhOSFprUjhYSkhDSy1USFJtRl93MUhfNENQRVZmeWpNTDdGRWxTa0Jkdg?oc=5",
+        "date": "2026-12-04T04:03:25+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -217,7 +216,8 @@
       {
         "title": "そのクルマ、閉じ込められたときに脱出できますか？",
         "link": "https://www.gizmodo.jp/article/2612-amazon-basic-emergency-escape-hammer/",
-        "date": "2026-12-05T10:00:00+00:00"
+        "date": "2026-12-05T10:00:00+00:00",
+        "body": "a36.txt"
       },
       {
         "title": "単体の稼働時間はAirPodsの3倍。「Beats Solo Buds」という最高の携帯性が7,981円で手に入る",
@@ -228,7 +228,8 @@
       {
         "title": "250円のコスパよ…。わずかレンチン1分で目玉焼きや温泉卵が作れるカインズの調理器具",
         "link": "https://www.gizmodo.jp/article/cainz_microwave-egg-cooker/",
-        "date": "2026-12-05T09:00:00+00:00"
+        "date": "2026-12-05T09:00:00+00:00",
+        "body": "a38.txt"
       },
       {
         "title": "壊れるタイミングって被る、火星でも。NASAの探査車と探査機が同時にストップ",
