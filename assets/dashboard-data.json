@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:33:32.536236+09:00",
+  "updated": "2026-12-06T01:38:37.630006+09:00",
   "feeds": {
     "kabu": [
       {
@@ -34,10 +34,9 @@
         "body": "a05.txt"
       },
       {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は下げ幅を拡大 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aTHlsb0N6bDVBcllTM0NHODlyTWdiX0tKZlVOcGpnSDFqWWNtS2tkREVyNEs3bkp3aVBwR0lUVnQ0aTE3RTYtV3VCZVFHVTFfakE?oc=5",
-        "date": "2026-12-04T03:34:00+00:00",
-        "body": "a06.txt"
+        "title": "東証後場寄り 日経平均急落、1200円安 米オープンAIの「増収苦戦」報道で - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVXNqTTdWZXpPN3E2TlFvUGJlQkVBYVZKeENDWmozd0J2OEt0dHVudEVVTGxYSFpIaTkzbjRIbVRTazhOSFprUjhYSkhDSy1USFJtRl93MUhfNENQRVZmeWpNTDdGRWxTa0Jkdg?oc=5",
+        "date": "2026-12-04T04:03:25+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝ヘッジファンド損失回避で再始動のモメンタム相場 - 株探",
@@ -45,9 +44,10 @@
         "date": "2026-12-03T08:41:00+00:00"
       },
       {
-        "title": "東証後場寄り 日経平均急落、1200円安 米オープンAIの「増収苦戦」報道で - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVXNqTTdWZXpPN3E2TlFvUGJlQkVBYVZKeENDWmozd0J2OEt0dHVudEVVTGxYSFpIaTkzbjRIbVRTazhOSFprUjhYSkhDSy1USFJtRl93MUhfNENQRVZmeWpNTDdGRWxTa0Jkdg?oc=5",
-        "date": "2026-12-04T04:03:25+00:00"
+        "title": "東京株式（後場寄り付き）＝日経平均株価は下げ幅を拡大 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aTHlsb0N6bDVBcllTM0NHODlyTWdiX0tKZlVOcGpnSDFqWWNtS2tkREVyNEs3bkp3aVBwR0lUVnQ0aTE3RTYtV3VCZVFHVTFfakE?oc=5",
+        "date": "2026-12-04T03:34:00+00:00",
+        "body": "a08.txt"
       },
       {
         "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
