@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:48:14.123350+09:00",
+  "updated": "2026-12-06T13:53:15.421859+09:00",
   "feeds": {
     "kabu": [
       {
@@ -56,14 +56,15 @@
         "date": "2026-12-04T22:47:19+00:00"
       },
       {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-06T01:53:52+00:00"
-      },
-      {
         "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
-        "date": "2026-12-03T22:32:59+00:00"
+        "date": "2026-12-03T22:32:59+00:00",
+        "body": "a10.txt"
+      },
+      {
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-05T23:18:52+00:00"
       }
     ],
     "ai": [
@@ -246,7 +247,8 @@
       {
         "title": "一定時間何も食べないダイエット、効果なし",
         "link": "https://www.gizmodo.jp/article/2612-intermittent-fasting-no-effect-weight-loss/",
-        "date": "2026-12-06T02:35:00+00:00"
+        "date": "2026-12-06T02:35:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "キッチン排水口「ぬめり」問題。このアイテムで掃除がラクになった",
@@ -274,7 +276,8 @@
       {
         "title": "モバイルバッテリーはサンワの「鉄壁耐火ケース」の中へ。撥水加工もあって安心",
         "link": "https://www.gizmodo.jp/article/2612-amazon-sanwadirect-case200baginfp2sv-lnp/",
-        "date": "2026-12-05T22:15:00+00:00"
+        "date": "2026-12-05T22:15:00+00:00",
+        "body": "a46.txt"
       },
       {
         "title": "Google、倒産した航空会社のデータを15億円で買収",
