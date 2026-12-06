@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:13:11.044178+09:00",
+  "updated": "2026-12-06T18:18:14.976580+09:00",
   "feeds": {
     "kabu": [
       {
@@ -14,9 +14,19 @@
         "body": "a01.txt"
       },
       {
-        "title": "今週の【早わかり株式市況】続伸、一時6万2000円台回復も週末に急失速(株探ニュース) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWnpucGpxWXBYcFRkakpqa2ZOdkZnN3lSWms0RWJGQUYzT0Q2YjM2ZS1HeVhzaTFTRVE2cWlJWk1rTnpfRDlpMjhiR2l4dWdnV2pCTzdva0ltTmFfc2FLQzBraGN2akdIc0FpdlltcndiX1BOTGxHTHM4SlMyV3pnbmlUYWNJUXM?oc=5",
-        "date": "2026-12-04T21:40:29+00:00"
+        "title": "（まとめ）日経平均は1,665円安の59,944円で7日ぶりに反落　今晩は米雇用統計 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ta0N0ZzJxSWRuak1sd0pvRThXVXdTNVZKMFdFUUtiTGdUM1c1N2lDYTlweW05Tk5lQjhxbDVIUWNzUjRhdU4zdmRtYXFZQzVxQnVFSNIBV0FVX3lxTE9wVU0yX1Utem5zelBGVXFTRUZuUVM3Q0xWbXphN24zYUtpbkhDbFFRZGlRVkhRY3pzVVlTUk1HV1BrMTBoemlUVTl1NzYxTlExVnp6LVRtNA?oc=5",
+        "date": "2026-12-04T07:27:00+00:00"
+      },
+      {
+        "title": "シカゴ日経平均先物 大取終値比 100円安 （12月4日）(株探ニュース) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1dpY1lYRDg3elktMlNOZnBuQUF5NFRLRWFvaHVNM05IZS1Oc1FJMkN2TmQxZlNfT09vOWNZaGJpTHEwVVVqdGhPOWk4aHJpMGZyemNwZHVJZnBNeEVVSTlzWF80VjJuWHFROFBOenhJalk3QXJWRnhVLTFaZXNTcjhyT3FwUzg?oc=5",
+        "date": "2026-12-04T22:47:35+00:00"
+      },
+      {
+        "title": "今週の【早わかり株式市況】続伸、一時6万2000円台回復も週末に急失速 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiOHNteHJjTlNGdG9XN3RFdzRpTy11ZkpsMWV4aGgtTThWUFJ2TDdodG41T1ZyMlEzd05vVXJGSXBlNTRaUnhnYzdTYVFkTVJEQzhzLVh4MS1XRDk3LWc4MQ?oc=5",
+        "date": "2026-12-04T21:40:00+00:00"
       },
       {
         "title": "来週の株式相場に向けて＝ＡＩ関連株の行方探る展開、ＦＯＭＣからも目離せず - 株探",
@@ -26,12 +36,8 @@
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月4日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Gb1JvaDRrb2ZmOGsxVG1nMnpmLW1LMzRNbm85bzdGdHFZZDVXeUJreUFPRlZjMTJTQWJidF9hX3JicUpNbTFpdjZjbGJDMThnOUx2S25aSGtKUTZrdnZkMQ?oc=5",
-        "date": "2026-12-03T23:05:54+00:00"
-      },
-      {
-        "title": "シカゴ日本株先物概況・4日 日経平均先物は1635円安の6万0150円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4X0ZoZ3NjdXRrQ1BPYXpTdXpUUlE4cDhTMEwyMGgzYnNYOG9ZR0lZYmN0dlRhZ0tJNzcxVTVIaExPaUNRZUlzRFlQTlNsUUVpbVMxZHY1ZTllS0FFREUxWmVwZTBKNThDNWpqRg?oc=5",
-        "date": "2026-12-04T21:49:35+00:00"
+        "date": "2026-12-03T23:05:54+00:00",
+        "body": "a06.txt"
       },
       {
         "title": "TBSが上場来高値に接近、利益上振れや還元強化で（4日の株式市場） - 日本経済新聞",
@@ -39,19 +45,14 @@
         "date": "2026-12-04T07:30:00+00:00"
       },
       {
+        "title": "シカゴ日本株先物概況・4日 日経平均先物は1635円安の6万0150円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4X0ZoZ3NjdXRrQ1BPYXpTdXpUUlE4cDhTMEwyMGgzYnNYOG9ZR0lZYmN0dlRhZ0tJNzcxVTVIaExPaUNRZUlzRFlQTlNsUUVpbVMxZHY1ZTllS0FFREUxWmVwZTBKNThDNWpqRg?oc=5",
+        "date": "2026-12-04T21:49:35+00:00"
+      },
+      {
         "title": "東証後場寄り 日経平均急落、1200円安 米オープンAIの「増収苦戦」報道で - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVXNqTTdWZXpPN3E2TlFvUGJlQkVBYVZKeENDWmozd0J2OEt0dHVudEVVTGxYSFpIaTkzbjRIbVRTazhOSFprUjhYSkhDSy1USFJtRl93MUhfNENQRVZmeWpNTDdGRWxTa0Jkdg?oc=5",
         "date": "2026-12-04T04:03:25+00:00"
-      },
-      {
-        "title": "シカゴ日経平均先物 大取終値比 100円安 （12月4日） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UTERpYTg3OEp5dFBGMmVQREZrUl8xOVlMcmhsZzZkdU95X0Q3cmJ0VktzSTRfSVRBdVdVcWEtNTh2am1kTDE4QXQ5UnZnOUszU0dvOFZna2xucjZ6UE13bw?oc=5",
-        "date": "2026-12-04T22:47:19+00:00"
-      },
-      {
-        "title": "日経平均、米半導体株高が追い風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WN3NPUUV1ZUc4MkxJR0dES1dsN0Q1VVBWQ2FaX1RkOGNyUU5paFNkXzgwd2dLNGFyckZ1bGk3YnBlN3U3eTNQc2QzWjAzTHFTQkZLY3ZfV0cwVzhWN0tzcWp1a0ZjdG81eFdFUQ?oc=5",
-        "date": "2026-12-03T22:32:59+00:00"
       },
       {
         "title": "来週(12/7～12/11)の日経平均株価の予想レンジは5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！ - ダイヤモンド・オンライン",
@@ -61,7 +62,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-06T03:51:00+00:00",
+        "date": "2026-12-06T05:49:11+00:00",
         "body": "a11.txt"
       }
     ],
@@ -217,7 +218,8 @@
       {
         "title": "【天才の発想】たった1,595円。世の中のペットボトルがみんなLEDランタンに転生する",
         "link": "https://www.gizmodo.jp/article/2612-gentos-led-work-light-pet-bottle-lantern/",
-        "date": "2026-12-06T09:00:00+00:00"
+        "date": "2026-12-06T09:00:00+00:00",
+        "body": "a36.txt"
       },
       {
         "title": "折りたためるフル鍵盤。電子ピアノ「ORIPIA」がさらに進化、ベロシティにも対応",
@@ -258,7 +260,8 @@
       {
         "title": "無印良品のこれが「暖房をつけるほどでもないけど寒い季節」に最高だった！電気代も控えめで済むんです",
         "link": "https://www.gizmodo.jp/article/2612-muji-hot-sheet/",
-        "date": "2026-12-06T05:35:00+00:00"
+        "date": "2026-12-06T05:35:00+00:00",
+        "body": "a43.txt"
       },
       {
         "title": "ポタ電+ソーラーパネルが約3.2万円。お日様出てれば充電が無料です",
@@ -287,32 +290,31 @@
     ],
     "yahoo": [
       {
-        "title": "日銀 1.5%程度に今月利上げへ",
-        "link": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
-        "date": "2026-12-06T07:08:57+00:00",
-        "body": "a48.txt"
+        "title": "消費税減税 野党は効果を疑問視",
+        "link": "https://news.yahoo.co.jp/pickup/6605245?source=rss",
+        "date": "2026-12-06T06:05:36+00:00"
+      },
+      {
+        "title": "14年に不明 マレーシア機捜索再開",
+        "link": "https://news.yahoo.co.jp/pickup/6605262?source=rss",
+        "date": "2026-12-06T08:47:05+00:00",
+        "body": "a49.txt"
       },
       {
         "title": "居酒屋倒産 過去最多ペースの実情",
         "link": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
-        "date": "2026-12-06T07:50:54+00:00",
-        "body": "a49.txt"
+        "date": "2026-12-06T07:50:54+00:00"
       },
       {
         "title": "クマ被害 前橋市長「深くおわび」",
         "link": "https://news.yahoo.co.jp/pickup/6605261?source=rss",
         "date": "2026-12-06T08:43:43+00:00",
-        "body": "a50.txt"
+        "body": "a51.txt"
       },
       {
         "title": "クリステルさん運転 2人負傷事故",
         "link": "https://news.yahoo.co.jp/pickup/6605260?source=rss",
-        "date": "2026-12-06T08:26:00+00:00"
-      },
-      {
-        "title": "シニア向け一人参加ツアー 人気",
-        "link": "https://news.yahoo.co.jp/pickup/6605259?source=rss",
-        "date": "2026-12-06T08:05:33+00:00",
+        "date": "2026-12-06T08:26:00+00:00",
         "body": "a52.txt"
       },
       {
@@ -334,7 +336,7 @@
     ]
   },
   "weather": {
-    "temp": 19.3,
+    "temp": 18.9,
     "code": 2,
     "max": 19.7,
     "min": 12.0,
