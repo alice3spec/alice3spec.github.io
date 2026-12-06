@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:43:17.341738+09:00",
+  "updated": "2026-12-06T09:48:19.488544+09:00",
   "feeds": {
     "kabu": [
       {
@@ -297,10 +297,9 @@
         "body": "a48.txt"
       },
       {
-        "title": "米国防長官 日本の防衛費増額期待",
-        "link": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
-        "date": "2026-12-05T23:32:45+00:00",
-        "body": "a49.txt"
+        "title": "建設や医療にAI重点導入 政府案",
+        "link": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
+        "date": "2026-12-06T00:17:04+00:00"
       },
       {
         "title": "元少佐の銃殺刑を執行 アメリカ軍",
@@ -309,22 +308,20 @@
         "body": "a50.txt"
       },
       {
-        "title": "飲食店オーナーを刺した疑い 逮捕",
-        "link": "https://news.yahoo.co.jp/pickup/6605191?source=rss",
-        "date": "2026-12-05T22:31:28+00:00",
-        "body": "a51.txt"
-      },
-      {
         "title": "気球から落下し死亡 スタッフか",
         "link": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
         "date": "2026-12-05T22:43:57+00:00",
-        "body": "a52.txt"
+        "body": "a51.txt"
       },
       {
         "title": "前橋のクマ 排水路出て人襲ったか",
         "link": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
-        "date": "2026-12-05T23:52:12+00:00",
-        "body": "a53.txt"
+        "date": "2026-12-05T23:52:12+00:00"
+      },
+      {
+        "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
+        "link": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
+        "date": "2026-12-06T00:23:04+00:00"
       },
       {
         "title": "AKB再人気けん引 伊藤百花の1年",
@@ -341,7 +338,7 @@
     ]
   },
   "weather": {
-    "temp": 18.3,
+    "temp": 18.4,
     "code": 3,
     "max": 19.7,
     "min": 12.0,
