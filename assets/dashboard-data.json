@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:28:13.503534+09:00",
+  "updated": "2026-12-08T02:33:09.960817+09:00",
   "feeds": {
     "kabu": [
       {
@@ -14,14 +14,14 @@
         "body": "a01.txt"
       },
       {
-        "title": "「年間配当120円」へ増配発表で上場来高値…プライム値上がり1位となった〈注目銘柄〉の正体【12月7日の国内株式市場概況】 - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjNEwtd1BvRDdzZ1VwOWFnS1dFUkstT0JWTW1ocFB1cmZaYzg3aHcwWGxoOEdfVl80aVBZNS1zUmdobG5oV1JudGwyRUJTenFsYU5Bc3FtU2JWcHEwYmxZWmt1OWZzeTRIV3ZtOExiN09aWEdWLWxkbmxveGhRczQ?oc=5",
-        "date": "2026-12-07T08:12:16+00:00"
-      },
-      {
         "title": "（まとめ）日経平均は321円安の59,623円で続落　今週はFOMCに注目 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96ZUwyNlp1S0ZGOFR2WjFRSFpabDJrUWtGSTAzMTZWZFlVYWNpTV9Cc0xzcUhxZFRJUmZFUkpyeEJ2NnBqQnhJdXdlZG1tajZYU1FBWdIBV0FVX3lxTE5Sd1JiandKYzU2eUVIbXNIY1Z3Qm9vSXd0U0ctNzJXbmxIMlFqSmRnWUdnX3c1UW12a3hBRFh4aVUyNm9vaF9FWC1YSkFrWlZxa3FhWDRzMA?oc=5",
         "date": "2026-12-07T07:37:00+00:00"
+      },
+      {
+        "title": "日経平均寄与度ランキング（大引け）～日経平均は続落、東エレクと信越化の2銘柄で約147円押し下げ(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTYzWHdnanhGNEFiaXpYQXVmV1JzVDZNLXZVNkFZZ2hRc1JsZFIwRFIxaUY4MlROaV9JdlBVY0Y2MVpDUnA0eTNfMzRqUnZVSUo4TzZFTkxQdDRUdWZJYV9NcmVLbFB1cTM1dU50a1FJWmh4eEp1ZHlPRDBBeVdFaGZCcVRXekU?oc=5",
+        "date": "2026-12-07T08:01:53+00:00"
       },
       {
         "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比でやや下げ幅広げる - みんかぶ",
@@ -54,14 +54,14 @@
         "date": "2026-12-06T20:00:00+00:00"
       },
       {
-        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
-        "date": "2026-12-07T14:47:51+00:00"
-      },
-      {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
         "date": "2026-12-07T09:10:50+00:00"
+      },
+      {
+        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+        "date": "2026-12-07T11:40:32+00:00"
       }
     ],
     "ai": [
@@ -458,7 +458,7 @@
     }
   },
   "index": {
-    "price": 59200.0,
+    "price": 59110.0,
     "prev": 60150.0,
     "points": [
       [
@@ -1982,22 +1982,29 @@
       ],
       [
         "12/08 02:15",
-        59200.0,
+        59180.0,
         59235.0,
         59235.0,
         59170.0
       ],
       [
-        "12/08 02:18",
-        59200.0,
-        59200.0,
-        59200.0,
-        59200.0
+        "12/08 02:20",
+        59105.0,
+        59150.0,
+        59150.0,
+        59090.0
+      ],
+      [
+        "12/08 02:23",
+        59110.0,
+        59110.0,
+        59110.0,
+        59110.0
       ]
     ]
   },
   "gold": {
-    "price": 3785.0,
+    "price": 3784.9,
     "prev": 3783.3,
     "points": [
       [
@@ -3521,26 +3528,33 @@
       ],
       [
         "12/08 02:15",
-        3785.7,
+        3785.6,
         3785.3,
-        3786.2,
+        3786.5,
         3784.1
       ],
       [
-        "12/08 02:18",
-        3785.0,
-        3785.0,
-        3785.0,
-        3785.0
+        "12/08 02:20",
+        3784.0,
+        3785.4,
+        3785.9,
+        3783.6
+      ],
+      [
+        "12/08 02:23",
+        3784.9,
+        3784.9,
+        3784.9,
+        3784.9
       ]
     ]
   },
   "fx": {
-    "price": 160.334,
+    "price": 160.348,
     "prev": 160.706
   },
   "topix": {
-    "price": 129.105,
+    "price": 128.08,
     "prev": 132.01
   },
   "ver": "v62"
