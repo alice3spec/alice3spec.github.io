@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-07T09:38:19.393271+09:00",
+  "updated": "2026-12-07T09:43:22.459985+09:00",
   "feeds": {
     "kabu": [
-      {
-        "title": "日経平均株価反発、一時700円高 海外投機筋の買い先行 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SQ1NsUkdQNnFEYU5ISFk5MkhTdjNlV2dwZlFqaXJBU29aVm50Q29qYkQ0bEhyVGlzYXhMQlpuRS1jNzR5YWhWX2dNSXU2Y09HNHpqNk5yUlFSYmxNMHQ5MHl6Vm9TUE45VGZMdQ?oc=5",
-        "date": "2026-12-07T00:06:42+00:00"
-      },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月7日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4MGhsZEdlSERKWFRwc1dmZmYwbzFnUnVHOXhiSi1hLUxvYUZZa1BxOHF1cE9HTlY1Y3BrQ3hGZFBKYVBadTFId1pGZWxpU0VzaGZQc1hqRExleTdrTExaVw?oc=5",
@@ -23,14 +18,14 @@
         "date": "2026-12-07T00:07:10+00:00"
       },
       {
-        "title": "伊藤智洋が読むマーケット・シナリオ【週間展望】 12月6日版 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GUldQb0hRVjVNQWRTRnhkTmRXY083NzFNS2lnV0lxeHMtdS1YdEpZQmVyQkdlOThXRmk2TEtOQ0pjWFUtX3dfU2xKTjl0UUZWUVNCc0MyNm9Fb0JQRkp2dQ?oc=5",
-        "date": "2026-12-06T04:57:34+00:00"
-      },
-      {
         "title": "日経平均、462円50銭高の6万0407円23銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTmItU1NkOXc1UkJWWWhrZkN4cS16T3NGRVNrMzRBTXUxdkwwSjRxdTRPWTF2aUNXU2cwUWg5ZzRRaFJqdHFRTDVuLW83cHNaOE56N19UTVNXS0R1OTFGZnNOMF9UNmFFa1ZQSjVJQ1BBUzdCS2NBbVNocHpNM2xsM1RMbDRsWE0?oc=5",
         "date": "2026-12-07T00:01:33+00:00"
+      },
+      {
+        "title": "伊藤智洋が読むマーケット・シナリオ【週間展望】 12月6日版 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GUldQb0hRVjVNQWRTRnhkTmRXY083NzFNS2lnV0lxeHMtdS1YdEpZQmVyQkdlOThXRmk2TEtOQ0pjWFUtX3dfU2xKTjl0UUZWUVNCc0MyNm9Fb0JQRkp2dQ?oc=5",
+        "date": "2026-12-06T04:57:34+00:00"
       },
       {
         "title": "日経平均、27年末に7万3000円 利上げ加速で銀行株に注目 - 日本経済新聞",
@@ -53,9 +48,14 @@
         "date": "2026-12-04T21:40:00+00:00"
       },
       {
+        "title": "７日の株式相場見通し＝売り買い交錯、米ＡＩ株波乱も日経平均は前週末急落の反動で下値抵抗力発揮か - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02NEk3a0FDMnFKNDVOR0RvbmhJd3RrWjRGeVZTNDd4ME1TRjd1MldWMzkwbVRGaWdXYkhCem41NnpORHdobVRYNEU1elNCU28tanc?oc=5",
+        "date": "2026-12-06T23:00:00+00:00"
+      },
+      {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-06T22:37:54+00:00"
+        "date": "2026-12-06T19:34:38+00:00"
       },
       {
         "title": "2026年末の日本株見通しを日経平均株価60,000円に上方修正 総選挙結果と決算を反映 野村證券ストラテジストが解説 - 野村證券",
@@ -311,104 +311,103 @@
         "body": "a51.txt"
       },
       {
-        "title": "「なりすまし」で血縁ない子出生",
-        "link": "https://news.yahoo.co.jp/pickup/6605308?source=rss",
-        "date": "2026-12-06T21:45:54+00:00",
-        "body": "a52.txt"
-      },
-      {
         "title": "クリステルさん事故 踏み間違いか",
         "link": "https://news.yahoo.co.jp/pickup/6605325?source=rss",
-        "date": "2026-12-07T00:22:16+00:00",
-        "body": "a53.txt"
+        "date": "2026-12-07T00:22:16+00:00"
       },
       {
         "title": "小4自由研究 珍しい天文現象発見",
         "link": "https://news.yahoo.co.jp/pickup/6605317?source=rss",
-        "date": "2026-12-06T22:58:21+00:00",
+        "date": "2026-12-06T22:58:21+00:00"
+      },
+      {
+        "title": "DeNA 東に4年総額20億円規模提示",
+        "link": "https://news.yahoo.co.jp/pickup/6605327?source=rss",
+        "date": "2026-12-07T00:33:46+00:00",
         "body": "a54.txt"
       },
       {
         "title": "マヂラブ野田 M-1会見のMC謝罪",
         "link": "https://news.yahoo.co.jp/pickup/6605311?source=rss",
-        "date": "2026-12-06T22:28:09+00:00"
+        "date": "2026-12-06T22:28:09+00:00",
+        "body": "a55.txt"
       }
     ]
   },
   "weather": {
-    "temp": 13.1,
+    "temp": 13.0,
     "code": 53,
     "max": 14.6,
-    "min": 12.6,
+    "min": 12.5,
     "hours": [
       {
         "time": "2026-12-07T09:00",
-        "temp": 13.0,
-        "code": 55
+        "temp": 13.1,
+        "code": 53
       },
       {
         "time": "2026-12-07T10:00",
-        "temp": 13.2,
+        "temp": 13.0,
         "code": 53
       },
       {
         "time": "2026-12-07T11:00",
-        "temp": 13.3,
+        "temp": 13.1,
         "code": 51
       },
       {
         "time": "2026-12-07T12:00",
-        "temp": 13.5,
-        "code": 2
+        "temp": 13.1,
+        "code": 51
       },
       {
         "time": "2026-12-07T13:00",
-        "temp": 13.5,
+        "temp": 13.3,
         "code": 2
       }
     ],
     "hours3": [
       {
         "time": "2026-12-07T09:00",
-        "temp": 13.0,
-        "code": 55,
-        "mm": 1.2
+        "temp": 13.1,
+        "code": 53,
+        "mm": 0.5
       },
       {
         "time": "2026-12-07T12:00",
-        "temp": 13.5,
-        "code": 2,
-        "mm": 0.0
+        "temp": 13.1,
+        "code": 51,
+        "mm": 0.1
       },
       {
         "time": "2026-12-07T15:00",
-        "temp": 13.7,
+        "temp": 13.6,
         "code": 2,
         "mm": 0.0
       },
       {
         "time": "2026-12-07T18:00",
-        "temp": 13.3,
+        "temp": 13.2,
         "code": 3,
         "mm": 0.0
       },
       {
         "time": "2026-12-07T21:00",
-        "temp": 13.3,
+        "temp": 13.0,
         "code": 3,
         "mm": 0.0
       },
       {
         "time": "2026-12-08T00:00",
-        "temp": 12.6,
+        "temp": 12.5,
         "code": 61,
-        "mm": 2.1
+        "mm": 1.8
       },
       {
         "time": "2026-12-08T03:00",
-        "temp": 12.5,
-        "code": 65,
-        "mm": 8.9
+        "temp": 12.4,
+        "code": 61,
+        "mm": 2.0
       }
     ],
     "pop3": [
@@ -446,9 +445,9 @@
       }
     ],
     "tomorrow": {
-      "code": 65,
-      "max": 18.1,
-      "min": 12.3
+      "code": 63,
+      "max": 18.5,
+      "min": 12.2
     },
     "rain": {
       "time": "2026-12-07T09:00",
@@ -456,7 +455,7 @@
     }
   },
   "index": {
-    "price": 60385.0,
+    "price": 60170.0,
     "prev": 60150.0,
     "points": [
       [
@@ -566,22 +565,29 @@
       ],
       [
         "12/07 09:25",
-        60330.0,
+        60280.0,
         60375.0,
         60425.0,
-        60330.0
+        60275.0
       ],
       [
-        "12/07 09:28",
-        60385.0,
-        60385.0,
-        60385.0,
-        60385.0
+        "12/07 09:30",
+        60170.0,
+        60290.0,
+        60295.0,
+        60115.0
+      ],
+      [
+        "12/07 09:33",
+        60170.0,
+        60170.0,
+        60170.0,
+        60170.0
       ]
     ]
   },
   "gold": {
-    "price": 3844.2,
+    "price": 3846.5,
     "prev": 3783.3,
     "points": [
       [
@@ -691,22 +697,29 @@
       ],
       [
         "12/07 09:25",
-        3845.8,
+        3846.1,
         3844.6,
-        3846.8,
+        3847.3,
         3842.5
       ],
       [
-        "12/07 09:28",
-        3844.2,
-        3844.2,
-        3844.2,
-        3844.2
+        "12/07 09:30",
+        3845.3,
+        3845.7,
+        3847.8,
+        3843.9
+      ],
+      [
+        "12/07 09:33",
+        3846.5,
+        3846.5,
+        3846.5,
+        3846.5
       ]
     ]
   },
   "fx": {
-    "price": 160.714,
+    "price": 160.715,
     "prev": 160.706
   },
   "topix": {
