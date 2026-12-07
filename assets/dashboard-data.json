@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:18:22.833148+09:00",
+  "updated": "2026-12-08T01:23:12.811691+09:00",
   "feeds": {
     "kabu": [
       {
@@ -54,14 +54,14 @@
         "date": "2026-12-06T20:00:00+00:00"
       },
       {
-        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
-        "date": "2026-12-07T14:47:51+00:00"
-      },
-      {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
         "date": "2026-12-07T09:10:50+00:00"
+      },
+      {
+        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+        "date": "2026-12-07T11:40:32+00:00"
       }
     ],
     "ai": [
@@ -1884,13 +1884,20 @@
       ],
       [
         "12/08 01:05",
-        59160.0,
+        59225.0,
         59165.0,
-        59205.0,
+        59225.0,
         59155.0
       ],
       [
-        "12/08 01:08",
+        "12/08 01:10",
+        59165.0,
+        59220.0,
+        59220.0,
+        59155.0
+      ],
+      [
+        "12/08 01:13",
         59185.0,
         59185.0,
         59185.0,
@@ -1899,7 +1906,7 @@
     ]
   },
   "gold": {
-    "price": 3781.5,
+    "price": 3781.3,
     "prev": 3783.3,
     "points": [
       [
@@ -3325,26 +3332,33 @@
       ],
       [
         "12/08 01:05",
-        3781.6,
+        3782.0,
         3780.6,
         3783.6,
         3780.0
       ],
       [
-        "12/08 01:08",
-        3781.5,
-        3781.5,
-        3781.5,
-        3781.5
+        "12/08 01:10",
+        3780.0,
+        3782.0,
+        3783.1,
+        3778.2
+      ],
+      [
+        "12/08 01:13",
+        3781.3,
+        3781.3,
+        3781.3,
+        3781.3
       ]
     ]
   },
   "fx": {
-    "price": 160.324,
+    "price": 160.309,
     "prev": 160.706
   },
   "topix": {
-    "price": 130.25,
+    "price": 130.35,
     "prev": 132.01
   },
   "ver": "v62"
