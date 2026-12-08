@@ -1,21 +1,26 @@
 {
-  "updated": "2026-12-08T12:13:08.116087+09:00",
+  "updated": "2026-12-08T12:18:07.727591+09:00",
   "feeds": {
     "kabu": [
+      {
+        "title": "日経平均、続落で始まる 一時1000円安 米株安が重荷 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14TFhSM01OOG9MdFlFSlBrR3J0NEQtejRsMG1tYVVUTHhYUjRRaVhpd0ZSMWJTaUxxRnRiNlhSS2R5c3pDeGtLdF9pREV3VDl1TTA1QmRXUUhobXdkal9fSGpueWxZRmN6Ync0Rg?oc=5",
+        "date": "2026-12-08T00:11:28+00:00"
+      },
+      {
+        "title": "日経平均は続落、米ハイテク株安が重しも下げ幅縮小／ランチタイムコメント - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mNkpYQjh0Q2Z2LW16UGdtc3FmYl9XSURJUTlHenQzaWNRd3VFeFNER0l4TG03eXF5aXU5d2pZMkJ6eVM0UkN0MXQ5WWdsNC00aHUzVGlHb2hWQVdSTlA1NQ?oc=5",
+        "date": "2026-12-08T03:07:41+00:00"
+      },
       {
         "title": "東証前引け 日経平均は続落 AI関連に売りも先物買いで下げ幅縮小 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRE1VR1BUUE1XZG83Zk94elZQZ3BFRW9tcVJyMHo5aUFuVnJGWTVFX1c5Ti1NYmxBbWtuU0s1U2x1LXU4THBKV3F6ZEpobWhuNFp5TnJsWVBYRnltc3JuV1VuZC1TRkVyMHpVMw?oc=5",
         "date": "2026-12-08T02:51:05+00:00"
       },
       {
-        "title": "日経平均は続落、米ハイテク株安が重しも下げ幅縮小／ランチタイムコメント(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORnJKS0ZnRzlnandnTWkyMDJuVGVjVVZ3bUJadGxHaTgtQVZfYzIyR3pkVjhZUFZPWHFQOU1DV0ZlZkVNQmJxREJvdXlIVlF2Tkx6b19fcnVlczJBMVBMNVpUYlJudUcxSloySnRJQUlUYlQzcUZJQTZiOG9pQUFVZUFRWWZOVzA?oc=5",
-        "date": "2026-12-08T03:07:41+00:00"
-      },
-      {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月8日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PYVN1b2duM1ZEUDk5dWU3VHhJUVNyS2VhcWszTlBhd084UGtKZmdmdzNYMDFOY0hoRFcxdDA1Q3NkSHBwcW0xekpfcEtMMnJkdVVsSXZNR0VPa0lJMWdZbg?oc=5",
-        "date": "2026-12-07T23:22:57+00:00"
+        "title": "日経平均、266円15銭安の5万9357円21銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUmp0czhJLW1jdzlzcXVrQmpMQkdXU3Jlc3hhbTJ6ZkRseFlkcWVJVHBNNGItVmZURUVVbnBDeHVYS2p2S19SUS01VjBheVh1dEkzSTBjQ2liN2x6SXRCc1JhNUdGcV9kbThVb0R3OWNqUHE5TzJyYzVtTGlMdWFQYWI1Ums2VFk?oc=5",
+        "date": "2026-12-08T02:32:09+00:00"
       },
       {
         "title": "（まとめ）日経平均は321円安の59,623円で続落　今週はFOMCに注目 - マネクリ",
@@ -23,9 +28,9 @@
         "date": "2026-12-07T07:37:00+00:00"
       },
       {
-        "title": "日経平均、266円15銭安の5万9357円21銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUmp0czhJLW1jdzlzcXVrQmpMQkdXU3Jlc3hhbTJ6ZkRseFlkcWVJVHBNNGItVmZURUVVbnBDeHVYS2p2S19SUS01VjBheVh1dEkzSTBjQ2liN2x6SXRCc1JhNUdGcV9kbThVb0R3OWNqUHE5TzJyYzVtTGlMdWFQYWI1Ums2VFk?oc=5",
-        "date": "2026-12-08T02:32:09+00:00"
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月8日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PYVN1b2duM1ZEUDk5dWU3VHhJUVNyS2VhcWszTlBhd084UGtKZmdmdzNYMDFOY0hoRFcxdDA1Q3NkSHBwcW0xekpfcEtMMnJkdVVsSXZNR0VPa0lJMWdZbg?oc=5",
+        "date": "2026-12-07T23:22:57+00:00"
       },
       {
         "title": "日経平均の最高値更新「27年後半に」 QUICK12月調査 - 日本経済新聞",
@@ -36,11 +41,6 @@
         "title": "日経平均、米NVIDIA株安でAI・半導体に重荷（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CRm1LVjhRMDlEYno1UGFBY3JMd2hrX2hlSWVrcGZtNjZiZ0xxSU9SZVBMVmVOSk5MUXVkVEYybkJWbVpYMFY2cG1GMEo5ZExRX0ZWVzNVNGhLR1ZNVXdFSGtqM3Rra3BUNXVYWA?oc=5",
         "date": "2026-12-07T22:30:00+00:00"
-      },
-      {
-        "title": "日経平均株価、下げ幅一時1000円超 投資家心理悪化でAI関連に売り - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRTRNd3F1ZUFuQ2k0eTFJVVVYbzZMZWlad2c0VkZ2TzhWbHFXRnU0d0dUR3ZaZDIxODd1UzM2U2dsdTJsczFSSDU4aHNOemNKbVdLZnpaenFHMkdyLUNWVi1uNVFBUVVxM2lzTw?oc=5",
-        "date": "2026-12-08T00:07:48+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝ＡＩ半導体に「業績バブル」崩壊はあるか - 株探",
@@ -58,9 +58,9 @@
         "date": "2026-12-08T00:03:01+00:00"
       },
       {
-        "title": "（朝）米国市場は3指数揃って下落　引き続きハイテク株が下落し市場全体に波及し売りが優勢の展開 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WQTRSaHZISWNWSVdvT1N4aXhaVi14NXlKZVRuUWFVU0l4a01WQUxrVlkyQ0tTa0s0S0NQX0czOWNxN3djS2t6dzJtdGhwWXdnOVZ2UtIBV0FVX3lxTE9qb1Nocjk1UnhKaVJEbDZRdDl0REFDRDFrSk5pUnY0empNOGZKT0t0N0w0RXhKRkEwZkRhLTduNTB4bFBleUdya1VjOGtudXBVV1Y1SlUtdw?oc=5",
-        "date": "2026-12-07T23:42:00+00:00"
+        "title": "日経平均株価が続落 午前終値は266円安の5万9357円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRTRNd3F1ZUFuQ2k0eTFJVVVYbzZMZWlad2c0VkZ2TzhWbHFXRnU0d0dUR3ZaZDIxODd1UzM2U2dsdTJsczFSSDU4aHNOemNKbVdLZnpaenFHMkdyLUNWVi1uNVFBUVVxM2lzTw?oc=5",
+        "date": "2026-12-08T02:52:52+00:00"
       }
     ],
     "ai": [
@@ -79,7 +79,8 @@
       {
         "title": "コードの9割以上を「Gemini」で書く――JR九州はAI活用を“一部にとどめない”ために何をした？",
         "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news020.html",
-        "date": "2026-12-08T00:45:00+00:00"
+        "date": "2026-12-08T00:45:00+00:00",
+        "body": "a14.txt"
       },
       {
         "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
@@ -155,7 +156,8 @@
       {
         "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現　「ChatGPTforce」発表",
         "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
-        "date": "2026-12-08T01:42:11+00:00"
+        "date": "2026-12-08T01:42:11+00:00",
+        "body": "a27.txt"
       },
       {
         "title": "AI悪用の攻撃でDoorDashから約2億7400万件のメールアドレス流出か　Have I Been Pwnedが報告",
@@ -183,7 +185,8 @@
       {
         "title": "ネットにつながらない携帯「INFOBAR」想定上回る予約　発売日に届けられない可能性も",
         "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003805/",
-        "date": "2026-12-07T22:56:13+00:00"
+        "date": "2026-12-07T22:56:13+00:00",
+        "body": "a32.txt"
       },
       {
         "title": "SpaceXとTesla、合併協議を打ち切り　評価額などで合意できず",
@@ -199,7 +202,8 @@
       {
         "title": "SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい",
         "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
-        "date": "2026-12-07T10:06:06+00:00"
+        "date": "2026-12-07T10:06:06+00:00",
+        "body": "a35.txt"
       }
     ],
     "gadget": [
@@ -224,12 +228,14 @@
       {
         "title": "Appleが「キノコ」でケースを作る日が来るかも。テックウーブンに代わる新素材を開発中",
         "link": "https://www.gizmodo.jp/article/apple-mycelium-iphone-case/",
-        "date": "2026-12-08T02:00:00+00:00"
+        "date": "2026-12-08T02:00:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "LGの液晶テレビ、中国メーカーが作るようになるかも",
         "link": "https://www.gizmodo.jp/article/lg-lcd-tv-outsourcing-china/",
-        "date": "2026-12-08T01:00:00+00:00"
+        "date": "2026-12-08T01:00:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "「お店と同額」の裏で専属条件？ Uber Eatsに独禁法抵触のおそれ",
@@ -264,7 +270,8 @@
       {
         "title": "AIは空っぽであることを隠せない——仏教から見た、死者を映すテクノロジー【後編】",
         "link": "https://www.gizmodo.jp/article/buddhism-and-ai-deceased/",
-        "date": "2026-12-07T12:00:00+00:00"
+        "date": "2026-12-07T12:00:00+00:00",
+        "body": "a46.txt"
       },
       {
         "title": "AIで死者を再現するのは「野蛮」か——本人に成りかわるというファンタジーの正体【前編】",
@@ -282,7 +289,8 @@
       {
         "title": "消費減税関連法案 野党と隔たり",
         "link": "https://news.yahoo.co.jp/pickup/6605445?source=rss",
-        "date": "2026-12-08T00:57:19+00:00"
+        "date": "2026-12-08T00:57:19+00:00",
+        "body": "a49.txt"
       },
       {
         "title": "12月に6日連続で夏日を記録 那覇",
@@ -320,7 +328,7 @@
     ]
   },
   "weather": {
-    "temp": 17.9,
+    "temp": 18.0,
     "code": 0,
     "max": 19.1,
     "min": 12.4,
@@ -440,15 +448,15 @@
     }
   },
   "index": {
-    "price": 59520.0,
+    "price": 59425.0,
     "prev": 59015.0,
     "points": [
       [
         "12/08 08:00",
         59035.0,
-        59065.0,
-        59065.0,
-        59035.0
+        58960.0,
+        59090.0,
+        58960.0
       ],
       [
         "12/08 08:05",
@@ -522,7 +530,7 @@
       ],
       [
         "12/08 08:55",
-        58780.0,
+        58775.0,
         58835.0,
         58905.0,
         58750.0
@@ -530,7 +538,7 @@
       [
         "12/08 09:00",
         58730.0,
-        58775.0,
+        58770.0,
         58775.0,
         58575.0
       ],
@@ -558,7 +566,7 @@
       [
         "12/08 09:20",
         58945.0,
-        58890.0,
+        58885.0,
         58985.0,
         58865.0
       ],
@@ -787,24 +795,31 @@
         59380.0
       ],
       [
-        "12/08 12:03",
-        59520.0,
-        59520.0,
-        59520.0,
-        59520.0
+        "12/08 12:05",
+        59425.0,
+        59485.0,
+        59485.0,
+        59425.0
+      ],
+      [
+        "12/08 12:07",
+        59425.0,
+        59425.0,
+        59425.0,
+        59425.0
       ]
     ]
   },
   "gold": {
-    "price": 3808.4,
+    "price": 3804.2,
     "prev": 3805.7,
     "points": [
       [
         "12/08 08:00",
         3809.9,
-        3806.2,
+        3804.9,
         3810.3,
-        3806.0
+        3801.3
       ],
       [
         "12/08 08:05",
@@ -822,7 +837,7 @@
       ],
       [
         "12/08 08:15",
-        3815.4,
+        3814.9,
         3816.6,
         3817.0,
         3813.3
@@ -857,7 +872,7 @@
       ],
       [
         "12/08 08:40",
-        3802.6,
+        3802.2,
         3805.6,
         3806.2,
         3799.1
@@ -885,7 +900,7 @@
       ],
       [
         "12/08 09:00",
-        3806.4,
+        3806.7,
         3803.6,
         3808.0,
         3802.9
@@ -893,14 +908,14 @@
       [
         "12/08 09:05",
         3806.0,
-        3807.4,
+        3807.3,
         3808.9,
         3803.8
       ],
       [
         "12/08 09:10",
         3807.1,
-        3805.1,
+        3805.0,
         3808.0,
         3804.9
       ],
@@ -928,7 +943,7 @@
       [
         "12/08 09:30",
         3798.2,
-        3805.0,
+        3806.0,
         3806.1,
         3798.1
       ],
@@ -977,7 +992,7 @@
       [
         "12/08 10:05",
         3796.5,
-        3794.8,
+        3794.7,
         3798.9,
         3791.4
       ],
@@ -1012,7 +1027,7 @@
       [
         "12/08 10:30",
         3808.2,
-        3799.3,
+        3798.7,
         3810.0,
         3798.0
       ],
@@ -1061,7 +1076,7 @@
       [
         "12/08 11:05",
         3813.7,
-        3811.2,
+        3810.4,
         3819.0,
         3810.2
       ],
@@ -1075,7 +1090,7 @@
       [
         "12/08 11:15",
         3808.8,
-        3808.3,
+        3808.4,
         3811.9,
         3806.5
       ],
@@ -1088,15 +1103,15 @@
       ],
       [
         "12/08 11:25",
-        3805.5,
-        3807.6,
+        3805.6,
+        3807.7,
         3807.7,
         3802.9
       ],
       [
         "12/08 11:30",
         3811.7,
-        3805.2,
+        3805.5,
         3814.4,
         3804.6
       ],
@@ -1117,7 +1132,7 @@
       [
         "12/08 11:45",
         3800.0,
-        3803.1,
+        3802.3,
         3803.3,
         3796.0
       ],
@@ -1137,22 +1152,29 @@
       ],
       [
         "12/08 12:00",
-        3807.8,
+        3807.7,
         3805.2,
         3810.4,
         3805.0
       ],
       [
-        "12/08 12:03",
-        3808.4,
-        3808.4,
-        3808.4,
-        3808.4
+        "12/08 12:05",
+        3803.2,
+        3807.8,
+        3810.6,
+        3802.8
+      ],
+      [
+        "12/08 12:08",
+        3804.2,
+        3804.2,
+        3804.2,
+        3804.2
       ]
     ]
   },
   "fx": {
-    "price": 160.416,
+    "price": 160.423,
     "prev": 160.316
   },
   "topix": {
