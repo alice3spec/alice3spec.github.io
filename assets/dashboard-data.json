@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:23:10.123761+09:00",
+  "updated": "2026-12-08T20:28:13.869183+09:00",
   "feeds": {
     "kabu": [
       {
@@ -25,7 +25,8 @@
       {
         "title": "（まとめ）日経平均は388円高の60,012円をつけ3営業日ぶりに反発 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10QUFwV3lCbjM4dmdWTmdWRVlvdzdFSldCQkxLRHNsOU1LZk45X2pyOWY0N1pFOUZyM1JsYzM0ODZ0UmZnQ0ZRS3ZsLXNwTVdDWFZpZtIBV0FVX3lxTE1kSjVDNWRNWHhiLUhlVkM3WHFnOUllVk5sTm1fa25wX29xRFFBZFVfOEFFS0xRLVN2VmZ2cFJaLUF4cUh0Z2ZtcWFjZmo1MkRtMGtLd3U2NA?oc=5",
-        "date": "2026-12-08T07:29:00+00:00"
+        "date": "2026-12-08T07:29:00+00:00",
+        "body": "a04.txt"
       },
       {
         "title": "日経平均、1000円超安＝東京株式（時事通信） - Yahoo!ニュース",
@@ -61,7 +62,7 @@
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-08T09:02:31+00:00"
+        "date": "2026-12-08T05:59:45+00:00"
       }
     ],
     "ai": [
@@ -214,6 +215,11 @@
     ],
     "gadget": [
       {
+        "title": "セロハンテープやマステが磁石で垂直にくっつく。ミニマルなマルチテープカッター",
+        "link": "https://www.gizmodo.jp/article/2d07c9d2-d9a2-4a9e-b818-145a589c7ddc/",
+        "date": "2026-12-08T11:15:00+00:00"
+      },
+      {
         "title": "USBメモリを「手編み」した猛者、現る。容量はまさかの32バイト",
         "link": "https://www.gizmodo.jp/article/handmade-usb-memory-32-bytes/",
         "date": "2026-12-08T11:00:00+00:00"
@@ -222,25 +228,24 @@
         "title": "次期OSでリリース？ Samsung版「Dynamic Island」見つかる",
         "link": "https://www.gizmodo.jp/article/2612-samsung-dynamic-island/",
         "date": "2026-12-08T10:30:00+00:00",
-        "body": "a37.txt"
+        "body": "a38.txt"
       },
       {
         "title": "つよGPUなIntelはいってる。8インチのゲーミングPC「GPD WIN Mini Ultra」",
         "link": "https://www.gizmodo.jp/article/2612-gpd-win-mini-ultra/",
-        "date": "2026-12-08T10:15:00+00:00",
-        "body": "a38.txt"
+        "date": "2026-12-08T10:15:00+00:00"
       },
       {
         "title": "「子どもに勝手にAIを使わせるな」、保護者がGoogleを集団提訴",
         "link": "https://www.gizmodo.jp/article/2612-parents-sue-google-gemini-in-schools/",
         "date": "2026-12-08T10:00:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "クリックホール式が楽しい。音楽に全集中できるハイレゾ対応プレーヤー",
         "link": "https://www.gizmodo.jp/article/fosi-audio_dap-neo_hires_player/",
         "date": "2026-12-08T09:00:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "ナカバヤシの「感動ホイールマウス」に側面ホイールが追加。さらに感動した",
@@ -251,36 +256,29 @@
         "title": "HUAWEI、いいことするなぁ。上空600mから5Gで世界遺産の景観を高齢者に配信",
         "link": "https://www.gizmodo.jp/article/cappadocia_5g_turkcell_huawei/",
         "date": "2026-12-08T08:00:00+00:00",
-        "body": "a42.txt"
+        "body": "a43.txt"
       },
       {
         "title": "透明なキーの下で映像がゆらめく。有機EL搭載キーボードのヴィジュがよすぎる",
         "link": "https://www.gizmodo.jp/article/tryx_vestra-vision_oled_keyboard/",
-        "date": "2026-12-08T07:35:00+00:00",
-        "body": "a43.txt"
+        "date": "2026-12-08T07:35:00+00:00"
       },
       {
         "title": "スキーが苦手でもOK。キックボードみたいな3枚板の乗り物",
         "link": "https://www.gizmodo.jp/article/skki-trikke_3-board_scooter/",
         "date": "2026-12-08T06:00:00+00:00",
-        "body": "a44.txt"
+        "body": "a45.txt"
       },
       {
         "title": "オークリー＆Miu Miuのコラボゴーグルがカッコよ。次はアレに期待したくなる",
         "link": "https://www.gizmodo.jp/article/2612-oakley-miu-miu-collaboration-snow-goggles/",
         "date": "2026-12-08T05:45:00+00:00",
-        "body": "a45.txt"
+        "body": "a46.txt"
       },
       {
         "title": "『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減",
         "link": "https://www.gizmodo.jp/article/2612-gta-6-release-crime-rate-drop/",
         "date": "2026-12-08T04:00:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "清水建設の4足歩行ロボット、月30万円で年内にもデビュー",
-        "link": "https://www.gizmodo.jp/article/2612-shimizu-construction-quadruped-robot-robo-buddy-crew/",
-        "date": "2026-12-08T03:30:00+00:00",
         "body": "a47.txt"
       }
     ],
@@ -316,14 +314,16 @@
         "body": "a52.txt"
       },
       {
-        "title": "マンション火災 4階から落ち重体",
-        "link": "https://news.yahoo.co.jp/pickup/6605493?source=rss",
-        "date": "2026-12-08T08:25:46+00:00"
-      },
-      {
         "title": "はなまるうどん関東1号店 閉店へ",
         "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
-        "date": "2026-12-08T09:51:17+00:00"
+        "date": "2026-12-08T09:51:17+00:00",
+        "body": "a53.txt"
+      },
+      {
+        "title": "ピンク・レディー NHK紅白に出場",
+        "link": "https://news.yahoo.co.jp/pickup/6605509?source=rss",
+        "date": "2026-12-08T11:21:57+00:00",
+        "body": "a54.txt"
       },
       {
         "title": "シュワちゃん金沢に 子どもと交流",
@@ -454,7 +454,7 @@
     }
   },
   "index": {
-    "price": 59670.0,
+    "price": 59680.0,
     "prev": 59015.0,
     "points": [
       [
@@ -1467,22 +1467,29 @@
       ],
       [
         "12/08 20:10",
-        59665.0,
+        59680.0,
         59665.0,
         59680.0,
         59665.0
       ],
       [
-        "12/08 20:13",
-        59670.0,
-        59670.0,
-        59670.0,
+        "12/08 20:15",
+        59680.0,
+        59680.0,
+        59690.0,
         59670.0
+      ],
+      [
+        "12/08 20:17",
+        59680.0,
+        59680.0,
+        59680.0,
+        59680.0
       ]
     ]
   },
   "gold": {
-    "price": 3810.4,
+    "price": 3812.1,
     "prev": 3805.7,
     "points": [
       [
@@ -2509,22 +2516,29 @@
       ],
       [
         "12/08 20:10",
-        3810.2,
+        3810.0,
         3808.9,
         3812.4,
         3808.9
       ],
       [
-        "12/08 20:13",
-        3810.4,
-        3810.4,
-        3810.4,
-        3810.4
+        "12/08 20:15",
+        3811.6,
+        3810.1,
+        3812.4,
+        3809.0
+      ],
+      [
+        "12/08 20:18",
+        3812.1,
+        3812.1,
+        3812.1,
+        3812.1
       ]
     ]
   },
   "fx": {
-    "price": 160.555,
+    "price": 160.575,
     "prev": 160.316
   },
   "topix": {
