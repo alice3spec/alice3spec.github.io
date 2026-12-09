@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:53:13.021875+09:00",
+  "updated": "2026-12-09T11:58:14.081602+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,10 +9,24 @@
         "body": "a00.txt"
       },
       {
-        "title": "日経平均、900円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEpIQUl2TWEyMkFJbzhlaHFKQ0VwRVFvOE5Bd0s4R0taREc4Q3Via28wRUVFQjVsM0QxRkd4cXF5VU1sTzYtNHFRdVdlVV84bnZUS1JfUnM0SXdNY2dVSzVSUHRMaEVyU2lGcTZKWVJ0WFhnVHBtRlBmVkpVb2VVd0VBUUhDQWM?oc=5",
-        "date": "2026-12-09T00:12:33+00:00",
-        "body": "a01.txt"
+        "title": "日経平均、573円67銭安の5万9438円66銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaG9QY3YzX292QzZub2JqZXJia3MxZjVIT1lWd2tvc1J2TTRKZnl6NlhoY2xybklNODF1eXR1djFBazJBb2o5WWJzMGVCaWU1dHAtNjlIU19kMXZyanVKWEJkX3lCS0ZEX1F1MDUzYm1IZW52TEJnTUpaZzVramsxUk9EZHdxcUk?oc=5",
+        "date": "2026-12-09T02:32:56+00:00"
+      },
+      {
+        "title": "東証前引け 日経平均は反落 一時900円安、AI・半導体株に売り - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TU011Uzk3bDVHTVdFTW01M2FhamNETDFRaG1QSk9Xc0pxNF8wNDNlWXh5SDZtY09VTTRFMThjS3FBNHJhZVZUVlJlLW1yRmxmWmNuX1J0NGI4eTBQUlFUdEEzalU4OGk5czhCaw?oc=5",
+        "date": "2026-12-09T02:47:17+00:00"
+      },
+      {
+        "title": "日経平均午前573円安、不安定なAI関連 下値支えるソフトウエア物色 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50MmlLV0FnRGVoY3FNbWh1cmozeVZsZTJHTXZiRnJ4Mlk0R2VnVHJyTE04UWtFTnhpYlpQbWpIR3c4dTNqcV9Xb2FXRUI1UTRjbTNfaTZXR2c4OFlJa1VvVUU2Q2llQmtQM2tjTA?oc=5",
+        "date": "2026-12-09T02:46:34+00:00"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SDJTRGM4dVoxZVNyU2U4R0twMWxwaFdpemdvVEZ5R3ZrRlF1cEFyUmpEUzJrTDZVUWsxdHpsSDQ1MElNM1E0aWpGcmJITndnM3QtaXlrX3J6S1ZzTHFOUw?oc=5",
+        "date": "2026-12-08T23:17:14+00:00"
       },
       {
         "title": "【日本株】日経平均株価、ダブル底ではなくトリプル底か？225銘柄のパフォーマンスを検証 - マネクリ",
@@ -22,19 +36,12 @@
       {
         "title": "日経平均株価はやがて最高値更新へ | 藤代 宏一 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUSGFNamVieTFXS2k1ekVpQWVZMTI2Z0ZwQ0Y1VDdYTUNaMGd4TkI2VFpWU25Qd2xQT2wzMzVBb2JjbmNCcS1aSnZZNzhqRjQ0cjRMUFMxdjgyUjA?oc=5",
-        "date": "2026-12-08T06:50:27+00:00",
-        "body": "a03.txt"
-      },
-      {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SDJTRGM4dVoxZVNyU2U4R0twMWxwaFdpemdvVEZ5R3ZrRlF1cEFyUmpEUzJrTDZVUWsxdHpsSDQ1MElNM1E0aWpGcmJITndnM3QtaXlrX3J6S1ZzTHFOUw?oc=5",
-        "date": "2026-12-08T23:17:14+00:00"
+        "date": "2026-12-08T06:50:27+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝エッジ・セキュリティーの伏流「バーコード関連」 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTWZRczRkQ2ZNcjNSaFI4XzNvVmRVWndSUzQzVUNkMTRiUW5fNFl6YXk4R2RfWHBZM1R6ZG1Gb0cwemFtU1FsdWdhRmJ5WlZfVWdXa0lOT1NwY3pZOEVZOQ?oc=5",
-        "date": "2026-12-08T08:30:00+00:00",
-        "body": "a05.txt"
+        "date": "2026-12-08T08:30:00+00:00"
       },
       {
         "title": "日経平均株価、27年末に2割高 アバディーン・ジャパンの荒川氏 - 日本経済新聞",
@@ -42,19 +49,9 @@
         "date": "2026-12-08T19:00:00+00:00"
       },
       {
-        "title": "シカゴ日本株先物概況・8日 日経平均先物は555円高の5万9620円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nTUJhLXhEMHllTTJVMUZJWUI1cUdTU2xrZTZJTWVNRHpBdVpmd1N1bjItNktQQi1aanVfd1F0djZva1VXY0ZCRnE1WnlZMExidnVIc3FOWjI4RVNtd2NkWEIwelJ3WkxlU2IyRw?oc=5",
-        "date": "2026-12-08T23:20:33+00:00"
-      },
-      {
-        "title": "ソフトバンクG一段高 NVIDIA報告書「9日提出」（8日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wbWVpVWQtbEYtS3BYaDJXaS0wUEZmdllaSXd5QllQZnJZWEN1X2hDYkprbmJ3OUFfSmNDTmhXajZUX2pZUFZBeE5mWl9xZmV1TXNhb0paaTR6V1FuWmhXNlNvTWl2U2dMakxzUw?oc=5",
-        "date": "2026-12-08T07:22:15+00:00"
-      },
-      {
-        "title": "（まとめ）日経平均は388円高の60,012円をつけ3営業日ぶりに反発 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10QUFwV3lCbjM4dmdWTmdWRVlvdzdFSldCQkxLRHNsOU1LZk45X2pyOWY0N1pFOUZyM1JsYzM0ODZ0UmZnQ0ZRS3ZsLXNwTVdDWFZpZtIBV0FVX3lxTE1kSjVDNWRNWHhiLUhlVkM3WHFnOUllVk5sTm1fa25wX29xRFFBZFVfOEFFS0xRLVN2VmZ2cFJaLUF4cUh0Z2ZtcWFjZmo1MkRtMGtLd3U2NA?oc=5",
-        "date": "2026-12-08T07:29:00+00:00"
+        "title": "日経平均、900円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEpIQUl2TWEyMkFJbzhlaHFKQ0VwRVFvOE5Bd0s4R0taREc4Q3Via28wRUVFQjVsM0QxRkd4cXF5VU1sTzYtNHFRdVdlVV84bnZUS1JfUnM0SXdNY2dVSzVSUHRMaEVyU2lGcTZKWVJ0WFhnVHBtRlBmVkpVb2VVd0VBUUhDQWM?oc=5",
+        "date": "2026-12-09T00:12:33+00:00"
       },
       {
         "title": "日経平均株価、不安定な展開 米半導体株安で（先読み株式相場） - 日本経済新聞",
@@ -225,12 +222,14 @@
       {
         "title": "OLED搭載MacBook Proに画面のチラつき報告。Appleが調査開始でアクセシビリティ向上へ？",
         "link": "https://www.gizmodo.jp/article/2612-oled-macbook-pro-pwm-flicker-investigation/",
-        "date": "2026-12-09T02:15:00+00:00"
+        "date": "2026-12-09T02:15:00+00:00",
+        "body": "a37.txt"
       },
       {
         "title": "インテルから初の「Super」なグラボ、到来。お値段もスーパー…（涙）",
         "link": "https://www.gizmodo.jp/article/intel-arc-pro-b65-super_new-gpu/",
-        "date": "2026-12-09T02:00:00+00:00"
+        "date": "2026-12-09T02:00:00+00:00",
+        "body": "a38.txt"
       },
       {
         "title": "Geminiに新画像生成AI「Nano Banana 3」。進化したAI編集機能で“作り込み”がアツくなってる",
@@ -241,7 +240,8 @@
       {
         "title": "安くて音がいい有線イヤホンの定番「final E1000」にUSB-Cモデル登場。とりあえず持っとくべきヤツだ",
         "link": "https://www.gizmodo.jp/article/final-e1000-usb-c/",
-        "date": "2026-12-09T01:00:00+00:00"
+        "date": "2026-12-09T01:00:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です",
@@ -307,7 +307,8 @@
       {
         "title": "広島の歯科医院で発砲か 2人死亡",
         "link": "https://news.yahoo.co.jp/pickup/6605558?source=rss",
-        "date": "2026-12-09T02:00:59+00:00"
+        "date": "2026-12-09T02:00:59+00:00",
+        "body": "a51.txt"
       },
       {
         "title": "死亡の陸尉 訓練参加見送る意向も",
@@ -455,7 +456,7 @@
     }
   },
   "index": {
-    "price": 59335.0,
+    "price": 59375.0,
     "prev": 59485.0,
     "points": [
       [
@@ -537,7 +538,7 @@
       ],
       [
         "12/09 08:55",
-        59225.0,
+        59220.0,
         59145.0,
         59250.0,
         59145.0
@@ -545,7 +546,7 @@
       [
         "12/09 09:00",
         59290.0,
-        59240.0,
+        59215.0,
         59305.0,
         59100.0
       ],
@@ -768,28 +769,35 @@
       ],
       [
         "12/09 11:40",
-        59335.0,
+        59275.0,
         59345.0,
         59375.0,
-        59330.0
+        59275.0
       ],
       [
-        "12/09 11:42",
-        59335.0,
-        59335.0,
-        59335.0,
-        59335.0
+        "12/09 11:45",
+        59375.0,
+        59310.0,
+        59375.0,
+        59310.0
+      ],
+      [
+        "12/09 11:47",
+        59375.0,
+        59375.0,
+        59375.0,
+        59375.0
       ]
     ]
   },
   "gold": {
-    "price": 3766.1,
+    "price": 3768.0,
     "prev": 3783.6,
     "points": [
       [
         "12/09 08:00",
         3780.4,
-        3784.9,
+        3783.6,
         3785.9,
         3779.1
       ],
@@ -873,7 +881,7 @@
       [
         "12/09 09:00",
         3777.3,
-        3776.2,
+        3776.1,
         3780.0,
         3775.4
       ],
@@ -936,7 +944,7 @@
       [
         "12/09 09:45",
         3793.8,
-        3792.9,
+        3792.8,
         3796.1,
         3792.5
       ],
@@ -950,14 +958,14 @@
       [
         "12/09 09:55",
         3786.3,
-        3793.3,
+        3793.2,
         3793.3,
         3786.0
       ],
       [
         "12/09 10:00",
         3790.9,
-        3786.4,
+        3786.7,
         3796.1,
         3784.2
       ],
@@ -971,7 +979,7 @@
       [
         "12/09 10:10",
         3777.7,
-        3775.3,
+        3775.5,
         3778.0,
         3771.2
       ],
@@ -991,7 +999,7 @@
       ],
       [
         "12/09 10:25",
-        3779.2,
+        3778.6,
         3779.0,
         3783.7,
         3777.8
@@ -999,14 +1007,14 @@
       [
         "12/09 10:30",
         3776.1,
-        3778.6,
+        3778.7,
         3780.8,
         3774.9
       ],
       [
         "12/09 10:35",
         3773.5,
-        3776.6,
+        3776.1,
         3776.9,
         3771.9
       ],
@@ -1033,7 +1041,7 @@
       ],
       [
         "12/09 10:55",
-        3770.0,
+        3769.6,
         3765.1,
         3770.2,
         3764.0
@@ -1041,7 +1049,7 @@
       [
         "12/09 11:00",
         3774.7,
-        3769.5,
+        3769.6,
         3780.6,
         3765.8
       ],
@@ -1062,7 +1070,7 @@
       [
         "12/09 11:15",
         3769.2,
-        3774.0,
+        3774.9,
         3776.9,
         3768.6
       ],
@@ -1083,7 +1091,7 @@
       [
         "12/09 11:30",
         3766.2,
-        3771.4,
+        3771.2,
         3775.6,
         3763.4
       ],
@@ -1096,22 +1104,29 @@
       ],
       [
         "12/09 11:40",
-        3765.9,
-        3764.5,
+        3762.4,
+        3764.3,
         3766.6,
-        3763.3
+        3760.5
       ],
       [
-        "12/09 11:43",
-        3766.1,
-        3766.1,
-        3766.1,
-        3766.1
+        "12/09 11:45",
+        3768.6,
+        3761.7,
+        3769.5,
+        3761.3
+      ],
+      [
+        "12/09 11:48",
+        3768.0,
+        3768.0,
+        3768.0,
+        3768.0
       ]
     ]
   },
   "fx": {
-    "price": 160.853,
+    "price": 160.816,
     "prev": 160.703
   },
   "topix": {
