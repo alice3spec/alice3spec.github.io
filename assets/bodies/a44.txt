@@ -1,68 +1,38 @@
-Nothingが文字起こしイヤホン「Ear (note)」発表。ケースがそのままAIレコーダーに
+BlackBerryが帰ってきた？物理キーボード搭載スマホ「Titan 2 Elite」日本で発売開始
 
-Dec 9,2026 13:30
+Dec 9,2026 13:00 5,021
 
-ヤマダユウス型 ( GIZMODOライター )
+巽英俊 ( GIZMODOライター )
 
-Image: Nothing
+Image: ASK Corporation
 
-Essential、ついに本領発揮か。
+今のスマホの入力は画面上のソフトウェアキーボードが当たり前ですけど、2000年代後半に流行ったBlackBerryを覚えている方も多いかと思います。
 
-Nothingが、会議の録音と文字起こしができるワイヤレスイヤホン「Ear (note)」を発表しました。価格は199ドルで、同社にとって初めての仕事効率化向けAIデバイスとのこと。日本向けの展開はまだ不明。
+ガラケーとスマホの過渡期に生まれた徒花のようなケータイでしたが、QWERTY物理キーボードを搭載し、メールやウェブ閲覧もできて、PCに近い使い方を想定した端末でした。そんなので打てるのか？ってくらい小さなキーボードが搭載されていましたが、ユーザーは意外にちゃんと使いこなしてましたね。
 
-> You can make it to dinner if Ear (note) + Essential write your notes after the 6 PM sync. Work smarter w/ Ear (note) + Essential. Join the waitlist to experience them first. https://t.co/x0GAiKXiUz
->
-> — Nothing (@nothing) December 8, 2026
+## タッチセンサー内蔵キーボード
 
-今年9月ごろにはケースにマイクを内蔵した意欲作「Ear (3)」がリリースされました。このマイク、どう使うのか…と当時は悩んでいたものですが、「Ear (note)」がその答えとなりそうです。
+Image: ASK Corporation
 
-## 対面の会議はケースで、通話はイヤホンで収録
+指先で打つあの感覚が懐かしいという往年のモバイル好きに引っかかりそうな上海発のスマホ、Unihertz（ユニハーツ）の「Titan 2 Elite」が日本でも発売されました。
 
-「Ear (note)」もまた、ケースにマイクを内蔵。
+ディスプレイの下に配置されたQWERTY配列の物理キーボードが、BlackBerryを思い出させます。しかし、中身はちゃんとアップデートされており、キーボードにはタッチセンサーを内蔵。表面を指でなぞることで画面のスクロールやカーソル移動できます。各キーにはショートカットを割り当てられるなど、使い勝手は大幅に向上していますね。
 
-会議や対面のミーティングなどはケースのマイクで録音し、電話やオンライン会議はイヤホンのマイクで録音します。NottaやPlaudのようなAIレコーダーデバイスに似た使い方のようですね。
+ディスプレイは4.03インチのAMOLEDで、解像度は1,080×1,200ドット、リフレッシュレートは120Hz。SoCにはMediaTek Dimensity 7400を採用し、12GBメモリと256GBストレージを搭載。OSはAndroid 16で、5G通信にも対応します
 
-Image: Nothing
+Image: ASK Corporation
 
-アルミ製のケースは、テープレコーダーを思わせるデザイン（カッコいい！）。
+重量は約163g。物理キーボード付きながら、平均的なスマートフォンより軽量コンパクトにまとめられています。PCに慣れていてスマホのフリック入力が苦手という人はもちろん、かつてBlackBerryが好きだった人にとっても気になる存在ではないでしょうか。市場価格は8万5800円前後（税込）。ブラックとオレンジの2色展開です。
 
-側面にはTalkと録音ボタンが並び、512MBのメモリを内蔵しています。約53時間分の録音が保存できるとのこと。
+Source: ASK Corporation
 
-Image: Nothing
+[【こちらもおすすめ】 PDA工房 Unihertz Titan 2 Elite/Elite Pro 対応 9H高硬度[反射低減] 保護 フィルム](https://www.amazon.co.jp/dp/B0HHN7ZP99?ots=1&tag=gizmodo-ed-22&linkCode=ogi&th=1&psc=1&ref=mgac2017)
 
-録った音声は「Essential」アプリ（iOS / Android / Mac）で文字起こしされ、要約やToDoまで作ってくれます。
-
-AIアシスタントに会議の内容を渡せるMCPにも対応。AIノートアプリのGranolaとも提携していて、対面の会議の記録をGranolaに送ることもできます。
-
-そしてもちろん、普通のイヤホンとしてリスニングも。11mmドライバーにLDAC対応、ノイズキャンセリングも備えています。イヤホンのデザインもいつも通りのうどんスタイル。
-
-> Ear (note) was developed to capture V whispering sweet nothings into the upgraded Super Mic. Ear (note) Our first notetaker w/ our best in-ear audio. https://t.co/6WxKIHbE5R
->
-> — Nothing (@nothing) December 8, 2026
-
-## ノートPCを開かずにメモをとりたい人へ
-
-無料で使える文字起こしは月300分まで。年69.99ドルで月1,200分、年149.99ドルで無制限になります。発売記念として、無制限プランの12か月無料も付いてくるとのこと。
-
-Image: Nothing
-
-NothingのCEOであるカール・ペイ氏が「Ear (note)」についての質問に答えています。興味深い回答がいくつもありますが、印象的だった言葉はこれ。
-
-> We wanted our first piece of AI hardware to live in a form factor that people already have as an everyday carry. The future of AI hardware isn't about brand-new standalone devices, but it’s about how to tie together the already existing ecosystem of devices in an intelligent and personal way for each user.
->
-> — Carl Pei (@getpeid) December 8, 2026
-
-> 私たちは初めて開発するAIハードウェアを、人々がすでに日常的に持ち歩いているデバイスの形で実現したいと考えていました。AIハードウェアの未来は、まったく新しい単体デバイスを生み出すことではなく、すでに存在するデバイスのエコシステムを、各ユーザーに合わせてインテリジェントかつパーソナルな形でつなぎ合わせることにあります。
-
-すでに持ち歩いているモノをAIハードウェアにするという発想は、ケースにマイクを、そしてスクショをAIが整理する「Essential Space」というサービスを手掛けてきたNothingらしい切り口でしょう。実際、イヤホンにもなるAIレコーダーデバイスは世にありますし、そこまで突飛でもない。
-
-それこそEssentialはどう活用すべきか難しいサービスでしたが、文字起こしや要約という機能が加わったことで、一気に具体性がみえてきました。時代を先取りしすぎていたNothingだからこそ、AI時代との相性はグンバツかも？
-
-Source: TechCrunch, Nothing
-
-25,107 円
+1,236 円
 
 PR
+
+※商品を購入すると、売上の一部が販売プラットフォームよりメディアジーンに還元されることがあります。掲載されている情報は執筆時点の情報、または自動で更新されています。
 
 Advertisement
 
@@ -116,4 +86,10 @@ PR
 
 ## Sale
 
-© 2026 Medi
+© 2026 Mediagene Inc.
+
+運営会社媒体資料のお問い合わせ
+
+プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
+
+FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail JapanSirabeeMachi-yaCoSTORYギズ屋台
