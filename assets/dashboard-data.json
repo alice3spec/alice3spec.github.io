@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:18:21.013674+09:00",
+  "updated": "2026-12-09T09:23:21.314058+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,14 +9,14 @@
         "body": "a00.txt"
       },
       {
-        "title": "日経平均、600円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa3NGamE1UnNOM3FQZUlGR09hXzI5U2k2SlN1RFpNTEsxSENBaUNrMUJhMUV3ZjFzbzlIdjl5SHE4UDdDUkc2RUtMQ1liR2l3UzBQak83VUNKVTB5R3oyNklRQWJIZnZuc0dWZDNobm5DZDh3SU5lbktRMjRFZS1lT1d6SE5GWjQ?oc=5",
-        "date": "2026-12-09T00:03:34+00:00"
+        "title": "日経平均、900円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEpIQUl2TWEyMkFJbzhlaHFKQ0VwRVFvOE5Bd0s4R0taREc4Q3Via28wRUVFQjVsM0QxRkd4cXF5VU1sTzYtNHFRdVdlVV84bnZUS1JfUnM0SXdNY2dVSzVSUHRMaEVyU2lGcTZKWVJ0WFhnVHBtRlBmVkpVb2VVd0VBUUhDQWM?oc=5",
+        "date": "2026-12-09T00:12:33+00:00"
       },
       {
-        "title": "日経平均株価、反落で始まる 米半導体株安で売り先行 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00MTlnZzMzUVB2WjZRN3ZPSHoxSTJ0VTg4SWFjZUZITkYxZTc3SEgwUWpKYWVrZTJWYm5TMElmQ2RZa1R0S0dRQWVrTktFQ0Q4Tk5KSmNCal9fcGprM2Nhd1JCbldPYzhZdUtrZg?oc=5",
-        "date": "2026-12-09T00:04:22+00:00"
+        "title": "日経平均、800円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjJCNGUtY2FMbmJxaFZFVWl0OVh2NUh4RElyZzgyOTZhcHdZcXpiVkIwTE9VUm1vdFpmWWs4bU5QaDBuQURNRlV1aGt4aUVkcjNHaHRlZ0JZSUQxc2pCTnp2ckVqX2h5ZkhIVHY2SHFQS0RzS2I2YjVCcG9Fem5lWXVCQVdLODA?oc=5",
+        "date": "2026-12-09T00:07:33+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝エッジ・セキュリティーの伏流「バーコード関連」 - 株探",
@@ -44,14 +44,14 @@
         "date": "2026-12-08T23:17:50+00:00"
       },
       {
-        "title": "日経平均株価が3日ぶり反発 終値は388円高の6万0012円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRTRNd3F1ZUFuQ2k0eTFJVVVYbzZMZWlad2c0VkZ2TzhWbHFXRnU0d0dUR3ZaZDIxODd1UzM2U2dsdTJsczFSSDU4aHNOemNKbVdLZnpaenFHMkdyLUNWVi1uNVFBUVVxM2lzTw?oc=5",
-        "date": "2026-12-08T00:07:48+00:00"
-      },
-      {
         "title": "日経平均株価、27年末に2割高 アバディーン・ジャパンの荒川氏 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0aW5lb0ZlQ3RrbWxsN0hLUUdRREpkQzh2ay1rdV9maEp0Z0R4U0pxWkRHUVVjQVRSNk5LQWN1QkR4OVhYRUNNRnJLWVdMMzIxNGVtZy10aTRydTRGdkNKWDZwUUVmdmhoNUVuXw?oc=5",
         "date": "2026-12-08T19:00:00+00:00"
+      },
+      {
+        "title": "日経平均株価が3日ぶり反発 終値は388円高の6万0012円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hRTRNd3F1ZUFuQ2k0eTFJVVVYbzZMZWlad2c0VkZ2TzhWbHFXRnU0d0dUR3ZaZDIxODd1UzM2U2dsdTJsczFSSDU4aHNOemNKbVdLZnpaenFHMkdyLUNWVi1uNVFBUVVxM2lzTw?oc=5",
+        "date": "2026-12-08T00:07:48+00:00"
       },
       {
         "title": "日経平均株価、不安定な展開 米半導体株安で（先読み株式相場） - 日本経済新聞",
@@ -308,28 +308,31 @@
       {
         "title": "陸尉死亡 警察がむちと竹刀を押収",
         "link": "https://news.yahoo.co.jp/pickup/6605546?source=rss",
-        "date": "2026-12-09T00:04:50+00:00"
+        "date": "2026-12-09T00:04:50+00:00",
+        "body": "a51.txt"
       },
       {
         "title": "産休取得市長にボーナス満額 賛否",
         "link": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
-        "date": "2026-12-08T22:34:10+00:00"
+        "date": "2026-12-08T22:34:10+00:00",
+        "body": "a52.txt"
       },
       {
-        "title": "5秒で声盗まれ悪用 音声詐欺脅威",
-        "link": "https://news.yahoo.co.jp/pickup/6605537?source=rss",
-        "date": "2026-12-08T22:45:47+00:00",
+        "title": "子のXmasプレゼント交換 悩む親",
+        "link": "https://news.yahoo.co.jp/pickup/6605545?source=rss",
+        "date": "2026-12-08T23:57:10+00:00",
         "body": "a53.txt"
-      },
-      {
-        "title": "松本伊代とヒロミ 更年期乗り越え",
-        "link": "https://news.yahoo.co.jp/pickup/6605538?source=rss",
-        "date": "2026-12-08T22:45:02+00:00"
       },
       {
         "title": "アメコミのフランクミラー氏 死去",
         "link": "https://news.yahoo.co.jp/pickup/6605544?source=rss",
         "date": "2026-12-08T23:39:31+00:00",
+        "body": "a54.txt"
+      },
+      {
+        "title": "松本伊代とヒロミ 更年期乗り越え",
+        "link": "https://news.yahoo.co.jp/pickup/6605538?source=rss",
+        "date": "2026-12-08T22:45:02+00:00",
         "body": "a55.txt"
       }
     ]
@@ -455,7 +458,7 @@
     }
   },
   "index": {
-    "price": 59220.0,
+    "price": 59305.0,
     "prev": 59485.0,
     "points": [
       [
@@ -551,22 +554,29 @@
       ],
       [
         "12/09 09:05",
-        59170.0,
+        59205.0,
         59265.0,
         59370.0,
-        59170.0
+        59135.0
       ],
       [
-        "12/09 09:08",
-        59220.0,
-        59220.0,
-        59220.0,
-        59220.0
+        "12/09 09:10",
+        59280.0,
+        59210.0,
+        59305.0,
+        59125.0
+      ],
+      [
+        "12/09 09:13",
+        59305.0,
+        59305.0,
+        59305.0,
+        59305.0
       ]
     ]
   },
   "gold": {
-    "price": 3777.3,
+    "price": 3783.2,
     "prev": 3783.6,
     "points": [
       [
@@ -662,22 +672,29 @@
       ],
       [
         "12/09 09:05",
-        3777.3,
+        3777.1,
         3777.2,
         3778.0,
-        3776.6
+        3776.2
       ],
       [
-        "12/09 09:08",
-        3777.3,
-        3777.3,
-        3777.3,
-        3777.3
+        "12/09 09:10",
+        3782.7,
+        3777.1,
+        3783.5,
+        3776.2
+      ],
+      [
+        "12/09 09:13",
+        3783.2,
+        3783.2,
+        3783.2,
+        3783.2
       ]
     ]
   },
   "fx": {
-    "price": 160.83,
+    "price": 160.86,
     "prev": 160.703
   },
   "topix": {
