@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:53:11.692728+09:00",
+  "updated": "2026-12-10T04:58:24.252125+09:00",
   "feeds": {
     "kabu": [
       {
@@ -50,9 +50,9 @@
         "date": "2026-12-08T07:22:15+00:00"
       },
       {
-        "title": "日経平均株価が反落 終値は657円安の5万9354円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00MTlnZzMzUVB2WjZRN3ZPSHoxSTJ0VTg4SWFjZUZITkYxZTc3SEgwUWpKYWVrZTJWYm5TMElmQ2RZa1R0S0dRQWVrTktFQ0Q4Tk5KSmNCal9fcGprM2Nhd1JCbldPYzhZdUtrZg?oc=5",
-        "date": "2026-12-09T00:04:22+00:00"
+        "title": "日経平均は大幅反落、米半導体株安とFOMC前の警戒感が重し／相場概況 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DUlNyZVB4SXN1ajNRQ3dSb1hsYzR6U3VvWnBKSnM2TlNlRVFJZkdMZFA2Z1BxREJQZXljeFpnYXRPZS1HV3JOZENiY0F3bG9kdU0tT0FkWXdmcThSWjdNYw?oc=5",
+        "date": "2026-12-09T06:48:32+00:00"
       },
       {
         "title": "日経平均株価、不安定な展開 米半導体株安で（先読み株式相場） - 日本経済新聞",
@@ -459,7 +459,7 @@
     }
   },
   "index": {
-    "price": 59835.0,
+    "price": 59785.0,
     "prev": 59485.0,
     "points": [
       [
@@ -2172,22 +2172,29 @@
       ],
       [
         "12/10 04:40",
-        59850.0,
+        59900.0,
         59930.0,
         60065.0,
         59795.0
       ],
       [
-        "12/10 04:43",
-        59835.0,
-        59835.0,
-        59835.0,
-        59835.0
+        "12/10 04:45",
+        59755.0,
+        59890.0,
+        59910.0,
+        59750.0
+      ],
+      [
+        "12/10 04:48",
+        59785.0,
+        59785.0,
+        59785.0,
+        59785.0
       ]
     ]
   },
   "gold": {
-    "price": 3779.7,
+    "price": 3789.2,
     "prev": 3783.6,
     "points": [
       [
@@ -3928,26 +3935,33 @@
       ],
       [
         "12/10 04:40",
-        3792.0,
+        3795.8,
         3792.1,
         3800.2,
         3775.5
       ],
       [
-        "12/10 04:43",
-        3779.7,
-        3779.7,
-        3779.7,
-        3779.7
+        "12/10 04:45",
+        3784.1,
+        3795.9,
+        3796.4,
+        3782.4
+      ],
+      [
+        "12/10 04:48",
+        3789.2,
+        3789.2,
+        3789.2,
+        3789.2
       ]
     ]
   },
   "fx": {
-    "price": 161.223,
+    "price": 161.131,
     "prev": 160.703
   },
   "topix": {
-    "price": 138.385,
+    "price": 138.55,
     "prev": 135.125
   },
   "ver": "v62"
