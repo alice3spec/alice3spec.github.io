@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:23:13.624243+09:00",
+  "updated": "2026-12-09T19:28:13.517850+09:00",
   "feeds": {
     "kabu": [
       {
@@ -216,39 +216,45 @@
     ],
     "gadget": [
       {
+        "title": "自撮りガチ勢のための神ツール。Insta360からセルフィーモニター＆スタンドの撮影キット登場",
+        "link": "https://www.gizmodo.jp/article/insta360-snap-selfie-kit/",
+        "date": "2026-12-09T10:15:00+00:00"
+      },
+      {
         "title": "暴れ馬からサラブレッドに。ふたりが試したナイキの新作スピードシューズ",
         "link": "https://www.gizmodo.jp/article/nike_alphafly-4_review/",
         "date": "2026-12-09T10:00:00+00:00",
-        "body": "a36.txt"
+        "body": "a37.txt"
       },
       {
         "title": "中国の犬型ロボット、灼熱の炎に突入して10分耐える",
         "link": "https://www.gizmodo.jp/article/35204cd7-cd2a-4e2d-8b59-b87e6a7dbb11/",
-        "date": "2026-12-09T09:00:00+00:00"
+        "date": "2026-12-09T09:00:00+00:00",
+        "body": "a38.txt"
       },
       {
         "title": "持ち歩けるスタジオ、約975g。カフェでも公園でも曲とMVが作れた",
         "link": "https://www.gizmodo.jp/article/lenovo-yoga-slim-7i-ultra/",
         "date": "2026-12-09T08:00:00+00:00",
-        "body": "a38.txt"
+        "body": "a39.txt"
       },
       {
         "title": "祝50周年！ 名シーンなどを再現したスター・ウォーズのレゴセット、まもなく発売",
         "link": "https://www.gizmodo.jp/article/lego_star-wars_50th-anniversary_new-sets/",
         "date": "2026-12-09T07:00:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "「有線イヤホン使うと充電できない」問題、これで解決",
         "link": "https://www.gizmodo.jp/article/2612-elecom-usb-c-audio-adapter-charging/",
         "date": "2026-12-09T06:00:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "頼みごとも雑談も、もっとしたくなる。Alexa+、もはや同居人です",
         "link": "https://www.gizmodo.jp/article/2612-alexa-plus-review/",
         "date": "2026-12-09T05:35:00+00:00",
-        "body": "a41.txt"
+        "body": "a42.txt"
       },
       {
         "title": "サムスンの覗き見防止機能、対応モデル拡大の噂。ただし、ちょっと仕様が違うみたい",
@@ -258,12 +264,14 @@
       {
         "title": "Nothingが文字起こしイヤホン「Ear (note)」発表。ケースがそのままAIレコーダーに",
         "link": "https://www.gizmodo.jp/article/nothing-ear-note-ai-recorder/",
-        "date": "2026-12-09T04:30:00+00:00"
+        "date": "2026-12-09T04:30:00+00:00",
+        "body": "a44.txt"
       },
       {
         "title": "BlackBerryが帰ってきた？物理キーボード搭載スマホ「Titan 2 Elite」日本で発売開始",
         "link": "https://www.gizmodo.jp/article/2612-titan-2-elite-physical-keyboard-smartphone/",
-        "date": "2026-12-09T04:00:00+00:00"
+        "date": "2026-12-09T04:00:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "月で「車中泊」する日が来る。トヨタとJAXAの“月面版ランクル”、新イメージを公開",
@@ -274,20 +282,14 @@
         "title": "50mmドライバーを搭載した有線ヘッドホン。80年代風のフォルムにグッとくる",
         "link": "https://www.gizmodo.jp/article/roseselsa-distant-mountain-50-headphone/",
         "date": "2026-12-09T03:30:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "しかもまだピーク前。史上最強エルニーニョ、来年3月まで続く確率はほぼ100％",
-        "link": "https://www.gizmodo.jp/article/2612-strongest-el-nino-forecast/",
-        "date": "2026-12-09T03:15:00+00:00"
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
       {
-        "title": "JAL不具合復旧 10日は通常運航へ",
-        "link": "https://news.yahoo.co.jp/pickup/6605619?source=rss",
-        "date": "2026-12-09T08:53:51+00:00",
-        "body": "a48.txt"
+        "title": "JALとANAのシステム障害が復旧",
+        "link": "https://news.yahoo.co.jp/pickup/6605630?source=rss",
+        "date": "2026-12-09T10:24:21+00:00"
       },
       {
         "title": "日本兵特攻の恐怖語る 米兵の手紙",
@@ -454,7 +456,7 @@
     }
   },
   "index": {
-    "price": 59335.0,
+    "price": 59295.0,
     "prev": 59485.0,
     "points": [
       [
@@ -1369,22 +1371,29 @@
       ],
       [
         "12/09 19:10",
-        59335.0,
+        59305.0,
         59345.0,
         59345.0,
-        59335.0
+        59300.0
       ],
       [
-        "12/09 19:10",
-        59335.0,
-        59335.0,
-        59335.0,
-        59335.0
+        "12/09 19:15",
+        59295.0,
+        59320.0,
+        59325.0,
+        59290.0
+      ],
+      [
+        "12/09 19:17",
+        59295.0,
+        59295.0,
+        59295.0,
+        59295.0
       ]
     ]
   },
   "gold": {
-    "price": 3804.4,
+    "price": 3808.0,
     "prev": 3783.6,
     "points": [
       [
@@ -2327,17 +2336,24 @@
       ],
       [
         "12/09 19:10",
-        3806.3,
+        3805.7,
         3807.9,
         3808.0,
         3804.4
       ],
       [
-        "12/09 19:13",
-        3804.4,
-        3804.4,
-        3804.4,
-        3804.4
+        "12/09 19:15",
+        3807.1,
+        3805.8,
+        3808.8,
+        3805.6
+      ],
+      [
+        "12/09 19:18",
+        3808.0,
+        3808.0,
+        3808.0,
+        3808.0
       ]
     ]
   },

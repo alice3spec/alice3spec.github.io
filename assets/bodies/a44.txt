@@ -1,50 +1,68 @@
-月で「車中泊」する日が来る。トヨタとJAXAの“月面版ランクル”、新イメージを公開
+Nothingが文字起こしイヤホン「Ear (note)」発表。ケースがそのままAIレコーダーに
 
-Dec 9,2026 12:45
+Dec 9,2026 13:30
 
-Image: ©JAXA／TOYOTA
+ヤマダユウス型 ( GIZMODOライター )
 
-次の車中泊スポット、月はいかがですか？
+Image: Nothing
 
-何を言っているんだと思われそうですが、これがわりと真面目な話。実は宇宙飛行士を乗せて月面を走り、そのまま車内で寝起きできる「月面版ランクル」の開発が進んでいるんです。
+Essential、ついに本領発揮か。
 
-トヨタは12月4日、国際宇宙探査シンポジウム2026で、月面探査車「ルナクルーザー」の新しいイメージCGを公開しました。
+Nothingが、会議の録音と文字起こしができるワイヤレスイヤホン「Ear (note)」を発表しました。価格は199ドルで、同社にとって初めての仕事効率化向けAIデバイスとのこと。日本向けの展開はまだ不明。
 
-Image: ©JAXA／TOYOTA
+> You can make it to dinner if Ear (note) + Essential write your notes after the 6 PM sync. Work smarter w/ Ear (note) + Essential. Join the waitlist to experience them first. https://t.co/x0GAiKXiUz
+>
+> — Nothing (@nothing) December 8, 2026
 
-ルナクルーザーには宇宙飛行士2人が乗り込み、車内では宇宙服を脱いで過ごせる設計。
+今年9月ごろにはケースにマイクを内蔵した意欲作「Ear (3)」がリリースされました。このマイク、どう使うのか…と当時は悩んでいたものですが、「Ear (note)」がその答えとなりそうです。
 
-JAXAは10年間で約1万kmを走らせる計画で、これまで着陸地点の近くに限られていた探査範囲が一気に広がると期待しています。
+## 対面の会議はケースで、通話はイヤホンで収録
 
-月面を1万km走って、しかも寝泊まりできる。スペックだけ並べると、キャンピングカーの最終形態にしか見えません。
+「Ear (note)」もまた、ケースにマイクを内蔵。
 
-## 仕事を終えわったら宇宙服を脱いで、ごはんを食べて、寝る
+会議や対面のミーティングなどはケースのマイクで録音し、電話やオンライン会議はイヤホンのマイクで録音します。NottaやPlaudのようなAIレコーダーデバイスに似た使い方のようですね。
 
-ルナクルーザーの一番の特徴は、車内を空気で満たした「与圧キャビン」を持っていること。JAXAのエンジニアへのインタビューでは、宇宙飛行士はこのローバーの中で約1カ月を過ごす想定だと語られています。
+Image: Nothing
 
-Image: ©JAXA／TOYOTA
+アルミ製のケースは、テープレコーダーを思わせるデザイン（カッコいい！）。
 
-車内で食事や睡眠をとりながら移動して、岩石を採りに行くなど外に出るときだけ宇宙服を着て月面に降りるイメージです。
+側面にはTalkと録音ボタンが並び、512MBのメモリを内蔵しています。約53時間分の録音が保存できるとのこと。
 
-そもそも月には空気がほとんどなく、そのまま外に出れば息もできません。だから居住スペースをしっかり密閉して、人が呼吸できる空気と気圧を保つ必要があるわけです。
+Image: Nothing
 
-お手本になるのは、国際宇宙ステーション（ISS）の日本実験棟「きぼう」。船内実験室は地上に近い空気で1気圧に保たれ、温度や湿度も整えられているので、宇宙飛行士は地上と同じような格好で作業（参考資料）できます。
+録った音声は「Essential」アプリ（iOS / Android / Mac）で文字起こしされ、要約やToDoまで作ってくれます。
 
-ルナクルーザーにも、「きぼう」で培った技術や、空気や温度を保つ生命維持の技術を生かす計画です。
+AIアシスタントに会議の内容を渡せるMCPにも対応。AIノートアプリのGranolaとも提携していて、対面の会議の記録をGranolaに送ることもできます。
 
-文部科学省の会議に出されたJAXAの資料を見ると、有人ミッションの期間は28日間とのこと。乗り降りは船外用の宇宙服を着たまま行なわれ、居住スペースの中は普段着（シャツスリーブ）で過ごす設計です。
+そしてもちろん、普通のイヤホンとしてリスニングも。11mmドライバーにLDAC対応、ノイズキャンセリングも備えています。イヤホンのデザインもいつも通りのうどんスタイル。
 
-サイズは全長6.44m×全幅4.84m×全高4.85mとかなりの大きさ。高さだけでも一般的な2階建てバスを上回ります。
+> Ear (note) was developed to capture V whispering sweet nothings into the upgraded Super Mic. Ear (note) Our first notetaker w/ our best in-ear audio. https://t.co/6WxKIHbE5R
+>
+> — Nothing (@nothing) December 8, 2026
 
-Image: JAXA 国際宇宙探査センター
+## ノートPCを開かずにメモをとりたい人へ
 
-電源まわりも独特です。昼は太陽光パネルで発電し、その電力を使って水を電気分解し、水素と酸素を蓄えておきます。
+無料で使える文字起こしは月300分まで。年69.99ドルで月1,200分、年149.99ドルで無制限になります。発売記念として、無制限プランの12か月無料も付いてくるとのこと。
 
-JAXAは、太陽光で発電できない時間を、有人探査中は最長約36時間、無人運用中は最長約8日間と見込んでいます。その間は、昼に蓄えた水素と酸素で燃料電池を動かす仕組みを開発中です。
+Image: Nothing
 
-発電で出た水は再び太陽光で得た電力を使って分解し、ぐるぐる使い回します。水を使って電気を蓄えるなんて、月ならではの電源事情ですね。
+NothingのCEOであるカール・ペイ氏が「Ear (note)」についての質問に答えています。興味深い回答がいくつもありますが、印象的だった言葉はこれ。
 
-12
+> We wanted our first piece of AI hardware to live in a form factor that people already have as an everyday carry. The future of AI hardware isn't about brand-new standalone devices, but it’s about how to tie together the already existing ecosystem of devices in an intelligent and personal way for each user.
+>
+> — Carl Pei (@getpeid) December 8, 2026
+
+> 私たちは初めて開発するAIハードウェアを、人々がすでに日常的に持ち歩いているデバイスの形で実現したいと考えていました。AIハードウェアの未来は、まったく新しい単体デバイスを生み出すことではなく、すでに存在するデバイスのエコシステムを、各ユーザーに合わせてインテリジェントかつパーソナルな形でつなぎ合わせることにあります。
+
+すでに持ち歩いているモノをAIハードウェアにするという発想は、ケースにマイクを、そしてスクショをAIが整理する「Essential Space」というサービスを手掛けてきたNothingらしい切り口でしょう。実際、イヤホンにもなるAIレコーダーデバイスは世にありますし、そこまで突飛でもない。
+
+それこそEssentialはどう活用すべきか難しいサービスでしたが、文字起こしや要約という機能が加わったことで、一気に具体性がみえてきました。時代を先取りしすぎていたNothingだからこそ、AI時代との相性はグンバツかも？
+
+Source: TechCrunch, Nothing
+
+25,107 円
+
+PR
 
 Advertisement
 
@@ -98,10 +116,4 @@ PR
 
 ## Sale
 
-© 2026 Mediagene Inc.
-
-運営会社媒体資料のお問い合わせ
-
-プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
-
-FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail JapanSirabeeMachi-yaCoSTORYギズ屋台
+© 2026 Medi
