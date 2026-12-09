@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:48:11.239953+09:00",
+  "updated": "2026-12-09T11:53:13.021875+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,14 +9,15 @@
         "body": "a00.txt"
       },
       {
-        "title": "日経平均、573円67銭安の5万9438円66銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaG9QY3YzX292QzZub2JqZXJia3MxZjVIT1lWd2tvc1J2TTRKZnl6NlhoY2xybklNODF1eXR1djFBazJBb2o5WWJzMGVCaWU1dHAtNjlIU19kMXZyanVKWEJkX3lCS0ZEX1F1MDUzYm1IZW52TEJnTUpaZzVramsxUk9EZHdxcUk?oc=5",
-        "date": "2026-12-09T02:32:56+00:00"
+        "title": "日経平均、900円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEpIQUl2TWEyMkFJbzhlaHFKQ0VwRVFvOE5Bd0s4R0taREc4Q3Via28wRUVFQjVsM0QxRkd4cXF5VU1sTzYtNHFRdVdlVV84bnZUS1JfUnM0SXdNY2dVSzVSUHRMaEVyU2lGcTZKWVJ0WFhnVHBtRlBmVkpVb2VVd0VBUUhDQWM?oc=5",
+        "date": "2026-12-09T00:12:33+00:00",
+        "body": "a01.txt"
       },
       {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SDJTRGM4dVoxZVNyU2U4R0twMWxwaFdpemdvVEZ5R3ZrRlF1cEFyUmpEUzJrTDZVUWsxdHpsSDQ1MElNM1E0aWpGcmJITndnM3QtaXlrX3J6S1ZzTHFOUw?oc=5",
-        "date": "2026-12-08T23:17:14+00:00"
+        "title": "【日本株】日経平均株価、ダブル底ではなくトリプル底か？225銘柄のパフォーマンスを検証 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZR0l5NUpxbzkxTGtCekxVTWNxYWNCOUtGOGxlbnJEdGZuN2xlVlVuYzFFSmZvMXF1Mk01RWU2MVBTZjBSRG9tVElRNDlaYlo2OGJNdNIBV0FVX3lxTE9XQWhzbExSN0NXdWVQSm9aQ1AwOTF0Z1d5OXZCNmd5c1lpNlVjY1cyUWJzZEZLXzFmRXBqNmhyNEpQNXZKa1J0aHc2ZWpFTHBQYnNURXpVbw?oc=5",
+        "date": "2026-12-09T02:51:00+00:00"
       },
       {
         "title": "日経平均株価はやがて最高値更新へ | 藤代 宏一 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
@@ -25,20 +26,15 @@
         "body": "a03.txt"
       },
       {
-        "title": "【日本株】日経平均株価、ダブル底ではなくトリプル底か？225銘柄のパフォーマンスを検証 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZR0l5NUpxbzkxTGtCekxVTWNxYWNCOUtGOGxlbnJEdGZuN2xlVlVuYzFFSmZvMXF1Mk01RWU2MVBTZjBSRG9tVElRNDlaYlo2OGJNdNIBV0FVX3lxTE9XQWhzbExSN0NXdWVQSm9aQ1AwOTF0Z1d5OXZCNmd5c1lpNlVjY1cyUWJzZEZLXzFmRXBqNmhyNEpQNXZKa1J0aHc2ZWpFTHBQYnNURXpVbw?oc=5",
-        "date": "2026-12-08T23:50:29+00:00"
-      },
-      {
-        "title": "日経平均、900円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZEpIQUl2TWEyMkFJbzhlaHFKQ0VwRVFvOE5Bd0s4R0taREc4Q3Via28wRUVFQjVsM0QxRkd4cXF5VU1sTzYtNHFRdVdlVV84bnZUS1JfUnM0SXdNY2dVSzVSUHRMaEVyU2lGcTZKWVJ0WFhnVHBtRlBmVkpVb2VVd0VBUUhDQWM?oc=5",
-        "date": "2026-12-09T00:12:33+00:00"
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SDJTRGM4dVoxZVNyU2U4R0twMWxwaFdpemdvVEZ5R3ZrRlF1cEFyUmpEUzJrTDZVUWsxdHpsSDQ1MElNM1E0aWpGcmJITndnM3QtaXlrX3J6S1ZzTHFOUw?oc=5",
+        "date": "2026-12-08T23:17:14+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝エッジ・セキュリティーの伏流「バーコード関連」 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTWZRczRkQ2ZNcjNSaFI4XzNvVmRVWndSUzQzVUNkMTRiUW5fNFl6YXk4R2RfWHBZM1R6ZG1Gb0cwemFtU1FsdWdhRmJ5WlZfVWdXa0lOT1NwY3pZOEVZOQ?oc=5",
         "date": "2026-12-08T08:30:00+00:00",
-        "body": "a06.txt"
+        "body": "a05.txt"
       },
       {
         "title": "日経平均株価、27年末に2割高 アバディーン・ジャパンの荒川氏 - 日本経済新聞",
@@ -56,14 +52,19 @@
         "date": "2026-12-08T07:22:15+00:00"
       },
       {
+        "title": "（まとめ）日経平均は388円高の60,012円をつけ3営業日ぶりに反発 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10QUFwV3lCbjM4dmdWTmdWRVlvdzdFSldCQkxLRHNsOU1LZk45X2pyOWY0N1pFOUZyM1JsYzM0ODZ0UmZnQ0ZRS3ZsLXNwTVdDWFZpZtIBV0FVX3lxTE1kSjVDNWRNWHhiLUhlVkM3WHFnOUllVk5sTm1fa25wX29xRFFBZFVfOEFFS0xRLVN2VmZ2cFJaLUF4cUh0Z2ZtcWFjZmo1MkRtMGtLd3U2NA?oc=5",
+        "date": "2026-12-08T07:29:00+00:00"
+      },
+      {
         "title": "日経平均株価、不安定な展開 米半導体株安で（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tQk5jSEJqcjZrZTBkNkxhUVQ5ZF9Ca0hiRmthbEd0VmwzUi12MUFTRHJpYzhMZTNCS0NHNkpOZDNwYkJUZ1BHcmNkT09lS1dOQTFVd2ZNQ0VTYWRCcW5vdTZJWUlVWWw4OGo3dA?oc=5",
         "date": "2026-12-08T22:37:24+00:00"
       },
       {
-        "title": "東証寄り付き 日経平均は反落 一時900円安、米半導体株安で - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb3k2ZkRmSFd0WFo1ZkI3TVA3aW1xM1dJTmwxMTlZZE1ldEdqU29ZNFFfOFR6VnVhMVRKWjZyWmpaLWFyLUgydVZTcUpKQ05GTzZyVVpBWnFQVGdyeTgzeGxSbUJjTGFhRlFnWQ?oc=5",
-        "date": "2026-12-09T00:27:54+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-08T23:17:46+00:00"
       }
     ],
     "ai": [
@@ -216,73 +217,71 @@
     ],
     "gadget": [
       {
+        "title": "トンデモナイ感じがするけど科学的な話 4選",
+        "link": "https://www.gizmodo.jp/article/scientific-sugoi-stories-kzr/",
+        "date": "2026-12-09T02:35:00+00:00",
+        "body": "a36.txt"
+      },
+      {
         "title": "OLED搭載MacBook Proに画面のチラつき報告。Appleが調査開始でアクセシビリティ向上へ？",
         "link": "https://www.gizmodo.jp/article/2612-oled-macbook-pro-pwm-flicker-investigation/",
-        "date": "2026-12-09T02:15:00+00:00",
-        "body": "a36.txt"
+        "date": "2026-12-09T02:15:00+00:00"
       },
       {
         "title": "インテルから初の「Super」なグラボ、到来。お値段もスーパー…（涙）",
         "link": "https://www.gizmodo.jp/article/intel-arc-pro-b65-super_new-gpu/",
-        "date": "2026-12-09T02:00:00+00:00",
-        "body": "a37.txt"
+        "date": "2026-12-09T02:00:00+00:00"
       },
       {
         "title": "Geminiに新画像生成AI「Nano Banana 3」。進化したAI編集機能で“作り込み”がアツくなってる",
         "link": "https://www.gizmodo.jp/article/2612-nano-banana-3-image-generation/",
-        "date": "2026-12-09T01:30:00+00:00"
+        "date": "2026-12-09T01:30:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "安くて音がいい有線イヤホンの定番「final E1000」にUSB-Cモデル登場。とりあえず持っとくべきヤツだ",
         "link": "https://www.gizmodo.jp/article/final-e1000-usb-c/",
-        "date": "2026-12-09T01:00:00+00:00",
-        "body": "a39.txt"
+        "date": "2026-12-09T01:00:00+00:00"
       },
       {
         "title": "フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です",
         "link": "https://www.gizmodo.jp/article/2612-typixdeck-pro-handheld-pc/",
         "date": "2026-12-09T00:45:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "量子コンピューターvsビットコイン。すでに反撃は始まっていた",
         "link": "https://www.gizmodo.jp/article/2612-bitcoin-quantum-panic-countermeasures/",
         "date": "2026-12-08T23:30:00+00:00",
-        "body": "a41.txt"
+        "body": "a42.txt"
       },
       {
         "title": "ミラーレス一眼になるアクションカム。単焦点レンズにもほいほい付け替え",
         "link": "https://www.gizmodo.jp/article/insta360-ace-pro-3_mirrorless_action_cam/",
-        "date": "2026-12-08T23:00:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-08T23:00:00+00:00"
       },
       {
         "title": "テレビをつけたら、自分が主役。Googleが特許出願したAI番組。ここまで来たか",
         "link": "https://www.gizmodo.jp/article/2612-google-ai-personalized-tv-show-patent/",
         "date": "2026-12-08T22:45:00+00:00",
-        "body": "a43.txt"
+        "body": "a44.txt"
       },
       {
         "title": "北海道まるごとの電力を使う。SpaceXの超巨大AIデータセンター計画",
         "link": "https://www.gizmodo.jp/article/2612-spacex-ai-data-center-hokkaido-power/",
         "date": "2026-12-08T22:30:00+00:00",
-        "body": "a44.txt"
+        "body": "a45.txt"
       },
       {
         "title": "日本政府も見習って〜。英国でチケットの高額転売を許さない法規制が成立へ",
         "link": "https://www.gizmodo.jp/article/uk_ticket-resale_ban/",
         "date": "2026-12-08T22:00:00+00:00",
-        "body": "a45.txt"
+        "body": "a46.txt"
       },
       {
         "title": "第二次大戦期の超難解暗号マシン「エニグマ」に現代のAIが挑んでみた",
         "link": "https://www.gizmodo.jp/article/2612-ai-vs-enigma-code/",
-        "date": "2026-12-08T14:00:00+00:00"
-      },
-      {
-        "title": "位置情報システムで検知できない不審な船を、海鳥が音で監視",
-        "link": "https://www.gizmodo.jp/article/seabirds_monitoring_hidden_ships_by_sound/",
-        "date": "2026-12-08T13:30:00+00:00",
+        "date": "2026-12-08T14:00:00+00:00",
         "body": "a47.txt"
       }
     ],
@@ -456,7 +455,7 @@
     }
   },
   "index": {
-    "price": 59390.0,
+    "price": 59335.0,
     "prev": 59485.0,
     "points": [
       [
@@ -762,22 +761,29 @@
       ],
       [
         "12/09 11:35",
-        59350.0,
+        59345.0,
         59420.0,
         59420.0,
         59340.0
       ],
       [
-        "12/09 11:38",
-        59390.0,
-        59390.0,
-        59390.0,
-        59390.0
+        "12/09 11:40",
+        59335.0,
+        59345.0,
+        59375.0,
+        59330.0
+      ],
+      [
+        "12/09 11:42",
+        59335.0,
+        59335.0,
+        59335.0,
+        59335.0
       ]
     ]
   },
   "gold": {
-    "price": 3767.6,
+    "price": 3766.1,
     "prev": 3783.6,
     "points": [
       [
@@ -1083,22 +1089,29 @@
       ],
       [
         "12/09 11:35",
-        3766.9,
+        3765.2,
         3765.6,
         3769.0,
-        3764.6
+        3764.5
       ],
       [
-        "12/09 11:38",
-        3767.6,
-        3767.6,
-        3767.6,
-        3767.6
+        "12/09 11:40",
+        3765.9,
+        3764.5,
+        3766.6,
+        3763.3
+      ],
+      [
+        "12/09 11:43",
+        3766.1,
+        3766.1,
+        3766.1,
+        3766.1
       ]
     ]
   },
   "fx": {
-    "price": 160.892,
+    "price": 160.853,
     "prev": 160.703
   },
   "topix": {
