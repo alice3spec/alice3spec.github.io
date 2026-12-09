@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:03:21.858672+09:00",
+  "updated": "2026-12-10T06:08:10.677553+09:00",
   "feeds": {
     "kabu": [
       {
@@ -47,9 +47,9 @@
         "date": "2026-12-08T07:22:15+00:00"
       },
       {
-        "title": "日経平均終値6万円回復 米時間外でエヌビディア上昇、AI警戒は続く - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHdXE4UGZ1MkRVeTJ3RmY5bm9FemhyaXd6TnR3a1NZM3l6V2RqUWQ1NjdGSE93N3ZUcEVYbUhfOHZ4SDRsc3Z1MElnS3pmdWhlMVhuOURaaWo5Y3VYWHlOVlhnbmF5anVrMnBXNQ?oc=5",
-        "date": "2026-12-08T02:58:32+00:00"
+        "title": "（まとめ）日経平均は388円高の60,012円をつけ3営業日ぶりに反発 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10QUFwV3lCbjM4dmdWTmdWRVlvdzdFSldCQkxLRHNsOU1LZk45X2pyOWY0N1pFOUZyM1JsYzM0ODZ0UmZnQ0ZRS3ZsLXNwTVdDWFZpZtIBV0FVX3lxTE1kSjVDNWRNWHhiLUhlVkM3WHFnOUllVk5sTm1fa25wX29xRFFBZFVfOEFFS0xRLVN2VmZ2cFJaLUF4cUh0Z2ZtcWFjZmo1MkRtMGtLd3U2NA?oc=5",
+        "date": "2026-12-08T07:29:00+00:00"
       },
       {
         "title": "野村総合研究所が上場来高値、泉州電業は決算上振れ＆連続増配/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月9日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
@@ -461,7 +461,7 @@
     }
   },
   "index": {
-    "price": 60140.0,
+    "price": 60425.0,
     "prev": 59485.0,
     "points": [
       [
@@ -2272,22 +2272,29 @@
       ],
       [
         "12/10 05:50",
-        60180.0,
+        60160.0,
         60035.0,
         60210.0,
         60000.0
       ],
       [
-        "12/10 05:53",
-        60140.0,
-        60140.0,
-        60140.0,
-        60140.0
+        "12/10 05:55",
+        60420.0,
+        60205.0,
+        60440.0,
+        60170.0
+      ],
+      [
+        "12/10 05:58",
+        60425.0,
+        60425.0,
+        60425.0,
+        60425.0
       ]
     ]
   },
   "gold": {
-    "price": 3868.9,
+    "price": 3875.7,
     "prev": 3783.6,
     "points": [
       [
@@ -4126,22 +4133,29 @@
       ],
       [
         "12/10 05:50",
-        3868.9,
+        3866.8,
         3854.7,
         3870.9,
         3854.7
       ],
       [
-        "12/10 05:53",
-        3868.9,
-        3868.9,
-        3868.9,
-        3868.9
+        "12/10 05:55",
+        3876.1,
+        3866.9,
+        3877.6,
+        3865.3
+      ],
+      [
+        "12/10 05:58",
+        3875.7,
+        3875.7,
+        3875.7,
+        3875.7
       ]
     ]
   },
   "fx": {
-    "price": 161.097,
+    "price": 161.114,
     "prev": 160.703
   },
   "topix": {
