@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:23:18.716473+09:00",
+  "updated": "2026-12-10T02:28:15.249522+09:00",
   "feeds": {
     "kabu": [
       {
@@ -59,9 +59,9 @@
         "date": "2026-12-08T22:37:24+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-09T15:12:23+00:00"
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-09T13:19:46+00:00"
       }
     ],
     "ai": [
@@ -458,7 +458,7 @@
     }
   },
   "index": {
-    "price": 59995.0,
+    "price": 60040.0,
     "prev": 59485.0,
     "points": [
       [
@@ -1961,22 +1961,29 @@
       ],
       [
         "12/10 02:10",
-        59995.0,
+        60015.0,
         60020.0,
         60035.0,
         59970.0
       ],
       [
-        "12/10 02:12",
-        59995.0,
-        59995.0,
-        59995.0,
-        59995.0
+        "12/10 02:15",
+        60040.0,
+        60020.0,
+        60040.0,
+        60020.0
+      ],
+      [
+        "12/10 02:17",
+        60040.0,
+        60040.0,
+        60040.0,
+        60040.0
       ]
     ]
   },
   "gold": {
-    "price": 3807.8,
+    "price": 3807.4,
     "prev": 3783.6,
     "points": [
       [
@@ -3507,26 +3514,33 @@
       ],
       [
         "12/10 02:10",
-        3807.3,
+        3807.6,
         3806.4,
         3808.1,
         3805.7
       ],
       [
-        "12/10 02:13",
-        3807.8,
-        3807.8,
-        3807.8,
-        3807.8
+        "12/10 02:15",
+        3806.8,
+        3808.1,
+        3808.8,
+        3806.7
+      ],
+      [
+        "12/10 02:18",
+        3807.4,
+        3807.4,
+        3807.4,
+        3807.4
       ]
     ]
   },
   "fx": {
-    "price": 161.229,
+    "price": 161.214,
     "prev": 160.703
   },
   "topix": {
-    "price": 136.625,
+    "price": 136.635,
     "prev": 135.125
   },
   "ver": "v62"
