@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T13:33:11.446375+09:00",
+  "updated": "2026-12-09T13:38:12.213573+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "東証寄り付き 日経平均は反落 一時900円安、米半導体株安で - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb3k2ZkRmSFd0WFo1ZkI3TVA3aW1xM1dJTmwxMTlZZE1ldEdqU29ZNFFfOFR6VnVhMVRKWjZyWmpaLWFyLUgydVZTcUpKQ05GTzZyVVpBWnFQVGdyeTgzeGxSbUJjTGFhRlFnWQ?oc=5",
-        "date": "2026-12-09T00:27:54+00:00"
+        "title": "東証10時 日経平均は下げ渋り 非AI株には買いの動き - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpU1pyT0ZWaVdiSUhUNkZUc040cVFTckowSWcwRWl1Uk1rV1NXX3JMandIdUlsV3lEN3JTN1NuTy1CdTZBQTNDOGlkd2RWbzhZbVdpQXI5NHd1cnVUaWVBUXpaYXRUbFVKQkFhZg?oc=5",
+        "date": "2026-12-09T01:19:35+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記） - 株探",
@@ -13,9 +13,9 @@
         "date": "2026-12-09T02:31:23+00:00"
       },
       {
-        "title": "日経平均は反落、東エレクが1銘柄で約366円分押し下げ(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGJZNTNGRGsxUi1DMVhTc2t2SXpiUmdCa082QkRFODhkQS02MW5XQ2ZFX21IdGNUQ1pVdVRIV2tBT3N6cDdqaExoY2Z4MnpuQUZDdndOR3lwV29TSklzTVphRlBVMkJBVXJzemdfMUVqOWtDMmZsVFUtaWJ0RldwZWNUMWNVZ0U?oc=5",
-        "date": "2026-12-09T03:37:05+00:00"
+        "title": "日経平均は反落、米半導体株安が重しで6万円割れ／ランチタイムコメント(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFJ6aW9sZVNybmpOVnV5NllVZGFrNUs2REczLTluQ2JrQ1RtcGJlTnNNcW8yb0p2clBnMTZsQmw0dm9YYlZnQmFQMUhZcG5jYy0zcjVseGEwZXpSTTJRWmJzQ2hSVVZmNl9FbXA4d0lYTXU5MHZjaFYyZ25GT21vMVFjQzlNcW8?oc=5",
+        "date": "2026-12-09T03:21:23+00:00"
       },
       {
         "title": "【日本株】日経平均株価、ダブル底ではなくトリプル底か？225銘柄のパフォーマンスを検証 - マネクリ",
@@ -28,6 +28,11 @@
         "date": "2026-12-08T06:50:27+00:00"
       },
       {
+        "title": "日経平均株価、不安定な展開 米半導体株安で（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tQk5jSEJqcjZrZTBkNkxhUVQ5ZF9Ca0hiRmthbEd0VmwzUi12MUFTRHJpYzhMZTNCS0NHNkpOZDNwYkJUZ1BHcmNkT09lS1dOQTFVd2ZNQ0VTYWRCcW5vdTZJWUlVWWw4OGo3dA?oc=5",
+        "date": "2026-12-08T22:36:47+00:00"
+      },
+      {
         "title": "明日の株式相場に向けて＝エッジ・セキュリティーの伏流「バーコード関連」 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTWZRczRkQ2ZNcjNSaFI4XzNvVmRVWndSUzQzVUNkMTRiUW5fNFl6YXk4R2RfWHBZM1R6ZG1Gb0cwemFtU1FsdWdhRmJ5WlZfVWdXa0lOT1NwY3pZOEVZOQ?oc=5",
         "date": "2026-12-08T08:30:00+00:00"
@@ -38,24 +43,19 @@
         "date": "2026-12-09T02:32:56+00:00"
       },
       {
-        "title": "日経平均終値6万円回復 米時間外でエヌビディア上昇、AI警戒は続く - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHdXE4UGZ1MkRVeTJ3RmY5bm9FemhyaXd6TnR3a1NZM3l6V2RqUWQ1NjdGSE93N3ZUcEVYbUhfOHZ4SDRsc3Z1MElnS3pmdWhlMVhuOURaaWo5Y3VYWHlOVlhnbmF5anVrMnBXNQ?oc=5",
-        "date": "2026-12-08T02:58:32+00:00"
-      },
-      {
-        "title": "日経平均株価、27年末に2割高 アバディーン・ジャパンの荒川氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0aW5lb0ZlQ3RrbWxsN0hLUUdRREpkQzh2ay1rdV9maEp0Z0R4U0pxWkRHUVVjQVRSNk5LQWN1QkR4OVhYRUNNRnJLWVdMMzIxNGVtZy10aTRydTRGdkNKWDZwUUVmdmhoNUVuXw?oc=5",
-        "date": "2026-12-08T19:00:00+00:00"
-      },
-      {
         "title": "日経平均株価、反落 午前終値は573円安の5万9438円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00MTlnZzMzUVB2WjZRN3ZPSHoxSTJ0VTg4SWFjZUZITkYxZTc3SEgwUWpKYWVrZTJWYm5TMElmQ2RZa1R0S0dRQWVrTktFQ0Q4Tk5KSmNCal9fcGprM2Nhd1JCbldPYzhZdUtrZg?oc=5",
         "date": "2026-12-09T02:57:18+00:00"
       },
       {
-        "title": "日経平均株価、不安定な展開 米半導体株安で（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tQk5jSEJqcjZrZTBkNkxhUVQ5ZF9Ca0hiRmthbEd0VmwzUi12MUFTRHJpYzhMZTNCS0NHNkpOZDNwYkJUZ1BHcmNkT09lS1dOQTFVd2ZNQ0VTYWRCcW5vdTZJWUlVWWw4OGo3dA?oc=5",
-        "date": "2026-12-08T22:37:24+00:00"
+        "title": "日経平均終値6万円回復 米時間外でエヌビディア上昇、AI警戒は続く - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHdXE4UGZ1MkRVeTJ3RmY5bm9FemhyaXd6TnR3a1NZM3l6V2RqUWQ1NjdGSE93N3ZUcEVYbUhfOHZ4SDRsc3Z1MElnS3pmdWhlMVhuOURaaWo5Y3VYWHlOVlhnbmF5anVrMnBXNQ?oc=5",
+        "date": "2026-12-08T02:58:32+00:00"
+      },
+      {
+        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で下げ幅広げる - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80X1hWXzZESlpNdm1DTHZwejYxMXF5QVpObVZsbXczSmR6MTBVVENvdTlBUE95QTYzZWcxZF96NS1LaGFKNHZkbUlTeUJ3OEZ2dlEyRTdLRnR5SUEtMmdOVQ?oc=5",
+        "date": "2026-12-09T03:32:00+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -90,7 +90,8 @@
       {
         "title": "Gemini Notebookに「マンガ作成機能」　絵柄の指定可能、生成後の修正も　Nano Banana 3活用",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/",
-        "date": "2026-12-09T02:39:28+00:00"
+        "date": "2026-12-09T02:39:28+00:00",
+        "body": "a16.txt"
       },
       {
         "title": "“ChatGPT専用メアド”取得可能に　「dots」が送受信を代理　有料ユーザー向け",
@@ -101,7 +102,8 @@
       {
         "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
         "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-        "date": "2026-12-08T23:45:00+00:00"
+        "date": "2026-12-08T23:45:00+00:00",
+        "body": "a18.txt"
       },
       {
         "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
@@ -129,7 +131,8 @@
       {
         "title": "みずほ証券、PHP脆弱性対応に「Devin」活用、数日かかる調査を38分で　日本でも広がる「AI駆動開発」",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
-        "date": "2026-12-08T22:00:00+00:00"
+        "date": "2026-12-08T22:00:00+00:00",
+        "body": "a23.txt"
       }
     ],
     "it": [
@@ -166,8 +169,7 @@
       {
         "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
         "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-        "date": "2026-12-08T23:45:00+00:00",
-        "body": "a29.txt"
+        "date": "2026-12-08T23:45:00+00:00"
       },
       {
         "title": "メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス",
@@ -178,7 +180,8 @@
       {
         "title": "Anthropic、「Claude」での暗号解読を禁止",
         "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
-        "date": "2026-12-08T22:32:55+00:00"
+        "date": "2026-12-08T22:32:55+00:00",
+        "body": "a31.txt"
       },
       {
         "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言　2027年上半期の法制化を要請",
@@ -292,9 +295,9 @@
         "body": "a49.txt"
       },
       {
-        "title": "広島の歯科医院で発砲か 2人死亡",
-        "link": "https://news.yahoo.co.jp/pickup/6605558?source=rss",
-        "date": "2026-12-09T02:00:59+00:00",
+        "title": "広島2人死亡 1人が院長撃ち自殺か",
+        "link": "https://news.yahoo.co.jp/pickup/6605582?source=rss",
+        "date": "2026-12-09T04:33:54+00:00",
         "body": "a50.txt"
       },
       {
@@ -449,7 +452,7 @@
     }
   },
   "index": {
-    "price": 59285.0,
+    "price": 59310.0,
     "prev": 59485.0,
     "points": [
       [
@@ -531,7 +534,7 @@
       ],
       [
         "12/09 08:55",
-        59225.0,
+        59220.0,
         59145.0,
         59250.0,
         59145.0
@@ -539,7 +542,7 @@
       [
         "12/09 09:00",
         59290.0,
-        59240.0,
+        59215.0,
         59305.0,
         59100.0
       ],
@@ -902,28 +905,35 @@
       ],
       [
         "12/09 13:20",
-        59295.0,
+        59320.0,
         59320.0,
         59320.0,
         59280.0
       ],
       [
-        "12/09 13:23",
-        59285.0,
-        59285.0,
-        59285.0,
-        59285.0
+        "12/09 13:25",
+        59310.0,
+        59310.0,
+        59310.0,
+        59310.0
+      ],
+      [
+        "12/09 13:27",
+        59310.0,
+        59310.0,
+        59310.0,
+        59310.0
       ]
     ]
   },
   "gold": {
-    "price": 3806.7,
+    "price": 3805.2,
     "prev": 3783.6,
     "points": [
       [
         "12/09 08:00",
         3780.4,
-        3784.9,
+        3783.6,
         3785.9,
         3779.1
       ],
@@ -1007,7 +1017,7 @@
       [
         "12/09 09:00",
         3777.3,
-        3776.2,
+        3776.1,
         3780.0,
         3775.4
       ],
@@ -1070,7 +1080,7 @@
       [
         "12/09 09:45",
         3793.8,
-        3792.9,
+        3792.8,
         3796.1,
         3792.5
       ],
@@ -1084,14 +1094,14 @@
       [
         "12/09 09:55",
         3786.3,
-        3793.3,
+        3793.2,
         3793.3,
         3786.0
       ],
       [
         "12/09 10:00",
         3790.9,
-        3786.4,
+        3786.7,
         3796.1,
         3784.2
       ],
@@ -1105,7 +1115,7 @@
       [
         "12/09 10:10",
         3777.7,
-        3775.3,
+        3775.5,
         3778.0,
         3771.2
       ],
@@ -1125,7 +1135,7 @@
       ],
       [
         "12/09 10:25",
-        3779.2,
+        3778.6,
         3779.0,
         3783.7,
         3777.8
@@ -1133,14 +1143,14 @@
       [
         "12/09 10:30",
         3776.1,
-        3778.6,
+        3778.7,
         3780.8,
         3774.9
       ],
       [
         "12/09 10:35",
         3773.5,
-        3776.6,
+        3776.1,
         3776.9,
         3771.9
       ],
@@ -1167,7 +1177,7 @@
       ],
       [
         "12/09 10:55",
-        3770.0,
+        3769.6,
         3765.1,
         3770.2,
         3764.0
@@ -1175,7 +1185,7 @@
       [
         "12/09 11:00",
         3774.7,
-        3769.5,
+        3769.6,
         3780.6,
         3765.8
       ],
@@ -1196,7 +1206,7 @@
       [
         "12/09 11:15",
         3769.2,
-        3774.0,
+        3774.9,
         3776.9,
         3768.6
       ],
@@ -1217,7 +1227,7 @@
       [
         "12/09 11:30",
         3766.2,
-        3771.4,
+        3771.2,
         3775.6,
         3763.4
       ],
@@ -1231,7 +1241,7 @@
       [
         "12/09 11:40",
         3762.4,
-        3764.5,
+        3764.3,
         3766.6,
         3760.5
       ],
@@ -1252,7 +1262,7 @@
       [
         "12/09 11:55",
         3776.9,
-        3773.8,
+        3773.9,
         3779.0,
         3773.8
       ],
@@ -1266,7 +1276,7 @@
       [
         "12/09 12:05",
         3789.3,
-        3784.5,
+        3784.8,
         3791.0,
         3783.8
       ],
@@ -1280,14 +1290,14 @@
       [
         "12/09 12:15",
         3794.6,
-        3793.3,
+        3793.5,
         3799.2,
         3792.8
       ],
       [
         "12/09 12:20",
         3792.1,
-        3794.3,
+        3794.8,
         3796.5,
         3789.2
       ],
@@ -1307,7 +1317,7 @@
       ],
       [
         "12/09 12:35",
-        3798.7,
+        3798.4,
         3792.7,
         3800.0,
         3792.1
@@ -1322,14 +1332,14 @@
       [
         "12/09 12:45",
         3800.2,
-        3800.1,
+        3800.5,
         3801.6,
         3798.0
       ],
       [
         "12/09 12:50",
         3800.0,
-        3799.6,
+        3799.4,
         3800.6,
         3798.2
       ],
@@ -1357,7 +1367,7 @@
       [
         "12/09 13:10",
         3807.6,
-        3804.6,
+        3804.8,
         3809.1,
         3804.1
       ],
@@ -1370,22 +1380,29 @@
       ],
       [
         "12/09 13:20",
-        3808.5,
+        3807.8,
         3806.5,
         3808.7,
         3805.0
       ],
       [
-        "12/09 13:23",
-        3806.7,
-        3806.7,
-        3806.7,
-        3806.7
+        "12/09 13:25",
+        3805.9,
+        3807.9,
+        3807.9,
+        3804.9
+      ],
+      [
+        "12/09 13:28",
+        3805.2,
+        3805.2,
+        3805.2,
+        3805.2
       ]
     ]
   },
   "fx": {
-    "price": 160.954,
+    "price": 160.953,
     "prev": 160.703
   },
   "topix": {
