@@ -1,11 +1,89 @@
-宮崎県知事選告示 3人が立候補
-*   死亡陸尉 私的訓練後自力で歩けず
-*   私的訓練 3尉の遺族ら「つらい」
-*   死亡の歯科院長 胸1発撃たれたか
-*   広島発砲 予約せず歯科医院訪問か
-*   8階から誤って転落したか 6歳死亡
-*   担任にゴキブリと呼ばれ 市を提訴
+日常のお供にAI搭載のコンパニオン・ロボ。でも見た目がなぁ…
 
-## アクセスランキング（地域）
+Dec 10,2026 14:00
 
-## 動画アクセスランキング
+岡本玄介 ( GIZMODOライター )
+
+Image: Realbotix LLC
+
+リアル世界の『ミーガン』か？
+
+SFやマンガではありがちですが、ロボットとAIの頭脳は相性がバツグン。言語処理能力が高いのでコミュニケーションがとれ、口頭での命令に従って身体を動かす技術はもう実現しています。しかし今現在、多くのロボは工場などでの労働や家事手伝い用ばかり。AIは画面の中でテキストだけのやりとりに終始しています。
+
+そんな中、近年はAI搭載の胸像ロボというジャンルも確立しつつあります。肉体労働はせずデスクに置けば会話の相手になり、仕事でも秘書として活躍が期待されます。
+
+## 個性豊かな4体のヒューマノイド
+
+Realbotixの「Series 1 Humanoid」は、デスクトップ型の胸像型と人間同様の手足を持つ立像型ヒューマノイド。女性型は金髪のアリアと黒髪のミラ、男性型は白人風のデイヴとエキゾチックなアマールの計4タイプが作られています。
+
+Image: Realbotix LLC
+
+アリアは明るく前向きで人々を応援する性格。ミラは共感力と思いやりがある優しい性格。デイヴは洞察力が鋭くユーモアで親しみやすく、アマールは大胆で頼りがい＋安心感と信頼感がある性格に設定されています。
+
+彼らは高齢者の介護に使えば会話によるお世話や、日々の安否確認に最適。ホテルや会社の受付け、会議のプレゼン、教育現場では先生の代わりに授業を行なうなんてこともできます。その間、負担が減った人間は別の仕事に集中できるのも利点です。
+
+> 📢 NEWS RELEASE: #Realbotix has partnered with Bloom Procurement Services to launch a UK pilot deploying socially assistive #robots in Northeast England care settings to combat loneliness and improve wellbeing among elderly residents. As an accredited supplier in Bloom’s marketplace, we now have a compliant route to UK public sector contracts while the evidence-based pilot evaluates engagement, cognitive health indicators, staff feedback, and quality-of-life impact. Read the full news release: https://t.co/WJQCuWBy4B 🇨🇦 #TSXV: #XBOT $XBOT.V 🇺🇸 #OTCQB: #XBOTF #EmbodiedAI #PhysicalAI #AgingCare #AIforGood #HumanoidRobots
+>
+> — Realbotix (@RealbotixCorp) July 7, 2026
+
+## 動きも喋りも人間のよう
+
+彼らは頭部と眼球が動き、まぶたと口が開閉してリアリスティック。喋りも自然です。
+
+> What you say is only part of the exchange. With the optional Vinci Vision System, #Realbotix Series 1 can use what it sees to make sense of your question. It can also make eye contact during a conversation. Watch to learn how #Vinci brings listening and visual attention together. Discover Realbotix Series 1: https://t.co/XsSOFvb8Yc 🇨🇦 #TSXV: #XBOT $XBOT.V 🇺🇸 #OTCQB: #XBOTF
+>
+> — Realbotix (@RealbotixCorp) November 27, 2026
+
+> Aria's introduction gives you a feel for the personality behind Series 1. Expressive, conversational, and designed to make every interaction feel more human. For a limited time this Black Friday, reserve Series 1 with a $199 deposit and get your first 12 months of the Base AI plan free, a $239.88 value. Offer runs November 24–December 2 (11:59 PM PT). Reserve yours: https://t.co/na2HR6UlIF 🇨🇦 #TSXV: #XBOT $XBOT.V 🇺🇸 #OTCQB: #XBOTF #RealbotixSeries1 #BlackFridayOffer #BlackFriday #PhysicalAI
+>
+> — Realbotix (@RealbotixCorp) November 26, 2026
+
+100カ国以上の言語を操れると謳っていますが、日本語を聞くとアクセントがヘン。来日1年目の留学生みたいです。
+
+> A multilingual audience calls for technology that can meet people in their language. In this video, Aria switches between Japanese and Mandarin during a conversation with an influencer. #Realbotix robots support more than 100 languages, expanding their potential across international hospitality, retail, events, and other customer-facing environments. Discover our technology: https://t.co/RApSVpqBjX 🇨🇦 #TSXV: #XBOT $XBOT.V 🇺🇸 #OTCQB: #XBOTF #embodiedAI #physicalAI #socialrobots #multilingualrobot
+>
+> — Realbotix (@RealbotixCorp) September 22, 2026
+
+## アプリと連携
+
+専用アプリでは動き方や性格、AIプランのの変更などが行なえます。デュアルカメラのVinciヴィジョン・システムで見たデータはクラウドではなくアプリに保存。共有もされません。4つのマイクとスピーカーで行なった会話もまた、録音や保存せず。プライバシーが守られて安心です。
+
+眼球は白目に血管が描かれるリアルっぷり。こんなところもこだわるんですね。
+
+Advertisement
+
+## 不気味の谷は感じる？
+
+人間に似せようとした結果、生じた微妙なコレジャナイ感は「不気味の谷現象」と呼ばれます。「Series 1 Humanoid」は不気味の谷というより、バタ臭さが気になりますけどね。なんとなくホラー映画『ミーガン』を思い出させます。
+
+ちなみに最近のカンフーロボや家事手伝いロボたちは、どれも顔ナシでその懸念はナシ。卓上型になったお喋りロボ「アメカ」は、表情豊かだけど顔が全部グレーで違和感。端正な顔立ちの「Origin M1」は超リアルだけど顔だけ。やっぱSFアニメ風が正解なんですかね？
+
+## 「CES 2027」で会える
+
+胸像型は1万1950ドル（約190万円）で立像型は5万9950ドル（約958万円）。視線を合わせ会話の相手を認識するVinciヴィジョン・システムは2万4950ドル（約399万円）で追加ができます。初期ロットは胸像型が225体、立像型が25体のみ販売とのことです。高いけど売れますかねぇ？
+
+ラス・ヴェガスで製造されている「Series 1 Humanoid」は、2027年1月に現地で開催される世界最大級のテクノロジー見本市「CES 2027」にお目見えの予定です。
+
+Source: Instagram, X, Realbotix LLC via NEW ATLAS
+
+Advertisement
+
+Advertisement
+
+Advertisement
+
+#NEO DIY#NEOヘルスケア#iPhone Duo#サイバーセキュリティ#ギズマート#20 YEARS OF GIZMODO JAPAN
+
+### Ranking
+
+Daily
+
+Weekly
+
+Monthly
+
+Amazon
+
+1. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 45,3322. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 31,3953. 量子コンピューターvsビットコイン。すでに反撃は始まっていた Dec 9,2026 08:30 14,6994. BlackBerryが帰ってきた？物理キーボード搭載スマホ「Titan 2 Elite」日本で発売開始 Dec 9,2026 13:00 14,9415. セロハンテープやマステが磁石で垂直にくっつく。ミニマルなマルチテープカッター Dec 8,2026 20:15 11,389
+
+1. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 131,5972. スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先 Dec 4,2026 22:00 54,0113. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 45,3324. 新品なのにマルウェア入りAn
