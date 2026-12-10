@@ -1,70 +1,46 @@
-日常のお供にAI搭載のコンパニオン・ロボ。でも見た目がなぁ…
+斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場
 
-Dec 10,2026 14:00
+Dec 10,2026 14:45 11,522
 
-岡本玄介 ( GIZMODOライター )
+Photo: Nomadic
 
-Image: Realbotix LLC
+鳥みたいに、電線にとまって充電します。
 
-リアル世界の『ミーガン』か？
+ドイツ・ミュンヘンに拠点を置くNomadicが開発した、重さ約4kgの「NOMAD」。電線の上で充電しながら、線の温度や揺れを調べる「自己充電式ドローン」です。
 
-SFやマンガではありがちですが、ロボットとAIの頭脳は相性がバツグン。言語処理能力が高いのでコミュニケーションがとれ、口頭での命令に従って身体を動かす技術はもう実現しています。しかし今現在、多くのロボは工場などでの労働や家事手伝い用ばかり。AIは画面の中でテキストだけのやりとりに終始しています。
+飛行中の送電線点検ドローン「NOMAD」。
 
-そんな中、近年はAI搭載の胸像ロボというジャンルも確立しつつあります。肉体労働はせずデスクに置けば会話の相手になり、仕事でも秘書として活躍が期待されます。
+Photo: Nomadic
 
-## 個性豊かな4体のヒューマノイド
+まずは、こちらの動画をどうぞ。
 
-Realbotixの「Series 1 Humanoid」は、デスクトップ型の胸像型と人間同様の手足を持つ立像型ヒューマノイド。女性型は金髪のアリアと黒髪のミラ、男性型は白人風のデイヴとエキゾチックなアマールの計4タイプが作られています。
+充電の仕方は、こうです。まず、操縦士がドローンを目的の区間まで飛ばします。目的の区間に着くと、ドローンは自動で送電線をつかんでとまり、充電を始めます。
 
-Image: Realbotix LLC
+Photo: Nomadic
 
-アリアは明るく前向きで人々を応援する性格。ミラは共感力と思いやりがある優しい性格。デイヴは洞察力が鋭くユーモアで親しみやすく、アマールは大胆で頼りがい＋安心感と信頼感がある性格に設定されています。
+高圧送電線にとまった点検ドローン「NOMAD」。電線の周りにできる磁場を利用し、その場で充電できる。
 
-彼らは高齢者の介護に使えば会話によるお世話や、日々の安否確認に最適。ホテルや会社の受付け、会議のプレゼン、教育現場では先生の代わりに授業を行なうなんてこともできます。その間、負担が減った人間は別の仕事に集中できるのも利点です。
+充電に使うのは、電気が流れると送電線の周りにできる磁場。スマホのワイヤレス充電と同じように、磁場を使って電力を受け取ります。電気を送っているその線が、ドローンにとっては充電器になっちゃうんです。
 
-> 📢 NEWS RELEASE: #Realbotix has partnered with Bloom Procurement Services to launch a UK pilot deploying socially assistive #robots in Northeast England care settings to combat loneliness and improve wellbeing among elderly residents. As an accredited supplier in Bloom’s marketplace, we now have a compliant route to UK public sector contracts while the evidence-based pilot evaluates engagement, cognitive health indicators, staff feedback, and quality-of-life impact. Read the full news release: https://t.co/WJQCuWBy4B 🇨🇦 #TSXV: #XBOT $XBOT.V 🇺🇸 #OTCQB: #XBOTF #EmbodiedAI #PhysicalAI #AgingCare #AIforGood #HumanoidRobots
->
-> — Realbotix (@RealbotixCorp) July 7, 2026
+## とまったまま、電線の熱や揺れも計測しちゃう
 
-## 動きも喋りも人間のよう
+充電中、NOMADは電線がどれくらい熱くなっているか、風でどれくらい揺れているかも測ります。
 
-彼らは頭部と眼球が動き、まぶたと口が開閉してリアリスティック。喋りも自然です。
+林の上を通る送電線に、複数のNOMADがとまって計測
 
-> What you say is only part of the exchange. With the optional Vinci Vision System, #Realbotix Series 1 can use what it sees to make sense of your question. It can also make eye contact during a conversation. Watch to learn how #Vinci brings listening and visual attention together. Discover Realbotix Series 1: https://t.co/XsSOFvb8Yc 🇨🇦 #TSXV: #XBOT $XBOT.V 🇺🇸 #OTCQB: #XBOTF
->
-> — Realbotix (@RealbotixCorp) November 27, 2026
+Photo: Nomadic
 
-> Aria's introduction gives you a feel for the personality behind Series 1. Expressive, conversational, and designed to make every interaction feel more human. For a limited time this Black Friday, reserve Series 1 with a $199 deposit and get your first 12 months of the Base AI plan free, a $239.88 value. Offer runs November 24–December 2 (11:59 PM PT). Reserve yours: https://t.co/na2HR6UlIF 🇨🇦 #TSXV: #XBOT $XBOT.V 🇺🇸 #OTCQB: #XBOTF #RealbotixSeries1 #BlackFridayOffer #BlackFriday #PhysicalAI
->
-> — Realbotix (@RealbotixCorp) November 26, 2026
+同じ送電線でも、区間によって風の当たり方や部品の状態は違いますよね。電力会社は、ドローンから送られたデータをもとに、電線に異変がないか、今の状態でどれくらい電気を送れるかを判断します。
 
-100カ国以上の言語を操れると謳っていますが、日本語を聞くとアクセントがヘン。来日1年目の留学生みたいです。
+山あいの送電線の近くを飛ぶ、点検ドローン「NOMAD」。
 
-> A multilingual audience calls for technology that can meet people in their language. In this video, Aria switches between Japanese and Mandarin during a conversation with an influencer. #Realbotix robots support more than 100 languages, expanding their potential across international hospitality, retail, events, and other customer-facing environments. Discover our technology: https://t.co/RApSVpqBjX 🇨🇦 #TSXV: #XBOT $XBOT.V 🇺🇸 #OTCQB: #XBOTF #embodiedAI #physicalAI #socialrobots #multilingualrobot
->
-> — Realbotix (@RealbotixCorp) September 22, 2026
+Photo: Nomadic
 
-## アプリと連携
+Nomadicによると、NOMADはすでにドイツの電力網で使われています。同社のドローンが通電中の送電線にとまって稼働した時間は、合計で2万時間を超えるそうです。
 
-専用アプリでは動き方や性格、AIプランのの変更などが行なえます。デュアルカメラのVinciヴィジョン・システムで見たデータはクラウドではなくアプリに保存。共有もされません。4つのマイクとスピーカーで行なった会話もまた、録音や保存せず。プライバシーが守られて安心です。
+さらに、Nomadicは600万ドル（約9億5600万円）を調達。2027年には、電力会社が運用拠点から指示を出し、ドローンを次に点検したい区間へ移動させられるようにする計画です。
 
-眼球は白目に血管が描かれるリアルっぷり。こんなところもこだわるんですね。
-
-Advertisement
-
-## 不気味の谷は感じる？
-
-人間に似せようとした結果、生じた微妙なコレジャナイ感は「不気味の谷現象」と呼ばれます。「Series 1 Humanoid」は不気味の谷というより、バタ臭さが気になりますけどね。なんとなくホラー映画『ミーガン』を思い出させます。
-
-ちなみに最近のカンフーロボや家事手伝いロボたちは、どれも顔ナシでその懸念はナシ。卓上型になったお喋りロボ「アメカ」は、表情豊かだけど顔が全部グレーで違和感。端正な顔立ちの「Origin M1」は超リアルだけど顔だけ。やっぱSFアニメ風が正解なんですかね？
-
-## 「CES 2027」で会える
-
-胸像型は1万1950ドル（約190万円）で立像型は5万9950ドル（約958万円）。視線を合わせ会話の相手を認識するVinciヴィジョン・システムは2万4950ドル（約399万円）で追加ができます。初期ロットは胸像型が225体、立像型が25体のみ販売とのことです。高いけど売れますかねぇ？
-
-ラス・ヴェガスで製造されている「Series 1 Humanoid」は、2027年1月に現地で開催される世界最大級のテクノロジー見本市「CES 2027」にお目見えの予定です。
-
-Source: Instagram, X, Realbotix LLC via NEW ATLAS
+Source: Nomadic（資金調達発表）, Nomadic（製品ページ）, Foundamental, 日本銀行（円換算）
 
 Advertisement
 
@@ -84,6 +60,44 @@ Monthly
 
 Amazon
 
-1. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 45,4102. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 33,2903. 量子コンピューターvsビットコイン。すでに反撃は始まっていた Dec 9,2026 08:30 15,0834. BlackBerryが帰ってきた？物理キーボード搭載スマホ「Titan 2 Elite」日本で発売開始 Dec 9,2026 13:00 15,5095. セロハンテープやマステが磁石で垂直にくっつく。ミニマルなマルチテープカッター Dec 8,2026 20:15 11,424
+1. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 45,4572. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 34,4753. 量子コンピューターvsビットコイン。すでに反撃は始まっていた Dec 9,2026 08:30 15,3864. BlackBerryが帰ってきた？物理キーボード搭載スマホ「Titan 2 Elite」日本で発売開始 Dec 9,2026 13:00 15,9075. セロハンテープやマステが磁石で垂直にくっつく。ミニマルなマルチテープカッター Dec 8,2026 20:15 11,448
 
-1. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 131,6182. スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先 Dec 4,2026 22:00 54,0173. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 45,4104. 新品なのにマルウェア入りAn
+1. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 131,6242. スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先 Dec 4,2026 22:00 54,0263. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 45,4574. 新品なのにマルウェア入りAndroidが急増中。買う前に確認しておきたいこと Dec 6,2026 20:30 44,4045. ゲームボーイのカセットを音楽カセットに変えるスピーカー、ついに販売スタート Dec 3,2026 07:00 35,874
+
+1. 地球に「第2の月」が誕生 Nov 10,2026 21:15 381,8202. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 198,8823. アプリから“火をつけられる”スマホが発売 Nov 9,2026 17:00 140,8954. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 131,6245. ネジ止めすら不要。アンカー「Windows Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 111,665
+
+PR
+
+## Latest
+
+#NEO DIY#NEOヘルスケア#iPhone Duo#サイバーセキュリティ#ギズマート#20 YEARS OF GIZMODO JAPAN
+
+### Ranking
+
+Daily
+
+Weekly
+
+Monthly
+
+Amazon
+
+1. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 45,4572. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 34,4753. 量子コンピューターvsビットコイン。すでに反撃は始まっていた Dec 9,2026 08:30 15,3864. BlackBerryが帰ってきた？物理キーボード搭載スマホ「Titan 2 Elite」日本で発売開始 Dec 9,2026 13:00 15,9075. セロハンテープやマステが磁石で垂直にくっつく。ミニマルなマルチテープカッター Dec 8,2026 20:15 11,448
+
+1. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 131,6242. スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先 Dec 4,2026 22:00 54,0263. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 45,4574. 新品なのにマルウェア入りAndroidが急増中。買う前に確認しておきたいこと Dec 6,2026 20:30 44,4045. ゲームボーイのカセットを音楽カセットに変えるスピーカー、ついに販売スタート Dec 3,2026 07:00 35,874
+
+1. 地球に「第2の月」が誕生 Nov 10,2026 21:15 381,8202. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 198,8823. アプリから“火をつけられる”スマホが発売 Nov 9,2026 17:00 140,8954. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 131,6245. ネジ止めすら不要。アンカー「Windows Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 111,665
+
+PR
+
+## Review
+
+## Sale
+
+© 2026 Mediagene Inc.
+
+運営会社媒体資料のお問い合わせ
+
+プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
+
+FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail JapanSirabeeMachi-yaCoSTORYギズ屋台
