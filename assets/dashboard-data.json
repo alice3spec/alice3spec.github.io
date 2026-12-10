@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-10T13:43:22.359967+09:00",
+  "updated": "2026-12-10T13:53:11.453412+09:00",
   "feeds": {
     "kabu": [
+      {
+        "title": "日経平均、反発で始まる 一時6万円台 米半導体株高で買い先行 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ba2hBNGpxWW91SU9acnVLZnVOdGUtNS1kRjlvYXVpM2UyaVZJQTRwU2R4d2Y2a2xDQUc4UVJNZkpxRk1WZmhJcU95ZktaMGJYeWxGZTZHbkY0LXV5STl2ZDFWR3JycnBLLTJXaw?oc=5",
+        "date": "2026-12-10T00:14:06+00:00"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SDJTRGM4dVoxZVNyU2U4R0twMWxwaFdpemdvVEZ5R3ZrRlF1cEFyUmpEUzJrTDZVUWsxdHpsSDQ1MElNM1E0aWpGcmJITndnM3QtaXlrX3J6S1ZzTHFOUw?oc=5",
+        "date": "2026-12-08T23:17:14+00:00"
+      },
+      {
+        "title": "〔東京株式〕伸び悩む＝一時1000円超高も戻り売り（10日前場中盤）(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXRUd3RDcWxwV0JnX2gtSHZJTWp1R040LUVtc0VwQmg0STJxVGZGZXNsX2FYWUhqVjlSMUZsblVUUWNINGJBZXJsQ2N6emp0SFZhLVBOa3lkczVPcWQ1OW80N1FZNWhDeXZLaFF0aldpZkNqbEE5ckRwZ3hBMGFvdUNxSWVfMG8?oc=5",
+        "date": "2026-12-10T01:29:06+00:00"
+      },
       {
         "title": "日経平均株価、不安定な展開 米半導体株安で（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tQk5jSEJqcjZrZTBkNkxhUVQ5ZF9Ca0hiRmthbEd0VmwzUi12MUFTRHJpYzhMZTNCS0NHNkpOZDNwYkJUZ1BHcmNkT09lS1dOQTFVd2ZNQ0VTYWRCcW5vdTZJWUlVWWw4OGo3dA?oc=5",
@@ -18,24 +33,9 @@
         "date": "2026-12-09T07:21:00+00:00"
       },
       {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月9日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43SDJTRGM4dVoxZVNyU2U4R0twMWxwaFdpemdvVEZ5R3ZrRlF1cEFyUmpEUzJrTDZVUWsxdHpsSDQ1MElNM1E0aWpGcmJITndnM3QtaXlrX3J6S1ZzTHFOUw?oc=5",
-        "date": "2026-12-08T23:17:14+00:00"
-      },
-      {
-        "title": "日経平均は反発、FOMC通過で買い先行も米株先物安で伸び悩む／ランチタイムコメント(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjBsYXJzaWJKTTFYZnRaSkhtbEhBLVlscFNqakR1ZVlwNVVpZmVOYnhJM29SUU9TeFV6U1lPVmw4Z2dzNWVrbUc3WEFwbGw5R1R1ZW9RZlZiTWozVTN1RnFjRTd5enFpeHA5X2F4WTh0dnU4SC0yU0Z2Umw3dC1RMVhUeVVVQVE?oc=5",
-        "date": "2026-12-10T03:13:42+00:00"
-      },
-      {
         "title": "日経平均株価はやがて最高値更新へ | 藤代 宏一 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUSGFNamVieTFXS2k1ekVpQWVZMTI2Z0ZwQ0Y1VDdYTUNaMGd4TkI2VFpWU25Qd2xQT2wzMzVBb2JjbmNCcS1aSnZZNzhqRjQ0cjRMUFMxdjgyUjA?oc=5",
         "date": "2026-12-08T06:50:27+00:00"
-      },
-      {
-        "title": "東証後場寄り 日経平均が強含み アドテストなどが再び上昇 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzYjdWRVVtMUhCTFNpWlZiNGszdHBTVmNZQXFFOHdZWkRFeW5QVU5LYXJQaWtPclJCT3lJaXZRUlViaGJhSm9sOTZNenpucXoyMVFjelVza0tiSnVqWTdoaDVUZjlOWFdnbVBwUw?oc=5",
-        "date": "2026-12-10T04:02:18+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝乱調相場で異彩、冬咲きの「量子周辺株」 - 株探",
@@ -48,14 +48,14 @@
         "date": "2026-12-09T23:00:00+00:00"
       },
       {
-        "title": "東証前引け 日経平均が反発、一時6万円台 米報道で下げる場面も - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LUFEyZkEzWkVtaUlyTVotU25SMERJNXBSQnQ4UzBkMERka0RhVU9wWWpyUk53eWF6Z1U4c0hxek9PdlRQRXFYRDhnaUpqVWZrY0ZlSGc3ZldFeUNRVm1GeTRCUVJoMDM5Yi1rSQ?oc=5",
-        "date": "2026-12-10T03:05:47+00:00"
+        "title": "東証後場寄り 日経平均が強含み アドテストなどが再び上昇 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzYjdWRVVtMUhCTFNpWlZiNGszdHBTVmNZQXFFOHdZWkRFeW5QVU5LYXJQaWtPclJCT3lJaXZRUlViaGJhSm9sOTZNenpucXoyMVFjelVza0tiSnVqWTdoaDVUZjlOWFdnbVBwUw?oc=5",
+        "date": "2026-12-10T04:02:18+00:00"
       },
       {
-        "title": "〔東京株式〕伸び悩む＝一時1000円超高も戻り売り（10日前場中盤）(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbXRUd3RDcWxwV0JnX2gtSHZJTWp1R040LUVtc0VwQmg0STJxVGZGZXNsX2FYWUhqVjlSMUZsblVUUWNINGJBZXJsQ2N6emp0SFZhLVBOa3lkczVPcWQ1OW80N1FZNWhDeXZLaFF0aldpZkNqbEE5ckRwZ3hBMGFvdUNxSWVfMG8?oc=5",
-        "date": "2026-12-10T01:29:06+00:00"
+        "title": "日本株ADR9日、ほぼ全面安 みずほFGや三菱UFJ下落 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WOFltTzJZYURyS2xLMTctMXZFOVJkanA3WGQ3NWFvWm5qaFNvWTlUMjdCSjFmTGFpYm02TWpPaTRxN1gwNUp5X1VaTm40RzZyUFZSOGViNjR5N1otdzhVellIODZVNDJ6YmpVQQ?oc=5",
+        "date": "2026-12-09T21:22:21+00:00"
       },
       {
         "title": "１０日の東京株式市場見通し＝半導体買い戻しで日経平均６万円回復へ(ウエルスアドバイザー) - Yahoo!ファイナンス",
@@ -133,7 +133,8 @@
       {
         "title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
         "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
-        "date": "2026-12-09T04:00:00+00:00"
+        "date": "2026-12-09T04:00:00+00:00",
+        "body": "a23.txt"
       }
     ],
     "it": [
@@ -212,28 +213,33 @@
     ],
     "gadget": [
       {
+        "title": "NVIDIAのジェンスン・フアンCEO、年間のお給料は1ドルに…",
+        "link": "https://www.gizmodo.jp/article/2612-nvidia-ceo-jensen-huang-salary-1-dollar/",
+        "date": "2026-12-10T04:40:00+00:00",
+        "body": "a36.txt"
+      },
+      {
         "title": "小さく、軽く、目標はでかく。スズキ、空飛ぶクルマ累計1万機と無人EV年1万台へ",
         "link": "https://www.gizmodo.jp/article/2612-suzuki-flying-car-ev-2040/",
         "date": "2026-12-10T04:15:00+00:00",
-        "body": "a36.txt"
+        "body": "a37.txt"
       },
       {
         "title": "気分はパイロット。クロスストラップがかっこよすぎる「空」のG-SHOCK",
         "link": "https://www.gizmodo.jp/article/2612-gshock-gravitymaster-cross-strap/",
         "date": "2026-12-10T03:30:00+00:00",
-        "body": "a37.txt"
+        "body": "a38.txt"
       },
       {
         "title": "「世界最悪の天気の山」でお天気キャスター、募集中。手当も出ます",
         "link": "https://www.gizmodo.jp/article/2612-mount-washington-weather-caster-internship/",
-        "date": "2026-12-10T03:30:00+00:00",
-        "body": "a38.txt"
+        "date": "2026-12-10T03:30:00+00:00"
       },
       {
         "title": "【動画あり】キモいなんて言ってごめん。「人工筋肉ミミズロボ」が実に有能だった",
         "link": "https://www.gizmodo.jp/article/2612-artificial-muscle-earthworm-robot/",
         "date": "2026-12-10T03:00:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "漕いで、止まって、発電。“ほぼ無限”に走れる電動アシスト自転車",
@@ -243,44 +249,34 @@
       {
         "title": "挑戦の足を引っ張るのは、使い古したルーター？ 暮らしを変える人のためのルーター選び",
         "link": "https://www.gizmodo.jp/article/tp-link-archer-router/",
-        "date": "2026-12-10T02:00:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-10T02:00:00+00:00"
       },
       {
         "title": "福岡の小学校の隣にデータセンター2棟。騒音と排熱はどれくらい？ 住民らの署名活動も",
         "link": "https://www.gizmodo.jp/article/2612-school-datacenter-noise-issues/",
         "date": "2026-12-10T01:55:00+00:00",
-        "body": "a42.txt"
+        "body": "a43.txt"
       },
       {
         "title": "日本語を書く人のための究極の分割キーボード、まさかのATOKコラボ",
         "link": "https://www.gizmodo.jp/article/2612-realforce-rs1-atok45th-split-keyboard/",
-        "date": "2026-12-10T01:00:00+00:00",
-        "body": "a43.txt"
+        "date": "2026-12-10T01:00:00+00:00"
       },
       {
         "title": "やっぱり壁は金だった。スペースXとテスラの超大型合併が白紙になった理由",
         "link": "https://www.gizmodo.jp/article/2612-spacex-tesla-merger-canceled/",
         "date": "2026-12-10T00:30:00+00:00",
-        "body": "a44.txt"
+        "body": "a45.txt"
       },
       {
         "title": "韓国が国民向け「無料AI」を公開へ。税金の相談も役所の手続きもAIで",
         "link": "https://www.gizmodo.jp/article/2612-korea-free-ai-public-service/",
-        "date": "2026-12-09T23:30:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-09T23:30:00+00:00"
       },
       {
         "title": "キャラの髪型差分、線を引けば即出し。日本の大学のアニメAI、プロからは「毛先が雑」",
         "link": "https://www.gizmodo.jp/article/anime-hairstyle-ai-jaist-utokyo/",
-        "date": "2026-12-09T23:00:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "均一に混ざったかを“音波”で検知。職人のカンを数値化する撹拌モニタリング技術",
-        "link": "https://www.gizmodo.jp/article/2612-kakuhan-monitoring-technology/",
-        "date": "2026-12-09T22:30:00+00:00",
-        "body": "a47.txt"
+        "date": "2026-12-09T23:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -335,7 +331,7 @@
     ]
   },
   "weather": {
-    "temp": 9.1,
+    "temp": 9.0,
     "code": 53,
     "max": 10.6,
     "min": 8.5,
@@ -455,7 +451,7 @@
     }
   },
   "index": {
-    "price": 59970.0,
+    "price": 60040.0,
     "prev": 60270.0,
     "points": [
       [
@@ -866,22 +862,36 @@
       ],
       [
         "12/10 13:30",
-        59970.0,
+        60000.0,
         59955.0,
-        59975.0,
+        60000.0,
         59955.0
       ],
       [
-        "12/10 13:33",
-        59970.0,
-        59970.0,
-        59970.0,
-        59970.0
+        "12/10 13:35",
+        59990.0,
+        60000.0,
+        60000.0,
+        59940.0
+      ],
+      [
+        "12/10 13:40",
+        60040.0,
+        59995.0,
+        60040.0,
+        59995.0
+      ],
+      [
+        "12/10 13:43",
+        60040.0,
+        60040.0,
+        60040.0,
+        60040.0
       ]
     ]
   },
   "gold": {
-    "price": 3808.0,
+    "price": 3812.7,
     "prev": 3858.8,
     "points": [
       [
@@ -1348,22 +1358,36 @@
       ],
       [
         "12/10 13:30",
-        3809.0,
+        3809.8,
         3807.7,
         3810.5,
         3806.0
       ],
       [
-        "12/10 13:33",
-        3808.0,
-        3808.0,
-        3808.0,
-        3808.0
+        "12/10 13:35",
+        3813.3,
+        3809.9,
+        3814.1,
+        3809.3
+      ],
+      [
+        "12/10 13:40",
+        3812.5,
+        3812.9,
+        3814.1,
+        3811.6
+      ],
+      [
+        "12/10 13:43",
+        3812.7,
+        3812.7,
+        3812.7,
+        3812.7
       ]
     ]
   },
   "fx": {
-    "price": 161.051,
+    "price": 161.055,
     "prev": 161.01
   },
   "topix": {
