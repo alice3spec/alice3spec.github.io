@@ -1,21 +1,16 @@
 {
-  "updated": "2026-12-10T16:38:08.610862+09:00",
+  "updated": "2026-12-10T16:43:08.497236+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "日経平均、459円05銭高の5万9814円04銭で終了＝東京株式（時事通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZUHNFeG5vMmRwMU9GLU9MaWNoNkt4S0F2eXBWTmhWaEpMRHlGQWU3dFNrM2I4VVoyeHU0VV9OVTdmN1ZfNFZtOEV5WFd5YWNxNEt1bHdJazRQOTRPLThvQ256cnhacDZxek12ZWRDamFhbFp6VlhrM2VVWmd5Wjg?oc=5",
-        "date": "2026-12-10T07:00:19+00:00"
+        "title": "日経平均は反発、FOMC通過で買い先行も米株先物安が重し／相場概況(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkJBTUJnVjg1VXhDTTZZSzlfQ3pHanpLZFU4R3hvLTBuV1ZTNGNpaHE0VDhMYU0tSlZIUGFyWXZ6WlJJemxpM3NrR0hrLTdWX3p6NTdoRmMxYkExUlcwb3Fwem9CLWViWG42QXZITWNlR203UkdnbU1nVzV4ei1ESjhWelpKVnc?oc=5",
+        "date": "2026-12-10T07:22:21+00:00"
       },
       {
         "title": "日本取引所2%高「東証が取引時間の延長検討」（10日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YMGVLeE9xOVVielR6dmQwc2NiSGNoa1dra3hyVkFOSzlOMVZPZXl1c0ZxR0M3SFcxSy1nTFVwNHJubm1LZWNzVUZ6YzctSldyYnNTYnNsMzJLUUJkWkRrWlBMOFpHR09CdEdPcQ?oc=5",
         "date": "2026-12-10T07:30:00+00:00"
-      },
-      {
-        "title": "日経平均は反発、FOMC通過で買い先行も米株先物安が重し／相場概況(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkJBTUJnVjg1VXhDTTZZSzlfQ3pHanpLZFU4R3hvLTBuV1ZTNGNpaHE0VDhMYU0tSlZIUGFyWXZ6WlJJemxpM3NrR0hrLTdWX3p6NTdoRmMxYkExUlcwb3Fwem9CLWViWG42QXZITWNlR203UkdnbU1nVzV4ei1ESjhWelpKVnc?oc=5",
-        "date": "2026-12-10T07:22:21+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝乱調相場で異彩、冬咲きの「量子周辺株」 - 株探",
@@ -36,6 +31,11 @@
         "title": "株価 値上がり アメリカの利上げ姿勢に警戒感も - NHKニュース",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQ0tXakFaSUlXVGhiWUJPVngtQTlNWTBKR2xoVjdxNDlYbjJUbGVxSElVem5MSFpUZlgyRllRU2RaX25ROGkyRUNROWhySmdKX3Zxa2pwaE1ReU5Rc1hj?oc=5",
         "date": "2026-12-10T03:24:00+00:00"
+      },
+      {
+        "title": "日経平均、459円05銭高の5万9814円04銭で終了＝東京株式（時事通信） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZUHNFeG5vMmRwMU9GLU9MaWNoNkt4S0F2eXBWTmhWaEpMRHlGQWU3dFNrM2I4VVoyeHU0VV9OVTdmN1ZfNFZtOEV5WFd5YWNxNEt1bHdJazRQOTRPLThvQ256cnhacDZxek12ZWRDamFhbFp6VlhrM2VVWmd5Wjg?oc=5",
+        "date": "2026-12-10T07:00:19+00:00"
       },
       {
         "title": "１０日の株式相場見通し＝反発か、エヌビディア四半期報告書提出で安心感 - 株探",
@@ -457,7 +457,7 @@
     }
   },
   "index": {
-    "price": 59850.0,
+    "price": 59880.0,
     "prev": 60270.0,
     "points": [
       [
@@ -881,16 +881,30 @@
         59850.0
       ],
       [
-        "12/10 15:44",
-        59850.0,
-        59850.0,
-        59850.0,
-        59850.0
+        "12/10 16:25",
+        59860.0,
+        59870.0,
+        59870.0,
+        59860.0
+      ],
+      [
+        "12/10 16:30",
+        59880.0,
+        59855.0,
+        59880.0,
+        59845.0
+      ],
+      [
+        "12/10 16:33",
+        59880.0,
+        59880.0,
+        59880.0,
+        59880.0
       ]
     ]
   },
   "gold": {
-    "price": 3800.5,
+    "price": 3802.7,
     "prev": 3858.8,
     "points": [
       [
@@ -1469,22 +1483,29 @@
       ],
       [
         "12/10 16:25",
-        3801.1,
+        3804.3,
         3798.2,
-        3801.1,
+        3804.6,
         3798.2
       ],
       [
-        "12/10 16:28",
-        3800.5,
-        3800.5,
-        3800.5,
-        3800.5
+        "12/10 16:30",
+        3802.8,
+        3805.0,
+        3805.3,
+        3802.0
+      ],
+      [
+        "12/10 16:33",
+        3802.7,
+        3802.7,
+        3802.7,
+        3802.7
       ]
     ]
   },
   "fx": {
-    "price": 161.017,
+    "price": 161.014,
     "prev": 161.01
   },
   "topix": {
