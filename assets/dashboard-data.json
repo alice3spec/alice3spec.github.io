@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:28:11.804966+09:00",
+  "updated": "2026-12-10T16:33:13.040324+09:00",
   "feeds": {
     "kabu": [
       {
@@ -28,9 +28,9 @@
         "date": "2026-12-08T06:50:27+00:00"
       },
       {
-        "title": "株価 小幅な値上がり 米半導体大手の好調な決算受け - NHKニュース",
+        "title": "株価 値上がり アメリカの利上げ姿勢に警戒感も - NHKニュース",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQ0tXakFaSUlXVGhiWUJPVngtQTlNWTBKR2xoVjdxNDlYbjJUbGVxSElVem5MSFpUZlgyRllRU2RaX25ROGkyRUNROWhySmdKX3Zxa2pwaE1ReU5Rc1hj?oc=5",
-        "date": "2026-12-10T03:24:58+00:00"
+        "date": "2026-12-10T03:24:00+00:00"
       },
       {
         "title": "１０日の株式相場見通し＝反発か、エヌビディア四半期報告書提出で安心感 - 株探",
@@ -48,9 +48,9 @@
         "date": "2026-12-09T22:48:42+00:00"
       },
       {
-        "title": "日経平均、459円05銭高の5万9814円04銭で終了＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNanYyM3NZV21OYjFUczlHc01kZGVrOVNZZzBwLWZ3TWFHcVBBR0tYejJIWDh0SXA0WU0xTTI5c0pVRVRXY2JnNjl5Mjh5TDdmUXNmY2tscEJGYkJtZEVsWEZMM2JuQkdRLURDTmhRMm5wOTVIakxweTJEUGhyZEJBcVczalVqdjQ?oc=5",
-        "date": "2026-12-10T06:32:25+00:00"
+        "title": "日経平均株価が反発 午前終値281円高の5万9636円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOVXVCaTdaajR4UEVTOGNWeWVQWkpFS2dXUmI3bHVXT2Q3bERPd1owdC1tZkE5RlMzcEIwOUlFRGlhdkM3Q3RONmpFV3FvYkVVemR3ZWdIRU5VUmRvN0l2elN1bDlleVRDaThudw?oc=5",
+        "date": "2026-12-10T00:09:40+00:00"
       },
       {
         "title": "日経平均、米半導体株高が追い風 円安圧力も支え（先読み株式相場） - 日本経済新聞",
@@ -58,9 +58,9 @@
         "date": "2026-12-09T22:30:46+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-10T05:13:00+00:00"
+        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅拡大 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4N2d1ay0wSWxRdzIzSkxjSnRFWWExWW9fLWVORkZiTU85WE96VUtNQUlZWTNrdGJoZnNjYmlRTVRsMmZvNHJDc2xRLW1EZ3NlX3c?oc=5",
+        "date": "2026-12-10T06:30:31+00:00"
       }
     ],
     "ai": [
@@ -139,9 +139,9 @@
     ],
     "it": [
       {
-        "title": "「ウマ娘」「グラブル」などAWSに移行へ　再開は21日以降　Cygames、一部データの漏えい確認",
+        "title": "緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す",
         "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
-        "date": "2026-12-10T06:54:52+00:00",
+        "date": "2026-12-10T07:14:22+00:00",
         "body": "a24.txt"
       },
       {
@@ -239,7 +239,8 @@
       {
         "title": "ニューヨーク・タイムズがSpaceXSIを提訴。記事を無断で学習に使ったとして数十億ドルを請求",
         "link": "https://www.gizmodo.jp/article/2612-nyt-sues-spacexsi-copyright-infringement/",
-        "date": "2026-12-10T05:50:00+00:00"
+        "date": "2026-12-10T05:50:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場",
@@ -250,7 +251,8 @@
       {
         "title": "MacBook Proは重い、iPadは惜しい。その隙間を埋める「MacBook Neo」という選択",
         "link": "https://www.gizmodo.jp/article/2612-macbook-neo-review/",
-        "date": "2026-12-10T05:35:00+00:00"
+        "date": "2026-12-10T05:35:00+00:00",
+        "body": "a42.txt"
       },
       {
         "title": "Xiaomiのスマートグラス、スペックのチラみせだけですでにMetaを圧倒",
@@ -287,7 +289,8 @@
       {
         "title": "北朝鮮が弾道ミサイルを発射か",
         "link": "https://news.yahoo.co.jp/pickup/6605721?source=rss",
-        "date": "2026-12-10T07:17:57+00:00"
+        "date": "2026-12-10T07:17:57+00:00",
+        "body": "a48.txt"
       },
       {
         "title": "イスラエル新政権発足秒読み 焦点",
@@ -334,7 +337,7 @@
     ]
   },
   "weather": {
-    "temp": 8.7,
+    "temp": 8.6,
     "code": 63,
     "max": 10.6,
     "min": 8.4,
@@ -1013,7 +1016,7 @@
     ]
   },
   "gold": {
-    "price": 3799.7,
+    "price": 3797.7,
     "prev": 3858.8,
     "points": [
       [
@@ -1711,22 +1714,29 @@
       ],
       [
         "12/10 16:15",
-        3798.2,
+        3797.7,
         3802.9,
         3802.9,
-        3797.8
+        3796.5
       ],
       [
-        "12/10 16:18",
-        3799.7,
-        3799.7,
-        3799.7,
-        3799.7
+        "12/10 16:20",
+        3798.3,
+        3797.4,
+        3799.6,
+        3796.8
+      ],
+      [
+        "12/10 16:23",
+        3797.7,
+        3797.7,
+        3797.7,
+        3797.7
       ]
     ]
   },
   "fx": {
-    "price": 160.993,
+    "price": 160.991,
     "prev": 161.01
   },
   "topix": {
