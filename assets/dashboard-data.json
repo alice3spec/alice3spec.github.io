@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:38:21.026415+09:00",
+  "updated": "2026-12-10T13:43:22.359967+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,9 +8,9 @@
         "date": "2026-12-08T22:36:47+00:00"
       },
       {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で下げ幅広げる - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80X1hWXzZESlpNdm1DTHZwejYxMXF5QVpObVZsbXczSmR6MTBVVENvdTlBUE95QTYzZWcxZF96NS1LaGFKNHZkbUlTeUJ3OEZ2dlEyRTdLRnR5SUEtMmdOVQ?oc=5",
-        "date": "2026-12-09T03:32:00+00:00"
+        "title": "日経平均、573円67銭安の5万9438円66銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaG9QY3YzX292QzZub2JqZXJia3MxZjVIT1lWd2tvc1J2TTRKZnl6NlhoY2xybklNODF1eXR1djFBazJBb2o5WWJzMGVCaWU1dHAtNjlIU19kMXZyanVKWEJkX3lCS0ZEX1F1MDUzYm1IZW52TEJnTUpaZzVramsxUk9EZHdxcUk?oc=5",
+        "date": "2026-12-09T02:32:56+00:00"
       },
       {
         "title": "（まとめ）半導体関連を中心に売りが出た日経平均は657円安の59,354円で反落　明日はブロードコム決算に注目 - マネクリ",
@@ -58,9 +58,9 @@
         "date": "2026-12-10T01:29:06+00:00"
       },
       {
-        "title": "日本株ADR9日、ほぼ全面安 みずほFGや三菱UFJ下落 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WOFltTzJZYURyS2xLMTctMXZFOVJkanA3WGQ3NWFvWm5qaFNvWTlUMjdCSjFmTGFpYm02TWpPaTRxN1gwNUp5X1VaTm40RzZyUFZSOGViNjR5N1otdzhVellIODZVNDJ6YmpVQQ?oc=5",
-        "date": "2026-12-09T21:22:21+00:00"
+        "title": "１０日の東京株式市場見通し＝半導体買い戻しで日経平均６万円回復へ(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS0FDYnZleVdBZU12NVp5S3hCeXpFbEZuV3cxRU1lZ3Q4bC1TUGpUbENPVU8tZ0RPVnNQQjN2LVljNTB6ZTVTMVhCeElRRTJUYzRUVE1PTHU3djhTWHMtb2s0eHE5VXR2Z3MwRHpDUmY2UUtudDk3UzBkd09PQVFwdkRRSmkxSDg?oc=5",
+        "date": "2026-12-09T22:48:42+00:00"
       }
     ],
     "ai": [
@@ -170,7 +170,8 @@
       {
         "title": "SaaS管理「applog」で261社分漏えい　APIキーなど認証情報495件　8社の連携先で不正アクセスの可能性",
         "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
-        "date": "2026-12-10T02:55:51+00:00"
+        "date": "2026-12-10T02:55:51+00:00",
+        "body": "a29.txt"
       },
       {
         "title": "Spotify、従業員の約5％に当たる400人を削減へ　好業績の中で組織再編",
@@ -187,12 +188,14 @@
       {
         "title": "「シャドバWB」AIプレイ禁止　「自作AIで1位」が物議　オンライン大会は「継続可否含め検討」",
         "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003894/",
-        "date": "2026-12-10T01:29:08+00:00"
+        "date": "2026-12-10T01:29:08+00:00",
+        "body": "a32.txt"
       },
       {
         "title": "Kodak、AI時代にマイクロフィルム復活　サイバー攻撃対策の需要受け製造再開へ",
         "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/",
-        "date": "2026-12-10T01:24:14+00:00"
+        "date": "2026-12-10T01:24:14+00:00",
+        "body": "a33.txt"
       },
       {
         "title": "NVIDIAのフアンCEO、基本給を年1ドルに減額　辞任時に約1億8900万ドル相当の株式報酬が失効",
@@ -270,7 +273,8 @@
       {
         "title": "キャラの髪型差分、線を引けば即出し。日本の大学のアニメAI、プロからは「毛先が雑」",
         "link": "https://www.gizmodo.jp/article/anime-hairstyle-ai-jaist-utokyo/",
-        "date": "2026-12-09T23:00:00+00:00"
+        "date": "2026-12-09T23:00:00+00:00",
+        "body": "a46.txt"
       },
       {
         "title": "均一に混ざったかを“音波”で検知。職人のカンを数値化する撹拌モニタリング技術",
@@ -451,7 +455,7 @@
     }
   },
   "index": {
-    "price": 59920.0,
+    "price": 59970.0,
     "prev": 60270.0,
     "points": [
       [
@@ -855,22 +859,29 @@
       ],
       [
         "12/10 13:25",
-        59955.0,
+        59945.0,
         59920.0,
         59955.0,
         59920.0
       ],
       [
-        "12/10 13:28",
-        59920.0,
-        59920.0,
-        59920.0,
-        59920.0
+        "12/10 13:30",
+        59970.0,
+        59955.0,
+        59975.0,
+        59955.0
+      ],
+      [
+        "12/10 13:33",
+        59970.0,
+        59970.0,
+        59970.0,
+        59970.0
       ]
     ]
   },
   "gold": {
-    "price": 3808.8,
+    "price": 3808.0,
     "prev": 3858.8,
     "points": [
       [
@@ -1330,22 +1341,29 @@
       ],
       [
         "12/10 13:25",
-        3808.9,
+        3807.9,
         3809.9,
         3811.1,
         3807.9
       ],
       [
-        "12/10 13:28",
-        3808.8,
-        3808.8,
-        3808.8,
-        3808.8
+        "12/10 13:30",
+        3809.0,
+        3807.7,
+        3810.5,
+        3806.0
+      ],
+      [
+        "12/10 13:33",
+        3808.0,
+        3808.0,
+        3808.0,
+        3808.0
       ]
     ]
   },
   "fx": {
-    "price": 161.048,
+    "price": 161.051,
     "prev": 161.01
   },
   "topix": {
