@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T06:13:17.555531+09:00",
+  "updated": "2026-12-11T06:18:15.015660+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,10 +9,9 @@
         "body": "a00.txt"
       },
       {
-        "title": "日本取引所2%高「東証が取引時間の延長検討」（10日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YMGVLeE9xOVVielR6dmQwc2NiSGNoa1dra3hyVkFOSzlOMVZPZXl1c0ZxR0M3SFcxSy1nTFVwNHJubm1LZWNzVUZ6YzctSldyYnNTYnNsMzJLUUJkWkRrWlBMOFpHR09CdEdPcQ?oc=5",
-        "date": "2026-12-10T07:30:00+00:00",
-        "body": "a01.txt"
+        "title": "東証前引け 日経平均は反落 一時900円安、AI・半導体株に売り - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TU011Uzk3bDVHTVdFTW01M2FhamNETDFRaG1QSk9Xc0pxNF8wNDNlWXh5SDZtY09VTTRFMThjS3FBNHJhZVZUVlJlLW1yRmxmWmNuX1J0NGI4eTBQUlFUdEEzalU4OGk5czhCaw?oc=5",
+        "date": "2026-12-09T02:47:17+00:00"
       },
       {
         "title": "（まとめ）日経平均は459円高の59,814円で反発　今晩は米CPIに注目 - マネクリ",
@@ -26,25 +25,20 @@
         "date": "2026-12-09T22:48:42+00:00"
       },
       {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅拡大 - みんかぶ",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92RHRxcUx2TDlFdXlNcGMzSzl5VkZsY3daLUtVbi1tNU5DaU9OYXNuay1MNnhuS3Y1VlJZdUJ1YnB1ajBxQlE?oc=5",
-        "date": "2026-12-10T03:33:18+00:00",
-        "body": "a04.txt"
-      },
-      {
         "title": "日経平均株価はやがて最高値更新へ | 藤代 宏一 | 第一ライフ資産運用経済研究所 - 第一ライフ資産運用経済研究所",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUSGFNamVieTFXS2k1ekVpQWVZMTI2Z0ZwQ0Y1VDdYTUNaMGd4TkI2VFpWU25Qd2xQT2wzMzVBb2JjbmNCcS1aSnZZNzhqRjQ0cjRMUFMxdjgyUjA?oc=5",
         "date": "2026-12-08T06:50:27+00:00"
       },
       {
-        "title": "日経平均は反発、FOMC通過で買い先行も米株先物安が重し／相場概況(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkJBTUJnVjg1VXhDTTZZSzlfQ3pHanpLZFU4R3hvLTBuV1ZTNGNpaHE0VDhMYU0tSlZIUGFyWXZ6WlJJemxpM3NrR0hrLTdWX3p6NTdoRmMxYkExUlcwb3Fwem9CLWViWG42QXZITWNlR203UkdnbU1nVzV4ei1ESjhWelpKVnc?oc=5",
-        "date": "2026-12-10T07:22:21+00:00"
+        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で上げ幅拡大 - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE92RHRxcUx2TDlFdXlNcGMzSzl5VkZsY3daLUtVbi1tNU5DaU9OYXNuay1MNnhuS3Y1VlJZdUJ1YnB1ajBxQlE?oc=5",
+        "date": "2026-12-10T03:33:18+00:00",
+        "body": "a05.txt"
       },
       {
-        "title": "東京株式（大引け）＝４５９円高、ネオクラウド巡り一時失速も底堅さ発揮 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUEhNeFVkcDlTRHRVSlJjcTZUMkUtMWd5ZmlVVWlHQ0dwMzhMQXJycDhVSnJmWTlybjhLdlBRNmk5eWUwY0doemIxcUpmLXZiQXZ2T3BGSzA0SVo5NlBQVg?oc=5",
-        "date": "2026-12-10T07:24:00+00:00"
+        "title": "日本取引所2%高「東証が取引時間の延長検討」（10日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YMGVLeE9xOVVielR6dmQwc2NiSGNoa1dra3hyVkFOSzlOMVZPZXl1c0ZxR0M3SFcxSy1nTFVwNHJubm1LZWNzVUZ6YzctSldyYnNTYnNsMzJLUUJkWkRrWlBMOFpHR09CdEdPcQ?oc=5",
+        "date": "2026-12-10T07:30:00+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝乱調相場で異彩、冬咲きの「量子周辺株」 - 株探",
@@ -57,15 +51,19 @@
         "date": "2026-12-09T23:00:00+00:00"
       },
       {
-        "title": "日経平均、米半導体株高が追い風 円安圧力も支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1heTRDcVdHNk9EYzZUXzRqWEFPdXBWcDU3RnBDSVFwZk1kNU41c2hfc0FkZE1xV19JVTdWeUNJeGJ0dkw2amNBX1hsTTFjemNkZUFkYW0zbWpEQjBndjRLWFNtOU1CVnRkNDYzag?oc=5",
-        "date": "2026-12-09T22:30:46+00:00",
-        "body": "a10.txt"
+        "title": "東京株式（大引け）＝４５９円高、ネオクラウド巡り一時失速も底堅さ発揮 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOUEhNeFVkcDlTRHRVSlJjcTZUMkUtMWd5ZmlVVWlHQ0dwMzhMQXJycDhVSnJmWTlybjhLdlBRNmk5eWUwY0doemIxcUpmLXZiQXZ2T3BGSzA0SVo5NlBQVg?oc=5",
+        "date": "2026-12-10T07:24:00+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
         "date": "2026-12-10T14:53:00+00:00"
+      },
+      {
+        "title": "日経平均、米半導体株高が追い風 円安圧力も支え（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1heTRDcVdHNk9EYzZUXzRqWEFPdXBWcDU3RnBDSVFwZk1kNU41c2hfc0FkZE1xV19JVTdWeUNJeGJ0dkw2amNBX1hsTTFjemNkZUFkYW0zbWpEQjBndjRLWFNtOU1CVnRkNDYzag?oc=5",
+        "date": "2026-12-09T22:30:46+00:00"
       }
     ],
     "ai": [
@@ -456,7 +454,7 @@
     "rain": null
   },
   "index": {
-    "price": 58335.0,
+    "price": 58365.0,
     "prev": 60270.0,
     "points": [
       [
@@ -2134,22 +2132,29 @@
       ],
       [
         "12/11 06:00",
-        58315.0,
+        58310.0,
         58325.0,
         58355.0,
         58240.0
       ],
       [
-        "12/11 06:03",
-        58335.0,
-        58335.0,
-        58335.0,
-        58335.0
+        "12/11 06:05",
+        58370.0,
+        58310.0,
+        58370.0,
+        58305.0
+      ],
+      [
+        "12/11 06:08",
+        58365.0,
+        58365.0,
+        58365.0,
+        58365.0
       ]
     ]
   },
   "gold": {
-    "price": 3718.3,
+    "price": 3717.4,
     "prev": 3858.8,
     "points": [
       [
@@ -4002,22 +4007,29 @@
       ],
       [
         "12/11 06:00",
-        3717.9,
+        3716.7,
         3715.1,
-        3718.6,
+        3718.7,
         3714.4
       ],
       [
-        "12/11 06:03",
-        3718.3,
-        3718.3,
-        3718.3,
-        3718.3
+        "12/11 06:05",
+        3717.9,
+        3716.8,
+        3718.2,
+        3715.3
+      ],
+      [
+        "12/11 06:08",
+        3717.4,
+        3717.4,
+        3717.4,
+        3717.4
       ]
     ]
   },
   "fx": {
-    "price": 161.712,
+    "price": 161.697,
     "prev": 161.01
   },
   "topix": {
