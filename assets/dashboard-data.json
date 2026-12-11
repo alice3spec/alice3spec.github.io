@@ -1,138 +1,75 @@
 {
-  "updated": "2026-12-11T21:43:14.705990+09:00",
+  "updated": "2026-12-11T21:53:16.758053+09:00",
   "feeds": {
-    "kabu": [
-      {
-        "title": "日経平均終値2249円安 強まるAI不信、内需株・債券へ逃避 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Wm1WamlhUEN2dF8tY1d6YWhBNVRncm9Lb2cyQzB0OTRJcC1mTmpHeE1vUEdZQmdHZTc3MHo4d21HQzVKd0JTRkh2c1p2bnlTUl80SkwwNDQ3bWViU3FyMnRnYkpweWxJVlVoeg?oc=5",
-        "date": "2026-12-11T02:48:30+00:00"
-      },
-      {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月11日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0c0VWSEdWeGEtN0IwVzBKaDMyTHZ4YzdtZWYxXzR2RzZGUTN0WENycTU5M0Zqcm1YUTRtU1RtbV9FNnhnQmhsTlpQaWpIelRBU2R3TlBnNks0MXdraktXcA?oc=5",
-        "date": "2026-12-10T23:11:00+00:00"
-      },
-      {
-        "title": "日経平均「8万円」説も！2027年の「日本株」をプロ8人が徹底予測…個人投資家の取るべき戦略や強気セクター、AI半導体の見方は？ - ダイヤモンド・オンライン",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51WVNhMW00SmtSVFdqanh6Nk1mWjBEdnBYdF9HRVBJdWhVWHRUREREZmUzb1hJV0EwTGtzUWlKenNHOFZ1VTRTRjVPTmE?oc=5",
-        "date": "2026-12-10T19:40:00+00:00"
-      },
-      {
-        "title": "日経平均、1925円92銭安の5万7888円12銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUxOczVxS2JpOVFzWUpSNHpTZ2kzVWRBLVBxcGhKcEJYclBfeGVJOUJTb1NLYTh3TG16THR6V3BvZ0ItY3R3NVE4bmllbmdpdlNxZUJjSTFQZGtEZ3VoYmdCNVJEcFA3X0VQbHpBY2Q5UW1vRDFRdklCSzhpdzlhX0hfa29KTHM?oc=5",
-        "date": "2026-12-11T02:32:16+00:00"
-      },
-      {
-        "title": "（まとめ）日経平均は459円高の59,814円で反発　今晩は米CPIに注目 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4SlNxbGhaQlpMcDhjR0tadnduc3ZWSHJkYldZaXJuX2pwREp4SUZYOGREd0ROZVJENDZyQl9fZl9TdmdnR2pZMjI5RnBpcVAwbGN2StIBV0FVX3lxTE9FZksxUGNBaFI3Q3hVWE9SeVhlX1BlVElEYlIxUXlBWDlvVk11SnE2b0E1TGlWVjRzQmExNTdnRGFsaGFfNFpRS3ZKU20xMVVoTmpQOG8wMA?oc=5",
-        "date": "2026-12-10T07:20:00+00:00"
-      },
-      {
-        "title": "東京株式（後場寄り付き）＝日経平均株価はやや下げ幅縮小 - みんかぶ",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RcjhGRGpGYlRvd1hRR0JEXzhpaDJQcHhLeWs3VFBvVXNxUEdpRktFOFdvWkdqR0dXWjlCOFBfVmtsNzBmckE?oc=5",
-        "date": "2026-12-11T03:34:18+00:00"
-      },
-      {
-        "title": "【日本市況】日経平均2000円超安､AI投資や米景気に懸念－円161円半ば - TBS NEWS DIG",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wOFBIdnZaSzVEVHNRZmhNOFp6aVZyY1diaFEwZEpxdk9keFpJYWpwdjRmNHpwN3I0TFBnaGl3cTNuYkk4ZjRlQWZLUUcxYXkwMzJIV3lmSGs1dVRxWllOaVRodFhOMUxYSjlBT1VYcHFCc3M2?oc=5",
-        "date": "2026-12-11T02:04:00+00:00"
-      },
-      {
-        "title": "日経平均、一時2000円安 米市場でのAI投資への不安が波及 - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSGd6WmJ1dkRXQ1lnNkNNdGY2cElkajFKYTFSV2s0UXVQS1pMaHZYUUZPQlpBbDJEMnpCb3dYVElBT1owMEpabmxJQVdTSTFLQTNfVHpmdnVrV21BUkt3aGxNa1ZLck0?oc=5",
-        "date": "2026-12-11T00:33:51+00:00"
-      },
-      {
-        "title": "日経平均2000円安「Xマス・ショック」再来を警戒 景気減速に懸念 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZd1hyaXRwWUh5cy1pYXVNNnlfWUZTZ2hfUmJUNmJ6ZkNNMDhGWk5rZ1lkQ0YxS2dldUxjRm5YLUFmLU5zZVQwb25yU2xZb2tJY3pIOTB4M05vd0RzTnVLbzdjMEVnV2hDa2VBQQ?oc=5",
-        "date": "2026-12-11T07:11:57+00:00"
-      },
-      {
-        "title": "鬼も逃げ出すボラ相場 レゾナック、「来期利益3倍」も響かぬ株価 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9La2lQTk9yd2x5anlzYjFFTE5wWWpOYk05UHhidUhheWdQeVJHUlJYU1hLSXl3akIwaTZFTHdCd3VyXzJUNHk5bVRmMDUzVGdLbnBIVHlxVHR5UDVfbXFBMVZiWXc3ODBqYXBhZg?oc=5",
-        "date": "2026-12-11T08:58:19+00:00"
-      },
-      {
-        "title": "日経平均株価、米国株急落が逆風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82WnRPaEtjeldBOVdfdExRZHpDWXlWcE41R1R0bGZiOWw0d1hnajROVTBJMW1yNXpTTGxNckxrNXRDVWhxRFRBV0xZWC0yVDJtal9kUFdrZDg4Z3EwZGZFRllBSk5GT0d2S01FZg?oc=5",
-        "date": "2026-12-10T22:30:25+00:00"
-      },
-      {
-        "title": "日米株価急落 FRBタカ派化の影響が1日後に出た2つの理由 野村證券・岡崎康平 - 野村證券",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvdFdTMGlJN1VKUmQ4eG03VHhOdmI3aEw2bmUzSGxLY1lQZGpfTGhEVmItOUpXMkN2R3IyOUczMjV4VEJlamNobGVvcE91OUlzX1pNek9DckYzU3luYzlv?oc=5",
-        "date": "2026-12-11T08:41:30+00:00"
-      }
-    ],
+    "kabu": [],
     "ai": [
       {
         "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
         "date": "2026-12-11T10:05:53+00:00",
-        "body": "a12.txt"
+        "body": "a00.txt"
       },
       {
         "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
         "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
         "date": "2026-12-11T09:00:00+00:00",
-        "body": "a13.txt"
+        "body": "a01.txt"
       },
       {
         "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
         "date": "2026-12-11T07:00:03+00:00",
-        "body": "a14.txt"
+        "body": "a02.txt"
       },
       {
         "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
-        "date": "2026-12-11T07:00:00+00:00",
-        "body": "a15.txt"
+        "date": "2026-12-11T07:00:00+00:00"
       },
       {
         "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
         "date": "2026-12-11T03:32:56+00:00",
-        "body": "a16.txt"
+        "body": "a04.txt"
       },
       {
         "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-        "date": "2026-12-11T03:00:00+00:00",
-        "body": "a17.txt"
+        "date": "2026-12-11T03:00:00+00:00"
       },
       {
         "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
         "date": "2026-12-11T02:40:18+00:00",
-        "body": "a18.txt"
+        "body": "a06.txt"
       },
       {
         "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
         "date": "2026-12-11T02:14:25+00:00",
-        "body": "a19.txt"
+        "body": "a07.txt"
       },
       {
         "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-        "date": "2026-12-11T00:38:05+00:00",
-        "body": "a20.txt"
+        "date": "2026-12-11T00:38:05+00:00"
       },
       {
         "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-        "date": "2026-12-10T23:27:01+00:00"
+        "date": "2026-12-10T23:27:01+00:00",
+        "body": "a09.txt"
       },
       {
         "title": "現場は「もうクタクタ」　サイバー防御、AI時代にどう見直す？　OpenAIと国内IT大手が示す対策",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
-        "date": "2026-12-10T23:00:00+00:00"
+        "date": "2026-12-10T23:00:00+00:00",
+        "body": "a10.txt"
       },
       {
         "title": "アタックサーフェス管理市場が56.7％増　ITRが指摘する「可視化の次」の役割",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
-        "date": "2026-12-10T23:00:00+00:00",
-        "body": "a23.txt"
+        "date": "2026-12-10T23:00:00+00:00"
       }
     ],
     "it": [
@@ -140,72 +77,69 @@
         "title": "「楽天証券離れ」止まらず？　松井証券への国内株移管、12月は20倍の見込み",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
         "date": "2026-12-11T10:03:36+00:00",
-        "body": "a24.txt"
+        "body": "a12.txt"
       },
       {
         "title": "国費で育ったAIスタートアップ、海外に買われたら成果はどこへ　支援元のNEDOに聞いた",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
         "date": "2026-12-11T09:09:27+00:00",
-        "body": "a25.txt"
+        "body": "a13.txt"
       },
       {
         "title": "JAL、モバイルバッテリーの持ち込み制限強化へ　“容量上限引き下げ”判断の経緯",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
         "date": "2026-12-11T08:28:12+00:00",
-        "body": "a26.txt"
+        "body": "a14.txt"
       },
       {
         "title": "プロの色調整を“マウス向け”に作り直す　一見「スカスカ」なPremiereカラーモードの狙い　キーパーソンに聞く",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
-        "date": "2026-12-11T06:29:01+00:00",
-        "body": "a27.txt"
+        "date": "2026-12-11T06:29:01+00:00"
       },
       {
         "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい　休止1週間、再開めどたたず",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
-        "date": "2026-12-11T04:06:11+00:00",
-        "body": "a28.txt"
+        "date": "2026-12-11T04:06:11+00:00"
       },
       {
         "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-        "date": "2026-12-11T03:32:56+00:00",
-        "body": "a29.txt"
+        "date": "2026-12-11T03:32:56+00:00"
       },
       {
         "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
         "date": "2026-12-11T03:00:00+00:00",
-        "body": "a30.txt"
+        "body": "a18.txt"
       },
       {
         "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る",
         "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
-        "date": "2026-12-11T02:20:24+00:00"
+        "date": "2026-12-11T02:20:24+00:00",
+        "body": "a19.txt"
       },
       {
         "title": "グーグルマップの悪質口コミに140万円の賠償命令　投稿者特定の調査費用を全額認定",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003947/",
-        "date": "2026-12-11T02:20:16+00:00",
-        "body": "a32.txt"
+        "date": "2026-12-11T02:20:16+00:00"
       },
       {
         "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
         "date": "2026-12-11T02:14:25+00:00",
-        "body": "a33.txt"
+        "body": "a21.txt"
       },
       {
         "title": "GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい　管理者権限奪われる",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
         "date": "2026-12-11T02:09:31+00:00",
-        "body": "a34.txt"
+        "body": "a22.txt"
       },
       {
         "title": "サッカー協会アプリ、約250万件に漏えいのおそれ　退会者の顔写真も──JFA「保持期間は定めておらず」",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
         "date": "2026-12-11T01:31:03+00:00",
-        "body": "a35.txt"
+        "body": "a23.txt"
       }
     ],
     "gadget": [
@@ -213,12 +147,13 @@
         "title": "Appleは、前も横も背面もすべてガラスのiPhone開発を諦めない",
         "link": "https://www.gizmodo.jp/article/2612-apple-all-glass-iphone-patent/",
         "date": "2026-12-11T12:30:00+00:00",
-        "body": "a36.txt"
+        "body": "a24.txt"
       },
       {
         "title": "能力は非常に高いRoborockのロボット掃除機。ただし、他モデルよりも音が…",
         "link": "https://www.gizmodo.jp/article/roborock_saros-20-flow_review/",
-        "date": "2026-12-11T12:00:00+00:00"
+        "date": "2026-12-11T12:00:00+00:00",
+        "body": "a25.txt"
       },
       {
         "title": "これがラグジュアリーってやつか。Garminの新作時計はデザインも機能もよすぎて隙がない",
@@ -229,7 +164,7 @@
         "title": "「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも",
         "link": "https://www.gizmodo.jp/article/2612-ai-characterization-google-minis/",
         "date": "2026-12-11T11:15:00+00:00",
-        "body": "a39.txt"
+        "body": "a27.txt"
       },
       {
         "title": "手のひらサイズでビートメイク。簡単操作の「KANTAN Sampler」がギズマートにやってきた！",
@@ -239,8 +174,7 @@
       {
         "title": "アディダスが大発明か。進化系カーボンシューズが多くのランナーにスピードもたらす",
         "link": "https://www.gizmodo.jp/article/adidas_adizero-adios-pro-5_review/",
-        "date": "2026-12-11T10:00:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-11T10:00:00+00:00"
       },
       {
         "title": "PC作業、会議、昼寝、はんだづけ。多趣味なギズモード編集部員の一日を定点観測",
@@ -256,25 +190,22 @@
         "title": "ストレートかL字しか選べないなんておかしくない？ ケーブルの角度は自由であるべきでしょ",
         "link": "https://www.gizmodo.jp/article/2612-sanwa-540-degree-rotating-usb-c-cable/",
         "date": "2026-12-11T09:00:00+00:00",
-        "body": "a44.txt"
+        "body": "a32.txt"
       },
       {
         "title": "パスポートサイズがまた増えた。折りたたみスマホが「Pura X Max」グローバル発表",
         "link": "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global/",
-        "date": "2026-12-11T08:45:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-11T08:45:00+00:00"
       },
       {
         "title": "このご時世に...。数量限定36％オフで4万円台。仕事でも休憩でも、自分好みにできるワークチェア",
         "link": "https://www.gizmodo.jp/article/2611-pro-w930-work-chair/",
-        "date": "2026-12-11T08:40:00+00:00",
-        "body": "a46.txt"
+        "date": "2026-12-11T08:40:00+00:00"
       },
       {
         "title": "令和8年、のりは「塗る」から「押す」へ進化",
         "link": "https://www.gizmodo.jp/article/2612-arabic-yamato-stamp-glue/",
-        "date": "2026-12-11T08:30:00+00:00",
-        "body": "a47.txt"
+        "date": "2026-12-11T08:30:00+00:00"
       }
     ],
     "yahoo": [
@@ -282,19 +213,24 @@
         "title": "不明の小型機の破片と確認 海保",
         "link": "https://news.yahoo.co.jp/pickup/6605888?source=rss",
         "date": "2026-12-11T12:04:16+00:00",
-        "body": "a48.txt"
+        "body": "a36.txt"
       },
       {
         "title": "消費減税法案 参院特別委で否決",
         "link": "https://news.yahoo.co.jp/pickup/6605882?source=rss",
-        "date": "2026-12-11T10:45:32+00:00",
-        "body": "a49.txt"
+        "date": "2026-12-11T10:45:32+00:00"
+      },
+      {
+        "title": "陸尉死亡「訓練の認識」と指導役",
+        "link": "https://news.yahoo.co.jp/pickup/6605890?source=rss",
+        "date": "2026-12-11T12:30:18+00:00",
+        "body": "a38.txt"
       },
       {
         "title": "楽天証券の情報流出 集団訴訟へ",
         "link": "https://news.yahoo.co.jp/pickup/6605883?source=rss",
         "date": "2026-12-11T10:59:50+00:00",
-        "body": "a50.txt"
+        "body": "a39.txt"
       },
       {
         "title": "「転生」でヒットに グラスや菓子",
@@ -304,26 +240,17 @@
       {
         "title": "パンチくん死ぬ 9日から食欲不振",
         "link": "https://news.yahoo.co.jp/pickup/6605889?source=rss",
-        "date": "2026-12-11T12:21:04+00:00",
-        "body": "a52.txt"
-      },
-      {
-        "title": "過酷レースで女性1位 挑戦する訳",
-        "link": "https://news.yahoo.co.jp/pickup/6605885?source=rss",
-        "date": "2026-12-11T11:29:52+00:00",
-        "body": "a53.txt"
+        "date": "2026-12-11T12:21:04+00:00"
       },
       {
         "title": "白鳥久美子 子の発達巡り語った訳",
         "link": "https://news.yahoo.co.jp/pickup/6605887?source=rss",
-        "date": "2026-12-11T11:39:22+00:00",
-        "body": "a54.txt"
+        "date": "2026-12-11T11:39:22+00:00"
       },
       {
         "title": "加藤シゲアキ 体調不良で活動休止",
         "link": "https://news.yahoo.co.jp/pickup/6605881?source=rss",
-        "date": "2026-12-11T10:18:57+00:00",
-        "body": "a55.txt"
+        "date": "2026-12-11T10:18:57+00:00"
       }
     ]
   },
@@ -445,7 +372,7 @@
     "rain": null
   },
   "index": {
-    "price": 58130.0,
+    "price": 58055.0,
     "prev": 58295.0,
     "points": [
       [
@@ -1577,22 +1504,36 @@
       ],
       [
         "12/11 21:30",
-        58130.0,
+        58100.0,
         58140.0,
         58140.0,
-        58120.0
+        58100.0
       ],
       [
-        "12/11 21:32",
-        58130.0,
-        58130.0,
-        58130.0,
-        58130.0
+        "12/11 21:35",
+        58105.0,
+        58100.0,
+        58125.0,
+        58095.0
+      ],
+      [
+        "12/11 21:40",
+        58040.0,
+        58110.0,
+        58110.0,
+        58040.0
+      ],
+      [
+        "12/11 21:43",
+        58055.0,
+        58055.0,
+        58055.0,
+        58055.0
       ]
     ]
   },
   "gold": {
-    "price": 3750.8,
+    "price": 3746.4,
     "prev": 3705.4,
     "points": [
       [
@@ -2731,22 +2672,36 @@
       ],
       [
         "12/11 21:30",
-        3751.9,
+        3751.5,
         3749.7,
         3753.4,
         3749.7
       ],
       [
-        "12/11 21:33",
-        3750.8,
-        3750.8,
-        3750.8,
-        3750.8
+        "12/11 21:35",
+        3749.5,
+        3751.9,
+        3751.9,
+        3748.2
+      ],
+      [
+        "12/11 21:40",
+        3744.7,
+        3749.3,
+        3749.6,
+        3744.0
+      ],
+      [
+        "12/11 21:43",
+        3746.4,
+        3746.4,
+        3746.4,
+        3746.4
       ]
     ]
   },
   "fx": {
-    "price": 161.128,
+    "price": 161.156,
     "prev": 161.523
   },
   "topix": {
