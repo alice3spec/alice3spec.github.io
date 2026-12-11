@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T09:43:21.771575+09:00",
+  "updated": "2026-12-11T09:48:17.617349+09:00",
   "feeds": {
     "kabu": [
       {
@@ -7,11 +7,6 @@
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wU1V3MUdVUGUtX29sNVJ1VTQ0bURyTkVGYTVyRDlsWUM1SzdKY3lhOVVyd19jbmc1NmczWjJoTXFkQmo1V2UtdERXckJxWjh5dVZtTXJCVkdnZGlWYVlzNQ?oc=5",
         "date": "2026-12-10T08:57:00+00:00",
         "body": "a00.txt"
-      },
-      {
-        "title": "日経平均は997円安でスタート、イビデンや古河電工などが下落／寄り付き概況 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jNHVGQXQxZ3FfWEVEdjZROFhZTGdNRjVwTVAxTlVfTmRtMlRZb3NSM21NS0hlRjhxcWJVTlprRVNkM3pncXpqU3FzcHNzZThCcHc?oc=5",
-        "date": "2026-12-11T00:33:48+00:00"
       },
       {
         "title": "日経平均、2000円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
@@ -47,6 +42,11 @@
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月11日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0c0VWSEdWeGEtN0IwVzBKaDMyTHZ4YzdtZWYxXzR2RzZGUTN0WENycTU5M0Zqcm1YUTRtU1RtbV9FNnhnQmhsTlpQaWpIelRBU2R3TlBnNks0MXdraktXcA?oc=5",
         "date": "2026-12-10T23:11:00+00:00"
+      },
+      {
+        "title": "日経平均は1567円安、寄り後は下げ幅拡大(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMnRXcnhjY1VybDcxemxCdE5fTS1fSjFCN25yQV9YQzV2Yl9DUk5BQUZKc3Z0TXROdEpraUhPU1cxZ2dTQ2Q5QUNNUVdUQzZZNEU1NElLM25JbEpqai1xRFBnbnY0UW9aMG9CYWtoNTI1RHF1STJuRTBJSzZjZHFCU1BmMG5XQkE?oc=5",
+        "date": "2026-12-11T00:06:06+00:00"
       },
       {
         "title": "日経平均、997円62銭安の5万8816円42銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
@@ -294,15 +294,16 @@
         "body": "a48.txt"
       },
       {
-        "title": "イスラエル新政権 今後の焦点は",
-        "link": "https://news.yahoo.co.jp/pickup/6605791?source=rss",
-        "date": "2026-12-10T23:09:13+00:00",
+        "title": "怒号も イスラエル国会は一時騒然",
+        "link": "https://news.yahoo.co.jp/pickup/6605799?source=rss",
+        "date": "2026-12-11T00:00:22+00:00",
         "body": "a49.txt"
       },
       {
         "title": "小沢氏系新党 年内結成で調整",
         "link": "https://news.yahoo.co.jp/pickup/6605798?source=rss",
-        "date": "2026-12-11T00:03:50+00:00"
+        "date": "2026-12-11T00:03:50+00:00",
+        "body": "a50.txt"
       },
       {
         "title": "いじめのよう 陸尉死亡現場の隊員",
@@ -311,9 +312,9 @@
         "body": "a51.txt"
       },
       {
-        "title": "米誌・今年の人 AnthropicのCEO",
-        "link": "https://news.yahoo.co.jp/pickup/6605790?source=rss",
-        "date": "2026-12-10T23:05:45+00:00",
+        "title": "ジャングリア最低でも1者買収提案",
+        "link": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
+        "date": "2026-12-11T00:38:30+00:00",
         "body": "a52.txt"
       },
       {
@@ -337,7 +338,7 @@
     ]
   },
   "weather": {
-    "temp": 9.8,
+    "temp": 10.0,
     "code": 1,
     "max": 12.7,
     "min": 7.5,
@@ -454,7 +455,7 @@
     "rain": null
   },
   "index": {
-    "price": 58055.0,
+    "price": 58095.0,
     "prev": 58295.0,
     "points": [
       [
@@ -544,7 +545,7 @@
       [
         "12/11 09:00",
         57830.0,
-        58050.0,
+        58075.0,
         58075.0,
         57745.0
       ],
@@ -572,7 +573,7 @@
       [
         "12/11 09:20",
         58160.0,
-        58210.0,
+        58200.0,
         58210.0,
         58085.0
       ],
@@ -585,41 +586,48 @@
       ],
       [
         "12/11 09:30",
-        58040.0,
+        58080.0,
         58235.0,
         58245.0,
         57995.0
       ],
       [
-        "12/11 09:33",
-        58055.0,
-        58055.0,
-        58055.0,
-        58055.0
+        "12/11 09:35",
+        58110.0,
+        58040.0,
+        58125.0,
+        58040.0
+      ],
+      [
+        "12/11 09:38",
+        58095.0,
+        58095.0,
+        58095.0,
+        58095.0
       ]
     ]
   },
   "gold": {
-    "price": 3680.0,
+    "price": 3680.6,
     "prev": 3705.4,
     "points": [
       [
         "12/11 08:00",
         3710.6,
-        3704.7,
+        3704.9,
         3711.1,
         3704.2
       ],
       [
         "12/11 08:05",
         3709.5,
-        3709.8,
+        3710.0,
         3711.4,
         3707.7
       ],
       [
         "12/11 08:10",
-        3705.9,
+        3705.7,
         3709.4,
         3712.6,
         3705.6
@@ -655,35 +663,35 @@
       [
         "12/11 08:35",
         3699.1,
-        3698.6,
+        3699.3,
         3701.7,
         3696.8
       ],
       [
         "12/11 08:40",
-        3693.8,
-        3698.9,
+        3694.5,
+        3698.5,
         3700.3,
         3693.2
       ],
       [
         "12/11 08:45",
         3688.1,
-        3693.1,
+        3693.8,
         3696.5,
         3687.3
       ],
       [
         "12/11 08:50",
         3691.5,
-        3689.3,
+        3688.7,
         3694.6,
         3686.3
       ],
       [
         "12/11 08:55",
         3687.1,
-        3690.1,
+        3690.5,
         3690.8,
         3685.4
       ],
@@ -711,7 +719,7 @@
       [
         "12/11 09:15",
         3681.0,
-        3686.6,
+        3687.1,
         3691.3,
         3680.5
       ],
@@ -731,22 +739,29 @@
       ],
       [
         "12/11 09:30",
-        3680.6,
+        3681.7,
         3680.5,
-        3681.9,
+        3682.2,
         3676.9
       ],
       [
-        "12/11 09:33",
-        3680.0,
-        3680.0,
-        3680.0,
-        3680.0
+        "12/11 09:35",
+        3681.1,
+        3681.7,
+        3682.4,
+        3678.7
+      ],
+      [
+        "12/11 09:38",
+        3680.6,
+        3680.6,
+        3680.6,
+        3680.6
       ]
     ]
   },
   "fx": {
-    "price": 161.502,
+    "price": 161.481,
     "prev": 161.523
   },
   "topix": {
