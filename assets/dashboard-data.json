@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-11T21:38:13.133783+09:00",
+  "updated": "2026-12-11T21:43:14.705990+09:00",
   "feeds": {
     "kabu": [
-      {
-        "title": "タイミーが決算でストップ高！ トライアルHDは月次で大幅安…/日経平均反落【今日の注目株＆日本株市場見通し】「デイリーZAi」12月11日号(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbVBtZndzZi1oMkg0N05CTDNILXdiZDR5b0VJaWNhWC1sNy13VEVwOEl3S1ktLUgtbUFDb2RMOFZ6VTljS2R3YmJTbDRnelV6N0EwUUh1VGMya0pZak1nLWlFMjZhX0pCenJCZFRaXzBHeE83ekg2V1pQSkxyanMxNFZCTEV6SVk?oc=5",
-        "date": "2026-12-11T11:10:26+00:00"
-      },
       {
         "title": "日経平均終値2249円安 強まるAI不信、内需株・債券へ逃避 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Wm1WamlhUEN2dF8tY1d6YWhBNVRncm9Lb2cyQzB0OTRJcC1mTmpHeE1vUEdZQmdHZTc3MHo4d21HQzVKd0JTRkh2c1p2bnlTUl80SkwwNDQ3bWViU3FyMnRnYkpweWxJVlVoeg?oc=5",
@@ -21,6 +16,11 @@
         "title": "日経平均「8万円」説も！2027年の「日本株」をプロ8人が徹底予測…個人投資家の取るべき戦略や強気セクター、AI半導体の見方は？ - ダイヤモンド・オンライン",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51WVNhMW00SmtSVFdqanh6Nk1mWjBEdnBYdF9HRVBJdWhVWHRUREREZmUzb1hJV0EwTGtzUWlKenNHOFZ1VTRTRjVPTmE?oc=5",
         "date": "2026-12-10T19:40:00+00:00"
+      },
+      {
+        "title": "日経平均、1925円92銭安の5万7888円12銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdUxOczVxS2JpOVFzWUpSNHpTZ2kzVWRBLVBxcGhKcEJYclBfeGVJOUJTb1NLYTh3TG16THR6V3BvZ0ItY3R3NVE4bmllbmdpdlNxZUJjSTFQZGtEZ3VoYmdCNVJEcFA3X0VQbHpBY2Q5UW1vRDFRdklCSzhpdzlhX0hfa29KTHM?oc=5",
+        "date": "2026-12-11T02:32:16+00:00"
       },
       {
         "title": "（まとめ）日経平均は459円高の59,814円で反発　今晩は米CPIに注目 - マネクリ",
@@ -58,16 +58,17 @@
         "date": "2026-12-10T22:30:25+00:00"
       },
       {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-11T10:27:31+00:00"
+        "title": "日米株価急落 FRBタカ派化の影響が1日後に出た2つの理由 野村證券・岡崎康平 - 野村證券",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvdFdTMGlJN1VKUmQ4eG03VHhOdmI3aEw2bmUzSGxLY1lQZGpfTGhEVmItOUpXMkN2R3IyOUczMjV4VEJlamNobGVvcE91OUlzX1pNek9DckYzU3luYzlv?oc=5",
+        "date": "2026-12-11T08:41:30+00:00"
       }
     ],
     "ai": [
       {
         "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
-        "date": "2026-12-11T10:05:53+00:00"
+        "date": "2026-12-11T10:05:53+00:00",
+        "body": "a12.txt"
       },
       {
         "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
@@ -84,7 +85,8 @@
       {
         "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
-        "date": "2026-12-11T07:00:00+00:00"
+        "date": "2026-12-11T07:00:00+00:00",
+        "body": "a15.txt"
       },
       {
         "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
@@ -113,7 +115,8 @@
       {
         "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-        "date": "2026-12-11T00:38:05+00:00"
+        "date": "2026-12-11T00:38:05+00:00",
+        "body": "a20.txt"
       },
       {
         "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
@@ -166,7 +169,8 @@
       {
         "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-        "date": "2026-12-11T03:32:56+00:00"
+        "date": "2026-12-11T03:32:56+00:00",
+        "body": "a29.txt"
       },
       {
         "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
@@ -206,75 +210,70 @@
     ],
     "gadget": [
       {
+        "title": "Appleは、前も横も背面もすべてガラスのiPhone開発を諦めない",
+        "link": "https://www.gizmodo.jp/article/2612-apple-all-glass-iphone-patent/",
+        "date": "2026-12-11T12:30:00+00:00",
+        "body": "a36.txt"
+      },
+      {
         "title": "能力は非常に高いRoborockのロボット掃除機。ただし、他モデルよりも音が…",
         "link": "https://www.gizmodo.jp/article/roborock_saros-20-flow_review/",
-        "date": "2026-12-11T12:00:00+00:00",
-        "body": "a36.txt"
+        "date": "2026-12-11T12:00:00+00:00"
       },
       {
         "title": "これがラグジュアリーってやつか。Garminの新作時計はデザインも機能もよすぎて隙がない",
         "link": "https://www.gizmodo.jp/article/garmin_marq-gen3/",
-        "date": "2026-12-11T11:30:00+00:00",
-        "body": "a37.txt"
+        "date": "2026-12-11T11:30:00+00:00"
       },
       {
         "title": "「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも",
         "link": "https://www.gizmodo.jp/article/2612-ai-characterization-google-minis/",
         "date": "2026-12-11T11:15:00+00:00",
-        "body": "a38.txt"
+        "body": "a39.txt"
       },
       {
         "title": "手のひらサイズでビートメイク。簡単操作の「KANTAN Sampler」がギズマートにやってきた！",
         "link": "https://www.gizmodo.jp/article/2612-kantan-sampler/",
-        "date": "2026-12-11T11:00:00+00:00",
-        "body": "a39.txt"
+        "date": "2026-12-11T11:00:00+00:00"
       },
       {
         "title": "アディダスが大発明か。進化系カーボンシューズが多くのランナーにスピードもたらす",
         "link": "https://www.gizmodo.jp/article/adidas_adizero-adios-pro-5_review/",
         "date": "2026-12-11T10:00:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "PC作業、会議、昼寝、はんだづけ。多趣味なギズモード編集部員の一日を定点観測",
         "link": "https://www.gizmodo.jp/article/2612-gizmodo-editor-work-style_pro-w930/",
-        "date": "2026-12-11T09:30:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-11T09:30:00+00:00"
       },
       {
         "title": "ファミコンで宝くじ？ 幻の試作画面が35年ぶりに復活",
         "link": "https://www.gizmodo.jp/article/nintendo-nes-minnesota-lottery-prototype/",
-        "date": "2026-12-11T09:00:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-11T09:00:00+00:00"
       },
       {
         "title": "ストレートかL字しか選べないなんておかしくない？ ケーブルの角度は自由であるべきでしょ",
         "link": "https://www.gizmodo.jp/article/2612-sanwa-540-degree-rotating-usb-c-cable/",
         "date": "2026-12-11T09:00:00+00:00",
-        "body": "a43.txt"
+        "body": "a44.txt"
       },
       {
         "title": "パスポートサイズがまた増えた。折りたたみスマホが「Pura X Max」グローバル発表",
         "link": "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global/",
         "date": "2026-12-11T08:45:00+00:00",
-        "body": "a44.txt"
+        "body": "a45.txt"
       },
       {
         "title": "このご時世に...。数量限定36％オフで4万円台。仕事でも休憩でも、自分好みにできるワークチェア",
         "link": "https://www.gizmodo.jp/article/2611-pro-w930-work-chair/",
         "date": "2026-12-11T08:40:00+00:00",
-        "body": "a45.txt"
+        "body": "a46.txt"
       },
       {
         "title": "令和8年、のりは「塗る」から「押す」へ進化",
         "link": "https://www.gizmodo.jp/article/2612-arabic-yamato-stamp-glue/",
         "date": "2026-12-11T08:30:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "とことん音作りに没頭できる。18種のエンジン搭載の小型シンセ",
-        "link": "https://www.gizmodo.jp/article/sonicware_elz-1-core/",
-        "date": "2026-12-11T07:00:00+00:00",
         "body": "a47.txt"
       }
     ],
@@ -323,7 +322,8 @@
       {
         "title": "加藤シゲアキ 体調不良で活動休止",
         "link": "https://news.yahoo.co.jp/pickup/6605881?source=rss",
-        "date": "2026-12-11T10:18:57+00:00"
+        "date": "2026-12-11T10:18:57+00:00",
+        "body": "a55.txt"
       }
     ]
   },
@@ -445,7 +445,7 @@
     "rain": null
   },
   "index": {
-    "price": 58180.0,
+    "price": 58130.0,
     "prev": 58295.0,
     "points": [
       [
@@ -535,7 +535,7 @@
       [
         "12/11 09:00",
         57830.0,
-        58075.0,
+        58050.0,
         58075.0,
         57745.0
       ],
@@ -563,7 +563,7 @@
       [
         "12/11 09:20",
         58160.0,
-        58200.0,
+        58210.0,
         58210.0,
         58085.0
       ],
@@ -612,7 +612,7 @@
       [
         "12/11 09:55",
         58310.0,
-        58435.0,
+        58425.0,
         58460.0,
         58255.0
       ],
@@ -724,7 +724,7 @@
       [
         "12/11 11:15",
         58010.0,
-        57990.0,
+        58000.0,
         58040.0,
         57945.0
       ],
@@ -1045,7 +1045,7 @@
       ],
       [
         "12/11 15:10",
-        57750.0,
+        57755.0,
         57845.0,
         57855.0,
         57750.0
@@ -1067,14 +1067,14 @@
       [
         "12/11 15:25",
         57685.0,
-        57710.0,
+        57720.0,
         57735.0,
         57665.0
       ],
       [
         "12/11 15:30",
         57790.0,
-        57705.0,
+        57700.0,
         57800.0,
         57625.0
       ],
@@ -1095,7 +1095,7 @@
       [
         "12/11 15:45",
         57760.0,
-        57800.0,
+        57785.0,
         57805.0,
         57745.0
       ],
@@ -1206,7 +1206,7 @@
       ],
       [
         "12/11 17:05",
-        57400.0,
+        57405.0,
         57415.0,
         57450.0,
         57355.0
@@ -1221,7 +1221,7 @@
       [
         "12/11 17:15",
         57400.0,
-        57470.0,
+        57455.0,
         57505.0,
         57385.0
       ],
@@ -1242,7 +1242,7 @@
       [
         "12/11 17:30",
         57570.0,
-        57460.0,
+        57465.0,
         57575.0,
         57435.0
       ],
@@ -1339,8 +1339,8 @@
       ],
       [
         "12/11 18:40",
-        57555.0,
-        57515.0,
+        57550.0,
+        57520.0,
         57605.0,
         57515.0
       ],
@@ -1368,7 +1368,7 @@
       [
         "12/11 19:00",
         57710.0,
-        57745.0,
+        57740.0,
         57800.0,
         57690.0
       ],
@@ -1570,22 +1570,29 @@
       ],
       [
         "12/11 21:25",
-        58180.0,
+        58165.0,
         58170.0,
         58180.0,
-        58160.0
+        58155.0
       ],
       [
-        "12/11 21:27",
-        58180.0,
-        58180.0,
-        58180.0,
-        58180.0
+        "12/11 21:30",
+        58130.0,
+        58140.0,
+        58140.0,
+        58120.0
+      ],
+      [
+        "12/11 21:32",
+        58130.0,
+        58130.0,
+        58130.0,
+        58130.0
       ]
     ]
   },
   "gold": {
-    "price": 3751.3,
+    "price": 3750.8,
     "prev": 3705.4,
     "points": [
       [
@@ -2717,22 +2724,29 @@
       ],
       [
         "12/11 21:25",
-        3750.6,
+        3749.5,
         3751.1,
         3752.3,
-        3749.8
+        3749.5
       ],
       [
-        "12/11 21:28",
-        3751.3,
-        3751.3,
-        3751.3,
-        3751.3
+        "12/11 21:30",
+        3751.9,
+        3749.7,
+        3753.4,
+        3749.7
+      ],
+      [
+        "12/11 21:33",
+        3750.8,
+        3750.8,
+        3750.8,
+        3750.8
       ]
     ]
   },
   "fx": {
-    "price": 161.175,
+    "price": 161.128,
     "prev": 161.523
   },
   "topix": {
