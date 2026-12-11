@@ -1,102 +1,90 @@
 {
-  "updated": "2026-12-11T19:08:12.512380+09:00",
+  "updated": "2026-12-11T19:13:12.955734+09:00",
   "feeds": {
-    "kabu": [],
+    "kabu": [
+      {
+        "title": "日経平均終値2249円安 強まるAI不信、内需株・債券へ逃避 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Wm1WamlhUEN2dF8tY1d6YWhBNVRncm9Lb2cyQzB0OTRJcC1mTmpHeE1vUEdZQmdHZTc3MHo4d21HQzVKd0JTRkh2c1p2bnlTUl80SkwwNDQ3bWViU3FyMnRnYkpweWxJVlVoeg?oc=5",
+        "date": "2026-12-11T02:48:30+00:00"
+      },
+      {
+        "title": "明日の株式相場に向けて＝日経平均６万円攻防下で「タカ派ＦＲＢ」が残した爪痕 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wU1V3MUdVUGUtX29sNVJ1VTQ0bURyTkVGYTVyRDlsWUM1SzdKY3lhOVVyd19jbmc1NmczWjJoTXFkQmo1V2UtdERXckJxWjh5dVZtTXJCVkdnZGlWYVlzNQ?oc=5",
+        "date": "2026-12-10T08:57:00+00:00"
+      },
+      {
+        "title": "株価指数先物【引け後】 自律反発を意識も、戻り売り狙いのショートに傾きやすい - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1aF9VZ2RrcHhkOTMzT05Lel9HRi1LVktjSWtzYnZZVjNnMWVSTFAxeXUtVjBETzFpUW5ZUEltZ2RfQjJleElzQm11bHlmRDVkUUwzRGc3QnpWdExuMFAtLQ?oc=5",
+        "date": "2026-12-11T09:49:00+00:00"
+      },
+      {
+        "title": "日経平均「8万円」説も！2027年の「日本株」をプロ8人が徹底予測…個人投資家の取るべき戦略や強気セクター、AI半導体の見方は？ - ダイヤモンド・オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE51WVNhMW00SmtSVFdqanh6Nk1mWjBEdnBYdF9HRVBJdWhVWHRUREREZmUzb1hJV0EwTGtzUWlKenNHOFZ1VTRTRjVPTmE?oc=5",
+        "date": "2026-12-10T19:40:00+00:00"
+      },
+      {
+        "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅反落、ファーストリテやアドバンテストが2銘柄で約696円分押し下げ - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeS03M3Jqb2k3VGdQWW5HLV8xbDRzYnlGMjJBVlhzUktyeExfUngwR3JUcmxOUjdLbVlYY2Ixa3pVZ1VabkFJN2ZUczhXLWRXbjVOLU9XbGJXb19lc2ZhVDRlT2w0dlFzMXBudS1HY0pYbFBwOVRadWk4V3hhSEk1YjJSVENVSWs?oc=5",
+        "date": "2026-12-11T07:43:37+00:00"
+      },
+      {
+        "title": "（まとめ）日経平均は459円高の59,814円で反発　今晩は米CPIに注目 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4SlNxbGhaQlpMcDhjR0tadnduc3ZWSHJkYldZaXJuX2pwREp4SUZYOGREd0ROZVJENDZyQl9fZl9TdmdnR2pZMjI5RnBpcVAwbGN2StIBV0FVX3lxTE9FZksxUGNBaFI3Q3hVWE9SeVhlX1BlVElEYlIxUXlBWDlvVk11SnE2b0E1TGlWVjRzQmExNTdnRGFsaGFfNFpRS3ZKU20xMVVoTmpQOG8wMA?oc=5",
+        "date": "2026-12-10T07:20:00+00:00"
+      },
+      {
+        "title": "東京株式（後場寄り付き）＝日経平均株価はやや下げ幅縮小 - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5RcjhGRGpGYlRvd1hRR0JEXzhpaDJQcHhLeWs3VFBvVXNxUEdpRktFOFdvWkdqR0dXWjlCOFBfVmtsNzBmckE?oc=5",
+        "date": "2026-12-11T03:34:18+00:00"
+      },
+      {
+        "title": "日経平均、一時2000円安 米市場でのAI投資への不安が波及 - 朝日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSGd6WmJ1dkRXQ1lnNkNNdGY2cElkajFKYTFSV2s0UXVQS1pMaHZYUUZPQlpBbDJEMnpCb3dYVElBT1owMEpabmxJQVdTSTFLQTNfVHpmdnVrV21BUkt3aGxNa1ZLck0?oc=5",
+        "date": "2026-12-11T00:33:51+00:00"
+      },
+      {
+        "title": "【日本市況】日経平均2000円超安､AI投資や米景気に懸念－円161円半ば - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wOFBIdnZaSzVEVHNRZmhNOFp6aVZyY1diaFEwZEpxdk9keFpJYWpwdjRmNHpwN3I0TFBnaGl3cTNuYkk4ZjRlQWZLUUcxYXkwMzJIV3lmSGs1dVRxWllOaVRodFhOMUxYSjlBT1VYcHFCc3M2?oc=5",
+        "date": "2026-12-11T02:04:00+00:00"
+      },
+      {
+        "title": "鬼も逃げ出すボラ相場 レゾナック、「来期利益3倍」も響かぬ株価 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9La2lQTk9yd2x5anlzYjFFTE5wWWpOYk05UHhidUhheWdQeVJHUlJYU1hLSXl3akIwaTZFTHdCd3VyXzJUNHk5bVRmMDUzVGdLbnBIVHlxVHR5UDVfbXFBMVZiWXc3ODBqYXBhZg?oc=5",
+        "date": "2026-12-11T08:58:19+00:00"
+      },
+      {
+        "title": "日経平均株価、米国株急落が逆風（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82WnRPaEtjeldBOVdfdExRZHpDWXlWcE41R1R0bGZiOWw0d1hnajROVTBJMW1yNXpTTGxNckxrNXRDVWhxRFRBV0xZWC0yVDJtal9kUFdrZDg4Z3EwZGZFRllBSk5GT0d2S01FZg?oc=5",
+        "date": "2026-12-10T22:30:25+00:00"
+      },
+      {
+        "title": "【↓】日経平均 大引け｜ 急反落、AI・半導体を中心に売り優勢 (12月11日) - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9velN0Wk5CeGhKUURpX1RPNWNTSE9WdDhSTjVuRjlZZWZjbDd5ZXN1emxIcGx3cUZkTEZBRTZTcW1nRGpVVmU0UE8zMDZjakNOU3VuajBOeFYtbUg0YV9TMQ?oc=5",
+        "date": "2026-12-11T07:25:46+00:00"
+      }
+    ],
     "ai": [
       {
         "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
         "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-        "date": "2026-12-11T09:00:00+00:00"
+        "date": "2026-12-11T09:00:00+00:00",
+        "body": "a12.txt"
       },
       {
         "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
-        "date": "2026-12-11T08:21:58+00:00",
-        "body": "a01.txt"
+        "date": "2026-12-11T08:21:58+00:00"
       },
       {
         "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
         "date": "2026-12-11T07:00:03+00:00",
-        "body": "a02.txt"
+        "body": "a14.txt"
       },
       {
         "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
-        "date": "2026-12-11T07:00:00+00:00",
-        "body": "a03.txt"
-      },
-      {
-        "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-        "date": "2026-12-11T03:32:56+00:00"
-      },
-      {
-        "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
-        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-        "date": "2026-12-11T03:00:00+00:00",
-        "body": "a05.txt"
-      },
-      {
-        "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
-        "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
-        "date": "2026-12-11T02:40:18+00:00",
-        "body": "a06.txt"
-      },
-      {
-        "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-        "date": "2026-12-11T02:14:25+00:00",
-        "body": "a07.txt"
-      },
-      {
-        "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
-        "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-        "date": "2026-12-11T00:38:05+00:00",
-        "body": "a08.txt"
-      },
-      {
-        "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
-        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-        "date": "2026-12-10T23:27:01+00:00",
-        "body": "a09.txt"
-      },
-      {
-        "title": "現場は「もうクタクタ」　サイバー防御、AI時代にどう見直す？　OpenAIと国内IT大手が示す対策",
-        "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
-        "date": "2026-12-10T23:00:00+00:00",
-        "body": "a10.txt"
-      },
-      {
-        "title": "アタックサーフェス管理市場が56.7％増　ITRが指摘する「可視化の次」の役割",
-        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
-        "date": "2026-12-10T23:00:00+00:00",
-        "body": "a11.txt"
-      }
-    ],
-    "it": [
-      {
-        "title": "国費で育ったAIスタートアップ、海外に買われたら成果はどこへ　支援元のNEDOに聞いた",
-        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
-        "date": "2026-12-11T09:09:27+00:00"
-      },
-      {
-        "title": "JAL、モバイルバッテリーの持ち込み制限強化へ　“容量上限引き下げ”判断の経緯",
-        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
-        "date": "2026-12-11T08:28:12+00:00",
-        "body": "a13.txt"
-      },
-      {
-        "title": "プロの色調整を“マウス向け”に作り直す　一見「スカスカ」なPremiereカラーモードの狙い　キーパーソンに聞く",
-        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
-        "date": "2026-12-11T06:29:01+00:00",
-        "body": "a14.txt"
-      },
-      {
-        "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい　休止1週間、再開めどたたず",
-        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
-        "date": "2026-12-11T04:06:11+00:00",
-        "body": "a15.txt"
+        "date": "2026-12-11T07:00:00+00:00"
       },
       {
         "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
@@ -111,6 +99,78 @@
         "body": "a17.txt"
       },
       {
+        "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
+        "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
+        "date": "2026-12-11T02:40:18+00:00",
+        "body": "a18.txt"
+      },
+      {
+        "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+        "date": "2026-12-11T02:14:25+00:00",
+        "body": "a19.txt"
+      },
+      {
+        "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
+        "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+        "date": "2026-12-11T00:38:05+00:00",
+        "body": "a20.txt"
+      },
+      {
+        "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
+        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+        "date": "2026-12-10T23:27:01+00:00"
+      },
+      {
+        "title": "現場は「もうクタクタ」　サイバー防御、AI時代にどう見直す？　OpenAIと国内IT大手が示す対策",
+        "link": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
+        "date": "2026-12-10T23:00:00+00:00",
+        "body": "a22.txt"
+      },
+      {
+        "title": "アタックサーフェス管理市場が56.7％増　ITRが指摘する「可視化の次」の役割",
+        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
+        "date": "2026-12-10T23:00:00+00:00",
+        "body": "a23.txt"
+      }
+    ],
+    "it": [
+      {
+        "title": "国費で育ったAIスタートアップ、海外に買われたら成果はどこへ　支援元のNEDOに聞いた",
+        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+        "date": "2026-12-11T09:09:27+00:00"
+      },
+      {
+        "title": "JAL、モバイルバッテリーの持ち込み制限強化へ　“容量上限引き下げ”判断の経緯",
+        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
+        "date": "2026-12-11T08:28:12+00:00",
+        "body": "a25.txt"
+      },
+      {
+        "title": "プロの色調整を“マウス向け”に作り直す　一見「スカスカ」なPremiereカラーモードの狙い　キーパーソンに聞く",
+        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+        "date": "2026-12-11T06:29:01+00:00",
+        "body": "a26.txt"
+      },
+      {
+        "title": "「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい　休止1週間、再開めどたたず",
+        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
+        "date": "2026-12-11T04:06:11+00:00",
+        "body": "a27.txt"
+      },
+      {
+        "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+        "date": "2026-12-11T03:32:56+00:00",
+        "body": "a28.txt"
+      },
+      {
+        "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
+        "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+        "date": "2026-12-11T03:00:00+00:00",
+        "body": "a29.txt"
+      },
+      {
         "title": "Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る",
         "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
         "date": "2026-12-11T02:20:24+00:00"
@@ -118,99 +178,103 @@
       {
         "title": "グーグルマップの悪質口コミに140万円の賠償命令　投稿者特定の調査費用を全額認定",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003947/",
-        "date": "2026-12-11T02:20:16+00:00"
+        "date": "2026-12-11T02:20:16+00:00",
+        "body": "a31.txt"
       },
       {
         "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-        "date": "2026-12-11T02:14:25+00:00"
+        "date": "2026-12-11T02:14:25+00:00",
+        "body": "a32.txt"
       },
       {
         "title": "GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい　管理者権限奪われる",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
-        "date": "2026-12-11T02:09:31+00:00",
-        "body": "a21.txt"
+        "date": "2026-12-11T02:09:31+00:00"
       },
       {
         "title": "サッカー協会アプリ、約250万件に漏えいのおそれ　退会者の顔写真も──JFA「保持期間は定めておらず」",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
-        "date": "2026-12-11T01:31:03+00:00",
-        "body": "a22.txt"
+        "date": "2026-12-11T01:31:03+00:00"
       },
       {
         "title": "YouTube、書籍専用ページを開設　オーディオブック市場でAudible対抗か",
         "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003943/",
         "date": "2026-12-11T01:02:43+00:00",
-        "body": "a23.txt"
+        "body": "a35.txt"
       }
     ],
     "gadget": [
       {
+        "title": "アディダスが大発明か。進化系カーボンシューズが多くのランナーにスピードもたらす",
+        "link": "https://www.gizmodo.jp/article/adidas_adizero-adios-pro-5_review/",
+        "date": "2026-12-11T10:00:00+00:00",
+        "body": "a36.txt"
+      },
+      {
         "title": "PC作業、会議、昼寝、はんだづけ。多趣味なギズモード編集部員の一日を定点観測",
         "link": "https://www.gizmodo.jp/article/2612-gizmodo-editor-work-style_pro-w930/",
         "date": "2026-12-11T09:30:00+00:00",
-        "body": "a24.txt"
+        "body": "a37.txt"
       },
       {
         "title": "ファミコンで宝くじ？ 幻の試作画面が35年ぶりに復活",
         "link": "https://www.gizmodo.jp/article/nintendo-nes-minnesota-lottery-prototype/",
-        "date": "2026-12-11T09:00:00+00:00",
-        "body": "a25.txt"
+        "date": "2026-12-11T09:00:00+00:00"
       },
       {
         "title": "ストレートかL字しか選べないなんておかしくない？ ケーブルの角度は自由であるべきでしょ",
         "link": "https://www.gizmodo.jp/article/2612-sanwa-540-degree-rotating-usb-c-cable/",
-        "date": "2026-12-11T09:00:00+00:00"
+        "date": "2026-12-11T09:00:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "パスポートサイズがまた増えた。折りたたみスマホが「Pura X Max」グローバル発表",
         "link": "https://www.gizmodo.jp/article/2612-huawei-pura-x-max-global/",
-        "date": "2026-12-11T08:45:00+00:00"
+        "date": "2026-12-11T08:45:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "このご時世に...。数量限定36％オフで4万円台。仕事でも休憩でも、自分好みにできるワークチェア",
         "link": "https://www.gizmodo.jp/article/2611-pro-w930-work-chair/",
-        "date": "2026-12-11T08:40:00+00:00"
+        "date": "2026-12-11T08:40:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "令和8年、のりは「塗る」から「押す」へ進化",
         "link": "https://www.gizmodo.jp/article/2612-arabic-yamato-stamp-glue/",
         "date": "2026-12-11T08:30:00+00:00",
-        "body": "a29.txt"
+        "body": "a42.txt"
       },
       {
         "title": "とことん音作りに没頭できる。18種のエンジン搭載の小型シンセ",
         "link": "https://www.gizmodo.jp/article/sonicware_elz-1-core/",
         "date": "2026-12-11T07:00:00+00:00",
-        "body": "a30.txt"
+        "body": "a43.txt"
       },
       {
         "title": "『バイオショック』の新作＆初代フルリメイクが発表。でもファンが喜ぶべきゲームはもう1本",
         "link": "https://www.gizmodo.jp/article/bioshock-new-game-remake-judas/",
-        "date": "2026-12-11T06:15:00+00:00"
+        "date": "2026-12-11T06:15:00+00:00",
+        "body": "a44.txt"
       },
       {
         "title": "「クラシカル×機能性」の美。英国の老舗メーカーがライカのために作ったカメラバッグ",
         "link": "https://www.gizmodo.jp/article/billingham_leica_camera-bag/",
         "date": "2026-12-11T06:00:00+00:00",
-        "body": "a32.txt"
+        "body": "a45.txt"
       },
       {
         "title": "料理を仕事にする私が続けている「卵の収納術」。ストッカーと“交互買い”がポイントです",
         "link": "https://www.gizmodo.jp/article/2612-cainz-egg-stocker-storage/",
         "date": "2026-12-11T05:35:00+00:00",
-        "body": "a33.txt"
+        "body": "a46.txt"
       },
       {
         "title": "2027年の干支G-SHOCKは岩羊。ゴールドの輝きで縁起よし",
         "link": "https://www.gizmodo.jp/article/2612-2027-eto-g-shock-blue-sheep/",
         "date": "2026-12-11T05:00:00+00:00",
-        "body": "a34.txt"
-      },
-      {
-        "title": "Apple、AIエージェント開発でApp Storeを活用？ 自社エコシステムを活かしたシームレスな導入",
-        "link": "https://www.gizmodo.jp/article/2612-apple-ai-agent-app-store/",
-        "date": "2026-12-11T04:00:00+00:00"
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
@@ -218,31 +282,31 @@
         "title": "26年の熊本地震 関連死新たに3人",
         "link": "https://news.yahoo.co.jp/pickup/6605858?source=rss",
         "date": "2026-12-11T08:06:00+00:00",
-        "body": "a36.txt"
+        "body": "a48.txt"
       },
       {
         "title": "東大「国際卓越研究大」に落選",
         "link": "https://news.yahoo.co.jp/pickup/6605879?source=rss",
         "date": "2026-12-11T09:38:18+00:00",
-        "body": "a37.txt"
+        "body": "a49.txt"
       },
       {
         "title": "13-14日 九州など警報級大雨恐れ",
         "link": "https://news.yahoo.co.jp/pickup/6605871?source=rss",
         "date": "2026-12-11T09:11:11+00:00",
-        "body": "a38.txt"
+        "body": "a50.txt"
       },
       {
         "title": "死亡陸尉 体拘束され暴行受けたか",
         "link": "https://news.yahoo.co.jp/pickup/6605866?source=rss",
         "date": "2026-12-11T09:14:41+00:00",
-        "body": "a39.txt"
+        "body": "a51.txt"
       },
       {
         "title": "東京インテリア 取適法違反で勧告",
         "link": "https://news.yahoo.co.jp/pickup/6605874?source=rss",
         "date": "2026-12-11T09:23:44+00:00",
-        "body": "a40.txt"
+        "body": "a52.txt"
       },
       {
         "title": "パンチくん 亡骸の傍にぬいぐるみ",
@@ -253,12 +317,13 @@
         "title": "路上プロポーズ映り 世界から祝福",
         "link": "https://news.yahoo.co.jp/pickup/6605861?source=rss",
         "date": "2026-12-11T08:00:58+00:00",
-        "body": "a42.txt"
+        "body": "a54.txt"
       },
       {
         "title": "番狂わせ 早田ひなが世界1位破る",
         "link": "https://news.yahoo.co.jp/pickup/6605855?source=rss",
-        "date": "2026-12-11T07:19:31+00:00"
+        "date": "2026-12-11T07:19:31+00:00",
+        "body": "a55.txt"
       }
     ]
   },
@@ -380,7 +445,7 @@
     "rain": null
   },
   "index": {
-    "price": 57755.0,
+    "price": 57795.0,
     "prev": 58295.0,
     "points": [
       [
@@ -470,7 +535,7 @@
       [
         "12/11 09:00",
         57830.0,
-        58075.0,
+        58050.0,
         58075.0,
         57745.0
       ],
@@ -498,7 +563,7 @@
       [
         "12/11 09:20",
         58160.0,
-        58200.0,
+        58210.0,
         58210.0,
         58085.0
       ],
@@ -547,7 +612,7 @@
       [
         "12/11 09:55",
         58310.0,
-        58435.0,
+        58425.0,
         58460.0,
         58255.0
       ],
@@ -659,7 +724,7 @@
       [
         "12/11 11:15",
         58010.0,
-        57990.0,
+        58000.0,
         58040.0,
         57945.0
       ],
@@ -980,7 +1045,7 @@
       ],
       [
         "12/11 15:10",
-        57750.0,
+        57755.0,
         57845.0,
         57855.0,
         57750.0
@@ -1002,14 +1067,14 @@
       [
         "12/11 15:25",
         57685.0,
-        57710.0,
+        57720.0,
         57735.0,
         57665.0
       ],
       [
         "12/11 15:30",
         57790.0,
-        57705.0,
+        57700.0,
         57800.0,
         57625.0
       ],
@@ -1030,7 +1095,7 @@
       [
         "12/11 15:45",
         57760.0,
-        57800.0,
+        57785.0,
         57805.0,
         57745.0
       ],
@@ -1141,7 +1206,7 @@
       ],
       [
         "12/11 17:05",
-        57400.0,
+        57405.0,
         57415.0,
         57450.0,
         57355.0
@@ -1156,7 +1221,7 @@
       [
         "12/11 17:15",
         57400.0,
-        57470.0,
+        57455.0,
         57505.0,
         57385.0
       ],
@@ -1177,7 +1242,7 @@
       [
         "12/11 17:30",
         57570.0,
-        57460.0,
+        57465.0,
         57575.0,
         57435.0
       ],
@@ -1274,8 +1339,8 @@
       ],
       [
         "12/11 18:40",
-        57555.0,
-        57515.0,
+        57550.0,
+        57520.0,
         57605.0,
         57515.0
       ],
@@ -1295,41 +1360,48 @@
       ],
       [
         "12/11 18:55",
-        57755.0,
+        57765.0,
         57750.0,
         57775.0,
         57740.0
       ],
       [
-        "12/11 18:57",
-        57755.0,
-        57755.0,
-        57755.0,
-        57755.0
+        "12/11 19:00",
+        57740.0,
+        57740.0,
+        57800.0,
+        57690.0
+      ],
+      [
+        "12/11 19:03",
+        57795.0,
+        57795.0,
+        57795.0,
+        57795.0
       ]
     ]
   },
   "gold": {
-    "price": 3750.2,
+    "price": 3753.6,
     "prev": 3705.4,
     "points": [
       [
         "12/11 08:00",
         3710.6,
-        3704.9,
+        3704.7,
         3711.1,
         3704.2
       ],
       [
         "12/11 08:05",
         3709.5,
-        3710.0,
+        3709.8,
         3711.4,
         3707.7
       ],
       [
         "12/11 08:10",
-        3705.7,
+        3705.9,
         3709.4,
         3712.6,
         3705.6
@@ -1365,35 +1437,35 @@
       [
         "12/11 08:35",
         3699.1,
-        3699.3,
+        3698.6,
         3701.7,
         3696.8
       ],
       [
         "12/11 08:40",
-        3694.5,
-        3698.5,
+        3693.8,
+        3698.9,
         3700.3,
         3693.2
       ],
       [
         "12/11 08:45",
         3688.1,
-        3693.8,
+        3693.1,
         3696.5,
         3687.3
       ],
       [
         "12/11 08:50",
         3691.5,
-        3688.7,
+        3689.3,
         3694.6,
         3686.3
       ],
       [
         "12/11 08:55",
         3687.1,
-        3690.5,
+        3690.1,
         3690.8,
         3685.4
       ],
@@ -1421,7 +1493,7 @@
       [
         "12/11 09:15",
         3681.0,
-        3687.1,
+        3686.6,
         3691.3,
         3680.5
       ],
@@ -1477,28 +1549,28 @@
       [
         "12/11 09:55",
         3695.9,
-        3695.1,
+        3695.0,
         3704.8,
         3694.1
       ],
       [
         "12/11 10:00",
         3693.3,
-        3696.6,
+        3697.0,
         3698.8,
         3688.8
       ],
       [
         "12/11 10:05",
         3688.5,
-        3693.8,
+        3693.9,
         3701.3,
         3687.0
       ],
       [
         "12/11 10:10",
         3685.5,
-        3687.5,
+        3687.7,
         3691.3,
         3682.9
       ],
@@ -1526,7 +1598,7 @@
       [
         "12/11 10:30",
         3691.7,
-        3681.5,
+        3682.3,
         3696.2,
         3681.5
       ],
@@ -1561,14 +1633,14 @@
       [
         "12/11 10:55",
         3685.5,
-        3680.2,
+        3680.8,
         3685.5,
         3679.1
       ],
       [
         "12/11 11:00",
         3678.7,
-        3684.3,
+        3684.9,
         3688.6,
         3677.8
       ],
@@ -1582,7 +1654,7 @@
       [
         "12/11 11:10",
         3671.8,
-        3669.6,
+        3669.7,
         3675.7,
         3669.6
       ],
@@ -1610,7 +1682,7 @@
       [
         "12/11 11:30",
         3669.2,
-        3675.4,
+        3675.0,
         3675.4,
         3667.9
       ],
@@ -1651,15 +1723,15 @@
       ],
       [
         "12/11 12:00",
-        3668.4,
-        3667.3,
+        3668.6,
+        3667.4,
         3669.9,
         3663.1
       ],
       [
         "12/11 12:05",
         3671.1,
-        3668.7,
+        3669.1,
         3674.6,
         3664.3
       ],
@@ -1694,7 +1766,7 @@
       [
         "12/11 12:30",
         3674.4,
-        3672.5,
+        3672.0,
         3676.6,
         3671.6
       ],
@@ -1722,7 +1794,7 @@
       [
         "12/11 12:50",
         3666.5,
-        3667.2,
+        3666.7,
         3668.9,
         3664.2
       ],
@@ -1743,21 +1815,21 @@
       [
         "12/11 13:05",
         3662.5,
-        3663.2,
+        3663.4,
         3665.0,
         3662.3
       ],
       [
         "12/11 13:10",
         3667.0,
-        3662.7,
+        3663.1,
         3668.5,
         3662.6
       ],
       [
         "12/11 13:15",
         3668.5,
-        3667.0,
+        3667.2,
         3670.0,
         3666.9
       ],
@@ -1806,14 +1878,14 @@
       [
         "12/11 13:50",
         3671.4,
-        3670.3,
+        3670.5,
         3672.0,
         3667.9
       ],
       [
         "12/11 13:55",
         3672.5,
-        3671.3,
+        3670.9,
         3673.2,
         3669.3
       ],
@@ -1862,7 +1934,7 @@
       [
         "12/11 14:30",
         3677.0,
-        3676.5,
+        3676.6,
         3678.2,
         3672.2
       ],
@@ -1876,7 +1948,7 @@
       [
         "12/11 14:40",
         3669.3,
-        3671.3,
+        3671.5,
         3672.4,
         3667.2
       ],
@@ -1925,7 +1997,7 @@
       [
         "12/11 15:15",
         3670.1,
-        3671.0,
+        3671.2,
         3673.5,
         3669.3
       ],
@@ -1945,7 +2017,7 @@
       ],
       [
         "12/11 15:30",
-        3677.4,
+        3677.6,
         3670.5,
         3678.1,
         3669.2
@@ -1960,21 +2032,21 @@
       [
         "12/11 15:40",
         3687.8,
-        3678.1,
+        3678.0,
         3688.1,
         3677.4
       ],
       [
         "12/11 15:45",
         3686.7,
-        3687.4,
+        3687.5,
         3691.1,
         3686.0
       ],
       [
         "12/11 15:50",
         3685.6,
-        3685.9,
+        3686.1,
         3689.1,
         3685.2
       ],
@@ -2002,13 +2074,13 @@
       [
         "12/11 16:10",
         3694.2,
-        3689.8,
+        3690.2,
         3695.4,
         3689.6
       ],
       [
         "12/11 16:15",
-        3695.1,
+        3695.0,
         3693.6,
         3697.5,
         3693.0
@@ -2030,7 +2102,7 @@
       [
         "12/11 16:30",
         3702.0,
-        3698.2,
+        3698.3,
         3705.0,
         3696.5
       ],
@@ -2072,21 +2144,21 @@
       [
         "12/11 17:00",
         3731.1,
-        3721.1,
+        3721.2,
         3731.4,
         3720.2
       ],
       [
         "12/11 17:05",
         3734.1,
-        3730.7,
+        3730.8,
         3735.7,
         3729.0
       ],
       [
         "12/11 17:10",
         3732.6,
-        3734.2,
+        3734.4,
         3735.7,
         3731.8
       ],
@@ -2100,7 +2172,7 @@
       [
         "12/11 17:20",
         3732.9,
-        3730.7,
+        3730.9,
         3734.3,
         3728.3
       ],
@@ -2121,21 +2193,21 @@
       [
         "12/11 17:35",
         3733.0,
-        3734.9,
+        3735.0,
         3736.5,
         3731.8
       ],
       [
         "12/11 17:40",
         3731.5,
-        3733.1,
+        3733.2,
         3733.8,
         3730.2
       ],
       [
         "12/11 17:45",
         3735.3,
-        3732.6,
+        3732.0,
         3738.0,
         3732.0
       ],
@@ -2156,21 +2228,21 @@
       [
         "12/11 18:00",
         3741.8,
-        3734.2,
+        3734.5,
         3744.2,
         3733.9
       ],
       [
         "12/11 18:05",
-        3744.1,
+        3744.2,
         3741.7,
-        3744.1,
+        3744.2,
         3739.4
       ],
       [
         "12/11 18:10",
-        3750.5,
-        3744.1,
+        3750.3,
+        3744.2,
         3750.8,
         3743.8
       ],
@@ -2184,14 +2256,14 @@
       [
         "12/11 18:20",
         3751.4,
-        3752.2,
+        3752.1,
         3755.2,
         3751.0
       ],
       [
         "12/11 18:25",
         3748.8,
-        3751.2,
+        3751.4,
         3751.7,
         3747.7
       ],
@@ -2219,7 +2291,7 @@
       [
         "12/11 18:45",
         3753.6,
-        3748.0,
+        3748.2,
         3754.6,
         3746.9
       ],
@@ -2232,22 +2304,29 @@
       ],
       [
         "12/11 18:55",
-        3751.2,
+        3752.4,
         3751.8,
         3752.7,
         3749.7
       ],
       [
-        "12/11 18:58",
-        3750.2,
-        3750.2,
-        3750.2,
-        3750.2
+        "12/11 19:00",
+        3755.1,
+        3751.5,
+        3755.1,
+        3749.6
+      ],
+      [
+        "12/11 19:03",
+        3753.6,
+        3753.6,
+        3753.6,
+        3753.6
       ]
     ]
   },
   "fx": {
-    "price": 161.055,
+    "price": 161.14,
     "prev": 161.523
   },
   "topix": {
