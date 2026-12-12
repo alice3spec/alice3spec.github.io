@@ -97,8 +97,6 @@ Special PR
 
 ITmedia NEWS SNS
 
-> ITmedia News
-
 インフォメーション
 
 注目情報をチェック
@@ -129,4 +127,6 @@ ITmediaNEWSをフォロー
 *   採用情報
 *   推奨環境
 
-## ITmedia NEWS の最新記事
+## ITmedia NEWS の最新記事をお届けします
+
+通知を受け取る
