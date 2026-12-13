@@ -1,21 +1,23 @@
 {
-  "updated": "2026-12-13T10:23:13.640436+09:00",
+  "updated": "2026-12-13T10:33:12.230759+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "日経平均2000円安「Xマス・ショック」再来を警戒 景気減速に懸念 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZd1hyaXRwWUh5cy1pYXVNNnlfWUZTZ2hfUmJUNmJ6ZkNNMDhGWk5rZ1lkQ0YxS2dldUxjRm5YLUFmLU5zZVQwb25yU2xZb2tJY3pIOTB4M05vd0RzTnVLbzdjMEVnV2hDa2VBQQ?oc=5",
-        "date": "2026-12-11T07:11:57+00:00"
-      },
-      {
-        "title": "今週の【早わかり株式市況】3週ぶり反落、AI投資懸念再燃でリスクオフ - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51ZGM2c0diRU5BMEdXTk5LZEhsN054OEF2QWJYMEk4a0VmX3RJeXE1VHN5TWJrNVhIUVRhVUJrSllYd2h4VTZ3SGdaQlB1SjczcnpKWXR3dFVwVlduZndwYQ?oc=5",
-        "date": "2026-12-11T21:40:00+00:00"
+        "title": "日経平均終値2249円安 強まるAI不信、内需株・債券へ逃避 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Wm1WamlhUEN2dF8tY1d6YWhBNVRncm9Lb2cyQzB0OTRJcC1mTmpHeE1vUEdZQmdHZTc3MHo4d21HQzVKd0JTRkh2c1p2bnlTUl80SkwwNDQ3bWViU3FyMnRnYkpweWxJVlVoeg?oc=5",
+        "date": "2026-12-11T02:48:30+00:00"
       },
       {
         "title": "日米株価急落 FRBタカ派化の影響が1日後に出た2つの理由 野村證券・岡崎康平 - 野村證券",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvdFdTMGlJN1VKUmQ4eG03VHhOdmI3aEw2bmUzSGxLY1lQZGpfTGhEVmItOUpXMkN2R3IyOUczMjV4VEJlamNobGVvcE91OUlzX1pNek9DckYzU3luYzlv?oc=5",
-        "date": "2026-12-11T08:41:30+00:00"
+        "date": "2026-12-11T08:41:30+00:00",
+        "body": "a01.txt"
+      },
+      {
+        "title": "今週の【早わかり株式市況】3週ぶり反落、AI投資懸念再燃でリスクオフ - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51ZGM2c0diRU5BMEdXTk5LZEhsN054OEF2QWJYMEk4a0VmX3RJeXE1VHN5TWJrNVhIUVRhVUJrSllYd2h4VTZ3SGdaQlB1SjczcnpKWXR3dFVwVlduZndwYQ?oc=5",
+        "date": "2026-12-11T21:40:00+00:00",
+        "body": "a02.txt"
       },
       {
         "title": "国内株式市場見通し：日米ともに継続利上げへの警戒感が当面の相場の重しに(フィスコ) - Yahoo!ファイナンス",
@@ -28,15 +30,14 @@
         "date": "2026-12-10T19:40:00+00:00"
       },
       {
+        "title": "（まとめ）日経平均は459円高の59,814円で反発　今晩は米CPIに注目 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4SlNxbGhaQlpMcDhjR0tadnduc3ZWSHJkYldZaXJuX2pwREp4SUZYOGREd0ROZVJENDZyQl9fZl9TdmdnR2pZMjI5RnBpcVAwbGN2StIBV0FVX3lxTE9FZksxUGNBaFI3Q3hVWE9SeVhlX1BlVElEYlIxUXlBWDlvVk11SnE2b0E1TGlWVjRzQmExNTdnRGFsaGFfNFpRS3ZKU20xMVVoTmpQOG8wMA?oc=5",
+        "date": "2026-12-10T07:20:00+00:00"
+      },
+      {
         "title": "【日本市況】日経平均2000円超安､AI投資や米景気に懸念－円161円半ば - TBS NEWS DIG",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wOFBIdnZaSzVEVHNRZmhNOFp6aVZyY1diaFEwZEpxdk9keFpJYWpwdjRmNHpwN3I0TFBnaGl3cTNuYkk4ZjRlQWZLUUcxYXkwMzJIV3lmSGs1dVRxWllOaVRodFhOMUxYSjlBT1VYcHFCc3M2?oc=5",
         "date": "2026-12-11T02:04:00+00:00"
-      },
-      {
-        "title": "（まとめ）日経平均は459円高の59,814円で反発　今晩は米CPIに注目 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4SlNxbGhaQlpMcDhjR0tadnduc3ZWSHJkYldZaXJuX2pwREp4SUZYOGREd0ROZVJENDZyQl9fZl9TdmdnR2pZMjI5RnBpcVAwbGN2StIBV0FVX3lxTE9FZksxUGNBaFI3Q3hVWE9SeVhlX1BlVElEYlIxUXlBWDlvVk11SnE2b0E1TGlWVjRzQmExNTdnRGFsaGFfNFpRS3ZKU20xMVVoTmpQOG8wMA?oc=5",
-        "date": "2026-12-10T07:20:00+00:00",
-        "body": "a06.txt"
       },
       {
         "title": "東京株式（後場寄り付き）＝日経平均株価はやや下げ幅縮小 - みんかぶ",
@@ -45,9 +46,9 @@
         "body": "a07.txt"
       },
       {
-        "title": "タイミーがストップ高 営業益、市場予想上回る（11日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvcnZyV25PNVhfUTBMeG1FSVp3MkxjY2pTVkZod0V0ZDF2bXpYdnVZX1JYZzRVUUZnMElwVHJFSEJVbGYwejdXcEFVUWtYbjB0LW9saWt4cTYzeVpnTHRpbDFNbXpuQVVBalpVOA?oc=5",
-        "date": "2026-12-11T07:30:00+00:00"
+        "title": "日経平均2000円安「Xマス・ショック」再来を警戒 景気減速に懸念 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZd1hyaXRwWUh5cy1pYXVNNnlfWUZTZ2hfUmJUNmJ6ZkNNMDhGWk5rZ1lkQ0YxS2dldUxjRm5YLUFmLU5zZVQwb25yU2xZb2tJY3pIOTB4M05vd0RzTnVLbzdjMEVnV2hDa2VBQQ?oc=5",
+        "date": "2026-12-11T07:11:57+00:00"
       },
       {
         "title": "シカゴ日本株先物概況・11日 日経平均先物は240円高の5万8570円 - 日本経済新聞",
@@ -332,7 +333,7 @@
     ]
   },
   "weather": {
-    "temp": 10.6,
+    "temp": 10.7,
     "code": 1,
     "max": 11.8,
     "min": 9.1,
@@ -542,7 +543,7 @@
       [
         "12/11 09:00",
         57830.0,
-        58075.0,
+        58050.0,
         58075.0,
         57745.0
       ],
@@ -570,7 +571,7 @@
       [
         "12/11 09:20",
         58160.0,
-        58200.0,
+        58210.0,
         58210.0,
         58085.0
       ],
@@ -619,7 +620,7 @@
       [
         "12/11 09:55",
         58310.0,
-        58435.0,
+        58425.0,
         58460.0,
         58255.0
       ],
@@ -731,7 +732,7 @@
       [
         "12/11 11:15",
         58010.0,
-        57990.0,
+        58000.0,
         58040.0,
         57945.0
       ],
@@ -1052,7 +1053,7 @@
       ],
       [
         "12/11 15:10",
-        57750.0,
+        57755.0,
         57845.0,
         57855.0,
         57750.0
@@ -1074,14 +1075,14 @@
       [
         "12/11 15:25",
         57685.0,
-        57710.0,
+        57720.0,
         57735.0,
         57665.0
       ],
       [
         "12/11 15:30",
         57790.0,
-        57705.0,
+        57700.0,
         57800.0,
         57625.0
       ],
@@ -1102,7 +1103,7 @@
       [
         "12/11 15:45",
         57760.0,
-        57800.0,
+        57785.0,
         57805.0,
         57745.0
       ],
@@ -1213,7 +1214,7 @@
       ],
       [
         "12/11 17:05",
-        57400.0,
+        57405.0,
         57415.0,
         57450.0,
         57355.0
@@ -1228,7 +1229,7 @@
       [
         "12/11 17:15",
         57400.0,
-        57470.0,
+        57455.0,
         57505.0,
         57385.0
       ],
@@ -1249,7 +1250,7 @@
       [
         "12/11 17:30",
         57570.0,
-        57460.0,
+        57465.0,
         57575.0,
         57435.0
       ],
@@ -1346,8 +1347,8 @@
       ],
       [
         "12/11 18:40",
-        57555.0,
-        57515.0,
+        57550.0,
+        57520.0,
         57605.0,
         57515.0
       ],
@@ -1375,7 +1376,7 @@
       [
         "12/11 19:00",
         57710.0,
-        57745.0,
+        57740.0,
         57800.0,
         57690.0
       ],
@@ -1606,7 +1607,7 @@
       [
         "12/11 21:45",
         58050.0,
-        58020.0,
+        58010.0,
         58080.0,
         58010.0
       ],
@@ -1648,7 +1649,7 @@
       [
         "12/11 22:15",
         58125.0,
-        58080.0,
+        58075.0,
         58130.0,
         58065.0
       ],
@@ -1711,7 +1712,7 @@
       [
         "12/11 23:00",
         58010.0,
-        57975.0,
+        57980.0,
         58035.0,
         57965.0
       ],
@@ -1753,14 +1754,14 @@
       [
         "12/11 23:30",
         58075.0,
-        58005.0,
+        58000.0,
         58185.0,
         57970.0
       ],
       [
         "12/11 23:35",
         58045.0,
-        58075.0,
+        58065.0,
         58100.0,
         57960.0
       ],
@@ -1781,7 +1782,7 @@
       [
         "12/11 23:50",
         58135.0,
-        58115.0,
+        58150.0,
         58200.0,
         58090.0
       ],
@@ -1844,7 +1845,7 @@
       [
         "12/12 00:35",
         58285.0,
-        58345.0,
+        58335.0,
         58345.0,
         58230.0
       ],
@@ -1907,7 +1908,7 @@
       [
         "12/12 01:20",
         58645.0,
-        58545.0,
+        58550.0,
         58680.0,
         58545.0
       ],
@@ -1964,7 +1965,7 @@
         "12/12 02:00",
         58690.0,
         58630.0,
-        58700.0,
+        58710.0,
         58580.0
       ],
       [
@@ -2018,7 +2019,7 @@
       ],
       [
         "12/12 02:40",
-        58685.0,
+        58690.0,
         58585.0,
         58695.0,
         58585.0
@@ -2026,7 +2027,7 @@
       [
         "12/12 02:45",
         58680.0,
-        58685.0,
+        58700.0,
         58710.0,
         58655.0
       ],
@@ -2110,7 +2111,7 @@
       [
         "12/12 03:45",
         58750.0,
-        58775.0,
+        58770.0,
         58775.0,
         58735.0
       ],
@@ -2151,7 +2152,7 @@
       ],
       [
         "12/12 04:15",
-        58665.0,
+        58670.0,
         58670.0,
         58670.0,
         58655.0
@@ -2159,8 +2160,8 @@
       [
         "12/12 04:20",
         58595.0,
-        58615.0,
-        58615.0,
+        58600.0,
+        58605.0,
         58590.0
       ],
       [
@@ -2291,15 +2292,15 @@
       ],
       [
         "12/12 05:55",
-        58560.0,
-        58520.0,
+        58565.0,
+        58540.0,
         58665.0,
         58515.0
       ],
       [
         "12/12 06:00",
         58595.0,
-        58560.0,
+        58565.0,
         58595.0,
         58525.0
       ],
@@ -2327,14 +2328,14 @@
       [
         "12/12 06:20",
         58665.0,
-        58645.0,
+        58640.0,
         58665.0,
         58640.0
       ],
       [
         "12/12 06:25",
         58665.0,
-        58660.0,
+        58655.0,
         58665.0,
         58640.0
       ],
