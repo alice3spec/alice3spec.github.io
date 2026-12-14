@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:33:29.599061+09:00",
+  "updated": "2026-12-15T01:38:25.941292+09:00",
   "feeds": {
     "kabu": [
       {
@@ -13,14 +13,19 @@
         "date": "2026-12-13T22:50:06+00:00"
       },
       {
+        "title": "（まとめ）日経平均は1,118円高の58,683円で大幅反発　AI・半導体関連銘柄に買い戻し - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuTTZFUXQ5c2c0aWJqa3F1ejNzcmNWSE1ZUXEtUDlZaHQ0QVFQSG90NXh4UjlpajFoNUZPWlZBQTdKN2dMUU92X1FKQjU5SmVjdDZGdNIBV0FVX3lxTFAwQmNvWVdxTG1fSzE0MkotWUdtNlpQblhaQm9XeTVWWmNPbTh3dzJZSFRvUzZaRzVmbkF0OE1vVG84MW5UWTB1SF9xUGs4U0lCYzl2Q25IRQ?oc=5",
+        "date": "2026-12-14T07:28:00+00:00"
+      },
+      {
         "title": "買い局面を迎えた【25日線上抜け】低PBR 16社 ＜テクニカル特集＞ 12月11日版 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zRjk4UHBQR2cwa0hHZURRSW05MkQtQ1JKcXJTRnJxRkVlaWdSRDRtMUF5RmRhQzV1QWRLMkZ4d082bmZBMUZYVnNuQl9RNm15ZmtWUlpDWVlSaWpmeGpuOA?oc=5",
         "date": "2026-12-13T07:30:00+00:00"
       },
       {
-        "title": "（まとめ）日経平均は1,118円高の58,683円で大幅反発　AI・半導体関連銘柄に買い戻し - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuTTZFUXQ5c2c0aWJqa3F1ejNzcmNWSE1ZUXEtUDlZaHQ0QVFQSG90NXh4UjlpajFoNUZPWlZBQTdKN2dMUU92X1FKQjU5SmVjdDZGdNIBV0FVX3lxTFAwQmNvWVdxTG1fSzE0MkotWUdtNlpQblhaQm9XeTVWWmNPbTh3dzJZSFRvUzZaRzVmbkF0OE1vVG84MW5UWTB1SF9xUGs4U0lCYzl2Q25IRQ?oc=5",
-        "date": "2026-12-14T07:28:00+00:00"
+        "title": "日経平均2380円安の動揺！ 米利上げ継続観測とNAND20%下落で向かう内需株の行方 - マネーフォワード",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fOFlpeENvUWl5WG5Ca1o1eU1lVm80ZW1XMXhCWlBfY3lGMnQtd0w1R19zQkhwZGhnSERQUnFGcV8zVGZfdlVUY3J1RE51cHpvLU9XY1lCaTlCUkVHdnM1MEtIaw?oc=5",
+        "date": "2026-12-14T08:41:40+00:00"
       },
       {
         "title": "相場展望　12月14日号　米国株：(1)エヌビディアの「AI銀行」役割縮小？　⇒　AI投資に「かげり」　(2)NYダウ、チャートの次の目標45,600ドル、▲3,400ドル安示唆　日本株：日経平均に対するAI・半導体株の「影響力が低下」が顕著 - 財経新聞",
@@ -31,11 +36,6 @@
         "title": "日米株価急落 FRBタカ派化の影響が1日後に出た2つの理由 野村證券・岡崎康平 - 野村證券",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvdFdTMGlJN1VKUmQ4eG03VHhOdmI3aEw2bmUzSGxLY1lQZGpfTGhEVmItOUpXMkN2R3IyOUczMjV4VEJlamNobGVvcE91OUlzX1pNek9DckYzU3luYzlv?oc=5",
         "date": "2026-12-11T08:41:30+00:00"
-      },
-      {
-        "title": "日経平均2380円安の動揺！ 米利上げ継続観測とNAND20%下落で向かう内需株の行方 - マネーフォワード",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fOFlpeENvUWl5WG5Ca1o1eU1lVm80ZW1XMXhCWlBfY3lGMnQtd0w1R19zQkhwZGhnSERQUnFGcV8zVGZfdlVUY3J1RE51cHpvLU9XY1lCaTlCUkVHdnM1MEtIaw?oc=5",
-        "date": "2026-12-14T08:41:40+00:00"
       },
       {
         "title": "日経平均、米ハイテク株高が追い風（先読み株式相場） - 日本経済新聞",
@@ -457,7 +457,7 @@
     }
   },
   "index": {
-    "price": 59030.0,
+    "price": 59005.0,
     "prev": 58570.0,
     "points": [
       [
@@ -1904,22 +1904,29 @@
       ],
       [
         "12/15 01:20",
-        59050.0,
+        59010.0,
         59105.0,
         59105.0,
-        59030.0
+        59005.0
       ],
       [
-        "12/15 01:23",
-        59030.0,
-        59030.0,
-        59030.0,
-        59030.0
+        "12/15 01:25",
+        59005.0,
+        59010.0,
+        59025.0,
+        58960.0
+      ],
+      [
+        "12/15 01:28",
+        59005.0,
+        59005.0,
+        59005.0,
+        59005.0
       ]
     ]
   },
   "gold": {
-    "price": 3692.5,
+    "price": 3692.6,
     "prev": 3743.7,
     "points": [
       [
@@ -3366,26 +3373,33 @@
       ],
       [
         "12/15 01:20",
-        3690.9,
+        3692.1,
         3698.0,
         3698.6,
         3690.4
       ],
       [
-        "12/15 01:23",
+        "12/15 01:25",
+        3692.1,
         3692.5,
-        3692.5,
-        3692.5,
-        3692.5
+        3693.6,
+        3690.5
+      ],
+      [
+        "12/15 01:28",
+        3692.6,
+        3692.6,
+        3692.6,
+        3692.6
       ]
     ]
   },
   "fx": {
-    "price": 161.782,
+    "price": 161.807,
     "prev": 161.37
   },
   "topix": {
-    "price": 146.42,
+    "price": 146.755,
     "prev": 144.76
   },
   "ver": "v62"
