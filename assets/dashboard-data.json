@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:53:21.902541+09:00",
+  "updated": "2026-12-15T03:58:25.300149+09:00",
   "feeds": {
     "kabu": [
       {
@@ -48,9 +48,9 @@
         "date": "2026-12-14T00:06:21+00:00"
       },
       {
-        "title": "日経平均終値1118円高、AI株反発 キオクシアの信用買い残は重荷 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxcVN3dldRWVNBWGxETmc3TjhrM2xzVjlMMm1pV2xJZHBBeFU2c0NrODB4bkxMVEhhVExaRTJMMXhaSkp2OEI0ZXRyUjl5Yi1uaUdNZmFnQkY4LWgxMmJxR1Y4ODE4aDF0N0d2Mw?oc=5",
-        "date": "2026-12-14T02:58:24+00:00"
+        "title": "買い局面を迎えた【25日線上抜け】低PBR 16社 ＜テクニカル特集＞ 12月11日版 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zRjk4UHBQR2cwa0hHZURRSW05MkQtQ1JKcXJTRnJxRkVlaWdSRDRtMUF5RmRhQzV1QWRLMkZ4d082bmZBMUZYVnNuQl9RNm15ZmtWUlpDWVlSaWpmeGpuOA?oc=5",
+        "date": "2026-12-13T07:30:00+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -457,7 +457,7 @@
     }
   },
   "index": {
-    "price": 58725.0,
+    "price": 58715.0,
     "prev": 58570.0,
     "points": [
       [
@@ -2100,22 +2100,29 @@
       ],
       [
         "12/15 03:40",
-        58725.0,
+        58720.0,
         58685.0,
         58740.0,
         58685.0
       ],
       [
-        "12/15 03:43",
-        58725.0,
-        58725.0,
-        58725.0,
-        58725.0
+        "12/15 03:45",
+        58695.0,
+        58700.0,
+        58715.0,
+        58690.0
+      ],
+      [
+        "12/15 03:48",
+        58715.0,
+        58715.0,
+        58715.0,
+        58715.0
       ]
     ]
   },
   "gold": {
-    "price": 3691.4,
+    "price": 3689.5,
     "prev": 3743.7,
     "points": [
       [
@@ -3758,26 +3765,33 @@
       ],
       [
         "12/15 03:40",
-        3691.7,
+        3693.6,
         3691.4,
-        3692.9,
+        3693.9,
         3690.9
       ],
       [
-        "12/15 03:43",
-        3691.4,
-        3691.4,
-        3691.4,
-        3691.4
+        "12/15 03:45",
+        3689.6,
+        3693.4,
+        3693.9,
+        3689.1
+      ],
+      [
+        "12/15 03:48",
+        3689.5,
+        3689.5,
+        3689.5,
+        3689.5
       ]
     ]
   },
   "fx": {
-    "price": 161.79,
+    "price": 161.785,
     "prev": 161.37
   },
   "topix": {
-    "price": 147.235,
+    "price": 147.094,
     "prev": 144.76
   },
   "ver": "v62"
