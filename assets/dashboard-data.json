@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14T12:58:28.708432+09:00",
+  "updated": "2026-12-14T13:03:13.747301+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "日経平均株価は反発 午前終値は1207円高の5万8771円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVnM4ekZCdktFcHc1R1RBZDJRMEU2ZmNLWFZ5VFliMnlnZG41YjRUV28yRWhGdF9TaGV4Zjgtc05QV25xTklXWGQybDlmYXMzekFnUHRNck5WSXhYbmlTSXEwQ0ltQ2x4OWhBeg?oc=5",
-        "date": "2026-12-14T02:53:46+00:00"
+        "title": "日経平均2000円安「Xマス・ショック」再来を警戒 景気減速に懸念 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZd1hyaXRwWUh5cy1pYXVNNnlfWUZTZ2hfUmJUNmJ6ZkNNMDhGWk5rZ1lkQ0YxS2dldUxjRm5YLUFmLU5zZVQwb25yU2xZb2tJY3pIOTB4M05vd0RzTnVLbzdjMEVnV2hDa2VBQQ?oc=5",
+        "date": "2026-12-11T07:11:57+00:00"
       },
       {
         "title": "日経平均、1000円70銭高の5万8565円31銭で始まる＝東京株式後場(時事通信) - Yahoo!ファイナンス",
@@ -28,6 +28,11 @@
         "date": "2026-12-11T08:41:30+00:00"
       },
       {
+        "title": "日経平均株価は反発 午前終値は1207円高の5万8771円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLVnM4ekZCdktFcHc1R1RBZDJRMEU2ZmNLWFZ5VFliMnlnZG41YjRUV28yRWhGdF9TaGV4Zjgtc05QV25xTklXWGQybDlmYXMzekFnUHRNck5WSXhYbmlTSXEwQ0ltQ2x4OWhBeg?oc=5",
+        "date": "2026-12-14T02:53:46+00:00"
+      },
+      {
         "title": "日経平均7万円台回復にらむ 2027年の証券各社予想、非AIで利益成長 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQmROSHVNQ0JJdGpnNmNBLTg2M0hqNGxFbnBlNnlaOXZaRlNjNnNMTWpPVnJEOXRjMUQ2X2ZCXzBjTFpSQi1WWTlIbjlMU09HUVd3RlJIQXlUOEZ2bWQ5MXoxRGxGbTdUTDdZUg?oc=5",
         "date": "2026-12-13T20:00:00+00:00"
@@ -46,11 +51,6 @@
         "title": "伊藤智洋が読むマーケット・シナリオ【週間展望】 12月13日版 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RYjF1eUNtUmdHNVMyYTh2eHcxRFl2VXg2UWdObEtZM2Z6Uy13TmNiVTFrUTdERXI2cXdDSHhwbDZoc3djTFlOb05md09qS1JxMnJSRnJqdDExYjJwMXk3cQ?oc=5",
         "date": "2026-12-13T03:39:00+00:00"
-      },
-      {
-        "title": "日経平均、5万9000円台に上昇＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNck1CWTVHYUR1ZFZibDZEaG1WMUw3ZEI0bnk4OGhDWnhPZExPVEFrNURMM0RBb3I0dk9SajdfLWZuSlBSVERsU3R1MXJrQzZBQTA0cGF5QmE3dFV1S09vLTBxRi04clkwM1pERFFEX1J3ZU95UW5JZjJZMFBEQVRUaWNzcWlsMjg?oc=5",
-        "date": "2026-12-14T01:05:26+00:00"
       },
       {
         "title": "日経平均、米ハイテク株高が追い風（先読み株式相場） - 日本経済新聞",
@@ -157,7 +157,8 @@
       {
         "title": "300万円でも売れる「トイレ個室の動画広告」　出稿企業なぜ増加",
         "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003965/",
-        "date": "2026-12-14T03:00:00+00:00"
+        "date": "2026-12-14T03:00:00+00:00",
+        "body": "a27.txt"
       },
       {
         "title": "ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった　「パスワード平文流出」の原因公表",
@@ -282,22 +283,19 @@
     ],
     "yahoo": [
       {
+        "title": "中国で拘束の邦人製薬社員が帰国",
+        "link": "https://news.yahoo.co.jp/pickup/6606189?source=rss",
+        "date": "2026-12-14T03:59:20+00:00"
+      },
+      {
         "title": "首相が米到着 G20サミット出席へ",
         "link": "https://news.yahoo.co.jp/pickup/6606178?source=rss",
-        "date": "2026-12-14T02:53:17+00:00",
-        "body": "a48.txt"
+        "date": "2026-12-14T02:53:17+00:00"
       },
       {
         "title": "九州自動車道で6台が事故 4人搬送",
         "link": "https://news.yahoo.co.jp/pickup/6606181?source=rss",
-        "date": "2026-12-14T03:20:43+00:00",
-        "body": "a49.txt"
-      },
-      {
-        "title": "中国で服役の邦人製薬社員が出所",
-        "link": "https://news.yahoo.co.jp/pickup/6606171?source=rss",
-        "date": "2026-12-14T02:16:03+00:00",
-        "body": "a50.txt"
+        "date": "2026-12-14T03:20:43+00:00"
       },
       {
         "title": "Microsoft Azure障害 日本も影響",
@@ -314,7 +312,8 @@
       {
         "title": "硤合さん帰国「大変ハッピー」",
         "link": "https://news.yahoo.co.jp/pickup/6606180?source=rss",
-        "date": "2026-12-14T03:09:50+00:00"
+        "date": "2026-12-14T03:09:50+00:00",
+        "body": "a53.txt"
       },
       {
         "title": "松井監督 横浜高・織田を電撃訪問",
@@ -330,16 +329,11 @@
     ]
   },
   "weather": {
-    "temp": 9.5,
+    "temp": 9.6,
     "code": 3,
     "max": 10.0,
     "min": 8.0,
     "hours": [
-      {
-        "time": "2026-12-14T12:00",
-        "temp": 9.1,
-        "code": 51
-      },
       {
         "time": "2026-12-14T13:00",
         "temp": 9.6,
@@ -359,83 +353,88 @@
         "time": "2026-12-14T16:00",
         "temp": 9.9,
         "code": 3
+      },
+      {
+        "time": "2026-12-14T17:00",
+        "temp": 10.0,
+        "code": 3
       }
     ],
     "hours3": [
       {
-        "time": "2026-12-14T12:00",
-        "temp": 9.1,
-        "code": 51,
-        "mm": 0.1
+        "time": "2026-12-14T13:00",
+        "temp": 9.6,
+        "code": 3,
+        "mm": 0.0
       },
       {
-        "time": "2026-12-14T15:00",
+        "time": "2026-12-14T16:00",
         "temp": 9.9,
         "code": 3,
         "mm": 0.0
       },
       {
-        "time": "2026-12-14T18:00",
-        "temp": 9.9,
+        "time": "2026-12-14T19:00",
+        "temp": 9.6,
         "code": 3,
         "mm": 0.0
       },
       {
-        "time": "2026-12-14T21:00",
-        "temp": 8.8,
-        "code": 51,
-        "mm": 0.4
-      },
-      {
-        "time": "2026-12-15T00:00",
-        "temp": 8.8,
+        "time": "2026-12-14T22:00",
+        "temp": 9.0,
         "code": 51,
         "mm": 0.2
       },
       {
-        "time": "2026-12-15T03:00",
+        "time": "2026-12-15T01:00",
+        "temp": 8.7,
+        "code": 51,
+        "mm": 0.2
+      },
+      {
+        "time": "2026-12-15T04:00",
         "temp": 8.5,
         "code": 51,
         "mm": 0.2
       },
       {
-        "time": "2026-12-15T06:00",
-        "temp": 8.5,
+        "time": "2026-12-15T07:00",
+        "temp": 8.3,
         "code": 1,
         "mm": 0.0
       }
     ],
     "pop3": [
       {
-        "time": "2026-12-14T12:00",
-        "pop": 96
+        "time": "2026-12-14T13:00",
+        "pop": 70
       },
       {
-        "time": "2026-12-14T15:00",
-        "pop": 10
+        "time": "2026-12-14T16:00",
+        "pop": 2
       },
       {
-        "time": "2026-12-14T18:00",
-        "pop": 6
+        "time": "2026-12-14T19:00",
+        "pop": 5
       },
       {
-        "time": "2026-12-14T21:00",
-        "pop": 8
+        "time": "2026-12-14T22:00",
+        "pop": 18
       },
       {
-        "time": "2026-12-15T00:00",
-        "pop": 43
+        "time": "2026-12-15T01:00",
+        "pop": 53
       },
       {
-        "time": "2026-12-15T03:00",
-        "pop": 65
+        "time": "2026-12-15T04:00",
+        "pop": 58
       },
       {
-        "time": "2026-12-15T06:00",
-        "pop": 31
+        "time": "2026-12-15T07:00",
+        "pop": 19
       },
       {
-        "time": "2026-12-15T09:00",
+        "time": "2026-12-15T10:00",
         "pop": 0
       }
     ],
@@ -445,12 +444,12 @@
       "min": 7.6
     },
     "rain": {
-      "time": "2026-12-14T12:00",
-      "pop": 96
+      "time": "2026-12-14T13:00",
+      "pop": 70
     }
   },
   "index": {
-    "price": 58875.0,
+    "price": 58855.0,
     "prev": 58570.0,
     "points": [
       [
@@ -505,7 +504,7 @@
       [
         "12/14 08:45",
         58655.0,
-        58750.0,
+        58765.0,
         58765.0,
         58600.0
       ],
@@ -526,7 +525,7 @@
       [
         "12/14 09:00",
         58680.0,
-        58630.0,
+        58620.0,
         58730.0,
         58380.0
       ],
@@ -729,7 +728,7 @@
       [
         "12/14 11:25",
         58915.0,
-        58875.0,
+        58880.0,
         58915.0,
         58855.0
       ],
@@ -820,7 +819,7 @@
       [
         "12/14 12:30",
         58775.0,
-        58695.0,
+        58680.0,
         58795.0,
         58680.0
       ],
@@ -846,16 +845,23 @@
         58830.0
       ],
       [
-        "12/14 12:48",
-        58875.0,
-        58875.0,
-        58875.0,
-        58875.0
+        "12/14 12:50",
+        58855.0,
+        58855.0,
+        58855.0,
+        58855.0
+      ],
+      [
+        "12/14 12:52",
+        58855.0,
+        58855.0,
+        58855.0,
+        58855.0
       ]
     ]
   },
   "gold": {
-    "price": 3727.0,
+    "price": 3725.8,
     "prev": 3743.7,
     "points": [
       [
@@ -951,15 +957,15 @@
       ],
       [
         "12/14 09:15",
-        3768.6,
+        3769.0,
         3766.3,
-        3768.8,
+        3769.0,
         3765.0
       ],
       [
         "12/14 09:20",
         3761.0,
-        3770.2,
+        3769.0,
         3770.5,
         3760.8
       ],
@@ -1014,15 +1020,15 @@
       ],
       [
         "12/14 10:00",
-        3765.8,
-        3755.0,
+        3766.4,
+        3754.7,
         3767.5,
         3750.4
       ],
       [
         "12/14 10:05",
         3754.6,
-        3765.5,
+        3765.1,
         3766.2,
         3754.3
       ],
@@ -1085,7 +1091,7 @@
       [
         "12/14 10:50",
         3736.7,
-        3733.5,
+        3732.9,
         3738.1,
         3732.0
       ],
@@ -1099,7 +1105,7 @@
       [
         "12/14 11:00",
         3727.5,
-        3733.6,
+        3734.1,
         3734.5,
         3726.7
       ],
@@ -1155,7 +1161,7 @@
       [
         "12/14 11:40",
         3739.5,
-        3742.8,
+        3742.9,
         3744.5,
         3739.5
       ],
@@ -1218,7 +1224,7 @@
       [
         "12/14 12:25",
         3727.6,
-        3730.8,
+        3731.4,
         3731.6,
         3725.8
       ],
@@ -1232,7 +1238,7 @@
       [
         "12/14 12:35",
         3724.1,
-        3726.9,
+        3727.0,
         3727.0,
         3723.2
       ],
@@ -1245,22 +1251,29 @@
       ],
       [
         "12/14 12:45",
-        3726.4,
+        3725.7,
         3724.4,
         3728.5,
         3724.4
       ],
       [
-        "12/14 12:48",
-        3727.0,
-        3727.0,
-        3727.0,
-        3727.0
+        "12/14 12:50",
+        3725.9,
+        3725.9,
+        3726.2,
+        3723.9
+      ],
+      [
+        "12/14 12:53",
+        3725.8,
+        3725.8,
+        3725.8,
+        3725.8
       ]
     ]
   },
   "fx": {
-    "price": 161.405,
+    "price": 161.41,
     "prev": 161.37
   },
   "topix": {
