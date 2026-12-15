@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:28:17.970070+09:00",
+  "updated": "2026-12-16T00:33:08.993814+09:00",
   "feeds": {
     "kabu": [
       {
@@ -28,14 +28,14 @@
         "date": "2026-12-14T00:17:00+00:00"
       },
       {
-        "title": "相場展望　12月14日号　米国株：(1)エヌビディアの「AI銀行」役割縮小？　⇒　AI投資に「かげり」　(2)NYダウ、チャートの次の目標45,600ドル、▲3,400ドル安示唆　日本株：日経平均に対するAI・半導体株の「影響力が低下」が顕著 - 財経新聞",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WY0RmbUs0dlhRY3QtazJCMlNlVThZeHlfZjE1aUQ2QW9OQU9LczZqd19FMEFXN2VLb3NRb0lJbGNYa2duc3NNaGdzdjZiQ2c0OE95RENoUGVJVDU3Sy1IU1E3RdIBaEFVX3lxTFB3eXk1UHRacUxyb3kzZEFYMHZzeDdmWDMxb1Z4UkF6TGJfZ2o2TmdrX2k1UHJFcnRDaVF4SDhkbE1udDh3OW80Q3BEM1Bvc3RIVy1nVUJ0Z2Vudi1SZ19uT18xSzN6dV9I?oc=5",
-        "date": "2026-12-14T10:38:00+00:00"
-      },
-      {
         "title": "日経平均2380円安の動揺！ 米利上げ継続観測とNAND20%下落で向かう内需株の行方 - マネーフォワード",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fOFlpeENvUWl5WG5Ca1o1eU1lVm80ZW1XMXhCWlBfY3lGMnQtd0w1R19zQkhwZGhnSERQUnFGcV8zVGZfdlVUY3J1RE51cHpvLU9XY1lCaTlCUkVHdnM1MEtIaw?oc=5",
         "date": "2026-12-14T08:41:40+00:00"
+      },
+      {
+        "title": "相場展望　12月14日号　米国株：(1)エヌビディアの「AI銀行」役割縮小？　⇒　AI投資に「かげり」　(2)NYダウ、チャートの次の目標45,600ドル、▲3,400ドル安示唆　日本株：日経平均に対するAI・半導体株の「影響力が低下」が顕著 - 財経新聞",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WY0RmbUs0dlhRY3QtazJCMlNlVThZeHlfZjE1aUQ2QW9OQU9LczZqd19FMEFXN2VLb3NRb0lJbGNYa2duc3NNaGdzdjZiQ2c0OE95RENoUGVJVDU3Sy1IU1E3RdIBaEFVX3lxTFB3eXk1UHRacUxyb3kzZEFYMHZzeDdmWDMxb1Z4UkF6TGJfZ2o2TmdrX2k1UHJFcnRDaVF4SDhkbE1udDh3OW80Q3BEM1Bvc3RIVy1nVUJ0Z2Vudi1SZ19uT18xSzN6dV9I?oc=5",
+        "date": "2026-12-14T10:38:00+00:00"
       },
       {
         "title": "日経平均、米テック株安が重荷 オラクル決算は支え（先読み株式相場） - 日本経済新聞",
@@ -58,9 +58,9 @@
         "date": "2026-12-15T13:11:09+00:00"
       },
       {
-        "title": "【日本株】トリプルボトムにはやはりAI関連の力が必要 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0waEdrTEk0M0pCOVg1aGdmRG14Q0NfZG1mc214M0Jha0JYRi15TlNZNEFVWmVpWmhhQlQ3OFpUcHhDVkl4TDZTQWpKQzI2UXlJQjFFedIBV0FVX3lxTE1tc1ExMVkxbHZhQ2JKakw1a2xaWUFnbG5oUnV6V1o3OE8xcndpTG1adlRQa2g3UFNWblpMaVRtamJDcU1BSEl5enV0aTVBUUJ0MUFackd4dw?oc=5",
-        "date": "2026-12-15T06:10:00+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-15T08:02:45+00:00"
       }
     ],
     "ai": [
@@ -455,7 +455,7 @@
     }
   },
   "index": {
-    "price": 58145.0,
+    "price": 58270.0,
     "prev": 58440.0,
     "points": [
       [
@@ -1818,22 +1818,29 @@
       ],
       [
         "12/16 00:15",
-        58110.0,
+        58105.0,
         58095.0,
         58220.0,
         58025.0
       ],
       [
-        "12/16 00:18",
-        58145.0,
-        58145.0,
-        58145.0,
-        58145.0
+        "12/16 00:20",
+        58255.0,
+        58100.0,
+        58300.0,
+        58095.0
+      ],
+      [
+        "12/16 00:23",
+        58270.0,
+        58270.0,
+        58270.0,
+        58270.0
       ]
     ]
   },
   "gold": {
-    "price": 3715.1,
+    "price": 3713.0,
     "prev": 3686.5,
     "points": [
       [
@@ -3203,26 +3210,33 @@
       ],
       [
         "12/16 00:15",
-        3715.5,
+        3714.1,
         3718.3,
         3720.6,
-        3714.0
+        3713.4
       ],
       [
-        "12/16 00:18",
-        3715.1,
-        3715.1,
-        3715.1,
-        3715.1
+        "12/16 00:20",
+        3717.6,
+        3713.9,
+        3718.9,
+        3712.0
+      ],
+      [
+        "12/16 00:23",
+        3713.0,
+        3713.0,
+        3713.0,
+        3713.0
       ]
     ]
   },
   "fx": {
-    "price": 161.962,
+    "price": 161.926,
     "prev": 161.714
   },
   "topix": {
-    "price": 148.22,
+    "price": 148.145,
     "prev": 146.95
   },
   "ver": "v62"
