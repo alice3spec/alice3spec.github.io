@@ -55,9 +55,9 @@ advertisement
 
 PR(日経BP)
 
-PR(ITmedia エンタープライズ)
-
 PR(＠IT)
+
+PR(ITmedia エンタープライズ)
 
 Special PR
 
@@ -93,8 +93,6 @@ Special PR
 10.   10 ジャストシステム直販サイトに不正アクセス 最大148万件の会員情報が閲覧可能な状態に
 
 ITmedia NEWS SNS
-
-> ITmedia News
 
 インフォメーション
 
