@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:38:10.555021+09:00",
+  "updated": "2026-12-15T19:43:10.204499+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,14 +8,14 @@
         "date": "2026-12-15T02:45:31+00:00"
       },
       {
-        "title": "【↓】日経平均 大引け｜ 反落、AI・半導体関連中心に売り優勢 (12月15日)(株探ニュース) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVm9HY2ktbnY2UUVNdllLZjFpV0MyVHdPU3RJaENkc1R5bmpCV2F5Tlp1bDE0RkFNUno2LUdtVHJ6QTVneXI1T2NXd05MOHI5VG5wa2hQZ096QUdHNWV2RHM5RzI4U2R6Y3YyN2Vad1d2Z2dIYWFBSVRfY0EtMHVaNmFBZkdtQUU?oc=5",
-        "date": "2026-12-15T09:11:13+00:00"
-      },
-      {
         "title": "明日の株式相場に向けて＝量子時代のサイバー防衛関連、次の狙い筋 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oY1k2Si1HMkFONUZVN2lTakV0emVPamVOV0xkNTI5NVota2JWVU8zZVROSVA3ZWllMC1JaE9aTndmQ0NZR0lnMHhhYTVmbzh3ZmRmcURfQzhic0MxQzFTUg?oc=5",
         "date": "2026-12-15T08:30:00+00:00"
+      },
+      {
+        "title": "日経平均寄与度ランキング（大引け）～日経平均は反落、アドバンテストやファーストリテが2銘柄で約237円分押し下げ(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONW5IVVozSVVySE9ZSWM1Q29rNGIxbGRoVm9wTE1UVHA4T0VrRHp1ZGhKQmZrV2xZZFZDTDk3S214Ql8tWG4yMG5OM3hjbDBNX3Q0S2FfUTJvRGxLTlJfRHNOcnpVLWJ0UkhSNF9vV2RkTHExZ1dyT3ZqcG1manJEQ3pTMktDdGM?oc=5",
+        "date": "2026-12-15T08:10:26+00:00"
       },
       {
         "title": "（まとめ）日経平均は1,118円高の58,683円で大幅反発　AI・半導体関連銘柄に買い戻し - マネクリ",
@@ -28,14 +28,14 @@
         "date": "2026-12-14T00:17:00+00:00"
       },
       {
-        "title": "日経平均2380円安の動揺！ 米利上げ継続観測とNAND20%下落で向かう内需株の行方 - マネーフォワード",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fOFlpeENvUWl5WG5Ca1o1eU1lVm80ZW1XMXhCWlBfY3lGMnQtd0w1R19zQkhwZGhnSERQUnFGcV8zVGZfdlVUY3J1RE51cHpvLU9XY1lCaTlCUkVHdnM1MEtIaw?oc=5",
-        "date": "2026-12-14T08:41:40+00:00"
-      },
-      {
         "title": "相場展望　12月14日号　米国株：(1)エヌビディアの「AI銀行」役割縮小？　⇒　AI投資に「かげり」　(2)NYダウ、チャートの次の目標45,600ドル、▲3,400ドル安示唆　日本株：日経平均に対するAI・半導体株の「影響力が低下」が顕著 - 財経新聞",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WY0RmbUs0dlhRY3QtazJCMlNlVThZeHlfZjE1aUQ2QW9OQU9LczZqd19FMEFXN2VLb3NRb0lJbGNYa2duc3NNaGdzdjZiQ2c0OE95RENoUGVJVDU3Sy1IU1E3RdIBaEFVX3lxTFB3eXk1UHRacUxyb3kzZEFYMHZzeDdmWDMxb1Z4UkF6TGJfZ2o2TmdrX2k1UHJFcnRDaVF4SDhkbE1udDh3OW80Q3BEM1Bvc3RIVy1nVUJ0Z2Vudi1SZ19uT18xSzN6dV9I?oc=5",
         "date": "2026-12-14T10:38:00+00:00"
+      },
+      {
+        "title": "日経平均2380円安の動揺！ 米利上げ継続観測とNAND20%下落で向かう内需株の行方 - マネーフォワード",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fOFlpeENvUWl5WG5Ca1o1eU1lVm80ZW1XMXhCWlBfY3lGMnQtd0w1R19zQkhwZGhnSERQUnFGcV8zVGZfdlVUY3J1RE51cHpvLU9XY1lCaTlCUkVHdnM1MEtIaw?oc=5",
+        "date": "2026-12-14T08:41:40+00:00"
       },
       {
         "title": "日経平均、米テック株安が重荷 オラクル決算は支え（先読み株式相場） - 日本経済新聞",
@@ -48,9 +48,9 @@
         "date": "2026-12-15T07:30:00+00:00"
       },
       {
-        "title": "日経平均寄与度ランキング（大引け）～日経平均は反落、アドバンテストやファーストリテが2銘柄で約237円分押し下げ(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONW5IVVozSVVySE9ZSWM1Q29rNGIxbGRoVm9wTE1UVHA4T0VrRHp1ZGhKQmZrV2xZZFZDTDk3S214Ql8tWG4yMG5OM3hjbDBNX3Q0S2FfUTJvRGxLTlJfRHNOcnpVLWJ0UkhSNF9vV2RkTHExZ1dyT3ZqcG1manJEQ3pTMktDdGM?oc=5",
-        "date": "2026-12-15T08:10:26+00:00"
+        "title": "日経平均7万円台回復にらむ 2027年の証券各社予想、非AIで利益成長 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQmROSHVNQ0JJdGpnNmNBLTg2M0hqNGxFbnBlNnlaOXZaRlNjNnNMTWpPVnJEOXRjMUQ2X2ZCXzBjTFpSQi1WWTlIbjlMU09HUVd3RlJIQXlUOEZ2bWQ5MXoxRGxGbTdUTDdZUg?oc=5",
+        "date": "2026-12-13T20:00:00+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -58,9 +58,9 @@
         "date": "2026-12-15T08:02:45+00:00"
       },
       {
-        "title": "日経平均株価、日立建機と商船三井の換算係数変更 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzcjRNZEVraFg5eHl4T3k2OFh6eTFnTTBlZmE5QUY0cldXUzhaX3F6OHpXRXpycmYzVjE4SWQ2cXdsb0pVQncxcWcxWTBpSnZkdkdLa0I1bWNobDBxaHlmaFFLV1FUdW1HRk5CNA?oc=5",
-        "date": "2026-12-15T08:00:00+00:00"
+        "title": "【日本株】トリプルボトムにはやはりAI関連の力が必要 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0waEdrTEk0M0pCOVg1aGdmRG14Q0NfZG1mc214M0Jha0JYRi15TlNZNEFVWmVpWmhhQlQ3OFpUcHhDVkl4TDZTQWpKQzI2UXlJQjFFedIBV0FVX3lxTE1tc1ExMVkxbHZhQ2JKakw1a2xaWUFnbG5oUnV6V1o3OE8xcndpTG1adlRQa2g3UFNWblpMaVRtamJDcU1BSEl5enV0aTVBUUJ0MUFackd4dw?oc=5",
+        "date": "2026-12-15T06:10:00+00:00"
       }
     ],
     "ai": [
@@ -233,7 +233,8 @@
       {
         "title": "このレトロデザインのトイデジ、なんか見たことあるような…？",
         "link": "https://www.gizmodo.jp/article/2612-retro-mini-digital-camera/",
-        "date": "2026-12-15T07:45:00+00:00"
+        "date": "2026-12-15T07:45:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "4K撮影＆バッテリー持ち16時間！ Xiaomiの新型スマートグラスは業界最高スペック",
@@ -244,7 +245,8 @@
       {
         "title": "デカイiPhoneが勝利では？ iOS 28でマルチタスクが強化される説",
         "link": "https://www.gizmodo.jp/article/2612-ios-28-multitasking-iphone/",
-        "date": "2026-12-15T07:35:00+00:00"
+        "date": "2026-12-15T07:35:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "iPhone Airは「2」でおしまい、欲しい人は来年が最後のチャンス？",
@@ -299,7 +301,8 @@
       {
         "title": "夫婦はねられ 車いす押す妻が死亡",
         "link": "https://news.yahoo.co.jp/pickup/6606337?source=rss",
-        "date": "2026-12-15T08:17:14+00:00"
+        "date": "2026-12-15T08:17:14+00:00",
+        "body": "a50.txt"
       },
       {
         "title": "油圧ショベル穴転落 運転席に遺体",
@@ -453,7 +456,7 @@
     }
   },
   "index": {
-    "price": 58145.0,
+    "price": 58185.0,
     "prev": 58440.0,
     "points": [
       [
@@ -1410,22 +1413,29 @@
       ],
       [
         "12/15 19:25",
-        58145.0,
+        58135.0,
         58180.0,
         58180.0,
-        58140.0
+        58130.0
       ],
       [
-        "12/15 19:27",
-        58145.0,
-        58145.0,
-        58145.0,
-        58145.0
+        "12/15 19:30",
+        58185.0,
+        58130.0,
+        58185.0,
+        58130.0
+      ],
+      [
+        "12/15 19:31",
+        58185.0,
+        58185.0,
+        58185.0,
+        58185.0
       ]
     ]
   },
   "gold": {
-    "price": 3725.8,
+    "price": 3725.4,
     "prev": 3686.5,
     "points": [
       [
@@ -1437,7 +1447,7 @@
       ],
       [
         "12/15 08:05",
-        3683.0,
+        3683.5,
         3683.1,
         3685.4,
         3682.2
@@ -1535,7 +1545,7 @@
       ],
       [
         "12/15 09:15",
-        3692.7,
+        3692.4,
         3691.3,
         3697.0,
         3691.3
@@ -1584,7 +1594,7 @@
       ],
       [
         "12/15 09:50",
-        3702.7,
+        3702.9,
         3700.8,
         3704.4,
         3700.7
@@ -1599,14 +1609,14 @@
       [
         "12/15 10:00",
         3694.9,
-        3699.3,
+        3699.6,
         3701.8,
         3691.7
       ],
       [
         "12/15 10:05",
         3696.6,
-        3694.2,
+        3693.7,
         3698.3,
         3691.0
       ],
@@ -1634,7 +1644,7 @@
       [
         "12/15 10:25",
         3693.3,
-        3689.1,
+        3689.0,
         3694.8,
         3688.8
       ],
@@ -1661,7 +1671,7 @@
       ],
       [
         "12/15 10:45",
-        3696.1,
+        3696.3,
         3691.8,
         3698.6,
         3689.5
@@ -1725,7 +1735,7 @@
       [
         "12/15 11:30",
         3714.0,
-        3704.3,
+        3704.4,
         3715.0,
         3701.9
       ],
@@ -1753,7 +1763,7 @@
       [
         "12/15 11:50",
         3712.2,
-        3714.0,
+        3714.1,
         3715.0,
         3710.8
       ],
@@ -1788,7 +1798,7 @@
       [
         "12/15 12:15",
         3716.7,
-        3716.6,
+        3716.3,
         3721.7,
         3716.0
       ],
@@ -1935,7 +1945,7 @@
       [
         "12/15 14:00",
         3725.7,
-        3723.7,
+        3724.1,
         3728.7,
         3723.5
       ],
@@ -1970,21 +1980,21 @@
       [
         "12/15 14:25",
         3724.1,
-        3726.4,
+        3726.3,
         3727.1,
         3723.6
       ],
       [
         "12/15 14:30",
         3717.4,
-        3724.3,
+        3724.4,
         3726.0,
         3716.2
       ],
       [
         "12/15 14:35",
         3717.6,
-        3717.8,
+        3717.7,
         3721.8,
         3717.2
       ],
@@ -1998,7 +2008,7 @@
       [
         "12/15 14:45",
         3717.0,
-        3717.5,
+        3717.0,
         3719.6,
         3714.7
       ],
@@ -2040,7 +2050,7 @@
       [
         "12/15 15:15",
         3715.5,
-        3716.3,
+        3717.1,
         3718.4,
         3715.5
       ],
@@ -2089,21 +2099,21 @@
       [
         "12/15 15:50",
         3715.9,
-        3717.7,
+        3718.0,
         3720.7,
         3715.4
       ],
       [
         "12/15 15:55",
         3717.8,
-        3716.2,
+        3716.1,
         3719.0,
         3716.1
       ],
       [
         "12/15 16:00",
-        3720.8,
-        3717.4,
+        3720.4,
+        3717.3,
         3722.4,
         3717.0
       ],
@@ -2131,14 +2141,14 @@
       [
         "12/15 16:20",
         3727.5,
-        3725.6,
+        3725.8,
         3727.6,
         3724.9
       ],
       [
         "12/15 16:25",
         3726.3,
-        3727.8,
+        3727.7,
         3728.4,
         3726.0
       ],
@@ -2173,21 +2183,21 @@
       [
         "12/15 16:50",
         3730.1,
-        3732.5,
+        3732.4,
         3732.8,
         3729.3
       ],
       [
         "12/15 16:55",
-        3729.2,
-        3730.1,
+        3729.0,
+        3730.2,
         3731.1,
-        3729.2
+        3729.0
       ],
       [
         "12/15 17:00",
         3729.1,
-        3729.0,
+        3729.2,
         3732.7,
         3728.3
       ],
@@ -2207,10 +2217,10 @@
       ],
       [
         "12/15 17:15",
-        3722.5,
+        3722.8,
         3725.9,
         3727.2,
-        3722.5
+        3722.6
       ],
       [
         "12/15 17:20",
@@ -2229,7 +2239,7 @@
       [
         "12/15 17:30",
         3727.2,
-        3726.4,
+        3726.7,
         3728.5,
         3726.4
       ],
@@ -2243,7 +2253,7 @@
       [
         "12/15 17:40",
         3724.1,
-        3726.8,
+        3727.0,
         3727.3,
         3723.5
       ],
@@ -2257,7 +2267,7 @@
       [
         "12/15 17:50",
         3721.6,
-        3723.3,
+        3723.2,
         3724.3,
         3721.5
       ],
@@ -2271,7 +2281,7 @@
       [
         "12/15 18:00",
         3723.7,
-        3721.3,
+        3721.1,
         3724.0,
         3721.0
       ],
@@ -2285,7 +2295,7 @@
       [
         "12/15 18:10",
         3722.4,
-        3724.1,
+        3724.0,
         3725.1,
         3722.1
       ],
@@ -2376,35 +2386,42 @@
       [
         "12/15 19:15",
         3727.1,
-        3725.1,
+        3725.0,
         3728.8,
         3725.0
       ],
       [
         "12/15 19:20",
-        3727.6,
+        3727.7,
         3727.4,
         3729.5,
         3726.6
       ],
       [
         "12/15 19:25",
-        3724.1,
-        3728.1,
+        3723.9,
+        3727.6,
         3729.4,
-        3724.0
+        3722.9
       ],
       [
-        "12/15 19:28",
-        3725.8,
-        3725.8,
-        3725.8,
-        3725.8
+        "12/15 19:30",
+        3724.6,
+        3723.4,
+        3726.6,
+        3722.7
+      ],
+      [
+        "12/15 19:33",
+        3725.4,
+        3725.4,
+        3725.4,
+        3725.4
       ]
     ]
   },
   "fx": {
-    "price": 161.841,
+    "price": 161.838,
     "prev": 161.714
   },
   "topix": {
