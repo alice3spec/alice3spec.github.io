@@ -1,74 +1,141 @@
-鳥インフル防げるか ダチョウ研究
+Claudeで「iPhoneのウィジェット」を作れる。デザイン綺麗だねぇ
 
-12/15(火) 9:28
+Dec 15,2026 07:55
 
-28
+かみやまたくみ ( GIZMODO編集部 / 残響言語文法論 )
 
-コメント 28 件
+Image: Claude/YouTube
 
-かつては「物価の優等生」とも称されていましたが、高値が続いている卵の平均小売価格。その原因の1つが鳥インフルエンザです。
+2026年12月14日、iPhoneやAndroidのClaudeで「ウィジェット」が作れるようになりました。β機能で、今のところはPro・Max・Ultraプラン向けで利用可能です。
 
-### ココがポイント
+ウィジェットはスマホのホーム画面などに配置するミニアプリ的なもの。Claudeに「こういうのが欲しいんだけど」と伝えると、作ってくれるようになりました。
 
-*   「鳥インフルエンザ」に関するヤフコメ 出典：Yahoo! JAPAN
-*   AIに聞く「鳥インフルエンザはどのように広がる？」 出典：Yahoo!検索
+公式のサンプル
 
-コメント 28 件
+Image: Claude/YouTube
 
-*
+サンプルがとても綺麗で、楽しげ。完全オリジナルで作れるのはもちろんのこと、テンプレートを使って作ることもできます。デザインに自信がなくてもいい感じのができちゃいそう。
 
-鳥インフルに対して生存率98%、頼もしい。 鳥インフル発生の度、毎回何十万羽も殺処分と聞くと虚しさを覚えます。 ダチョウの治癒力の高さは以前テレビ番組で知りまし……もっと見る
+## ウィジェットの作成＆ホーム画面への登録の仕方
 
-*   共感した 18 共感した 17
-*   なるほど 1 なるほど 0
-*   うーん 1 うーん 0
+Claudeにウィジェットの作成を依頼しているところ
 
-- [x]
-コメント非表示
+Image: Claude/YouTube
 
-- [x]
-コメント非表示
+ウィジェットはチャットで希望を伝えて作成するか、Settings→Widgetsからテンプレートを選んで作成します。
 
-## あわせて読みたい記事
+チャットでウィジェットが生成されたところ
 
-2.
-6.
-10.
-14.
-18.
-22.
+Image: Claude/YouTube
 
-## トピックス（科学）
+金融・フィットネスアプリなどを中心に対象外のものもありますが、ウィジェットはさまざまなアプリと連携できます。Claudeの定期タスクなどとも接続でき、情報は不定期ながら更新されます。詳しくは公式ガイド（iOS/Android）をご覧ください。
 
-*   鳥インフル防げるか ダチョウ研究
-*   フィリピンでウミガメ大量死 調査
-*   おたふくかぜ 27年度に定期接種へ
-*   都心12月に9日連続降水 78年ぶり
-*   硤合さん帰国「大変ハッピー」
-*   モーニングサージ 血圧上昇に注意
-*   映像 北海道の無人島にトドの大群
-*   「120年に1度」咲く花 次々と開花
+（左）ホーム画面長押し→編集で出現するメニュー。ここからウィジェットの追加を選択。（右）その先でClaudeを選び、作成したウィジェットを追加するところ。
 
-## アクセスランキング（IT・科学）
+Image: Claude/YouTube
 
-## 動画アクセスランキング
+完成したら、ホーム画面に登録しましょう。
 
-*   _アプリ_ データ先読みで、電車でもサクサク
-*   _Facebook_ 共同企画、独自制作コンテンツなどを投稿
-*   _X（旧Twitter）_ リアルタイムでニュースを配信
-*   _news HACK_ Yahoo!ニュースのオウンドメディア
+iPhoneの場合だと、ホーム画面を長押しして編集→ウィジェットを追加→Claudeと進みます。その先でスワイプしていくと作成したウィジェットが出てくるので、追加ボタンを押します。
 
-*   トップ
-*   速報
-*   ライブ
-*   エキスパート
-*   オリジナル
-*   みんなの意見
-*   ランキング
-*   RSS
-*   ニュース提供社
+最後に、プロンプト例を貼っておきます。
 
-プライバシーポリシー - プライバシーセンター - 利用規約 - メディアステートメント - 運営方針 - 著作権 - 特定商取引法の表示 - ご意見・ご要望 - ヘルプ・お問い合わせ
-© LY Corporation
+スライドショー
 
-Yahoo!検索;)
+一覧
+
+Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.
+
+Image: Anthropic
+
+Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.
+
+Image: Anthropic
+
+Make me a Home Screen widget with the orders in my store’s spreadsheet where I can ask questions about them.
+
+Image: Anthropic
+
+Make me a Home Screen widget with a retro scoreboard to track my pickleball wins and losses.
+
+Image: Anthropic
+
+1 / 4
+
+Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.
+
+Image: Anthropic
+
+Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.
+
+Image: Anthropic
+
+Make me a Home Screen widget with the orders in my store’s spreadsheet where I can ask questions about them.
+
+Image: Anthropic
+
+Make me a Home Screen widget with a retro scoreboard to track my pickleball wins and losses.
+
+Image: Anthropic
+
+Source: Anthropic (1, 2, 3)
+
+Advertisement
+
+Advertisement
+
+Advertisement
+
+# NEO DIY# NEOヘルスケア# iPhone Duo# サイバーセキュリティ# ギズマート# 20 YEARS OF GIZMODO JAPAN
+
+### Ranking
+
+Daily
+
+Weekly
+
+Monthly
+
+Amazon
+
+1. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 57,2922. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 46,4353. MacBook Air（M5）がもしマンションだったら「1LDK」だと思う Dec 13,2026 12:30 23,0844. ネカフェのPCを“間借り”して自分のPCを起動。挿し込むだけで使えるドングル型Android Dec 14,2026 10:00 11,0745. ネットフリックス、既存会員も値上げ適用へ。1月からです Dec 14,2026 12:10 8,465
+
+1. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 88,9902. 「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも Dec 11,2026 20:15 48,6913. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 46,4044. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 47,2545. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 46,435
+
+1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 199,3182. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 132,1913. ネジ止めすら不要。アンカー「Window Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 112,4664. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 88,9905. どシンプル、それが良い。通話特化の携帯電話「INFOBAR ZERO」が登場 Nov 18,2026 23:10 88,393
+
+PR
+
+## Latest
+
+# NEO DIY# NEOヘルスケア# iPhone Duo# サイバーセキュリティ# ギズマート# 20 YEARS OF GIZMODO JAPAN
+
+### Ranking
+
+Daily
+
+Weekly
+
+Monthly
+
+Amazon
+
+1. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 57,2922. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 46,4353. MacBook Air（M5）がもしマンションだったら「1LDK」だと思う Dec 13,2026 12:30 23,0844. ネカフェのPCを“間借り”して自分のPCを起動。挿し込むだけで使えるドングル型Android Dec 14,2026 10:00 11,0745. ネットフリックス、既存会員も値上げ適用へ。1月からです Dec 14,2026 12:10 8,465
+
+1. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 88,9902. 「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも Dec 11,2026 20:15 48,6913. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 46,4044. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 47,2545. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 46,435
+
+1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 199,3182. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 132,1913. ネジ止めすら不要。アンカー「Window Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 112,4664. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 88,9905. どシンプル、それが良い。通話特化の携帯電話「INFOBAR ZERO」が登場 Nov 18,2026 23:10 88,393
+
+PR
+
+## Review
+
+## Sale
+
+© 2026 Mediagene Inc.
+
+運営会社媒体資料のお問い合わせ
+
+プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
+
+FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail J
