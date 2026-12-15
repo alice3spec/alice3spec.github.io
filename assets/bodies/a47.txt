@@ -1,84 +1,69 @@
-Claudeで「iPhoneのウィジェット」を作れる。デザイン綺麗だねぇ
+メモリ12GBのMacBook Neoくる!? 「待っててよかった」来年出そうなApple新製品
 
-Dec 15,2026 07:55 3,668
+Dec 15,2026 08:45
 
-かみやまたくみ ( GIZMODO編集部 / 残響言語文法論 )
+小暮ひさのり ( GIZMODOライター )
 
-Image: Claude/YouTube
+Image: Apple
 
-2026年12月14日、iPhoneやAndroidのClaudeで「ウィジェット」が作れるようになりました。β機能で、今のところはPro・Max・Ultraプラン向けで利用可能です。
+言いたいいじゃん？ 我慢した僕（私）偉い！って。
 
-ウィジェットはスマホのホーム画面などに配置するミニアプリ的なもの。Claudeに「こういうのが欲しいんだけど」と伝えると、作ってくれるようになりました。
+いよいよ年末が近くなってきて、今年の買い物も一段落。先日のブラックフライデーでは、ここぞ！とばかりに、Appleプロダクトを買った人も多いのではないでしょうか。
 
-公式のサンプル
+でも、そこであえて「待ち」を選択した人も多いと思います。だって、せっかくなら新モデルの方が…いいじゃんねぇ？
 
-Image: Claude/YouTube
+PR
 
-サンプルがとても綺麗で、楽しげ。完全オリジナルで作れるのはもちろんのこと、テンプレートを使って作ることもできます。デザインに自信がなくてもいい感じのができちゃいそう。
+というわけで、来年出そうなAppleガジェットたちのニュースが届いたので、お伝えしていきますね。
 
-## ウィジェットの作成＆ホーム画面への登録の仕方
+## 早ければ3月までに色々出る
 
-Claudeにウィジェットの作成を依頼しているところ
+新プロダクトの登場時期を予想しているのは、おなじみBloombergのマーク・ガーマン記者。彼いわくAppleは…
 
-Image: Claude/YouTube
+> ・iPhone 18e： A20チップ搭載、RAMは9GB、17eよりバッテリー駆動時間延長
+>
+>
+> ・iPhone 18： A20チップ搭載、RAMは9GB、17よりバッテリー駆動時間延長
+>
+>
+> ・iPad： A19チップ搭載（Apple Intelligence対応）、Wi-Fi 7対応のN1チップ、セルラーモデルにはAppleの省電力C1Xモデムが搭載
+>
+>
+> ・MacBook Neo： A19 Proチップ、RAMは12GB、新カラバリ登場の可能性
+>
+>
+> ・MacBook Air： M6チップ搭載
 
-ウィジェットはチャットで希望を伝えて作成するか、Settings→Widgetsからテンプレートを選んで作成します。
+という5つのプロダクトを来年3月までに発売する計画であるとのこと。
 
-チャットでウィジェットが生成されたところ
+…えっ!? 3月までに、これら全部出るの？
 
-Image: Claude/YouTube
+一気にドカン！ではなく、段階的に出るんでしょうけど、それでも多いですね。今年はiPhone 18が秋発売じゃなかったから、余計に多く見えるのかも？
 
-金融・フィットネスアプリなどを中心に対象外のものもありますが、ウィジェットはさまざまなアプリと連携できます。Claudeの定期タスクなどとも接続でき、情報は不定期ながら更新されます。詳しくは公式ガイド（iOS/Android）をご覧ください。
+ちなみに、個人的な最注目はMacBook Neoです。
 
-（左）ホーム画面長押し→編集で出現するメニュー。ここからウィジェットの追加を選択。（右）その先でClaudeを選び、作成したウィジェットを追加するところ。
+RAMが現状の8GBから12GBへと増加。これまでちょっとストレスを感じていた複数アプリ起動や、Chromeのタブたくさん開くような時は、だいぶ快適になると思うな。+4GBはきっとデカい。
 
-Image: Claude/YouTube
+というわけで、これまで「Neoいいなぁ〜。でも8GBはちょっとなぁ…」とステイしていた人たちはもう、買わない選択肢が無くなりますね。かく言う僕も、このアップデートを待って現行モデルを我慢していたので、ここは本当に（x100）期待したい！
 
-完成したら、ホーム画面に登録しましょう。
+## 来年のMacBook ProはM7シリーズへ？
 
-iPhoneの場合だと、ホーム画面を長押しして編集→ウィジェットを追加→Claudeと進みます。その先でスワイプしていくと作成したウィジェットが出てくるので、追加ボタンを押します。
+また、ガーマン氏はMacBook Proシリーズの登場も予想しています。
 
-最後に、プロンプト例を貼っておきます。
+> ・MacBook Pro： M7チップ搭載、Dynamic Islandと光るAppleロゴ付きの14インチベースモデルとなる可能性
+>
+>
+> ・MacBook Pro (PROLED XDR)： M7 Pro／M7 Maxチップ搭載
 
-スライドショー
+といった2モデルが「2027年中」というスケジュール感で登場するとのこと。気になるのはチップがM7シリーズになっているところ。M6 ProやM6 Maxチップは見送られるだろうと予想しているんです。
 
-一覧
+MacBook Proは現行モデルがM6／M5 Pro／M5 Maxという構成ですから、来年まで待てば一気に2世代アップ。かなりの性能アップが見込める…かも！
 
-Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.
+性能を求めるのであれば、さすがにここは待ってた方が良さそうな気がしますね。まぁ、その分値上がりも…怖いけどさ。
 
-Image: Anthropic
+Source: MacRumors（1, 2）, Bloomberg
 
-Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.
-
-Image: Anthropic
-
-Make me a Home Screen widget with the orders in my store’s spreadsheet where I can ask questions about them.
-
-Image: Anthropic
-
-Make me a Home Screen widget with a retro scoreboard to track my pickleball wins and losses.
-
-Image: Anthropic
-
-1 / 4
-
-Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.
-
-Image: Anthropic
-
-Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.
-
-Image: Anthropic
-
-Make me a Home Screen widget with the orders in my store’s spreadsheet where I can ask questions about them.
-
-Image: Anthropic
-
-Make me a Home Screen widget with a retro scoreboard to track my pickleball wins and losses.
-
-Image: Anthropic
-
-Source: Anthropic (1, 2, 3)
+PR
 
 Advertisement
 
@@ -86,7 +71,7 @@ Advertisement
 
 Advertisement
 
-# NEO DIY# NEOヘルスケア# iPhone Duo# サイバーセキュリティ# ギズマート# 20 YEARS OF GIZMODO JAPAN
+#NEO DIY#NEOヘルスケア#iPhone Duo#サイバーセキュリティ#ギズマート#20 YEARS OF GIZMODO JAPAN
 
 ### Ranking
 
@@ -98,17 +83,17 @@ Monthly
 
 Amazon
 
-1. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 79,4602. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 47,2453. MacBook Air（M5）がもしマンションだったら「1LDK」だと思う Dec 13,2026 12:30 23,7004. ネカフェのPCを“間借り”して自分のPCを起動。挿し込むだけで使えるドングル型Android Dec 14,2026 10:00 11,5005. ネットフリックス、既存会員も値上げ適用へ。1月からです Dec 14,2026 12:10 8,748
+1. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 83,1362. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 47,4403. MacBook Air（M5）がもしマンションだったら「1LDK」だと思う Dec 13,2026 12:30 23,7914. ネカフェのPCを“間借り”して自分のPCを起動。挿し込むだけで使えるドングル型Android Dec 14,2026 10:00 11,5845. ネットフリックス、既存会員も値上げ適用へ。1月からです Dec 14,2026 12:10 8,778
 
-1. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,0562. 「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも Dec 11,2026 20:15 48,7743. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 46,4404. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 47,3105. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 47,245
+1. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,0692. 「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも Dec 11,2026 20:15 48,7873. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 46,4504. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 47,3245. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 47,440
 
-1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 199,3502. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 132,2173. ネジ止めすら不要。アンカー「Window Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 112,4974. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,0565. どシンプル、それが良い。通話特化の携帯電話「INFOBAR ZERO」が登場 Nov 18,2026 23:10 88,404
+1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 199,3512. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 132,2223. ネジ止めすら不要。アンカー「Window Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 112,5004. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,0695. どシンプル、それが良い。通話特化の携帯電話「INFOBAR ZERO」が登場 Nov 18,2026 23:10 88,407
 
 PR
 
 ## Latest
 
-# NEO DIY# NEOヘルスケア# iPhone Duo# サイバーセキュリティ# ギズマート# 20 YEARS OF GIZMODO JAPAN
+#NEO DIY#NEOヘルスケア#iPhone Duo#サイバーセキュリティ#ギズマート#20 YEARS OF GIZMODO JAPAN
 
 ### Ranking
 
@@ -120,11 +105,11 @@ Monthly
 
 Amazon
 
-1. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 79,4602. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 47,2453. MacBook Air（M5）がもしマンションだったら「1LDK」だと思う Dec 13,2026 12:30 23,7004. ネカフェのPCを“間借り”して自分のPCを起動。挿し込むだけで使えるドングル型Android Dec 14,2026 10:00 11,5005. ネットフリックス、既存会員も値上げ適用へ。1月からです Dec 14,2026 12:10 8,748
+1. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 83,1362. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 47,4403. MacBook Air（M5）がもしマンションだったら「1LDK」だと思う Dec 13,2026 12:30 23,7914. ネカフェのPCを“間借り”して自分のPCを起動。挿し込むだけで使えるドングル型Android Dec 14,2026 10:00 11,5845. ネットフリックス、既存会員も値上げ適用へ。1月からです Dec 14,2026 12:10 8,778
 
-1. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,0562. 「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも Dec 11,2026 20:15 48,7743. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 46,4404. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 47,3105. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 47,245
+1. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,0692. 「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも Dec 11,2026 20:15 48,7873. 『GTA 6』発売で、犯罪件数が大幅に減少。車の盗難はなんと3割減 Dec 8,2026 13:00 46,4504. フルキーボードのスマホ？ 何でもできる「手のひらサイズのPC」です Dec 9,2026 09:45 47,3245. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 47,440
 
-1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 199,3502. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 132,2173. ネジ止めすら不要。アンカー「Window Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 112,4974. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,0565. どシンプル、それが良い。通話特化の携帯電話「INFOBAR ZERO」が登場 Nov 18,2026 23:10 88,404
+1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 199,3512. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 132,2223. ネジ止めすら不要。アンカー「Window Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 112,5004. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,0695. どシンプル、それが良い。通話特化の携帯電話「INFOBAR ZERO」が登場 Nov 18,2026 23:10 88,407
 
 PR
 
@@ -138,4 +123,4 @@ PR
 
 プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
 
-FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Re
+FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail JapanSirabeeMachi-yaCoSTORYギズ屋台
