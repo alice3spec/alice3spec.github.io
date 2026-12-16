@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:18:23.361548+09:00",
+  "updated": "2026-12-17T06:23:23.290669+09:00",
   "feeds": {
     "kabu": [
       {
@@ -28,11 +28,6 @@
         "date": "2026-12-14T08:41:40+00:00"
       },
       {
-        "title": "株価意識経営、FA大手もついに ファナックが映す日本株改革の広がり - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTm5WbnRmQ1pYTGEzVnlLRDZSdjg2cTQzbkJvWm55RnpCVHN3OS1BdTBkOWVJTXFOZnFMak8yUF9TZ0dLMlRfTEtJN0JYSzFzRnQ5Y2FNX1FZRW5XS3kxZzBBcGg3V0dmSTJxNQ?oc=5",
-        "date": "2026-12-16T08:54:29+00:00"
-      },
-      {
         "title": "東証後場寄り 日経平均は一時上昇 ソフトバンクGが一段高 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QTXQ3ODFNZDhIWXNBa0FDbHBUYVFNUTlwdkdyTHktZWFqQllTV0xBSndqY1oyc2IxenlaNUhvdzV6UHJmZngxMUtLS0JkODhHVmlHR0RVUS1ISjJpQzRkYUlaWl9vT1pOdy1qNQ?oc=5",
         "date": "2026-12-16T04:05:28+00:00"
@@ -53,14 +48,19 @@
         "date": "2026-12-16T01:14:43+00:00"
       },
       {
+        "title": "日経平均7万円台回復にらむ 2027年の証券各社予想、非AIで利益成長 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQmROSHVNQ0JJdGpnNmNBLTg2M0hqNGxFbnBlNnlaOXZaRlNjNnNMTWpPVnJEOXRjMUQ2X2ZCXzBjTFpSQi1WWTlIbjlMU09HUVd3RlJIQXlUOEZ2bWQ5MXoxRGxGbTdUTDdZUg?oc=5",
+        "date": "2026-12-13T20:00:00+00:00"
+      },
+      {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
         "date": "2026-12-16T11:16:52+00:00"
       },
       {
-        "title": "日経平均は続落、米利上げ警戒も後場は下げ幅縮小／相場概況 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11QWpEdUNRQ3VzRzJBQ1lZb1VValpSQlBBQmdBeUh4N2ppYkgwblFWMUNEeDdiU0s0R2lSVV9ucmNGaGhkem5pQXBYdlVSS2JSdDhGS0dpOXBxN0ZEdlQwTg?oc=5",
-        "date": "2026-12-16T06:54:25+00:00"
+        "title": "日経平均、米ハイテク株高が追い風（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mZEp4ak1qRmtucHZQXzZrX1ptaE9mYTdTR0hvYWhZd2R2UzFTdlVMb0cwTGZmdTVpbGZVajVkamxNQnRPZlM2M21DTktKRkRFUWRPYU5RaTNZN1ZQYTQ2UG9CUEJWOFpXaUJZRQ?oc=5",
+        "date": "2026-12-13T22:30:00+00:00"
       }
     ],
     "ai": [
@@ -317,21 +317,19 @@
         "body": "a52.txt"
       },
       {
+        "title": "織田翔希の決断 米国でも続々報道",
+        "link": "https://news.yahoo.co.jp/pickup/6606506?source=rss",
+        "date": "2026-12-16T21:13:46+00:00"
+      },
+      {
         "title": "横浜・織田翔希 巨人入りを決断",
         "link": "https://news.yahoo.co.jp/pickup/6606504?source=rss",
-        "date": "2026-12-16T15:12:27+00:00",
-        "body": "a53.txt"
+        "date": "2026-12-16T15:12:27+00:00"
       },
       {
         "title": "河合郁人と専属契約解除 STARTO",
         "link": "https://news.yahoo.co.jp/pickup/6606505?source=rss",
         "date": "2026-12-16T15:19:25+00:00",
-        "body": "a54.txt"
-      },
-      {
-        "title": "名探偵津田 番組表に壮大な仕掛け",
-        "link": "https://news.yahoo.co.jp/pickup/6606502?source=rss",
-        "date": "2026-12-16T14:46:54+00:00",
         "body": "a55.txt"
       }
     ]
@@ -457,7 +455,7 @@
     }
   },
   "index": {
-    "price": 58860.0,
+    "price": 58870.0,
     "prev": 57795.0,
     "points": [
       [
@@ -2303,22 +2301,29 @@
       ],
       [
         "12/17 06:05",
-        58855.0,
+        58865.0,
         58835.0,
         58865.0,
         58830.0
       ],
       [
-        "12/17 06:08",
-        58860.0,
-        58860.0,
-        58860.0,
-        58860.0
+        "12/17 06:10",
+        58870.0,
+        58865.0,
+        58870.0,
+        58865.0
+      ],
+      [
+        "12/17 06:10",
+        58870.0,
+        58870.0,
+        58870.0,
+        58870.0
       ]
     ]
   },
   "gold": {
-    "price": 3675.0,
+    "price": 3675.3,
     "prev": 3724.9,
     "points": [
       [
@@ -4178,22 +4183,29 @@
       ],
       [
         "12/17 06:05",
-        3673.8,
+        3673.7,
         3675.1,
         3675.7,
         3673.5
       ],
       [
-        "12/17 06:08",
-        3675.0,
-        3675.0,
-        3675.0,
-        3675.0
+        "12/17 06:10",
+        3675.1,
+        3674.4,
+        3677.2,
+        3673.8
+      ],
+      [
+        "12/17 06:13",
+        3675.3,
+        3675.3,
+        3675.3,
+        3675.3
       ]
     ]
   },
   "fx": {
-    "price": 162.204,
+    "price": 162.205,
     "prev": 161.767
   },
   "topix": {
