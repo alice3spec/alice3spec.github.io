@@ -40,11 +40,11 @@ advertisement
 
 今、あなたにオススメ
 
-PR(FINCHI on GOETHE)
-
-PR(＠IT)
+PR(Panasonic)
 
 PR(ITmedia エンタープライズ)
+
+PR(＠IT)
 
 Special PR
 
@@ -80,6 +80,8 @@ Special PR
 10.   10 SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害 認証情報悪用され社内ファイル名流出
 
 ITmedia NEWS SNS
+
+> ITmedia News
 
 インフォメーション
 
