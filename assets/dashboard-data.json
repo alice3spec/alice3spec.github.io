@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:23:23.290669+09:00",
+  "updated": "2026-12-17T06:28:12.798212+09:00",
   "feeds": {
     "kabu": [
       {
@@ -48,9 +48,9 @@
         "date": "2026-12-16T01:14:43+00:00"
       },
       {
-        "title": "日経平均7万円台回復にらむ 2027年の証券各社予想、非AIで利益成長 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQmROSHVNQ0JJdGpnNmNBLTg2M0hqNGxFbnBlNnlaOXZaRlNjNnNMTWpPVnJEOXRjMUQ2X2ZCXzBjTFpSQi1WWTlIbjlMU09HUVd3RlJIQXlUOEZ2bWQ5MXoxRGxGbTdUTDdZUg?oc=5",
-        "date": "2026-12-13T20:00:00+00:00"
+        "title": "１６日の東京株式市場見通し＝半導体下げ警戒も空運や食品などに活路(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlBFVFBKMm92NFJfNGxPczgtZ3pFQzFNcDJnMU5PUTRiOXZTbzJ2YjJCQjZMMFJHTmFXejZoTDA0SEdTWWxkRHFSc001LVZxLXB2ay1uMEpPdmJXMnhoVG1BN2l3ZDgxRTlKOWVxSlZyS1BHRjdfckNzVjBEVVJRaHM4OEQ4Zm8?oc=5",
+        "date": "2026-12-15T22:46:59+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -319,12 +319,14 @@
       {
         "title": "織田翔希の決断 米国でも続々報道",
         "link": "https://news.yahoo.co.jp/pickup/6606506?source=rss",
-        "date": "2026-12-16T21:13:46+00:00"
+        "date": "2026-12-16T21:13:46+00:00",
+        "body": "a53.txt"
       },
       {
         "title": "横浜・織田翔希 巨人入りを決断",
         "link": "https://news.yahoo.co.jp/pickup/6606504?source=rss",
-        "date": "2026-12-16T15:12:27+00:00"
+        "date": "2026-12-16T15:12:27+00:00",
+        "body": "a54.txt"
       },
       {
         "title": "河合郁人と専属契約解除 STARTO",
@@ -455,7 +457,7 @@
     }
   },
   "index": {
-    "price": 58870.0,
+    "price": 58795.0,
     "prev": 57795.0,
     "points": [
       [
@@ -2308,22 +2310,29 @@
       ],
       [
         "12/17 06:10",
-        58870.0,
+        58835.0,
         58865.0,
         58870.0,
-        58865.0
+        58835.0
       ],
       [
-        "12/17 06:10",
-        58870.0,
-        58870.0,
-        58870.0,
-        58870.0
+        "12/17 06:15",
+        58795.0,
+        58830.0,
+        58830.0,
+        58795.0
+      ],
+      [
+        "12/17 06:17",
+        58795.0,
+        58795.0,
+        58795.0,
+        58795.0
       ]
     ]
   },
   "gold": {
-    "price": 3675.3,
+    "price": 3677.1,
     "prev": 3724.9,
     "points": [
       [
@@ -4190,22 +4199,29 @@
       ],
       [
         "12/17 06:10",
-        3675.1,
+        3675.5,
         3674.4,
         3677.2,
         3673.8
       ],
       [
-        "12/17 06:13",
-        3675.3,
-        3675.3,
-        3675.3,
-        3675.3
+        "12/17 06:15",
+        3677.6,
+        3675.4,
+        3677.6,
+        3674.5
+      ],
+      [
+        "12/17 06:18",
+        3677.1,
+        3677.1,
+        3677.1,
+        3677.1
       ]
     ]
   },
   "fx": {
-    "price": 162.205,
+    "price": 162.201,
     "prev": 161.767
   },
   "topix": {
