@@ -42,7 +42,7 @@ advertisement
 
 PR(日経BP)
 
-PR(ITmedia エンタープライズ)
+PR(＠IT)
 
 PR(ITmedia ビジネスオンライン)
 
@@ -80,8 +80,6 @@ Special PR
 10.   10 OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更
 
 ITmedia NEWS SNS
-
-> ITmedia News
 
 インフォメーション
 
