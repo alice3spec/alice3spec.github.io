@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-16T12:28:14.999355+09:00",
+  "updated": "2026-12-16T12:33:19.664941+09:00",
   "feeds": {
     "kabu": [
+      {
+        "title": "日経平均株価、NVIDIA株安の波及警戒（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42YmlLOHhRZERVZUlMSDJwSHlUX0pIVEpHUG9mcjRjNlVhMUZqSWRVUlloT1JCdWhhOVdwMW1oRFFPamJmNnRVMFJ4Zko5M0xTdU9fVlZ5VGxuemhtWElRUlZkZDhpdVdnbWZMaw?oc=5",
+        "date": "2026-12-15T22:38:59+00:00"
+      },
       {
         "title": "日経平均終値485円安 銀行株が弱気相場入り、三菱UFJが7カ月ぶり安値 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CS1h6QktSc0k3Uk1OMFR2TWx4OFhWX0dZcXFNZmI4TldrNE8tY1FPNDl3SzRkb1BDUU0xSXBYd0RvSHRmMl9TXzZUUy1WVF9qUXFMdTZEaDNBZXJteUM3Yy0xUGFuRnNydkFOYg?oc=5",
@@ -13,19 +18,14 @@
         "date": "2026-12-16T03:10:55+00:00"
       },
       {
-        "title": "713円安の5万7484円78銭＝16日午前の平均株価(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWlZaUnRLUnRURkhHcEp5X2V1ZDZVVmRBTi1oTU02Q1RVNHhaX1hyMHlWSWJLTUhmR0J6clFPU3NXTkoxY3pvMjJzczBkRzNFVEFVVS1IQWYwbkp2MThIeDZ6ODhvdkdiOXl6QkphQzdFRHI2ckpTM0doemxZWlRjeFFBSTZDYnc?oc=5",
-        "date": "2026-12-16T03:00:41+00:00"
-      },
-      {
-        "title": "【↓】日経平均 大引け｜ 反落、AI・半導体関連中心に売り優勢 (12月15日) - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mWF9ja0FKQlYwS29WU2gzUk13UjREUU4ybU1ZczFHdmpjalpHdm1CdXpSYnlfQ0xabzFtaUZNMXVfTS1ndjkzeDlDMGZXSGFPaExjWkVkQmxNVEc0dlVtOA?oc=5",
-        "date": "2026-12-15T09:10:40+00:00"
-      },
-      {
         "title": "（まとめ）日経平均は485円安の58,198円で反落　米AI関連銘柄の下落が波及 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VY2RxNWY4X2dvbTZIejVJWVlxZ3RTMUdfc3d5RGFHc2habERwNld2LWRURE95U05mSHdBRHFfZDlQZE1pMDBaNWdIQm5KOU1reU5iQtIBV0FVX3lxTFBfb3VWX0JBd3NRQmU0ZHl4Q211d3pqa3BQRkxtV0lwTTBZMFhsU1JzU0NYTW51eXdOTEdNQlZxMFBnYzd2a251VVJuOFZuQ29tUXFycFRRYw?oc=5",
         "date": "2026-12-15T07:35:00+00:00"
+      },
+      {
+        "title": "日経平均の下げ幅が1100円を超える - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vU1lWb0pxdFc0NERYZEVkNTM2S1dFTkplUHVNV25UZ0VFUENldVl3NDdQR0JJbW1PRE1JTW9KbnNtOWtqb1F5M1d0UXZQSjlrdk5jYUlla2p3cGJfTDFlRQ?oc=5",
+        "date": "2026-12-16T00:05:01+00:00"
       },
       {
         "title": "日経平均株価、一時１２００円超上昇…５万８８００円台で推移 - 読売新聞",
@@ -48,166 +48,155 @@
         "date": "2026-12-13T20:00:00+00:00"
       },
       {
-        "title": "１６日の東京株式市場見通し＝半導体下げ警戒も空運や食品などに活路(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWlBFVFBKMm92NFJfNGxPczgtZ3pFQzFNcDJnMU5PUTRiOXZTbzJ2YjJCQjZMMFJHTmFXejZoTDA0SEdTWWxkRHFSc001LVZxLXB2ay1uMEpPdmJXMnhoVG1BN2l3ZDgxRTlKOWVxSlZyS1BHRjdfckNzVjBEVVJRaHM4OEQ4Zm8?oc=5",
-        "date": "2026-12-15T22:46:59+00:00"
-      },
-      {
-        "title": "日経平均株価、NVIDIA株安の波及警戒（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42YmlLOHhRZERVZUlMSDJwSHlUX0pIVEpHUG9mcjRjNlVhMUZqSWRVUlloT1JCdWhhOVdwMW1oRFFPamJmNnRVMFJ4Zko5M0xTdU9fVlZ5VGxuemhtWElRUlZkZDhpdVdnbWZMaw?oc=5",
-        "date": "2026-12-15T22:39:36+00:00"
-      },
-      {
         "title": "日経平均、713円43銭安の5万7484円78銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYmdyRjZRU28xMWpiQU1PeDdreWZEaGJOQk81RzRnMElpTmVYdTdaR2xGSmFWSFlyclpVNjhRRmc3M0d2ZjFDRDlPTkRzZDFEOFM1SWNKbG5lb21oWGd5dUFNdXo1Y0hPN2FhdDg0cWJKTWwyc1RnRkx1Wmh5a2loWGdfWldVSnM?oc=5",
         "date": "2026-12-16T02:32:39+00:00"
+      },
+      {
+        "title": "東証前引け 日経平均続落、713円安 プライム9割弱が下落 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wZjhuRlBISGhaMEg4dWY4c20wU3JSYi1HSnNOdGd5YzEzWWY3RXVnZDdsWTdmNERQWjZXSmlwV19kZzJwYkdPR3hfWl9fTHZOMVEycktmSjZXbExqOUlRMUJ2MkZKV0M3Tmo1dA?oc=5",
+        "date": "2026-12-16T02:55:21+00:00"
+      },
+      {
+        "title": "日経平均、711円54銭安の5万7486円67銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd0pkaHJHb3duMlhYOHkxM1JrRkdfeWVndkVoTTlDUFNVWS1fYWVvcGR2eGp0ZGQwRDh4c0N1SzV1WnRvaXd2VXYydFJFMXktZ0UxWF9IS2QzajZQbm0wUkNPU3lKdUxfakNxYm1DckNwSDFkcnFpcGc3WnR5elhmaUhneWN2cXM?oc=5",
+        "date": "2026-12-16T00:02:31+00:00"
       }
     ],
     "ai": [
       {
+        "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+        "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+        "date": "2026-12-16T03:00:00+00:00"
+      },
+      {
         "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
         "date": "2026-12-16T02:22:44+00:00",
-        "body": "a12.txt"
+        "body": "a13.txt"
       },
       {
         "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
         "date": "2026-12-16T01:39:36+00:00",
-        "body": "a13.txt"
+        "body": "a14.txt"
       },
       {
         "title": "Google、判断特化型AI「Gemini Decision 2」発表　料金据え置きで精度向上、処理時間は約4割短縮",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
-        "date": "2026-12-16T00:53:02+00:00",
-        "body": "a14.txt"
+        "date": "2026-12-16T00:53:02+00:00"
       },
       {
         "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
         "date": "2026-12-15T23:22:48+00:00",
-        "body": "a15.txt"
+        "body": "a16.txt"
       },
       {
         "title": "アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
         "date": "2026-12-15T23:00:00+00:00",
-        "body": "a16.txt"
+        "body": "a17.txt"
       },
       {
         "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-        "date": "2026-12-15T22:37:30+00:00",
-        "body": "a17.txt"
+        "date": "2026-12-15T22:37:30+00:00"
       },
       {
         "title": "安く速くなるはずのAI開発　なぜ、見積もりが「昨年と変わらない」のか？",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news006.html",
         "date": "2026-12-15T22:00:00+00:00",
-        "body": "a18.txt"
+        "body": "a19.txt"
       },
       {
         "title": "AIで若手の雇用が「19％減」　DeNAデザイン責任者が語る、生き残る人の条件",
         "link": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
         "date": "2026-12-15T22:00:00+00:00",
-        "body": "a19.txt"
+        "body": "a20.txt"
       },
       {
         "title": "OpenAI、国家サイバー統括室とセキュリティで協力　AIの悪用動向やゼロデイ脆弱性を共有",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
-        "date": "2026-12-15T21:00:00+00:00",
-        "body": "a20.txt"
+        "date": "2026-12-15T21:00:00+00:00"
       },
       {
         "title": "【Pythonで学ぶデータ分析】二元配置分散分析をベイズ統計で行う ～ 他者の意見と事前知識は判断にどう影響するのか？",
         "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news016.html",
-        "date": "2026-12-15T20:00:00+00:00",
-        "body": "a21.txt"
+        "date": "2026-12-15T20:00:00+00:00"
       },
       {
         "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
-        "date": "2026-12-15T08:04:30+00:00",
-        "body": "a22.txt"
-      },
-      {
-        "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
-        "link": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
-        "date": "2026-12-15T08:00:00+00:00",
-        "body": "a23.txt"
+        "date": "2026-12-15T08:04:30+00:00"
       }
     ],
     "it": [
       {
+        "title": "「年賀状離れ」加速か　2027年は企業の約7割が「出さない」　個人情報リスク懸念も",
+        "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
+        "date": "2026-12-16T03:08:12+00:00"
+      },
+      {
+        "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+        "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+        "date": "2026-12-16T03:01:15+00:00"
+      },
+      {
+        "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+        "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+        "date": "2026-12-16T03:00:00+00:00",
+        "body": "a26.txt"
+      },
+      {
         "title": "セキュリティ対策で通販サイト閉店→全面刷新へ　ホームセンターのDCM「現行システムは老朽化」",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/",
-        "date": "2026-12-16T02:28:23+00:00",
-        "body": "a24.txt"
+        "date": "2026-12-16T02:28:23+00:00"
       },
       {
         "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
         "date": "2026-12-16T02:22:44+00:00",
-        "body": "a25.txt"
+        "body": "a28.txt"
       },
       {
         "title": "漏えいした個人情報はどこへ？　ダークウェブで出回る日本のデータ、攻撃はより悪質に　専門家が警鐘",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/",
-        "date": "2026-12-16T02:02:47+00:00"
+        "date": "2026-12-16T02:02:47+00:00",
+        "body": "a29.txt"
       },
       {
         "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
         "date": "2026-12-16T01:39:36+00:00",
-        "body": "a27.txt"
+        "body": "a30.txt"
       },
       {
         "title": "不正アクセスで停止の「お名前.com」「ConoHa WING」サーバ再開遅延　データ閲覧の恐れも……ユーザーに不満",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004067/",
-        "date": "2026-12-16T01:17:25+00:00",
-        "body": "a28.txt"
+        "date": "2026-12-16T01:17:25+00:00"
       },
       {
         "title": "SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害　認証情報悪用され社内ファイル名流出",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
-        "date": "2026-12-15T23:39:37+00:00",
-        "body": "a29.txt"
+        "date": "2026-12-15T23:39:37+00:00"
       },
       {
         "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
         "date": "2026-12-15T23:22:48+00:00",
-        "body": "a30.txt"
+        "body": "a33.txt"
       },
       {
         "title": "コーセー、顧客の氏名や肌年齢など漏えい　オンラインカウンセリングサービスに不正アクセス",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004063/",
         "date": "2026-12-15T22:47:51+00:00",
-        "body": "a31.txt"
+        "body": "a34.txt"
       },
       {
         "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
         "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-        "date": "2026-12-15T22:37:30+00:00",
-        "body": "a32.txt"
-      },
-      {
-        "title": "トレンドマイクロ、パートナー向けサイトのパスワード漏洩　.NET Framework脆弱性「NemesIIS」悪用され",
-        "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004061/",
-        "date": "2026-12-15T21:55:52+00:00",
-        "body": "a33.txt"
-      },
-      {
-        "title": "国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
-        "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
-        "date": "2026-12-15T07:14:41+00:00",
-        "body": "a34.txt"
-      },
-      {
-        "title": "睡眠が40分減る→フィッシングメールを踏む人が13%増　約1万人で抜き打ち実験　米研究PNAS掲載",
-        "link": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
-        "date": "2026-12-15T03:00:00+00:00",
-        "body": "a35.txt"
+        "date": "2026-12-15T22:37:30+00:00"
       }
     ],
     "gadget": [
@@ -224,7 +213,8 @@
       {
         "title": "BMWと共同設計した「AI車椅子」が登場。階段昇降や直立もできる",
         "link": "https://www.gizmodo.jp/article/2612-bmw-pixelwerks-ai-wheelchair/",
-        "date": "2026-12-16T02:45:00+00:00"
+        "date": "2026-12-16T02:45:00+00:00",
+        "body": "a38.txt"
       },
       {
         "title": "カップラーメン卒業のお知らせ。手間がない袋麺の時代が来てしまった",
@@ -246,7 +236,8 @@
       {
         "title": "普通に読めるのに、コピペすると文字化け。AIの自動収集に対抗する「Sans AI」",
         "link": "https://www.gizmodo.jp/article/sans-ai-font-ai-scraping/",
-        "date": "2026-12-16T01:00:00+00:00"
+        "date": "2026-12-16T01:00:00+00:00",
+        "body": "a42.txt"
       },
       {
         "title": "フィラデルフィアの橋の改修が遅れている原因は、データセンター？",
@@ -298,22 +289,19 @@
         "body": "a50.txt"
       },
       {
-        "title": "EU AIによる解雇禁止へ法案提案",
-        "link": "https://news.yahoo.co.jp/pickup/6606424?source=rss",
-        "date": "2026-12-16T02:52:25+00:00",
-        "body": "a51.txt"
-      },
-      {
         "title": "飲酒ひき逃げで妻失う 夫の悲しみ",
         "link": "https://news.yahoo.co.jp/pickup/6606422?source=rss",
-        "date": "2026-12-16T02:32:40+00:00",
-        "body": "a52.txt"
+        "date": "2026-12-16T02:32:40+00:00"
       },
       {
-        "title": "物価高で変わる 2027年の福袋商戦",
-        "link": "https://news.yahoo.co.jp/pickup/6606423?source=rss",
-        "date": "2026-12-16T02:50:02+00:00",
-        "body": "a53.txt"
+        "title": "元を取る令和 物価高で変わる福袋",
+        "link": "https://news.yahoo.co.jp/pickup/6606431?source=rss",
+        "date": "2026-12-16T03:29:14+00:00"
+      },
+      {
+        "title": "文武両道の高校で部活縮小 署名も",
+        "link": "https://news.yahoo.co.jp/pickup/6606425?source=rss",
+        "date": "2026-12-16T03:24:08+00:00"
       },
       {
         "title": "平愛梨 夫を好きな気持ち変わらず",
@@ -330,7 +318,7 @@
     ]
   },
   "weather": {
-    "temp": 9.5,
+    "temp": 9.6,
     "code": 2,
     "max": 9.9,
     "min": 7.0,
@@ -450,7 +438,7 @@
     }
   },
   "index": {
-    "price": 58210.0,
+    "price": 58190.0,
     "prev": 57795.0,
     "points": [
       [
@@ -812,22 +800,29 @@
       ],
       [
         "12/16 12:15",
-        58235.0,
+        58230.0,
         58270.0,
         58275.0,
         58195.0
       ],
       [
-        "12/16 12:18",
-        58210.0,
-        58210.0,
-        58210.0,
-        58210.0
+        "12/16 12:20",
+        58190.0,
+        58225.0,
+        58225.0,
+        58185.0
+      ],
+      [
+        "12/16 12:21",
+        58190.0,
+        58190.0,
+        58190.0,
+        58190.0
       ]
     ]
   },
   "gold": {
-    "price": 3710.5,
+    "price": 3708.5,
     "prev": 3724.9,
     "points": [
       [
@@ -1189,22 +1184,29 @@
       ],
       [
         "12/16 12:15",
-        3710.5,
+        3710.8,
         3711.8,
         3713.0,
-        3709.9
+        3709.7
       ],
       [
-        "12/16 12:17",
-        3710.5,
-        3710.5,
-        3710.5,
-        3710.5
+        "12/16 12:20",
+        3706.9,
+        3711.3,
+        3711.3,
+        3706.9
+      ],
+      [
+        "12/16 12:23",
+        3708.5,
+        3708.5,
+        3708.5,
+        3708.5
       ]
     ]
   },
   "fx": {
-    "price": 161.93,
+    "price": 161.922,
     "prev": 161.767
   },
   "topix": {
