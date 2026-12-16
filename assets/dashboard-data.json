@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:58:15.823535+09:00",
+  "updated": "2026-12-16T21:03:19.884207+09:00",
   "feeds": {
     "kabu": [
       {
@@ -53,14 +53,14 @@
         "date": "2026-12-16T06:20:00+00:00"
       },
       {
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-16T11:16:52+00:00"
+      },
+      {
         "title": "明日の株式相場に向けて＝銀行株安が語るリスクに耳を傾ける時 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiM0NtRFdXOXQwYUZqQ1Zxelh4enZiaU1WQk9JbjRqUFhLNEg4cTBtWDJvMmVJemlQMU5tbXVoZC1yaXJTckk3djR0SW44eUlpWmRzMUFIS2UyRXJ1dm9JOQ?oc=5",
         "date": "2026-12-16T11:31:05+00:00"
-      },
-      {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-16T08:16:13+00:00"
       }
     ],
     "ai": [
@@ -213,44 +213,48 @@
     ],
     "gadget": [
       {
+        "title": "データセンターの排熱を温水プールに再利用。光熱費が年1700万円も浮く",
+        "link": "https://www.gizmodo.jp/article/datacenter_waste_heat_swimming-pool/",
+        "date": "2026-12-16T12:00:00+00:00"
+      },
+      {
         "title": "iPhone Duoのスタイルを崩さない軽快なクリアケース「The Invisible Air」",
         "link": "https://www.gizmodo.jp/article/casefinite_the-invisible-air_review/",
-        "date": "2026-12-16T11:30:00+00:00",
-        "body": "a36.txt"
+        "date": "2026-12-16T11:30:00+00:00"
       },
       {
         "title": "Switchがゲーセン化⁉︎ 縦シューが楽しめるゲオの新型ドック",
         "link": "https://www.gizmodo.jp/article/geo_retro-arcade-dock-2_vertical/",
-        "date": "2026-12-16T11:00:00+00:00",
-        "body": "a37.txt"
+        "date": "2026-12-16T11:00:00+00:00"
       },
       {
         "title": "ChatGPT Skydiveで、Macに日産SKYLINEを納車してみた",
         "link": "https://www.gizmodo.jp/article/2612-chatgpt-skydive-mac-nissan-skyline/",
-        "date": "2026-12-16T10:45:00+00:00"
+        "date": "2026-12-16T10:45:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "MetaのAI「Muse」がCarPlayに対応。車内でもおしゃべりできます",
         "link": "https://www.gizmodo.jp/article/meta-muse-carplay/",
         "date": "2026-12-16T10:30:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "シャワーは7週間おあずけ、炭酸水はぜいたく品…。これが南極のクリスマスです",
         "link": "https://www.gizmodo.jp/article/2612-antarctic-christmas-lifestyle/",
-        "date": "2026-12-16T10:00:00+00:00"
+        "date": "2026-12-16T10:00:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "ジョブズの手書きが残るApple初代PC、1億6000万円に届きそう",
         "link": "https://www.gizmodo.jp/article/apple-1-steve-jobs-50-auction/",
-        "date": "2026-12-16T09:30:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-16T09:30:00+00:00"
       },
       {
         "title": "ベルギーで完成寸前のGoogleデータセンターに建設中止命令。原因は…",
         "link": "https://www.gizmodo.jp/article/belgium_google_datacenter_construction_halt/",
         "date": "2026-12-16T09:00:00+00:00",
-        "body": "a42.txt"
+        "body": "a43.txt"
       },
       {
         "title": "便利だけど落としたら絶対ダメなやつ。カードと小物が入るMagSafeポーチ",
@@ -265,20 +269,12 @@
       {
         "title": "AIが書いた「架空の地区」入り条例、まさかの可決→バレて謝罪するも、おわびまでAI文章",
         "link": "https://www.gizmodo.jp/article/2612-ai-generated-ordinance-kingsland/",
-        "date": "2026-12-16T07:35:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-16T07:35:00+00:00"
       },
       {
         "title": "着替える手間が減りました。家でも外でも着られる無印のブルゾン",
         "link": "https://www.gizmodo.jp/article/muji_jersey-blouson/",
-        "date": "2026-12-16T06:00:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "Apple Watch 12とUltra4、シアターモード中の心拍数の測定頻度を変える方法",
-        "link": "https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/",
-        "date": "2026-12-16T04:30:00+00:00",
-        "body": "a47.txt"
+        "date": "2026-12-16T06:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -291,7 +287,8 @@
       {
         "title": "消防団員に「日本国籍」は必要か",
         "link": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
-        "date": "2026-12-16T11:24:34+00:00"
+        "date": "2026-12-16T11:24:34+00:00",
+        "body": "a49.txt"
       },
       {
         "title": "韓国訪日客 初の年間1千万人超え",
@@ -313,7 +310,8 @@
       {
         "title": "勤務時間外の連絡制限 実現する?",
         "link": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
-        "date": "2026-12-16T10:09:20+00:00"
+        "date": "2026-12-16T10:09:20+00:00",
+        "body": "a53.txt"
       },
       {
         "title": "DHだけじゃない プロ野球大変革",
@@ -330,16 +328,11 @@
     ]
   },
   "weather": {
-    "temp": 8.5,
+    "temp": 8.4,
     "code": 1,
     "max": 9.5,
     "min": 7.0,
     "hours": [
-      {
-        "time": "2026-12-16T20:00",
-        "temp": 8.6,
-        "code": 2
-      },
       {
         "time": "2026-12-16T21:00",
         "temp": 8.4,
@@ -359,84 +352,89 @@
         "time": "2026-12-17T00:00",
         "temp": 8.1,
         "code": 1
+      },
+      {
+        "time": "2026-12-17T01:00",
+        "temp": 8.1,
+        "code": 1
       }
     ],
     "hours3": [
       {
-        "time": "2026-12-16T20:00",
-        "temp": 8.6,
-        "code": 2,
+        "time": "2026-12-16T21:00",
+        "temp": 8.4,
+        "code": 1,
         "mm": 0.0
       },
       {
-        "time": "2026-12-16T23:00",
+        "time": "2026-12-17T00:00",
         "temp": 8.1,
-        "code": 2,
+        "code": 1,
         "mm": 0.0
       },
       {
-        "time": "2026-12-17T02:00",
-        "temp": 8.2,
-        "code": 2,
-        "mm": 0.0
-      },
-      {
-        "time": "2026-12-17T05:00",
+        "time": "2026-12-17T03:00",
         "temp": 8.3,
         "code": 2,
         "mm": 0.0
       },
       {
-        "time": "2026-12-17T08:00",
-        "temp": 6.6,
-        "code": 63,
-        "mm": 2.5
+        "time": "2026-12-17T06:00",
+        "temp": 7.5,
+        "code": 53,
+        "mm": 0.8
       },
       {
-        "time": "2026-12-17T11:00",
-        "temp": 6.9,
-        "code": 63,
-        "mm": 5.2
+        "time": "2026-12-17T09:00",
+        "temp": 6.5,
+        "code": 53,
+        "mm": 0.9
       },
       {
-        "time": "2026-12-17T14:00",
-        "temp": 8.2,
-        "code": 51,
-        "mm": 0.1
+        "time": "2026-12-17T12:00",
+        "temp": 7.3,
+        "code": 63,
+        "mm": 5.5
+      },
+      {
+        "time": "2026-12-17T15:00",
+        "temp": 8.6,
+        "code": 2,
+        "mm": 0.0
       }
     ],
     "pop3": [
       {
-        "time": "2026-12-16T20:00",
-        "pop": 1
-      },
-      {
-        "time": "2026-12-16T23:00",
+        "time": "2026-12-16T21:00",
         "pop": 0
       },
       {
-        "time": "2026-12-17T02:00",
+        "time": "2026-12-17T00:00",
         "pop": 0
       },
       {
-        "time": "2026-12-17T05:00",
-        "pop": 20
+        "time": "2026-12-17T03:00",
+        "pop": 0
       },
       {
-        "time": "2026-12-17T08:00",
-        "pop": 80
+        "time": "2026-12-17T06:00",
+        "pop": 35
       },
       {
-        "time": "2026-12-17T11:00",
+        "time": "2026-12-17T09:00",
+        "pop": 98
+      },
+      {
+        "time": "2026-12-17T12:00",
         "pop": 100
       },
       {
-        "time": "2026-12-17T14:00",
+        "time": "2026-12-17T15:00",
         "pop": 100
       },
       {
-        "time": "2026-12-17T17:00",
-        "pop": 37
+        "time": "2026-12-17T18:00",
+        "pop": 10
       }
     ],
     "tomorrow": {
@@ -450,7 +448,7 @@
     }
   },
   "index": {
-    "price": 58235.0,
+    "price": 58210.0,
     "prev": 57795.0,
     "points": [
       [
@@ -1518,16 +1516,23 @@
         58230.0
       ],
       [
-        "12/16 20:47",
-        58235.0,
-        58235.0,
-        58235.0,
-        58235.0
+        "12/16 20:50",
+        58220.0,
+        58230.0,
+        58230.0,
+        58210.0
+      ],
+      [
+        "12/16 20:53",
+        58210.0,
+        58210.0,
+        58210.0,
+        58210.0
       ]
     ]
   },
   "gold": {
-    "price": 3677.3,
+    "price": 3676.5,
     "prev": 3724.9,
     "points": [
       [
@@ -2603,22 +2608,29 @@
       ],
       [
         "12/16 20:45",
-        3678.4,
+        3677.5,
         3680.8,
         3681.1,
         3676.8
       ],
       [
-        "12/16 20:48",
-        3677.3,
-        3677.3,
-        3677.3,
-        3677.3
+        "12/16 20:50",
+        3676.1,
+        3677.5,
+        3677.8,
+        3675.3
+      ],
+      [
+        "12/16 20:53",
+        3676.5,
+        3676.5,
+        3676.5,
+        3676.5
       ]
     ]
   },
   "fx": {
-    "price": 161.939,
+    "price": 161.943,
     "prev": 161.767
   },
   "topix": {
