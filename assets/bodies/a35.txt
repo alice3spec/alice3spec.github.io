@@ -1,109 +1,132 @@
-スマホ複数台持ちの人に朗報。ソフトバンクがiPhoneとAndroid間でのeSIM転送を可能に
+Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加
 
-Dec 17,2026 17:30
+Share
 
-三浦一紀 ( GIZMODOライター )
+*   印刷する
 
-Image: Peace-loving / Shutterstock.com
+# Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加
 
-これ、前からやってほしかったんだ。
+公開 2026年12月17日 10時57分
 
-ソフトバンクが、iPhoneとAndroidスマートフォンの間でのeSIM転送の提供を開始しました。
+[ITmedia]
 
-これまで、eSIMを別の機種で使う場合は、キャリアに都度お願いしてeSIMの再発行をお願いする必要がありましたが、ソフトバンクなら自力で転送が可能。気軽にiPhoneとAndroidを使い分けることができます。
+印刷するGoogleで優先するソースとして追加
 
-ただし、機種が限定されているのでご注意を。対応機種は以下に。
+米Adobeは12月16日（現地時間）、画像編集ツール「Photoshop」と写真編集ツール「Lightroom」に、生成AI機能を一括で無効にできる設定を追加したと発表した。報道写真家など、業務上の要件から生成AIを使えないユーザーや、生成AIを使わずに制作したいユーザーからの要望に応えたものだ。
 
-### iOS
+対象はPhotoshop（デスクトップ版、Web版）、Lightroom（デスクトップ版、Web版）、Lightroom Classic。デスクトップ版では、Photoshop 28.1、Lightroom 10.1、Lightroom Classic 16.1にアップデートすることで利用できる。
 
-iPhone 18 Pro、iPhone 18 Pro Max、iPhone Duo
+生成AI機能は初期設定では有効になっているが、環境設定の「Enable generative AI features」のチェックを外すことで無効にできる。いつでも再び有効にできる。
 
-iPhone 17、iPhone 17 Pro、iPhone 17 Pro Max、iPhone Air、iPhone 17e
+無効化の対象となるのは、Photoshopの「生成塗りつぶし」や「生成拡張」、Lightroomの「生成AI削除」など、生成AIモデルを利用するすべての機能だ。Photoshopでは対象機能がグレーアウトし、Lightroomではグレーアウトするか非表示になる。「被写体を選択」やマスク機能など、生成AIを使わない従来のAI機能は引き続き利用できる。既存のファイルに付与されている生成AI関連のメタデータの削除や、サードパーティ製プラグインの生成AI機能の無効化はできない。
 
-iPhone 16、iPhone 16 Plus、iPhone 16 Pro、iPhone 16 Pro Max、iPhone 16e
+Adobeは近年、Creative Cloud製品への生成AI機能の導入を積極的に進めている。「生成塗りつぶし」は現在、Photoshopで最も利用されている5つの機能の1つで、Lightroomでもユーザーの約3分の1が生成AI機能を利用しているという。一方で、どの機能が生成AIを使っているのか、利用することで制作物にどのような影響があるのかが分かりにくいという声も寄せられていた。
 
-iPhone 15、iPhone 15 Plus、iPhone 15 Pro、iPhone 15 Pro Max
+同社は生成AIの透明性に関する各国・地域の法規制に対応するため、生成AI機能で作成あるいは編集したコンテンツに、生成AIの使用を示す国際標準規格「C2PA」に基づくメタデータを自動的に付与している。SNSや検索サービスなどで、この情報に基づいてどのようなラベルを表示するかは、Adobeではなく各サービスの運営企業が決める。
 
-iPhone 14、iPhone 14 Plus、iPhone 14 Pro、iPhone 14 Pro Max
+こうした仕組みは、報道機関にとっては悩ましい問題になっていた。米The Vergeが11月24日に報じたところによると、米The New York Times（NYT）は、同紙の仕事を請け負うフリーランスの写真家に対し、11月に公開された「Photoshop 2027」（バージョン28.0.0以降）を使用しないよう求めていた。ユーザーが意識しないままAI機能を使い、写真がAI生成されたものであることを示すメタデータが付与される可能性があるためだ。写真の加工を厳しく制限しているNYTにとって、こうした表示は読者の信頼を損なう恐れがある。
 
-iPhone 13 mini、iPhone 13、iPhone 13 Pro、iPhone 13 Pro Max
+Adobeは今回の発表でNYTの対応には直接言及していないが、報道機関やメディア企業などとの対話を通じて、編集方針や顧客の要求に沿って生成AIの利用を管理できることの重要性を認識したとしている。
 
-iPhone 12 mini、iPhone 12、iPhone 12 Pro、iPhone 12 Pro Max
+同社は2027年1月に「Illustrator」と「InDesign」にも同様の設定を追加し、春には「Premiere」や「After Effects」などにも拡大する計画だ。生成AI機能の名称や表示方法の統一、機能ごとの有効・無効の設定、企業のIT管理者による生成AI機能の利用制限などにも取り組む。
 
-iPhone 11、iPhone 11 Pro、iPhone 11 Pro Max
+Copyright © ITmedia, Inc. All Rights Reserved.
 
-iPhone SE（第3世代）
+SNSでシェア
 
-### Android
+関連リンク
 
-Google Pixel 11、Google Pixel 11 Pro、Google Pixel 11 Pro XL、Google Pixel 11 Pro Fold
+*   公式ブログ
 
-Google Pixel 10a、Google Pixel 10、Google Pixel 10 Pro、Google Pixel 10 Pro XL、Google Pixel 10 Pro Fold
+コメントをすべて読むには、コメントの利用規約に同意し「アイティメディアID」および「ITmedia NEWS アンカーデスクマガジン」の登録、もしくは ログインが必要です
 
-Google Pixel 9a、Google Pixel 9、Google Pixel 9 Pro、Google Pixel 9 Pro XL、Google Pixel 9 Pro Fold
+Special PR
 
-なお、Androidに関しては今後機種を拡大していくようなので、Pixel以外のスマホをお持ちの方は、期待して待ちましょう。
+advertisement
 
-Source: ソフトバンク
+## 関連記事
 
-PR
+今、あなたにオススメ
 
-Advertisement
+PR(ソフトバンク株式会社)
 
-Advertisement
+PR(＠IT)
 
-Advertisement
+PR(ITmedia エンタープライズ)
 
-#NEO DIY#NEOヘルスケア#iPhone Duo#サイバーセキュリティ#ギズマート#20 YEARS OF GIZMODO JAPAN
+Special PR
 
-### Ranking
+こんなメディアも見られています
 
-Daily
+ITmedia NEWSに関連する情報をお探しであれば、こちらのメディアもお役に立てるかもしれません。
 
-Weekly
+メールマガジンを配信中
 
-Monthly
+メールマガジンを配信中
 
-Amazon
+国内外の業界動向、AIやクラウドなどの最新技術、キャリア情報など今知りたい情報をまとめてお届けします。
 
-1. Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料 Dec 16,2026 21:30 39,9092. 35歳、Museで株を買う：NISA編①「何も知らない俺を投資で儲けさせてくれ」 Dec 17,2026 07:00 18,5263. スマートグラスに欲しかったのは、案外こういう機能かもしれない Dec 16,2026 12:15 22,1354. 飛行機に持ち込めるモバイルバッテリー、来年から100Wh以下に。って何mAhよ？ Dec 17,2026 07:30 9,7875. 予想以上の苦戦。OpenAI、売上目標を40％以上も下回る Dec 15,2026 22:00 32,041
+メールマガジン最新号
 
-1. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 143,6542. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,4483. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 52,9404. 「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも Dec 11,2026 20:15 49,5305. 日本にもきてた！ ネットフリックスに月額590円のゲストメンバー機能追加 Dec 15,2026 13:00 37,764
+FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ 約2週間で再開目指す
 
-1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 199,6052. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 143,6543. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 132,4744. ネジ止めすら不要。アンカー「Window Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 112,9065. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,448
+Special PR
 
-PR
+本日の新着記事
 
-## Latest
+アクセスランキング
 
-#NEO DIY#NEOヘルスケア#iPhone Duo#サイバーセキュリティ#ギズマート#20 YEARS OF GIZMODO JAPAN
+1.   1 PHPにまた「緊急」脆弱性、17日夜修正版公開へ サポート中の全バージョンに影響
+2.   2 PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも
+3.   3 ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も
+4.   4 バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？
+5.   5 ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も
+6.   6 タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置 診断「中」「Low」で後回し 個情委が指導
+7.   7 AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？
+8.   8 伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい 顧客システムに侵入試みた形跡も
+9.   9 PHP「緊急」脆弱性、サービス一時停止の動き再び ウマ娘やグラブル、イープラスなど緊急メンテ
+10.   10 プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？
 
-### Ranking
+ITmedia NEWS SNS
 
-Daily
+インフォメーション
 
-Weekly
+注目情報をチェック
 
-Monthly
+*   メールマガジン
+*   Specialインデックス
 
-Amazon
+お問い合わせ
 
-1. Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料 Dec 16,2026 21:30 39,9092. 35歳、Museで株を買う：NISA編①「何も知らない俺を投資で儲けさせてくれ」 Dec 17,2026 07:00 18,5263. スマートグラスに欲しかったのは、案外こういう機能かもしれない Dec 16,2026 12:15 22,1354. 飛行機に持ち込めるモバイルバッテリー、来年から100Wh以下に。って何mAhよ？ Dec 17,2026 07:30 9,7875. 予想以上の苦戦。OpenAI、売上目標を40％以上も下回る Dec 15,2026 22:00 32,041
+*   ご意見・ご感想
+*   リリース送付先
 
-1. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 143,6542. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,4483. 自分専用のiPhoneウィジェット、Museに頼んだら作れちゃいました Dec 12,2026 12:30 52,9404. 「AIのキャラクター化」が止まらない。Meta、OpenAIに続きGoogleも Dec 11,2026 20:15 49,5305. 日本にもきてた！ ネットフリックスに月額590円のゲストメンバー機能追加 Dec 15,2026 13:00 37,764
+ITmediaNEWSをフォロー
 
-1. 深海生物「シェンロン」の体内から「ドラゴンボール」を発見 Nov 24,2026 15:00 199,6052. マイクラで「CPU」を作った猛者、現る。しかも本当に動く Dec 14,2026 20:00 143,6543. 生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される Dec 3,2026 08:30 132,4744. ネジ止めすら不要。アンカー「Window Camera」は窓に貼り付ける監視カメラ Nov 24,2026 11:30 112,9065. 斬新すぎる。電線にとまって直接充電する「自己充電式ドローン」が登場 Dec 10,2026 14:45 89,448
+*   Facebook
+*   X（旧Twitter）
+*   RSS
 
-PR
+あなたにおすすめの記事 PR
 
-## Review
+*   メディア一覧
+*   公式SNS
+*   広告案内
+*   お問い合わせ
+*   プライバシーポリシー
+*   RSS
+*   運営会社
+*   採用情報
+*   推奨環境
 
-## Sale
+## ITmedia NEWS の最新記事をお届けします
 
-© 2026 Mediagene Inc.
+通知を受け取る
 
-運営会社媒体資料のお問い合わせ
+×
 
-プライバシーポリシー利用規約インフォマティブデータポリシースポンサード&アフィリエイト表記についてメールマガジン利用規約
+✔
 
-FUZELifehacker JapanBusiness Insider JapanTech InsiderCareer InsiderLife InsiderMarkets InsiderMobyMASHING UPROOMIEDIGIDAY JAPANGlossy JapanModern Retail JapanSirabeeMachi-yaCoSTORYギズ屋台
+## 通知登録完了
+
+閉じる
