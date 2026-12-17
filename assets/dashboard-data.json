@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:28:15.965014+09:00",
+  "updated": "2026-12-17T17:38:16.499822+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,14 +8,14 @@
         "date": "2026-12-16T22:30:00+00:00"
       },
       {
+        "title": "日経VI：大幅に低下、イベント控え取引時間中は警戒感継続 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBINEFRYktpb21RZTVuUFhteG8xS0J0Qy00bllZejY0enBfby16LXkxMTBac3dHMWR6cUxjOWFFOHBIS3FGOGxBNmRic0lYMWtzSHc?oc=5",
+        "date": "2026-12-17T07:35:00+00:00"
+      },
+      {
         "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅に3日ぶり反発、アドバンテストやソフトバンクGが2銘柄で約800円押上 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXRlNmsxWEZIRGJaWXlmak5BajN2WENBVndOMm5ObU8xaTIyREJ6RHp0RlB6blVydU1xRV9IbWFRSmUxTUdxdnJvT1FpMXFNNVE2WUxsTnJFLWt4MHdVcVF1S29FeUJ5RlhmWUJrMVlvcEJDNk5BWnp1TW5PNzhRRXlnbkZYZFE?oc=5",
         "date": "2026-12-17T07:26:07+00:00"
-      },
-      {
-        "title": "明日の株式相場に向けて＝銀行株安が語るリスクに耳を傾ける時 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiM0NtRFdXOXQwYUZqQ1Zxelh4enZiaU1WQk9JbjRqUFhLNEg4cTBtWDJvMmVJemlQMU5tbXVoZC1yaXJTckk3djR0SW44eUlpWmRzMUFIS2UyRXJ1dm9JOQ?oc=5",
-        "date": "2026-12-16T08:30:00+00:00"
       },
       {
         "title": "（まとめ）日経平均は一時1,300円超下落も後場下げ渋り、165円安の58,033円で大引け - マネクリ",
@@ -23,14 +23,24 @@
         "date": "2026-12-16T07:24:00+00:00"
       },
       {
+        "title": "日経平均の200日線が下向きへ､逆行高の習性を持つ電鉄株 - 四季報オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HRUt4TlRhRUR4RzFVUG5paGd1Tjc2X2VLS1pzUDVMZnp3MGh0QTlZbzI3bG9acVdNYVBjSEQ0UHFQR1cwSEhPUlk3OHhCVkxITXFpaHdrNA?oc=5",
+        "date": "2026-12-16T21:00:00+00:00"
+      },
+      {
+        "title": "2026年は日本株の上昇率が米国株を圧倒、2027年に世界首位を争える3つの要因 - Forbes JAPAN",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yVjhLSG1oaDdnR3lDWktvakNHVFMtejdPUFdwd1Y1czFqVmNVN0VvdV9TLTQwYjBTM2ZoN1poeVhucDAteElZajRVNk9qZTcxLTg2ejRLVEZ5dw?oc=5",
+        "date": "2026-12-16T01:00:00+00:00"
+      },
+      {
         "title": "日経平均株価が1700円超上昇 1732円85銭高い5万9765円96銭で取り引き終了 - FNNプライムオンライン",
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85Z203Y1M3bDJUT3BvaXhTT3hBeXpEbElFNEpKYjlBTDNhWXhPaWJrVmQ1S0dFREVfc0NxMXpwNVc2TERsNTh6QjJLR0pUUQ?oc=5",
         "date": "2026-12-17T06:31:00+00:00"
       },
       {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で横ばい圏 - みんかぶ",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WX1lJUmdWX2lTeE9HTFNOdnVXQ3BRRlY0eUdNR1I2Q1lPWkRKVXp6a3V4VTd1c3pERXY2cnQwVzdkeVRLUUc3ZA?oc=5",
-        "date": "2026-12-17T03:32:02+00:00"
+        "title": "明日の株式相場に向けて＝銀行株安が語るリスクに耳を傾ける時 - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE82RXRqU2o5LXM0eVhfNHVuQmRSdFJnaG1INnlqenFDUlVtRVZlYUxWWjE5WXA2YTU1TU1aUS1mc0Y3andERUE?oc=5",
+        "date": "2026-12-16T08:30:38+00:00"
       },
       {
         "title": "キオクシアが続伸、米半導体株高やマイクロン契約追い風（17日の株式市場） - 日本経済新聞",
@@ -43,24 +53,14 @@
         "date": "2026-12-17T02:46:47+00:00"
       },
       {
-        "title": "東証14時 日経平均は上昇一服 マイクロン決算控え様子見も - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44azBBeU14RGJWaTJaU2FLLXlyUHJFZ3lDOV9HV0RIbUJ6RTgxLXlOcEN0UWprMUNQa1NOYjJkWFQ5cTJOUUE3STYzeHczYnJLc090ZktCTjRBaUhFcG9SLWRTUmJvdUJRVkpnag?oc=5",
-        "date": "2026-12-17T05:14:25+00:00"
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-17T06:47:45+00:00"
       },
       {
         "title": "日経平均株価は3日ぶり反発 終値は1732円高の5万9765円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56S0l0Si1scmhUUEE5ekQ0elZ1cFpONXAwVjlNMjJWRy02aEhjbmRxUDQyckJxNHd4Q3hNMmZwTHFuRTN0Y2stY2ZtRHZBeVdaZndrUkUxMHM2OTB3NmJrUm1kY1FJRm10cUdmOQ?oc=5",
         "date": "2026-12-17T00:06:15+00:00"
-      },
-      {
-        "title": "日経平均、1732円85銭高の5万9765円96銭で終了＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQalZycE9tdkZxeUxZUWdoeGFiUFpGTXIxc21XN1M0Wk52MkprVWRvSldaRHlTN0E4VU5tang4NEZKVEZnbTVERW40eENEcXE3dGRqQjVEN2pOZXljZjgwNnBHSFhsa2ZkdW5ST1NtTEt2MEtuQW93UVB5cFUyUHRyUEJFeEtDdEE?oc=5",
-        "date": "2026-12-17T06:31:45+00:00"
-      },
-      {
-        "title": "株価指数先物【昼】 25日線突破から+1σとのレンジに移行 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52a3VrRHhDVG94aXp2N0pnS3lId2F1QmhDZl9Lek1mWGt1b1RiSWRWMjZCbzJaRlFQMUdKOGVrLUIwalZpNG5OR0loNmpaVWtUQ0RHM1YtcWduWEY2d1Fodg?oc=5",
-        "date": "2026-12-17T02:55:28+00:00"
       }
     ],
     "ai": [
@@ -138,101 +138,97 @@
     ],
     "it": [
       {
+        "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
+        "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+        "date": "2026-12-17T08:05:43+00:00",
+        "body": "a24.txt"
+      },
+      {
         "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ　サポート中の全バージョンに影響",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
-        "date": "2026-12-17T04:52:50+00:00",
-        "body": "a24.txt"
+        "date": "2026-12-17T04:52:50+00:00"
       },
       {
         "title": "米4州、米中のAI大手を提訴　「核兵器開発競争」になぞらえ　十分な安全確保を要求",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
-        "date": "2026-12-17T04:32:43+00:00",
-        "body": "a25.txt"
+        "date": "2026-12-17T04:32:43+00:00"
       },
       {
         "title": "ピザハット、顧客データ407万件漏えい　カード番号の下4桁と有効期限も",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
-        "date": "2026-12-17T04:22:34+00:00",
-        "body": "a26.txt"
+        "date": "2026-12-17T04:22:34+00:00"
       },
       {
         "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
-        "date": "2026-12-17T03:18:42+00:00",
-        "body": "a27.txt"
+        "date": "2026-12-17T03:18:42+00:00"
       },
       {
         "title": "AppleとMicron、米国製メモリで提携拡大　自社製5Gモデム向け、85億ドル規模",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
         "date": "2026-12-17T02:34:06+00:00",
-        "body": "a28.txt"
+        "body": "a29.txt"
       },
       {
         "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
         "date": "2026-12-17T01:57:52+00:00",
-        "body": "a29.txt"
+        "body": "a30.txt"
       },
       {
         "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-        "date": "2026-12-17T01:32:25+00:00",
-        "body": "a30.txt"
+        "date": "2026-12-17T01:32:25+00:00"
       },
       {
         "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-        "date": "2026-12-17T01:20:39+00:00",
-        "body": "a31.txt"
+        "date": "2026-12-17T01:20:39+00:00"
       },
       {
         "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
-        "date": "2026-12-17T00:05:30+00:00",
-        "body": "a32.txt"
+        "date": "2026-12-17T00:05:30+00:00"
       },
       {
         "title": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/",
-        "date": "2026-12-16T23:17:01+00:00",
-        "body": "a33.txt"
+        "date": "2026-12-16T23:17:01+00:00"
       },
       {
         "title": "AIは税理士事務所の仕事を奪うのか？　業務システムを自作した税理士の答え",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
-        "date": "2026-12-16T23:10:00+00:00",
-        "body": "a34.txt"
-      },
-      {
-        "title": "“真のARグラス”の実力は？　アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
-        "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
-        "date": "2026-12-16T23:00:00+00:00",
-        "body": "a35.txt"
+        "date": "2026-12-16T23:10:00+00:00"
       }
     ],
     "gadget": [
       {
+        "title": "スマホ複数台持ちの人に朗報。ソフトバンクがiPhoneとAndroid間でのeSIM転送を可能に",
+        "link": "https://www.gizmodo.jp/article/softbank_esim_transfer_iphone_android/",
+        "date": "2026-12-17T08:30:00+00:00"
+      },
+      {
         "title": "冷凍庫ガチ勢が恐怖する停電。いざというとき食材を救う「頼れる電源」はAnkerにあり",
         "link": "https://www.gizmodo.jp/article/-anker-solix-s2000-freezer-blackout/",
-        "date": "2026-12-17T08:00:00+00:00"
+        "date": "2026-12-17T08:00:00+00:00",
+        "body": "a37.txt"
       },
       {
         "title": "藻をエンジンにした極小ロボット。荷下ろしはレーザーで袋を破るという力技",
         "link": "https://www.gizmodo.jp/article/algae_powered_micro-robot/",
-        "date": "2026-12-17T07:35:00+00:00",
-        "body": "a37.txt"
+        "date": "2026-12-17T07:35:00+00:00"
       },
       {
         "title": "広告、ついに人類の目に見えない時代に突入。AIのおすすめも信用できなくなるかも…",
         "link": "https://www.gizmodo.jp/article/2612-invisible-ai-ads-security/",
         "date": "2026-12-17T07:00:00+00:00",
-        "body": "a38.txt"
+        "body": "a39.txt"
       },
       {
         "title": "持ち出すガジェットが減らない。なら「持ち方」を変えよう、bitplayは18日正午までお得",
         "link": "https://www.gizmodo.jp/article/2612-bitplay-gizmart-countdown/",
         "date": "2026-12-17T06:30:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "自由に曲げられるネオン風ライトも！ イケアのMatter対応スマート照明がリーク",
@@ -247,14 +243,12 @@
       {
         "title": "来年は絶望、2028年は希望…。メモリ価格が落ちつく兆しが見えてきた",
         "link": "https://www.gizmodo.jp/article/2612-memory-price-trend-2028/",
-        "date": "2026-12-17T05:00:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-17T05:00:00+00:00"
       },
       {
         "title": "曲を作るだけじゃない。Googleの音楽生成AI「Lyria 4」で創作が変わる？",
         "link": "https://www.gizmodo.jp/article/google-lyria-4-ai-music-editing/",
-        "date": "2026-12-17T04:30:00+00:00",
-        "body": "a43.txt"
+        "date": "2026-12-17T04:30:00+00:00"
       },
       {
         "title": "米国の水道が大規模ハッキング被害。住民に「水道水は沸かして飲んで」",
@@ -269,13 +263,7 @@
       {
         "title": "おもしろガジェット勢揃い！ GIZMARTのリアルイベント、こんな感じでした",
         "link": "https://www.gizmodo.jp/article/2612-gizmart-winter-fair-2026/",
-        "date": "2026-12-17T03:15:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "人類、ついに宇宙人相手にフランチャイズ営業を始める",
-        "link": "https://www.gizmodo.jp/article/2612-dunkin-kosmos-space-franchise/",
-        "date": "2026-12-17T03:00:00+00:00"
+        "date": "2026-12-17T03:15:00+00:00"
       }
     ],
     "yahoo": [
@@ -292,15 +280,14 @@
         "body": "a49.txt"
       },
       {
+        "title": "ドコモ通信障害 欠陥とミス重なる",
+        "link": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
+        "date": "2026-12-17T08:01:17+00:00"
+      },
+      {
         "title": "都知事が自民都連「参与」就任へ",
         "link": "https://news.yahoo.co.jp/pickup/6606580?source=rss",
         "date": "2026-12-17T07:57:25+00:00",
-        "body": "a50.txt"
-      },
-      {
-        "title": "ドコモ通信障害 欠陥とミス重なる",
-        "link": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
-        "date": "2026-12-17T08:01:17+00:00",
         "body": "a51.txt"
       },
       {
@@ -315,9 +302,9 @@
         "body": "a53.txt"
       },
       {
-        "title": "ロッテ小園海斗 出直しへ覚悟示す",
-        "link": "https://news.yahoo.co.jp/pickup/6606582?source=rss",
-        "date": "2026-12-17T08:03:40+00:00"
+        "title": "河合郁人の契約解除 各局の対応",
+        "link": "https://news.yahoo.co.jp/pickup/6606587?source=rss",
+        "date": "2026-12-17T08:26:20+00:00"
       },
       {
         "title": "村川緋杏が活動休止 療養に専念",
@@ -448,7 +435,7 @@
     }
   },
   "index": {
-    "price": 59930.0,
+    "price": 60015.0,
     "prev": 58925.0,
     "points": [
       [
@@ -509,7 +496,7 @@
       ],
       [
         "12/17 08:40",
-        58855.0,
+        58850.0,
         58890.0,
         58895.0,
         58825.0
@@ -530,15 +517,15 @@
       ],
       [
         "12/17 08:55",
-        58805.0,
+        58820.0,
         58795.0,
         58860.0,
         58795.0
       ],
       [
         "12/17 09:00",
-        58900.0,
-        58805.0,
+        58885.0,
+        58770.0,
         58965.0,
         58740.0
       ],
@@ -551,7 +538,7 @@
       ],
       [
         "12/17 09:10",
-        58870.0,
+        58895.0,
         58955.0,
         58975.0,
         58870.0
@@ -559,8 +546,8 @@
       [
         "12/17 09:15",
         58895.0,
-        58965.0,
-        58965.0,
+        58940.0,
+        58940.0,
         58895.0
       ],
       [
@@ -636,7 +623,7 @@
       [
         "12/17 10:10",
         59105.0,
-        59140.0,
+        59135.0,
         59150.0,
         59055.0
       ],
@@ -667,6 +654,13 @@
         59265.0,
         59330.0,
         59215.0
+      ],
+      [
+        "12/17 10:35",
+        59345.0,
+        59320.0,
+        59400.0,
+        59320.0
       ],
       [
         "12/17 10:40",
@@ -964,7 +958,7 @@
       ],
       [
         "12/17 14:15",
-        59730.0,
+        59725.0,
         59670.0,
         59750.0,
         59670.0
@@ -979,7 +973,7 @@
       [
         "12/17 14:25",
         59740.0,
-        59755.0,
+        59765.0,
         59765.0,
         59720.0
       ],
@@ -1070,7 +1064,7 @@
       [
         "12/17 15:30",
         59855.0,
-        59830.0,
+        59835.0,
         59860.0,
         59820.0
       ],
@@ -1112,7 +1106,7 @@
       [
         "12/17 16:00",
         59790.0,
-        59835.0,
+        59830.0,
         59840.0,
         59790.0
       ],
@@ -1216,22 +1210,36 @@
       ],
       [
         "12/17 17:15",
-        59930.0,
+        59955.0,
         59905.0,
-        59935.0,
+        59965.0,
         59890.0
       ],
       [
-        "12/17 17:18",
-        59930.0,
-        59930.0,
-        59930.0,
-        59930.0
+        "12/17 17:20",
+        60020.0,
+        59955.0,
+        60045.0,
+        59950.0
+      ],
+      [
+        "12/17 17:25",
+        60020.0,
+        60020.0,
+        60030.0,
+        59965.0
+      ],
+      [
+        "12/17 17:28",
+        60015.0,
+        60015.0,
+        60015.0,
+        60015.0
       ]
     ]
   },
   "gold": {
-    "price": 3691.3,
+    "price": 3691.4,
     "prev": 3676.5,
     "points": [
       [
@@ -2013,22 +2021,36 @@
       ],
       [
         "12/17 17:15",
-        3692.0,
+        3692.1,
         3693.0,
         3694.4,
         3690.6
       ],
       [
-        "12/17 17:18",
-        3691.3,
-        3691.3,
-        3691.3,
-        3691.3
+        "12/17 17:20",
+        3691.4,
+        3692.3,
+        3694.0,
+        3690.9
+      ],
+      [
+        "12/17 17:25",
+        3691.5,
+        3691.7,
+        3692.9,
+        3690.3
+      ],
+      [
+        "12/17 17:28",
+        3691.4,
+        3691.4,
+        3691.4,
+        3691.4
       ]
     ]
   },
   "fx": {
-    "price": 162.095,
+    "price": 162.098,
     "prev": 162.148
   },
   "topix": {
