@@ -46,17 +46,7 @@ SNSでシェア
 
 Special PR
 
-advertisement
-
 ## 関連記事
-
-今、あなたにオススメ
-
-PR(日経BP)
-
-PR(＠IT)
-
-PR(ITmedia ビジネスオンライン)
 
 Special PR
 
@@ -84,14 +74,16 @@ Special PR
 2.   2 プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？
 3.   3 AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？
 4.   4 Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見
-5.   5 Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応
-6.   6 Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始
-7.   7 AppleとMicron、米国製メモリで提携拡大 自社製5Gモデム向け、85億ドル規模
-8.   8 Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル
-9.   9 Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加
-10.   10 漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘
+5.   5 Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始
+6.   6 Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応
+7.   7 セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も
+8.   8 ピザハット、顧客データ407万件漏えい カード番号の下4桁と有効期限も
+9.   9 Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル
+10.   10 電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される
 
 ITmedia NEWS SNS
+
+> ITmedia News
 
 インフォメーション
 
@@ -122,15 +114,3 @@ ITmediaNEWSをフォロー
 *   運営会社
 *   採用情報
 *   推奨環境
-
-## ITmedia NEWS の最新記事をお届けします
-
-通知を受け取る
-
-×
-
-✔
-
-## 通知登録完了
-
-閉じる
