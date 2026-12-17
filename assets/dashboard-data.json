@@ -1,84 +1,145 @@
 {
-  "updated": "2026-12-18T06:43:35.908668+09:00",
+  "updated": "2026-12-18T06:53:23.304841+09:00",
   "feeds": {
-    "kabu": [],
+    "kabu": [
+      {
+        "title": "日経平均株価、米のAI・半導体株高が追い風（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbUUzcUItUkQxeDR1ZWt1UEZCaTgzb1EwV1lfVGZJcG9GYTFlNHhaV25jY1JOQlgxOG9ZQXdnTU15eFpBN0dTNjRuQ3hoOTAteXhiMVd3TUhVelF6S0QxZzllSTJKdVlVWVJHUA?oc=5",
+        "date": "2026-12-16T22:30:00+00:00"
+      },
+      {
+        "title": "日経平均VIは上昇、イベント控え警戒感継続 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sNWhFckpCWV9Sc1RsU016dUhReXZKclZ3QzFETExzeGVyTnU1aUMxb1RvVXd4UUhrQkZpZGFrVkRITVRENDRGWUhPdTd6VG5jc0g4eUZYYUpVV29tTUZoYQ?oc=5",
+        "date": "2026-12-17T05:22:18+00:00"
+      },
+      {
+        "title": "日経平均、800円超高＝東京株式（時事通信） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HX0hfRElnT1d0RDNJeS0wbEROYTR2OWlkWEFCZVpfMUowS1VNd0N1dG9JRU13b2Rad1Q5RVJpWENVcnVjR2hzOFhQZnRWQ3BwNEFxT0xhOGhRNXJrTFFCdU1NelFRTTZ5ZFBVWEFZam5ZX0V3MDF5bWprUU45dEE?oc=5",
+        "date": "2026-12-17T00:30:23+00:00"
+      },
+      {
+        "title": "（まとめ）日経平均は一時1,300円超下落も後場下げ渋り、165円安の58,033円で大引け - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sc29CSkJBRThTcDF5X3d0b2tua0JhZHYwVnk2Y1o4eTd3QmRjWXhtRVFQTFFyNFl3MkcyLWY4Uy1jVmNCY1BKUWhwVDFMelJzMUFKZdIBV0FVX3lxTFBsOTVWZjM0UjRSUkpxdWMybG52bWhod09BMFZYb2FhRWJreWxkRXBmaE50QkZ5WWlEV2c4Ulh3THF4bEx4V01lYVY1UG1CeHpGZVlDOTFYMA?oc=5",
+        "date": "2026-12-16T07:24:00+00:00"
+      },
+      {
+        "title": "日経平均株価が1700円超上昇 1732円85銭高い5万9765円96銭で取り引き終了 - FNNプライムオンライン",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85Z203Y1M3bDJUT3BvaXhTT3hBeXpEbElFNEpKYjlBTDNhWXhPaWJrVmQ1S0dFREVfc0NxMXpwNVc2TERsNTh6QjJLR0pUUQ?oc=5",
+        "date": "2026-12-17T06:31:00+00:00"
+      },
+      {
+        "title": "明日の株式相場に向けて＝銀行株安が語るリスクに耳を傾ける時 - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE82RXRqU2o5LXM0eVhfNHVuQmRSdFJnaG1INnlqenFDUlVtRVZlYUxWWjE5WXA2YTU1TU1aUS1mc0Y3andERUE?oc=5",
+        "date": "2026-12-16T08:30:38+00:00"
+      },
+      {
+        "title": "日経平均株価は3日ぶり反発 終値は1732円高の5万9765円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56S0l0Si1scmhUUEE5ekQ0elZ1cFpONXAwVjlNMjJWRy02aEhjbmRxUDQyckJxNHd4Q3hNMmZwTHFuRTN0Y2stY2ZtRHZBeVdaZndrUkUxMHM2OTB3NmJrUm1kY1FJRm10cUdmOQ?oc=5",
+        "date": "2026-12-17T00:06:15+00:00"
+      },
+      {
+        "title": "東証14時 日経平均は上昇一服 マイクロン決算控え様子見も - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44azBBeU14RGJWaTJaU2FLLXlyUHJFZ3lDOV9HV0RIbUJ6RTgxLXlOcEN0UWprMUNQa1NOYjJkWFQ5cTJOUUE3STYzeHczYnJLc090ZktCTjRBaUhFcG9SLWRTUmJvdUJRVkpnag?oc=5",
+        "date": "2026-12-17T05:14:25+00:00"
+      },
+      {
+        "title": "日経平均終値1732円高、AI半導体に買い優勢 年末ラリーに弾み - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zcllSVGdfWnJSdlFrTmtMd0Q4b2ZWNXk3ekhxQ3VBak1YYURvbFpLS0xIeTZMN0FoOExwQzBVQmlqNVFiMWVUMDBoX041SHFuODJONkVjUFpySHhVSWFTd0ZUejFYbVlkalpxSg?oc=5",
+        "date": "2026-12-17T02:46:47+00:00"
+      },
+      {
+        "title": "１７日の東京株式市場見通し＝日経平均は５万９０００円台うかがう(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHRXVUZOU1U4d1lVVTh3WGZZOVg2bHgyUnpNX3VGaVdidXpsNVdwU2Jaa0lGSzMxZkQ4VlpYS3BocHQ5SVBNWXJ0YU1oNkVYajh1bDVibGV5UFNtelM1dFZqc3NzbXFGcHAzZExEck40OGxtSlkyQUxfSXZQY21XZW1pWTVxMlk?oc=5",
+        "date": "2026-12-16T22:49:03+00:00"
+      },
+      {
+        "title": "【日本株・相場展望】2027年は年後半に日経平均株価7万5000円程度を想定、米長期金利や企業業績動向に関心 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90M2ZaRi14QlJyQ3hIM3FpUk53ZE5BcFVrZER3M2VPT0tDREVMaDJUUTdRejdGaXFKaEpwNEVrTWVTWVd2cjFERksxeVN3LUlmMDIyc9IBV0FVX3lxTE94dmhXV1JBOTRNRWVTWFhpZm1veHBaV1dMVFR1bXNSRHdMYTUzRXhIckVkU1Y3NUlnUmdBUWljLWpoREtDeTlvaVNZLWJfVnMxQWMyY2tmTQ?oc=5",
+        "date": "2026-12-17T06:15:00+00:00"
+      },
+      {
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-17T12:32:25+00:00"
+      }
+    ],
     "ai": [
       {
         "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
         "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
         "date": "2026-12-17T08:30:00+00:00",
-        "body": "a00.txt"
+        "body": "a12.txt"
       },
       {
         "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
         "date": "2026-12-17T05:00:00+00:00",
-        "body": "a01.txt"
+        "body": "a13.txt"
       },
       {
         "title": "AIエージェントのID管理が「限界」に　大企業の3分の1がブロックチェーン導入へ【IDC予測】",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
-        "date": "2026-12-17T05:00:00+00:00",
-        "body": "a02.txt"
+        "date": "2026-12-17T05:00:00+00:00"
       },
       {
         "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
         "date": "2026-12-17T02:37:24+00:00",
-        "body": "a03.txt"
+        "body": "a15.txt"
       },
       {
         "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
-        "date": "2026-12-17T01:57:52+00:00",
-        "body": "a04.txt"
+        "date": "2026-12-17T01:57:52+00:00"
       },
       {
         "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
         "date": "2026-12-17T01:26:43+00:00",
-        "body": "a05.txt"
+        "body": "a17.txt"
       },
       {
         "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-        "date": "2026-12-17T01:20:39+00:00"
+        "date": "2026-12-17T01:20:39+00:00",
+        "body": "a18.txt"
       },
       {
         "title": "Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
         "date": "2026-12-17T00:05:30+00:00",
-        "body": "a07.txt"
+        "body": "a19.txt"
       },
       {
         "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
         "date": "2026-12-16T23:00:00+00:00",
-        "body": "a08.txt"
+        "body": "a20.txt"
       },
       {
         "title": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測　ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
         "date": "2026-12-16T23:00:00+00:00",
-        "body": "a09.txt"
+        "body": "a21.txt"
       },
       {
         "title": "大企業を襲う「AI疲れ」　生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
         "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
-        "date": "2026-12-16T22:45:00+00:00"
+        "date": "2026-12-16T22:45:00+00:00",
+        "body": "a22.txt"
       },
       {
         "title": "なぜ、三井不動産は「半導体開発」施設を開くのか　都内の新プロジェクト、その狙いは？",
         "link": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html",
-        "date": "2026-12-16T22:00:00+00:00",
-        "body": "a11.txt"
+        "date": "2026-12-16T22:00:00+00:00"
       }
     ],
     "it": [
       {
         "title": "バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
-        "date": "2026-12-17T10:03:13+00:00"
+        "date": "2026-12-17T10:03:13+00:00",
+        "body": "a24.txt"
       },
       {
         "title": "伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい　顧客システムに侵入試みた形跡も",
@@ -88,19 +149,20 @@
       {
         "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
-        "date": "2026-12-17T09:39:01+00:00"
+        "date": "2026-12-17T09:39:01+00:00",
+        "body": "a26.txt"
       },
       {
         "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
         "date": "2026-12-17T09:23:31+00:00",
-        "body": "a15.txt"
+        "body": "a27.txt"
       },
       {
         "title": "PHPにまた「緊急」脆弱性、17日夜修正版公開へ　サポート中の全バージョンに影響",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
         "date": "2026-12-17T04:52:50+00:00",
-        "body": "a16.txt"
+        "body": "a28.txt"
       },
       {
         "title": "米4州、米中のAI大手を提訴　「核兵器開発競争」になぞらえ　十分な安全確保を要求",
@@ -111,33 +173,36 @@
         "title": "ピザハット、顧客データ407万件漏えい　カード番号の下4桁と有効期限も",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
         "date": "2026-12-17T04:22:34+00:00",
-        "body": "a18.txt"
+        "body": "a30.txt"
       },
       {
         "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
-        "date": "2026-12-17T03:18:42+00:00"
+        "date": "2026-12-17T03:18:42+00:00",
+        "body": "a31.txt"
       },
       {
         "title": "AppleとMicron、米国製メモリで提携拡大　自社製5Gモデム向け、85億ドル規模",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
-        "date": "2026-12-17T02:34:06+00:00"
+        "date": "2026-12-17T02:34:06+00:00",
+        "body": "a32.txt"
       },
       {
         "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
-        "date": "2026-12-17T01:57:52+00:00"
+        "date": "2026-12-17T01:57:52+00:00",
+        "body": "a33.txt"
       },
       {
         "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-        "date": "2026-12-17T01:32:25+00:00"
+        "date": "2026-12-17T01:32:25+00:00",
+        "body": "a34.txt"
       },
       {
         "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
         "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-        "date": "2026-12-17T01:20:39+00:00",
-        "body": "a23.txt"
+        "date": "2026-12-17T01:20:39+00:00"
       }
     ],
     "gadget": [
@@ -149,35 +214,37 @@
       {
         "title": "8文字で読む遺伝暗号とは…？クロードが「生物学の仮説」を大量に見つけてきた件",
         "link": "https://www.gizmodo.jp/article/2612-claude-biology-hypotheses/",
-        "date": "2026-12-17T21:00:00+00:00",
-        "body": "a25.txt"
+        "date": "2026-12-17T21:00:00+00:00"
       },
       {
         "title": "洗濯機の「ドンドン音」は自力で消せる。取り付け5分で静かになった",
         "link": "https://www.gizmodo.jp/article/2612-washing-machine-water-hammer-fix/",
         "date": "2026-12-17T14:00:00+00:00",
-        "body": "a26.txt"
+        "body": "a38.txt"
       },
       {
         "title": "太陽の黒点同士をぶつけてみたら、とんでもない爆発が起きた",
         "link": "https://www.gizmodo.jp/article/sunspot_collision_solar-flare-simulation/",
-        "date": "2026-12-17T13:00:00+00:00"
+        "date": "2026-12-17T13:00:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "南極大陸、たった1ヶ月で海氷が130万平方キロ減。海氷面積のワースト記録を更新",
         "link": "https://www.gizmodo.jp/article/antarctic-sea_ice_record_low/",
-        "date": "2026-12-17T12:30:00+00:00"
+        "date": "2026-12-17T12:30:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "水を大量消費するデータセンター、ついに自分で水を作り始める",
         "link": "https://www.gizmodo.jp/article/2612-datacenter-water-generation-from-server-heat/",
         "date": "2026-12-17T12:00:00+00:00",
-        "body": "a29.txt"
+        "body": "a41.txt"
       },
       {
         "title": "スマートウォッチのその先へ。未来の健康管理は「着る聴診器」になるかも",
         "link": "https://www.gizmodo.jp/article/wearable_stethoscope_health-care/",
-        "date": "2026-12-17T11:00:00+00:00"
+        "date": "2026-12-17T11:00:00+00:00",
+        "body": "a42.txt"
       },
       {
         "title": "レイバンのメガネにAI秘書「Muse」がやってきた。かなり便利そう",
@@ -187,67 +254,75 @@
       {
         "title": "寝れるやん。多機能すぎるワークチェア、作業でもリラックスでも僕にハマった",
         "link": "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review/",
-        "date": "2026-12-17T10:00:00+00:00"
+        "date": "2026-12-17T10:00:00+00:00",
+        "body": "a44.txt"
       },
       {
         "title": "身軽でいたいガジェット好きへ。「bitplay」のアイテムが実に理想的でした",
         "link": "https://www.gizmodo.jp/article/2612-bitplay-review/",
-        "date": "2026-12-17T09:30:00+00:00"
+        "date": "2026-12-17T09:30:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "充電不要でタッチ決済。au PAY連携の決済リング「Tap RING」",
         "link": "https://www.gizmodo.jp/article/tap-ring_au-pay_payment_ring/",
-        "date": "2026-12-17T09:30:00+00:00"
+        "date": "2026-12-17T09:30:00+00:00",
+        "body": "a46.txt"
       },
       {
         "title": "対象年令6歳以上、上限なし。つまり大人だって愛車（トミカ）を飾っていいのだ",
         "link": "https://www.gizmodo.jp/article/2612-tomica-electric-garage/",
-        "date": "2026-12-17T09:00:00+00:00"
+        "date": "2026-12-17T09:00:00+00:00",
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
       {
         "title": "隊員逮捕 陸幕長「重く受け止め」",
         "link": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
-        "date": "2026-12-17T12:44:47+00:00",
-        "body": "a36.txt"
+        "date": "2026-12-17T12:44:47+00:00"
       },
       {
         "title": "ECBが0.25%利上げ決定 今年3回目",
         "link": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
         "date": "2026-12-17T13:46:01+00:00",
-        "body": "a37.txt"
+        "body": "a49.txt"
       },
       {
         "title": "死亡の3尉「生きて帰る」とメモ",
         "link": "https://news.yahoo.co.jp/pickup/6606626?source=rss",
-        "date": "2026-12-17T21:30:00+00:00"
+        "date": "2026-12-17T21:30:00+00:00",
+        "body": "a50.txt"
       },
       {
         "title": "ゴンドラ3人死亡 ワイヤ切れたか",
         "link": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
-        "date": "2026-12-17T12:19:19+00:00"
+        "date": "2026-12-17T12:19:19+00:00",
+        "body": "a51.txt"
       },
       {
         "title": "車3台絡む事故 20代女性が重体",
         "link": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
-        "date": "2026-12-17T14:42:38+00:00"
+        "date": "2026-12-17T14:42:38+00:00",
+        "body": "a52.txt"
       },
       {
         "title": "金の延べ棒を持参 市に1.5kg寄付",
         "link": "https://news.yahoo.co.jp/pickup/6606620?source=rss",
-        "date": "2026-12-17T13:48:46+00:00"
+        "date": "2026-12-17T13:48:46+00:00",
+        "body": "a53.txt"
       },
       {
         "title": "フミヤ長男 藤井アナ歌手デビュー",
         "link": "https://news.yahoo.co.jp/pickup/6606625?source=rss",
-        "date": "2026-12-17T21:13:23+00:00"
+        "date": "2026-12-17T21:13:23+00:00",
+        "body": "a54.txt"
       },
       {
         "title": "河合の契約解除 自治体にも影響",
         "link": "https://news.yahoo.co.jp/pickup/6606608?source=rss",
         "date": "2026-12-17T11:34:55+00:00",
-        "body": "a43.txt"
+        "body": "a55.txt"
       }
     ]
   },
@@ -369,7 +444,7 @@
     "rain": null
   },
   "index": {
-    "price": 60875.0,
+    "price": 60835.0,
     "prev": 58925.0,
     "points": [
       [
@@ -2250,22 +2325,29 @@
       ],
       [
         "12/18 06:30",
-        60875.0,
+        60855.0,
         60920.0,
         60930.0,
-        60860.0
+        60855.0
       ],
       [
-        "12/18 06:32",
-        60875.0,
-        60875.0,
-        60875.0,
-        60875.0
+        "12/18 06:35",
+        60835.0,
+        60850.0,
+        60855.0,
+        60825.0
+      ],
+      [
+        "12/18 06:39",
+        60835.0,
+        60835.0,
+        60835.0,
+        60835.0
       ]
     ]
   },
   "gold": {
-    "price": 3717.3,
+    "price": 3713.1,
     "prev": 3676.5,
     "points": [
       [
@@ -4153,22 +4235,36 @@
       ],
       [
         "12/18 06:30",
-        3715.9,
+        3716.3,
         3719.5,
         3719.6,
         3715.9
       ],
       [
-        "12/18 06:33",
-        3717.3,
-        3717.3,
-        3717.3,
-        3717.3
+        "12/18 06:35",
+        3713.7,
+        3716.8,
+        3717.1,
+        3713.7
+      ],
+      [
+        "12/18 06:40",
+        3713.2,
+        3713.7,
+        3714.1,
+        3712.3
+      ],
+      [
+        "12/18 06:43",
+        3713.1,
+        3713.1,
+        3713.1,
+        3713.1
       ]
     ]
   },
   "fx": {
-    "price": 161.517,
+    "price": 161.526,
     "prev": 162.148
   },
   "topix": {
