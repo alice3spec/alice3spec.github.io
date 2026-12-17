@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:48:24.011079+09:00",
+  "updated": "2026-12-17T23:53:19.044703+09:00",
   "feeds": {
     "kabu": [
       {
@@ -13,9 +13,9 @@
         "date": "2026-12-16T22:30:00+00:00"
       },
       {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で横ばい圏 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93SHU3QlJqT3c3eEtzMTFiSGV1VTg1bkpFV25ReWxCYjhyUUFHN1ZxRnhWWUwxRlJFS3Jja0dpa1VkYm4zcjlkSUVQQXR5bU1hV3liakdjZ3QzMDg4UExCVw?oc=5",
-        "date": "2026-12-17T03:32:00+00:00"
+        "title": "明日の株式相場に向けて＝銀行株安が語るリスクに耳を傾ける時 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiM0NtRFdXOXQwYUZqQ1Zxelh4enZiaU1WQk9JbjRqUFhLNEg4cTBtWDJvMmVJemlQMU5tbXVoZC1yaXJTckk3djR0SW44eUlpWmRzMUFIS2UyRXJ1dm9JOQ?oc=5",
+        "date": "2026-12-16T08:30:00+00:00"
       },
       {
         "title": "１７日の東京株式市場見通し＝日経平均は５万９０００円台うかがう(ウエルスアドバイザー) - Yahoo!ファイナンス",
@@ -34,9 +34,9 @@
         "date": "2026-12-17T06:35:29+00:00"
       },
       {
-        "title": "明日の株式相場に向けて＝銀行株安が語るリスクに耳を傾ける時 - みんかぶ",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE82RXRqU2o5LXM0eVhfNHVuQmRSdFJnaG1INnlqenFDUlVtRVZlYUxWWjE5WXA2YTU1TU1aUS1mc0Y3andERUE?oc=5",
-        "date": "2026-12-16T08:30:38+00:00"
+        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で横ばい圏 - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WX1lJUmdWX2lTeE9HTFNOdnVXQ3BRRlY0eUdNR1I2Q1lPWkRKVXp6a3V4VTd1c3pERXY2cnQwVzdkeVRLUUc3ZA?oc=5",
+        "date": "2026-12-17T03:32:02+00:00"
       },
       {
         "title": "キオクシアが続伸、米半導体株高やマイクロン契約追い風（17日の株式市場） - 日本経済新聞",
@@ -49,9 +49,9 @@
         "date": "2026-12-17T05:14:25+00:00"
       },
       {
-        "title": "日経平均寄与度ランキング（大引け）～日経平均は大幅に3日ぶり反発、アドバンテストやソフトバンクGが2銘柄で約800円押上 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNXRlNmsxWEZIRGJaWXlmak5BajN2WENBVndOMm5ObU8xaTIyREJ6RHp0RlB6blVydU1xRV9IbWFRSmUxTUdxdnJvT1FpMXFNNVE2WUxsTnJFLWt4MHdVcVF1S29FeUJ5RlhmWUJrMVlvcEJDNk5BWnp1TW5PNzhRRXlnbkZYZFE?oc=5",
-        "date": "2026-12-17T07:26:07+00:00"
+        "title": "株価意識経営、FA大手もついに ファナックが映す日本株改革の広がり - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTm5WbnRmQ1pYTGEzVnlLRDZSdjg2cTQzbkJvWm55RnpCVHN3OS1BdTBkOWVJTXFOZnFMak8yUF9TZ0dLMlRfTEtJN0JYSzFzRnQ5Y2FNX1FZRW5XS3kxZzBBcGg3V0dmSTJxNQ?oc=5",
+        "date": "2026-12-16T08:54:29+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -453,7 +453,7 @@
     "rain": null
   },
   "index": {
-    "price": 60080.0,
+    "price": 60090.0,
     "prev": 58925.0,
     "points": [
       [
@@ -1753,22 +1753,29 @@
       ],
       [
         "12/17 23:35",
-        60050.0,
+        60110.0,
         60075.0,
-        60085.0,
+        60110.0,
         60025.0
       ],
       [
-        "12/17 23:38",
-        60080.0,
-        60080.0,
-        60080.0,
-        60080.0
+        "12/17 23:40",
+        60115.0,
+        60130.0,
+        60130.0,
+        60020.0
+      ],
+      [
+        "12/17 23:43",
+        60090.0,
+        60090.0,
+        60090.0,
+        60090.0
       ]
     ]
   },
   "gold": {
-    "price": 3690.0,
+    "price": 3693.0,
     "prev": 3676.5,
     "points": [
       [
@@ -3075,26 +3082,33 @@
       ],
       [
         "12/17 23:35",
-        3689.2,
+        3692.9,
         3686.1,
-        3690.5,
+        3693.4,
         3685.6
       ],
       [
-        "12/17 23:38",
-        3690.0,
-        3690.0,
-        3690.0,
-        3690.0
+        "12/17 23:40",
+        3694.1,
+        3692.7,
+        3694.3,
+        3690.6
+      ],
+      [
+        "12/17 23:43",
+        3693.0,
+        3693.0,
+        3693.0,
+        3693.0
       ]
     ]
   },
   "fx": {
-    "price": 161.508,
+    "price": 161.479,
     "prev": 162.148
   },
   "topix": {
-    "price": 149.96,
+    "price": 150.795,
     "prev": 147.21
   },
   "ver": "v62"
