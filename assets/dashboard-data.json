@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-18T07:18:20.138353+09:00",
+  "updated": "2026-12-18T07:28:21.797102+09:00",
   "feeds": {
     "kabu": [
       {
         "title": "日経平均株価、米のAI・半導体株高が追い風（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JbUUzcUItUkQxeDR1ZWt1UEZCaTgzb1EwV1lfVGZJcG9GYTFlNHhaV25jY1JOQlgxOG9ZQXdnTU15eFpBN0dTNjRuQ3hoOTAteXhiMVd3TUhVelF6S0QxZzllSTJKdVlVWVJHUA?oc=5",
         "date": "2026-12-16T22:30:00+00:00"
+      },
+      {
+        "title": "（まとめ）日経平均は一時1,300円超下落も後場下げ渋り、165円安の58,033円で大引け - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sc29CSkJBRThTcDF5X3d0b2tua0JhZHYwVnk2Y1o4eTd3QmRjWXhtRVFQTFFyNFl3MkcyLWY4Uy1jVmNCY1BKUWhwVDFMelJzMUFKZdIBV0FVX3lxTFBsOTVWZjM0UjRSUkpxdWMybG52bWhod09BMFZYb2FhRWJreWxkRXBmaE50QkZ5WWlEV2c4Ulh3THF4bEx4V01lYVY1UG1CeHpGZVlDOTFYMA?oc=5",
+        "date": "2026-12-16T07:24:00+00:00"
       },
       {
         "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で横ばい圏 - 株探",
@@ -16,11 +21,6 @@
         "title": "日経平均、800円超高＝東京株式（時事通信） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HX0hfRElnT1d0RDNJeS0wbEROYTR2OWlkWEFCZVpfMUowS1VNd0N1dG9JRU13b2Rad1Q5RVJpWENVcnVjR2hzOFhQZnRWQ3BwNEFxT0xhOGhRNXJrTFFCdU1NelFRTTZ5ZFBVWEFZam5ZX0V3MDF5bWprUU45dEE?oc=5",
         "date": "2026-12-17T00:30:23+00:00"
-      },
-      {
-        "title": "（まとめ）日経平均は一時1,300円超下落も後場下げ渋り、165円安の58,033円で大引け - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sc29CSkJBRThTcDF5X3d0b2tua0JhZHYwVnk2Y1o4eTd3QmRjWXhtRVFQTFFyNFl3MkcyLWY4Uy1jVmNCY1BKUWhwVDFMelJzMUFKZdIBV0FVX3lxTFBsOTVWZjM0UjRSUkpxdWMybG52bWhod09BMFZYb2FhRWJreWxkRXBmaE50QkZ5WWlEV2c4Ulh3THF4bEx4V01lYVY1UG1CeHpGZVlDOTFYMA?oc=5",
-        "date": "2026-12-16T07:24:00+00:00"
       },
       {
         "title": "日経平均株価が1700円超上昇 1732円85銭高い5万9765円96銭で取り引き終了 - FNNプライムオンライン",
@@ -48,9 +48,9 @@
         "date": "2026-12-16T21:18:34+00:00"
       },
       {
-        "title": "日経平均終値1732円高、AI半導体に買い優勢 年末ラリーに弾み - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zcllSVGdfWnJSdlFrTmtMd0Q4b2ZWNXk3ekhxQ3VBak1YYURvbFpLS0xIeTZMN0FoOExwQzBVQmlqNVFiMWVUMDBoX041SHFuODJONkVjUFpySHhVSWFTd0ZUejFYbVlkalpxSg?oc=5",
-        "date": "2026-12-17T02:46:47+00:00"
+        "title": "株価意識経営、FA大手もついに ファナックが映す日本株改革の広がり - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zTm5WbnRmQ1pYTGEzVnlLRDZSdjg2cTQzbkJvWm55RnpCVHN3OS1BdTBkOWVJTXFOZnFMak8yUF9TZ0dLMlRfTEtJN0JYSzFzRnQ5Y2FNX1FZRW5XS3kxZzBBcGg3V0dmSTJxNQ?oc=5",
+        "date": "2026-12-16T08:54:29+00:00"
       },
       {
         "title": "【日本株・相場展望】2027年は年後半に日経平均株価7万5000円程度を想定、米長期金利や企業業績動向に関心 - マネクリ",
@@ -212,22 +212,15 @@
     ],
     "gadget": [
       {
-        "title": "物をつかんだ手応えまで再現。ロボットの操縦、ここまできたか…",
-        "link": "https://www.gizmodo.jp/article/v-sido-bilateral-topodualarm-robot-kit/",
-        "date": "2026-12-17T22:00:00+00:00",
-        "body": "a36.txt"
-      },
-      {
         "title": "AIで「以前は手を出せなかった問い」に取り組める。約3分の2がそう回答した、研究者への調査",
         "link": "https://www.gizmodo.jp/article/2612-ai-research-new-questions/",
-        "date": "2026-12-17T21:35:00+00:00",
-        "body": "a37.txt"
+        "date": "2026-12-17T21:35:00+00:00"
       },
       {
         "title": "8文字で読む遺伝暗号とは…？クロードが「生物学の仮説」を大量に見つけてきた件",
         "link": "https://www.gizmodo.jp/article/2612-claude-biology-hypotheses/",
         "date": "2026-12-17T21:00:00+00:00",
-        "body": "a38.txt"
+        "body": "a37.txt"
       },
       {
         "title": "洗濯機の「ドンドン音」は自力で消せる。取り付け5分で静かになった",
@@ -237,54 +230,62 @@
       {
         "title": "太陽の黒点同士をぶつけてみたら、とんでもない爆発が起きた",
         "link": "https://www.gizmodo.jp/article/sunspot_collision_solar-flare-simulation/",
-        "date": "2026-12-17T13:00:00+00:00"
+        "date": "2026-12-17T13:00:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "南極大陸、たった1ヶ月で海氷が130万平方キロ減。海氷面積のワースト記録を更新",
         "link": "https://www.gizmodo.jp/article/antarctic-sea_ice_record_low/",
-        "date": "2026-12-17T12:30:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-17T12:30:00+00:00"
       },
       {
         "title": "水を大量消費するデータセンター、ついに自分で水を作り始める",
         "link": "https://www.gizmodo.jp/article/2612-datacenter-water-generation-from-server-heat/",
-        "date": "2026-12-17T12:00:00+00:00"
+        "date": "2026-12-17T12:00:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "スマートウォッチのその先へ。未来の健康管理は「着る聴診器」になるかも",
         "link": "https://www.gizmodo.jp/article/wearable_stethoscope_health-care/",
         "date": "2026-12-17T11:00:00+00:00",
-        "body": "a43.txt"
+        "body": "a42.txt"
       },
       {
         "title": "レイバンのメガネにAI秘書「Muse」がやってきた。かなり便利そう",
         "link": "https://www.gizmodo.jp/article/ray-ban_meta_muse_ai/",
-        "date": "2026-12-17T10:30:00+00:00"
+        "date": "2026-12-17T10:30:00+00:00",
+        "body": "a43.txt"
       },
       {
         "title": "寝れるやん。多機能すぎるワークチェア、作業でもリラックスでも僕にハマった",
         "link": "https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review/",
         "date": "2026-12-17T10:00:00+00:00",
-        "body": "a45.txt"
+        "body": "a44.txt"
       },
       {
         "title": "身軽でいたいガジェット好きへ。「bitplay」のアイテムが実に理想的でした",
         "link": "https://www.gizmodo.jp/article/2612-bitplay-review/",
-        "date": "2026-12-17T09:30:00+00:00"
+        "date": "2026-12-17T09:30:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "充電不要でタッチ決済。au PAY連携の決済リング「Tap RING」",
         "link": "https://www.gizmodo.jp/article/tap-ring_au-pay_payment_ring/",
         "date": "2026-12-17T09:30:00+00:00",
+        "body": "a46.txt"
+      },
+      {
+        "title": "対象年令6歳以上、上限なし。つまり大人だって愛車（トミカ）を飾っていいのだ",
+        "link": "https://www.gizmodo.jp/article/2612-tomica-electric-garage/",
+        "date": "2026-12-17T09:00:00+00:00",
         "body": "a47.txt"
       }
     ],
     "yahoo": [
       {
-        "title": "隊員逮捕 陸幕長「重く受け止め」",
-        "link": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
-        "date": "2026-12-17T12:44:47+00:00",
-        "body": "a48.txt"
+        "title": "2027年度予算案 140兆円超見込み",
+        "link": "https://news.yahoo.co.jp/pickup/6606631?source=rss",
+        "date": "2026-12-17T22:20:40+00:00"
       },
       {
         "title": "ECBが0.25%利上げ決定 今年3回目",
@@ -293,39 +294,36 @@
         "body": "a49.txt"
       },
       {
+        "title": "米議会 圧倒的多数で拒否権を覆す",
+        "link": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
+        "date": "2026-12-17T22:05:35+00:00"
+      },
+      {
         "title": "死亡の3尉「生きて帰る」とメモ",
         "link": "https://news.yahoo.co.jp/pickup/6606626?source=rss",
         "date": "2026-12-17T21:30:00+00:00",
-        "body": "a50.txt"
+        "body": "a51.txt"
       },
       {
         "title": "ゴンドラ3人死亡 ワイヤ切れたか",
         "link": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
-        "date": "2026-12-17T12:19:19+00:00",
-        "body": "a51.txt"
+        "date": "2026-12-17T12:19:19+00:00"
       },
       {
         "title": "車3台絡む事故 20代女性が重体",
         "link": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
-        "date": "2026-12-17T14:42:38+00:00",
-        "body": "a52.txt"
+        "date": "2026-12-17T14:42:38+00:00"
       },
       {
-        "title": "金の延べ棒を持参 市に1.5kg寄付",
-        "link": "https://news.yahoo.co.jp/pickup/6606620?source=rss",
-        "date": "2026-12-17T13:48:46+00:00",
-        "body": "a53.txt"
+        "title": "沢尻エリカ 地上波で20年ぶり歌唱",
+        "link": "https://news.yahoo.co.jp/pickup/6606630?source=rss",
+        "date": "2026-12-17T22:19:15+00:00",
+        "body": "a54.txt"
       },
       {
         "title": "フミヤ長男 藤井アナ歌手デビュー",
         "link": "https://news.yahoo.co.jp/pickup/6606625?source=rss",
         "date": "2026-12-17T21:13:23+00:00",
-        "body": "a54.txt"
-      },
-      {
-        "title": "河合の契約解除 自治体にも影響",
-        "link": "https://news.yahoo.co.jp/pickup/6606608?source=rss",
-        "date": "2026-12-17T11:34:55+00:00",
         "body": "a55.txt"
       }
     ]
@@ -509,7 +507,7 @@
       ],
       [
         "12/17 08:40",
-        58855.0,
+        58850.0,
         58890.0,
         58895.0,
         58825.0
@@ -530,15 +528,15 @@
       ],
       [
         "12/17 08:55",
-        58805.0,
+        58820.0,
         58795.0,
         58860.0,
         58795.0
       ],
       [
         "12/17 09:00",
-        58900.0,
-        58805.0,
+        58885.0,
+        58770.0,
         58965.0,
         58740.0
       ],
@@ -551,7 +549,7 @@
       ],
       [
         "12/17 09:10",
-        58870.0,
+        58895.0,
         58955.0,
         58975.0,
         58870.0
@@ -559,8 +557,8 @@
       [
         "12/17 09:15",
         58895.0,
-        58965.0,
-        58965.0,
+        58940.0,
+        58940.0,
         58895.0
       ],
       [
@@ -636,7 +634,7 @@
       [
         "12/17 10:10",
         59105.0,
-        59140.0,
+        59135.0,
         59150.0,
         59055.0
       ],
@@ -667,6 +665,13 @@
         59265.0,
         59330.0,
         59215.0
+      ],
+      [
+        "12/17 10:35",
+        59345.0,
+        59320.0,
+        59400.0,
+        59320.0
       ],
       [
         "12/17 10:40",
@@ -964,7 +969,7 @@
       ],
       [
         "12/17 14:15",
-        59730.0,
+        59725.0,
         59670.0,
         59750.0,
         59670.0
@@ -979,7 +984,7 @@
       [
         "12/17 14:25",
         59740.0,
-        59755.0,
+        59765.0,
         59765.0,
         59720.0
       ],
@@ -1070,7 +1075,7 @@
       [
         "12/17 15:30",
         59855.0,
-        59830.0,
+        59835.0,
         59860.0,
         59820.0
       ],
@@ -1112,7 +1117,7 @@
       [
         "12/17 16:00",
         59790.0,
-        59835.0,
+        59830.0,
         59840.0,
         59790.0
       ],
@@ -1238,7 +1243,7 @@
       [
         "12/17 17:30",
         60040.0,
-        60070.0,
+        60055.0,
         60070.0,
         60005.0
       ],
@@ -1259,7 +1264,7 @@
       [
         "12/17 17:45",
         60195.0,
-        60135.0,
+        60145.0,
         60195.0,
         60135.0
       ],
@@ -1483,7 +1488,7 @@
       [
         "12/17 20:25",
         60265.0,
-        60315.0,
+        60310.0,
         60315.0,
         60250.0
       ],
@@ -1630,14 +1635,14 @@
       [
         "12/17 22:10",
         60140.0,
-        60145.0,
+        60140.0,
         60165.0,
         60080.0
       ],
       [
         "12/17 22:15",
         60125.0,
-        60105.0,
+        60125.0,
         60145.0,
         60075.0
       ],
@@ -1854,7 +1859,7 @@
       [
         "12/18 00:50",
         60520.0,
-        60585.0,
+        60595.0,
         60595.0,
         60475.0
       ],
@@ -1889,7 +1894,7 @@
       [
         "12/18 01:15",
         60575.0,
-        60580.0,
+        60585.0,
         60600.0,
         60565.0
       ],
@@ -1902,7 +1907,7 @@
       ],
       [
         "12/18 01:25",
-        60690.0,
+        60695.0,
         60650.0,
         60700.0,
         60635.0
@@ -1944,10 +1949,10 @@
       ],
       [
         "12/18 01:55",
-        60760.0,
+        60775.0,
         60770.0,
         60790.0,
-        60760.0
+        60765.0
       ],
       [
         "12/18 02:00",
@@ -2288,7 +2293,7 @@
       [
         "12/18 06:00",
         61025.0,
-        61185.0,
+        61175.0,
         61235.0,
         61025.0
       ],
@@ -2344,7 +2349,7 @@
       [
         "12/18 06:40",
         60795.0,
-        60795.0,
+        60825.0,
         60830.0,
         60795.0
       ],
@@ -4309,7 +4314,7 @@
       ],
       [
         "12/18 06:55",
-        3714.7,
+        3714.2,
         3714.3,
         3715.0,
         3713.8
@@ -4324,7 +4329,7 @@
     ]
   },
   "fx": {
-    "price": 161.511,
+    "price": 161.519,
     "prev": 162.148
   },
   "topix": {
