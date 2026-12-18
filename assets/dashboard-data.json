@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:23:20.208314+09:00",
+  "updated": "2026-12-18T16:28:15.828294+09:00",
   "feeds": {
     "kabu": [
       {
@@ -18,14 +18,14 @@
         "date": "2026-12-18T07:00:34+00:00"
       },
       {
-        "title": "716円高の6万0482円35銭＝18日の平均株価(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1JHSVpRSHhqeGVfQlhIX0l6UzQ4OENhUklfU2VMTTBJTGdVVWxOS3p2eGhlNGhiRFgwVkYxRS1JMWE3aFJKZnFBYmFOUWprRGJZQXNjOXIwcWp0alFJSHNYTmxvbUZWLUhEZ0JrdXhZVHR0VnJFV1RiejctaVRia3lLVDlfYjA?oc=5",
-        "date": "2026-12-18T07:00:34+00:00"
-      },
-      {
         "title": "東証大引け 日経平均は続伸 6万円回復、2週ぶり高値 AI関連がけん引 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tUllXWFltQXhCUkwwdkdtQ2lEV1BtMGFOOXJ6cGRJS0NrRFBnQjB3MHlteEpfNUN6S1RQYVFVNmRmOElOQmNUQWRnWFpJNE5ERVlaMUozREw2Y05mSFpjdG9USkNSX0F1cE91WQ?oc=5",
         "date": "2026-12-18T07:05:08+00:00"
+      },
+      {
+        "title": "716円高の6万0482円35銭＝18日の平均株価(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ1JHSVpRSHhqeGVfQlhIX0l6UzQ4OENhUklfU2VMTTBJTGdVVWxOS3p2eGhlNGhiRFgwVkYxRS1JMWE3aFJKZnFBYmFOUWprRGJZQXNjOXIwcWp0alFJSHNYTmxvbUZWLUhEZ0JrdXhZVHR0VnJFV1RiejctaVRia3lLVDlfYjA?oc=5",
+        "date": "2026-12-18T07:00:34+00:00"
       },
       {
         "title": "【日本株・相場展望】2027年は年後半に日経平均株価7万5000円程度を想定、米長期金利や企業業績動向に関心 - マネクリ",
@@ -43,19 +43,19 @@
         "date": "2026-12-18T02:56:38+00:00"
       },
       {
-        "title": "日経平均大引け 続伸 716円高の6万482円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Mb1ZRc3Q5b2JhYUE3aF9lX3I2SVhWUEdDa3JKTGZZMGg0TWczNDhlYU5YQ2doZ0RZajl1a3E4Y1R5NUtzSHRtRDd4TTVFVEZST3dsUkxRcDJwMnJPRUhTUVREdkRGQnpwc0Rodg?oc=5",
-        "date": "2026-12-18T06:36:08+00:00"
-      },
-      {
         "title": "日経平均、716円39銭高の6万0482円35銭で終了＝東京株式(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONXRUTG9GN0JNYy1UZ240akpBbHNjbEhzd2VNdUM3bkRUYWlTY2N4alZRcTBVckhjWm5HelJvRHR3M3ktRlhrTjNZMW1uQ2pYNjBVM01SOElwOUl1VGgtRDdaYUhiTHdzemxZeDhRbXp6LWNLN3p3UDl0WkY1TnZObU5Id3IwYUk?oc=5",
         "date": "2026-12-18T06:31:48+00:00"
       },
       {
+        "title": "日経平均大引け 続伸 716円高の6万482円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Mb1ZRc3Q5b2JhYUE3aF9lX3I2SVhWUEdDa3JKTGZZMGg0TWczNDhlYU5YQ2doZ0RZajl1a3E4Y1R5NUtzSHRtRDd4TTVFVEZST3dsUkxRcDJwMnJPRUhTUVREdkRGQnpwc0Rodg?oc=5",
+        "date": "2026-12-18T06:36:08+00:00"
+      },
+      {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-18T04:53:14+00:00"
+        "date": "2026-12-18T06:55:50+00:00"
       },
       {
         "title": "東証後場寄り 日経平均は強含み 日銀利上げ「予想通り」 - 日本経済新聞",
@@ -158,7 +158,8 @@
       {
         "title": "Node.js 26系に「緊急」脆弱性、遠隔からコード実行の恐れ　今すぐ更新を",
         "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
-        "date": "2026-12-18T03:15:47+00:00"
+        "date": "2026-12-18T03:15:47+00:00",
+        "body": "a27.txt"
       },
       {
         "title": "子供のSNS、年齢制限見送り　事業者に確認義務付け　「ガチャ課金」も規制へ　こども庁",
@@ -210,31 +211,38 @@
     ],
     "gadget": [
       {
+        "title": "ありがとうバッファロー！ SSDが最大で60.1％の大幅値下げ",
+        "link": "https://www.gizmodo.jp/article/2612-buffalo-ssd-price-reduction/",
+        "date": "2026-12-18T06:30:00+00:00"
+      },
+      {
         "title": "三脚、この1本で完結。立てて、倒して、手すりにも掛かる960gのカーボン三脚",
         "link": "https://www.gizmodo.jp/article/2612-viperpod-carbon-tripod/",
-        "date": "2026-12-18T06:00:00+00:00",
-        "body": "a36.txt"
+        "date": "2026-12-18T06:00:00+00:00"
       },
       {
         "title": "スマートグラスの表示が続々とフルカラーに。しかも45gまで軽くなった",
         "link": "https://www.gizmodo.jp/article/2612-rayneo-io-plus-full-color-smart-glasses/",
         "date": "2026-12-18T05:00:00+00:00",
-        "body": "a37.txt"
+        "body": "a38.txt"
       },
       {
         "title": "iPhone 18で「カメラ周りの出っ張り」が消える説。あれなくていいんだ？",
         "link": "https://www.gizmodo.jp/article/2612-iphone-18-camera-bump-removal/",
-        "date": "2026-12-18T04:15:00+00:00"
+        "date": "2026-12-18T04:15:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "歌って、撮って、共有して。Apple Musicの新機能「Selfie Sing」",
         "link": "https://www.gizmodo.jp/article/2612-apple-music-selfie-sing/",
-        "date": "2026-12-18T04:00:00+00:00"
+        "date": "2026-12-18T04:00:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "ボスキャラみたいな建設ロボ。階段も上るし、ネジも締める働き者",
         "link": "https://www.gizmodo.jp/article/2612-mantis-construction-robot/",
-        "date": "2026-12-18T03:30:00+00:00"
+        "date": "2026-12-18T03:30:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "G-SHOCKがまさかのカルティエ風に。この違和感がいい",
@@ -244,19 +252,19 @@
       {
         "title": "折りたたみスマホはもう古い？ スライド式のGalaxyが発売か",
         "link": "https://www.gizmodo.jp/article/galaxy-z-flex_slidable_smartphone/",
-        "date": "2026-12-18T03:00:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-18T03:00:00+00:00"
       },
       {
         "title": "窓とカーテンの隙間、なくなります。冷気も朝日もシャットアウト",
         "link": "https://www.gizmodo.jp/article/2612-nitori-tension-curtain-rail/",
         "date": "2026-12-18T02:35:00+00:00",
-        "body": "a43.txt"
+        "body": "a44.txt"
       },
       {
         "title": "名作ドラマ『ツイン・ピークス』がゲーム化、ついに公式から発表",
         "link": "https://www.gizmodo.jp/article/twin-peaks-the-game_announced/",
-        "date": "2026-12-18T02:00:00+00:00"
+        "date": "2026-12-18T02:00:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "SpaceXも脱NVIDIAへ？ 独自のAIチップを開発中と報道←が、マスク氏は否定",
@@ -267,12 +275,7 @@
         "title": "これがRoblox!? 生成AIがゲーム画面をリアルタイムで描き直す",
         "link": "https://www.gizmodo.jp/article/2612-roblox-reality-real-time-ai-rendering/",
         "date": "2026-12-18T01:30:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "想い出が詰まったビデオテープ、PCなしで手軽にデジタル化できます",
-        "link": "https://www.gizmodo.jp/article/vhs_digitalize_without_pc/",
-        "date": "2026-12-18T01:00:00+00:00"
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
@@ -443,7 +446,7 @@
     "rain": null
   },
   "index": {
-    "price": 60675.0,
+    "price": 60680.0,
     "prev": 60860.0,
     "points": [
       [
@@ -1078,22 +1081,29 @@
       ],
       [
         "12/18 16:10",
-        60685.0,
+        60670.0,
         60640.0,
         60685.0,
         60635.0
       ],
       [
-        "12/18 16:13",
-        60675.0,
-        60675.0,
-        60675.0,
-        60675.0
+        "12/18 16:15",
+        60690.0,
+        60690.0,
+        60695.0,
+        60680.0
+      ],
+      [
+        "12/18 16:18",
+        60680.0,
+        60680.0,
+        60680.0,
+        60680.0
       ]
     ]
   },
   "gold": {
-    "price": 3689.6,
+    "price": 3687.5,
     "prev": 3714.2,
     "points": [
       [
@@ -1735,22 +1745,29 @@
       ],
       [
         "12/18 16:10",
-        3689.6,
+        3689.4,
         3690.0,
         3691.8,
-        3689.6
+        3688.4
       ],
       [
-        "12/18 16:13",
+        "12/18 16:15",
+        3687.7,
         3689.6,
-        3689.6,
-        3689.6,
-        3689.6
+        3689.7,
+        3686.4
+      ],
+      [
+        "12/18 16:18",
+        3687.5,
+        3687.5,
+        3687.5,
+        3687.5
       ]
     ]
   },
   "fx": {
-    "price": 161.22,
+    "price": 161.266,
     "prev": 161.455
   },
   "topix": {
