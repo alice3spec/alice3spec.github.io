@@ -1,16 +1,11 @@
 {
-  "updated": "2026-12-18T10:08:13.264244+09:00",
+  "updated": "2026-12-18T10:13:13.664041+09:00",
   "feeds": {
     "kabu": [
       {
         "title": "日経平均、米NVIDIA株急伸が追い風に（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbTJ0TXgtZnFoRVpCVjk2eW9GWXlINFEyZXBUdWRneHN4X0JnR2lESVJja3NsNG40aXJaRU9xdDNia3pvNUt2TEg1MlhybU1jZlB0ZHYwNGl6bEdBRlZEWC1kMjFteEd4Zmppaw?oc=5",
         "date": "2026-12-17T22:30:00+00:00"
-      },
-      {
-        "title": "東証大引け 日経平均は3日ぶり反発 1732円高 AI半導体が全面高 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EdFJHcjltLUNCclFOdGh2RkUxMDJOTUdkTHBQbW1vM3ZESmE5SU5sckFDNi1hcU5DYlF6RmFOYTZZdkZRdU55Z1gtVVMwRUNCQjVaRjdiN2RucjJOS3VZZ0lBWENyMmEtYjdPQg?oc=5",
-        "date": "2026-12-17T06:48:33+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月18日記） - 株探",
@@ -38,6 +33,11 @@
         "date": "2026-12-18T00:06:14+00:00"
       },
       {
+        "title": "日経平均、続伸で始まる 1週間ぶり6万円台 米半導体株高で - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51aUFFVVNIN0dLMkpucUV1MjIybTU2c2I0Y2l6b05Ia0NPMWhtQ2psY2dGanA5OUxFeDU4aXh6dlgwbzJ1bWx6X2dDcE9GbHZ4UlBHVVUzLXk5ZUptMlBUU3J5R3JZRUQzRmstSw?oc=5",
+        "date": "2026-12-18T00:09:00+00:00"
+      },
+      {
         "title": "日経平均、700円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTWRzQTZmbURVTmFqOHdkZ0JTbkluVlV1ejhlNTIyTnhjTHlIblM3Ym1jUUQtSXg0b3JGRmxyaTJpbG9WcjhtZXpJWFRRLThCT0FsYWx0TjdTa2RCc01ZWHRkOERjbnhCNFBmZkx6Sy1ZRDNtZHNUZkUwS3JFRzI1c3ZzQnpWOUU?oc=5",
         "date": "2026-12-18T00:04:10+00:00"
@@ -48,9 +48,9 @@
         "date": "2026-12-17T22:48:54+00:00"
       },
       {
-        "title": "日経平均、続伸で始まる 1週間ぶり6万円台 米半導体株高で - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51aUFFVVNIN0dLMkpucUV1MjIybTU2c2I0Y2l6b05Ia0NPMWhtQ2psY2dGanA5OUxFeDU4aXh6dlgwbzJ1bWx6X2dDcE9GbHZ4UlBHVVUzLXk5ZUptMlBUU3J5R3JZRUQzRmstSw?oc=5",
-        "date": "2026-12-18T00:09:00+00:00"
+        "title": "東証寄り付き 日経平均は続伸 一時800円高、AI半導体がけん引 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDT01yd2JVRFN3QTdpWVZWUk9QS0ZldTVUcm54bWJSeGFNYzlfYWR0Z2xFUF94TXc0RU95eUppa2RWRkJZSGVCS1BfNDZoWGRKU1dNbHNCZEpQTGNnVWJzLVdDdXlPNTM5dXZRWg?oc=5",
+        "date": "2026-12-18T00:30:14+00:00"
       },
       {
         "title": "日経平均、600円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
@@ -58,9 +58,9 @@
         "date": "2026-12-18T00:02:18+00:00"
       },
       {
-        "title": "東証寄り付き 日経平均は続伸 一時800円高、AI半導体がけん引 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDT01yd2JVRFN3QTdpWVZWUk9QS0ZldTVUcm54bWJSeGFNYzlfYWR0Z2xFUF94TXc0RU95eUppa2RWRkJZSGVCS1BfNDZoWGRKU1dNbHNCZEpQTGNnVWJzLVdDdXlPNTM5dXZRWg?oc=5",
-        "date": "2026-12-18T00:30:14+00:00"
+        "title": "シカゴ日本株先物概況・17日 日経平均先物は2260円高の6万1115円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1dENUSUtIQXBLTTkyeHdueGtwYkItcHotM0JSeUlidHNpQVFuRE1hT3NMa2YtOTJ2YUJrMGotQjV5REdleUQ1WUdBcExnRlllM1NsNEQzVUJGNlZiU0JlZ1hTWmdsdXpJM0oxWQ?oc=5",
+        "date": "2026-12-17T22:55:04+00:00"
       }
     ],
     "ai": [
@@ -431,14 +431,14 @@
     "rain": null
   },
   "index": {
-    "price": 60920.0,
+    "price": 60860.0,
     "prev": 60860.0,
     "points": [
       [
         "12/18 08:00",
         60830.0,
-        60975.0,
-        60975.0,
+        60755.0,
+        60865.0,
         60745.0
       ],
       [
@@ -472,7 +472,7 @@
       [
         "12/18 08:25",
         60710.0,
-        60790.0,
+        60795.0,
         60795.0,
         60700.0
       ],
@@ -500,7 +500,7 @@
       [
         "12/18 08:45",
         60640.0,
-        60700.0,
+        60705.0,
         60800.0,
         60535.0
       ],
@@ -521,7 +521,7 @@
       [
         "12/18 09:00",
         60435.0,
-        60460.0,
+        60485.0,
         60680.0,
         60415.0
       ],
@@ -542,7 +542,7 @@
       [
         "12/18 09:15",
         60730.0,
-        60595.0,
+        60580.0,
         60740.0,
         60550.0
       ],
@@ -597,22 +597,29 @@
       ],
       [
         "12/18 09:55",
-        60920.0,
+        60890.0,
         60830.0,
         60925.0,
         60830.0
       ],
       [
-        "12/18 09:57",
-        60920.0,
-        60920.0,
-        60920.0,
-        60920.0
+        "12/18 10:00",
+        60860.0,
+        60890.0,
+        60890.0,
+        60810.0
+      ],
+      [
+        "12/18 10:02",
+        60860.0,
+        60860.0,
+        60860.0,
+        60860.0
       ]
     ]
   },
   "gold": {
-    "price": 3718.2,
+    "price": 3719.5,
     "prev": 3714.2,
     "points": [
       [
@@ -778,22 +785,29 @@
       ],
       [
         "12/18 09:55",
-        3718.6,
+        3719.4,
         3715.2,
-        3719.5,
+        3720.4,
         3715.0
       ],
       [
-        "12/18 09:58",
-        3718.2,
-        3718.2,
-        3718.2,
-        3718.2
+        "12/18 10:00",
+        3715.2,
+        3719.5,
+        3723.8,
+        3714.7
+      ],
+      [
+        "12/18 10:03",
+        3719.5,
+        3719.5,
+        3719.5,
+        3719.5
       ]
     ]
   },
   "fx": {
-    "price": 161.286,
+    "price": 161.277,
     "prev": 161.455
   },
   "topix": {
