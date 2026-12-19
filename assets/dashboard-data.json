@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:08:22.808551+09:00",
+  "updated": "2026-12-19T09:13:23.041939+09:00",
   "feeds": {
     "kabu": [
       {
@@ -286,10 +286,9 @@
     ],
     "yahoo": [
       {
-        "title": "関東20-21日雪予想 23区降雪5cmか",
-        "link": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
-        "date": "2026-12-18T23:55:58+00:00",
-        "body": "a48.txt"
+        "title": "介護報酬 実質5%台に引き上げへ",
+        "link": "https://news.yahoo.co.jp/pickup/6606764?source=rss",
+        "date": "2026-12-18T23:11:12+00:00"
       },
       {
         "title": "北海道三陸沖 後発巨大地震に注意",
@@ -302,6 +301,12 @@
         "date": "2026-12-18T22:53:38+00:00"
       },
       {
+        "title": "関東20-21日雪予想 23区降雪5cmか",
+        "link": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
+        "date": "2026-12-18T23:55:58+00:00",
+        "body": "a51.txt"
+      },
+      {
         "title": "うめく声 常軌逸した「訓練」動画",
         "link": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
         "date": "2026-12-18T22:59:01+00:00"
@@ -309,25 +314,19 @@
       {
         "title": "冷蔵庫部品基準値超 最大2230万台",
         "link": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
-        "date": "2026-12-18T22:37:13+00:00"
+        "date": "2026-12-18T22:37:13+00:00",
+        "body": "a53.txt"
       },
       {
         "title": "ファミマ 印刷情報36万件漏えいか",
         "link": "https://news.yahoo.co.jp/pickup/6606758?source=rss",
         "date": "2026-12-18T22:49:02+00:00",
-        "body": "a53.txt"
+        "body": "a54.txt"
       },
       {
         "title": "藤原竜也がネタバレ 周囲が慌てる",
         "link": "https://news.yahoo.co.jp/pickup/6606769?source=rss",
-        "date": "2026-12-18T23:59:33+00:00",
-        "body": "a54.txt"
-      },
-      {
-        "title": "河合郁人出演のバス旅 放送見送り",
-        "link": "https://news.yahoo.co.jp/pickup/6606757?source=rss",
-        "date": "2026-12-18T22:36:39+00:00",
-        "body": "a55.txt"
+        "date": "2026-12-18T23:59:33+00:00"
       }
     ]
   },
