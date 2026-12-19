@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:48:18.731772+09:00",
+  "updated": "2026-12-19T12:53:16.524026+09:00",
   "feeds": {
     "kabu": [
       {
@@ -214,12 +214,6 @@
     ],
     "gadget": [
       {
-        "title": "車内の充電ケーブルがすっきり。しかも愛車まで探せるカーチャージャーがCIOから新登場",
-        "link": "https://www.gizmodo.jp/article/2612-cio-car-charger-review/",
-        "date": "2026-12-19T03:30:00+00:00",
-        "body": "a36.txt"
-      },
-      {
         "title": "スイス発のミニサイズな電動SUV。自分で屋根やドアを交換できます",
         "link": "https://www.gizmodo.jp/article/2612-swiss-microverdi-electric-micro-suv/",
         "date": "2026-12-19T03:00:00+00:00"
@@ -228,7 +222,7 @@
         "title": "水素コンロの燃費がエグい。100mlの水と1kWhの電力で6時間調理",
         "link": "https://www.gizmodo.jp/article/2612-greenvize-hydrogen-cooking-stove/",
         "date": "2026-12-19T02:35:00+00:00",
-        "body": "a38.txt"
+        "body": "a37.txt"
       },
       {
         "title": "AIと静かに会話する「サイレントスピーチ」知っていますか？ 口パクで会話を読み取るガジェットが急増中?!",
@@ -239,13 +233,12 @@
         "title": "品川区、ごみ収集状況をリアタイで見える化。「あ、間に合わなかった…」にさよなら",
         "link": "https://www.gizmodo.jp/article/2612-shinagawa-garbage-collection-realtime/",
         "date": "2026-12-18T23:00:00+00:00",
-        "body": "a40.txt"
+        "body": "a39.txt"
       },
       {
         "title": "オーストラリアでサイバー攻撃が頻発。首相がAI大手3社に助けを求める",
         "link": "https://www.gizmodo.jp/article/australia-cyber-attack-ai-assistance/",
-        "date": "2026-12-18T22:00:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-18T22:00:00+00:00"
       },
       {
         "title": "テレビ裏の配線ごちゃごちゃとホコリ。山崎実業のコレで簡単に解決できちゃいます",
@@ -260,7 +253,8 @@
       {
         "title": "米コロラド州で、88年ぶりに新種の哺乳類を発見。しかもめちゃくちゃ小さい",
         "link": "https://www.gizmodo.jp/article/colorado_new_mammal_shrew_discovery/",
-        "date": "2026-12-18T13:00:00+00:00"
+        "date": "2026-12-18T13:00:00+00:00",
+        "body": "a43.txt"
       },
       {
         "title": "Nothingホリデーセールきた！ 最大38%OFF、狙い目はこれ",
@@ -270,12 +264,19 @@
       {
         "title": "超音速旅客機エンジンを試運転。せっかくなので七面鳥を焼いてみた",
         "link": "https://www.gizmodo.jp/article/2612-jet-engine-turkey-cooking/",
-        "date": "2026-12-18T12:00:00+00:00"
+        "date": "2026-12-18T12:00:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "Insta360からデジタルフォトカードの「Toast」発売。好きな写真、全部バッグにつけて持ち歩く",
         "link": "https://www.gizmodo.jp/article/insta360-toast-digital-photo-card/",
-        "date": "2026-12-18T11:30:00+00:00"
+        "date": "2026-12-18T11:30:00+00:00",
+        "body": "a46.txt"
+      },
+      {
+        "title": "好きな曲に合いの手を入れたい。手のひらサイズの「KANTAN Sampler」で遊んでみた",
+        "link": "https://www.gizmodo.jp/article/2612-kantan-sampler-review/",
+        "date": "2026-12-18T11:15:00+00:00"
       }
     ],
     "yahoo": [
