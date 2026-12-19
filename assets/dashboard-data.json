@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:13:18.049715+09:00",
+  "updated": "2026-12-20T05:18:21.516531+09:00",
   "feeds": {
     "kabu": [
       {
@@ -60,14 +60,15 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-19T16:43:18+00:00"
+        "date": "2026-12-19T18:43:28+00:00"
       }
     ],
     "ai": [
       {
         "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
         "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-        "date": "2026-12-19T09:13:57+00:00"
+        "date": "2026-12-19T09:13:57+00:00",
+        "body": "a12.txt"
       },
       {
         "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
