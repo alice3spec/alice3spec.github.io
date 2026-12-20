@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:18:14.858547+09:00",
+  "updated": "2026-12-20T19:23:10.521574+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,29 +8,19 @@
         "date": "2026-12-18T08:35:00+00:00"
       },
       {
-        "title": "アドテスト株続伸 米エヌビディア11%高を好感（18日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02YlREMkxjOXFMb25fVjRTVmFHUDhOWlZ4ZDY2azJROW5tcFRmbzdBa2pDU2ZsZ0VQZnNtdmxzckdxU210RVY1SmtVZHpRNEJQb1JsSWdfZ3E5RzJpbUJCd3NueE1GcDdFSXE3NQ?oc=5",
-        "date": "2026-12-18T07:30:00+00:00"
+        "title": "今週の【早わかり株式市況】反発、AI・半導体関連が買われ6万円台回復(株探ニュース) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb01VRnYyN1V0U2hRUHI4cU16c0xnODJsYVAwSEl5X2RRektEbjc1RWpEMGlNd0pqYnlLY2tZc1JPcm1GMXpaX1UtNi02eTlCcjN5ZVVteTFQSmpUMERVa1RHZXN1RUNieFo4dFRsV0hPVFRpNXp6Si1NRUJETmNUZFhET003SGs?oc=5",
+        "date": "2026-12-18T21:40:28+00:00"
       },
       {
-        "title": "シカゴ日経平均先物 大取終値比 945円高 （12月18日）(株探ニュース) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhNSkhFYjlHcGxCV1lQSGxNelhHbWlIelRORjBxcDlYbUxtcE1uaWIwbmxDRmEtbVcyVExJY0t6ckM1b1ViczBIQ0xmT25mNWlhV2hTNzZTTjBaNjFHc0pjVmhXd2RRQkpQSFZNU2diRUgzenFsXzZDMmJkS3pianZrVGZoc1U?oc=5",
-        "date": "2026-12-18T22:58:17+00:00"
+        "title": "日経平均、米NVIDIA株急伸が追い風に（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CbTJ0TXgtZnFoRVpCVjk2eW9GWXlINFEyZXBUdWRneHN4X0JnR2lESVJja3NsNG40aXJaRU9xdDNia3pvNUt2TEg1MlhybU1jZlB0ZHYwNGl6bEdBRlZEWC1kMjFteEd4Zmppaw?oc=5",
+        "date": "2026-12-17T22:30:00+00:00"
       },
       {
-        "title": "（まとめ）米国株高を受けた日経平均は716円高の60,482円で続伸 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5weG1ycTBlTWRSQlN0aWI2eU1fenNBT3hXeWV6VWJTbGd3RGVidXRDRXNBU1BoaUJnR3M2TkVHOVAzRmNoeGplMk1ZYmQ5Y1FOelNEc9IBV0FVX3lxTE9UalFVSnhrc2s1ZTRLVndSOWtaTWJZbFhmUTNiaUJsMjhQMHp2aF80MDlDOHZuUkhtclhZU1FZTmhJTDZ4M185Mm1mc2lZa3FRNm4takY0VQ?oc=5",
-        "date": "2026-12-18T07:21:00+00:00"
-      },
-      {
-        "title": "伊藤智洋が読むマーケット・シナリオ【週間展望】 12月20日版 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DNnJoUk5aZFZpUndkcTcxcGFrTEF2b3JyYXRkbnN1MlZseWp2ZlhqSmRSS1Bvb09sc1NfNUZHaVNRRTFTVngtR0xHTnlwdzg1Tk1zRFN4ck5WeDU2VTYzSg?oc=5",
-        "date": "2026-12-20T02:59:03+00:00"
-      },
-      {
-        "title": "今週の【早わかり株式市況】反発、AI・半導体関連が買われ6万円台回復 - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1paVhBYjI5ZV9QTDhLUXpmb3RLeVZKTUR6MlhvOEl2OG93TmljVFlEV3h4QXM0X245Ym91aEFvc2JyRGJ4SFZzQXJ1cUhVZWlzR2Y4SWpjeVNnMmI1RXZBXw?oc=5",
-        "date": "2026-12-18T21:40:00+00:00"
+        "title": "【日本株・相場展望】2027年は年後半に日経平均株価7万5000円程度を想定、米長期金利や企業業績動向に関心 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90M2ZaRi14QlJyQ3hIM3FpUk53ZE5BcFVrZER3M2VPT0tDREVMaDJUUTdRejdGaXFKaEpwNEVrTWVTWVd2cjFERksxeVN3LUlmMDIyc9IBV0FVX3lxTE94dmhXV1JBOTRNRWVTWFhpZm1veHBaV1dMVFR1bXNSRHdMYTUzRXhIckVkU1Y3NUlnUmdBUWljLWpoREtDeTlvaVNZLWJfVnMxQWMyY2tmTQ?oc=5",
+        "date": "2026-12-17T06:15:00+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月18日記） - 株探",
@@ -38,37 +28,36 @@
         "date": "2026-12-17T23:21:09+00:00"
       },
       {
-        "title": "「辛抱」の年、最後に笑う 日経平均、5割が最高値予想 27年プロ88人調査① - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uNm1obE1KQWZJQlhnTEZyTUgxekF1TU5uTVhWZzVzVFN6dXhUX0FrRlVKdzdrdE5HN3Fqd1p6N1AzTFd6aVhDRWc0em5TY3VrRHllREJBeFh2aXp3Zk8ybFRBemNMbTIxbk53eHA2elJkZHNpV3NzV0ktYVB1Zw?oc=5",
-        "date": "2026-12-18T20:00:00+00:00"
+        "title": "日経平均、700円超高＝東京株式（時事通信） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xRnBRTXJXTkRQZHU3bEpfSnpGTnBUb01NaW5jcFY3Y3ltWXNEMWhzVHg1XzFZTXU5VUlvalVFc1ZHUGVkLU1raHk5eGt5MHNCdzUtM2d1MzVOSFhvRHljZHpyRXBnVnI0NE5rR1Bnam1ZUzYyWGd0Sm55Z0pBa28?oc=5",
+        "date": "2026-12-18T00:30:29+00:00"
       },
       {
-        "title": "東証大引け 日経平均は続伸 6万円回復、2週ぶり高値 AI関連がけん引 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tUllXWFltQXhCUkwwdkdtQ2lEV1BtMGFOOXJ6cGRJS0NrRFBnQjB3MHlteEpfNUN6S1RQYVFVNmRmOElOQmNUQWRnWFpJNE5ERVlaMUozREw2Y05mSFpjdG9USkNSX0F1cE91WQ?oc=5",
-        "date": "2026-12-18T07:05:08+00:00"
+        "title": "日経平均、1000円超高＝東京株式（時事通信） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ucmNVLVNneTlabTQ0eUJfTmZadzJ5M2lWYUdGX0xtc1IwaXdOZnc2ZmZqeXVDcWJFRW1tLVhrMHVmVENWeHk5T1BPSV9tUTBmUTZJQnMtSTRzOG1QdWtEdXZ0SHZwYUlaUkpmdzZuTGVhNW9XRG1ERDZvT3VHSmM?oc=5",
+        "date": "2026-12-18T01:00:19+00:00"
       },
       {
-        "title": "日経平均、716円39銭高の6万0482円35銭で終了＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONXRUTG9GN0JNYy1UZ240akpBbHNjbEhzd2VNdUM3bkRUYWlTY2N4alZRcTBVckhjWm5HelJvRHR3M3ktRlhrTjNZMW1uQ2pYNjBVM01SOElwOUl1VGgtRDdaYUhiTHdzemxZeDhRbXp6LWNLN3p3UDl0WkY1TnZObU5Id3IwYUk?oc=5",
-        "date": "2026-12-18T06:31:48+00:00"
+        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比で横ばい圏 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93SHU3QlJqT3c3eEtzMTFiSGV1VTg1bkpFV25ReWxCYjhyUUFHN1ZxRnhWWUwxRlJFS3Jja0dpa1VkYm4zcjlkSUVQQXR5bU1hV3liakdjZ3QzMDg4UExCVw?oc=5",
+        "date": "2026-12-17T03:32:00+00:00"
       },
       {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-20T08:26:00+00:00"
+        "title": "日経平均は急反発、米半導体株高を受け59500円台を回復／ランチタイムコメント - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81aVI3MVg4MGlLVG5yZ25YSzZPUGNweXlXMEUzYjBtajRteFNtVFFHTVpTT0ZpbnQyTmhqYlA4V05DV29FamdsX1FDZHpVeFpqWDNMZWczdVRmQ2g2NFRBVg?oc=5",
+        "date": "2026-12-17T03:12:55+00:00"
       },
       {
-        "title": "【日本株・相場展望】2027年は年後半に日経平均株価7万5000円程度を想定、米長期金利や企業業績動向に関心 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90M2ZaRi14QlJyQ3hIM3FpUk53ZE5BcFVrZER3M2VPT0tDREVMaDJUUTdRejdGaXFKaEpwNEVrTWVTWVd2cjFERksxeVN3LUlmMDIyc9IBV0FVX3lxTE94dmhXV1JBOTRNRWVTWFhpZm1veHBaV1dMVFR1bXNSRHdMYTUzRXhIckVkU1Y3NUlnUmdBUWljLWpoREtDeTlvaVNZLWJfVnMxQWMyY2tmTQ?oc=5",
-        "date": "2026-12-17T06:15:00+00:00"
+        "title": "日経平均VIは上昇、イベント控え警戒感継続 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sNWhFckpCWV9Sc1RsU016dUhReXZKclZ3QzFETExzeGVyTnU1aUMxb1RvVXd4UUhrQkZpZGFrVkRITVRENDRGWUhPdTd6VG5jc0g4eUZYYUpVV29tTUZoYQ?oc=5",
+        "date": "2026-12-17T05:22:18+00:00"
       }
     ],
     "ai": [
       {
         "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
         "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-        "date": "2026-12-19T23:17:45+00:00",
-        "body": "a12.txt"
+        "date": "2026-12-19T23:17:45+00:00"
       },
       {
         "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
@@ -93,42 +82,41 @@
       {
         "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-        "date": "2026-12-18T07:33:20+00:00"
+        "date": "2026-12-18T07:33:20+00:00",
+        "body": "a15.txt"
       },
       {
         "title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
         "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
-        "date": "2026-12-18T03:45:00+00:00",
-        "body": "a18.txt"
+        "date": "2026-12-18T03:45:00+00:00"
       },
       {
         "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
-        "date": "2026-12-18T03:32:46+00:00"
+        "date": "2026-12-18T03:32:46+00:00",
+        "body": "a17.txt"
       },
       {
         "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
         "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
         "date": "2026-12-18T03:00:00+00:00",
-        "body": "a20.txt"
+        "body": "a18.txt"
       },
       {
         "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
-        "date": "2026-12-18T01:45:13+00:00",
-        "body": "a21.txt"
+        "date": "2026-12-18T01:45:13+00:00"
       },
       {
         "title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
         "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
         "date": "2026-12-18T01:36:44+00:00",
-        "body": "a22.txt"
+        "body": "a20.txt"
       },
       {
         "title": "11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
-        "date": "2026-12-18T01:35:00+00:00",
-        "body": "a23.txt"
+        "date": "2026-12-18T01:35:00+00:00"
       }
     ],
     "it": [
@@ -155,8 +143,7 @@
       {
         "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
         "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-        "date": "2026-12-19T09:13:57+00:00",
-        "body": "a28.txt"
+        "date": "2026-12-19T09:13:57+00:00"
       },
       {
         "title": "ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス",
@@ -171,8 +158,7 @@
       {
         "title": "えきねっとに不正アクセス、「JRE ID」1万3336人分漏えい　ロッカー予約サイトからも1694人分",
         "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
-        "date": "2026-12-19T06:58:06+00:00",
-        "body": "a31.txt"
+        "date": "2026-12-19T06:58:06+00:00"
       },
       {
         "title": "テスラ「モデル3」オーナー、初のユーザー車検に挑戦　“鬼門”といわれた検査の行方は",
@@ -183,19 +169,19 @@
         "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
         "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
         "date": "2026-12-19T04:00:00+00:00",
-        "body": "a33.txt"
+        "body": "a31.txt"
       },
       {
         "title": "5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた　ファインダー付きで何が変わった？",
         "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004163/",
         "date": "2026-12-19T01:00:00+00:00",
-        "body": "a34.txt"
+        "body": "a32.txt"
       },
       {
         "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
         "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
         "date": "2026-12-18T22:33:36+00:00",
-        "body": "a35.txt"
+        "body": "a33.txt"
       }
     ],
     "gadget": [
@@ -203,7 +189,7 @@
         "title": "米Gizmodoが選ぶ「おすすめガジェットギフト27選」",
         "link": "https://www.gizmodo.jp/article/best-tech-gifts-2026/",
         "date": "2026-12-20T10:00:00+00:00",
-        "body": "a36.txt"
+        "body": "a34.txt"
       },
       {
         "title": "キーボードキーホルダーとトイカメラが一体化。これ全小学生が欲しいやつじゃん",
@@ -223,20 +209,17 @@
       {
         "title": "超安全・長寿命。法人向け蓄電池メーカーが本気で作るモバイルバッテリー",
         "link": "https://www.gizmodo.jp/article/eriy-power-mobile-battery/",
-        "date": "2026-12-20T07:35:00+00:00",
-        "body": "a40.txt"
+        "date": "2026-12-20T07:35:00+00:00"
       },
       {
         "title": "スパイダーマンの宿敵が乗るアレ。空飛ぶドローンを作った猛者",
         "link": "https://www.gizmodo.jp/article/2af8bad8-b91d-4586-8ccd-2e8dfc70d8fe/",
-        "date": "2026-12-20T06:00:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-20T06:00:00+00:00"
       },
       {
         "title": "子どもはぷくぷくシール、大人はTR-808。ローランドのステッカーがコンビニに",
         "link": "https://www.gizmodo.jp/article/2612-roland-print-gallery-stickers/",
-        "date": "2026-12-20T04:00:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-20T04:00:00+00:00"
       },
       {
         "title": "自転車の空気入れ、面倒すぎる…エレコムの「電動」買ったら良いことしかなかったよ",
@@ -246,8 +229,7 @@
       {
         "title": "YouTubeアプリが初代iPhone時代へタイムスリップ。30秒で設定できました",
         "link": "https://www.gizmodo.jp/article/youtube-premium-app-icon-change/",
-        "date": "2026-12-20T03:00:00+00:00",
-        "body": "a44.txt"
+        "date": "2026-12-20T03:00:00+00:00"
       },
       {
         "title": "田んぼ不要で年6回も収穫。ミニ＆スピーディなお米で稲作の歴史は変わるのか？",
@@ -257,13 +239,13 @@
       {
         "title": "写真1枚に1時間。市販のカラーペンだけでプリンターを自作した猛者、現る",
         "link": "https://www.gizmodo.jp/article/2612-diy-color-pen-printer/",
-        "date": "2026-12-20T02:00:00+00:00"
+        "date": "2026-12-20T02:00:00+00:00",
+        "body": "a44.txt"
       },
       {
         "title": "推し活にはiPhone 18 Proが必要。お金がなくても、望遠カメラで幸せになれる",
         "link": "https://www.gizmodo.jp/article/iphone18pro-oshikatsu-camera-review/",
-        "date": "2026-12-19T23:00:00+00:00",
-        "body": "a47.txt"
+        "date": "2026-12-19T23:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -271,7 +253,7 @@
         "title": "関東で大雪恐れ 交通への影響注意",
         "link": "https://news.yahoo.co.jp/pickup/6606954?source=rss",
         "date": "2026-12-20T07:44:24+00:00",
-        "body": "a48.txt"
+        "body": "a46.txt"
       },
       {
         "title": "予防的通行止めも 各地の交通情報",
@@ -281,19 +263,19 @@
       {
         "title": "東京で初雪 平年より14日早い観測",
         "link": "https://news.yahoo.co.jp/pickup/6606966?source=rss",
-        "date": "2026-12-20T09:27:58+00:00"
+        "date": "2026-12-20T09:27:58+00:00",
+        "body": "a48.txt"
       },
       {
         "title": "中国主導のAI協力機構 運用を開始",
         "link": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
         "date": "2026-12-20T08:49:11+00:00",
-        "body": "a51.txt"
+        "body": "a49.txt"
       },
       {
         "title": "釣り中の親子が海に転落 子が死亡",
         "link": "https://news.yahoo.co.jp/pickup/6606973?source=rss",
-        "date": "2026-12-20T10:12:26+00:00",
-        "body": "a52.txt"
+        "date": "2026-12-20T10:12:26+00:00"
       },
       {
         "title": "高校駅伝ラスト100mで逆転 ぼう然",
@@ -301,14 +283,15 @@
         "date": "2026-12-20T06:57:19+00:00"
       },
       {
-        "title": "M-1グランプリ決勝 みんなで実況",
-        "link": "https://news.yahoo.co.jp/pickup/6606972?source=rss",
-        "date": "2026-12-20T09:47:50+00:00"
+        "title": "M-1グランプリ決勝 みんなの反応",
+        "link": "https://news.yahoo.co.jp/pickup/6606976?source=rss",
+        "date": "2026-12-20T10:18:10+00:00"
       },
       {
         "title": "ONE PIECE新作映画は8月6日公開",
         "link": "https://news.yahoo.co.jp/pickup/6606968?source=rss",
-        "date": "2026-12-20T09:32:34+00:00"
+        "date": "2026-12-20T09:32:34+00:00",
+        "body": "a53.txt"
       }
     ]
   },
