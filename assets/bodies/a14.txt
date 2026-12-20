@@ -52,7 +52,7 @@ advertisement
 
 今、あなたにオススメ
 
-PR(Panasonic)
+PR(宮崎県都農町)
 
 PR(＠IT)
 
@@ -92,8 +92,6 @@ Special PR
 10.   10 攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中 AWS侵入実験で判明した“ゲームのおとり”の効き目
 
 ITmedia NEWS SNS
-
-> ITmedia News
 
 インフォメーション
 
