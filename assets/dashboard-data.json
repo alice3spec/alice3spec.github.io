@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:43:09.556686+09:00",
+  "updated": "2026-12-21T02:48:08.030981+09:00",
   "feeds": {
     "kabu": [
       {
@@ -59,7 +59,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-20T13:20:01+00:00"
+        "date": "2026-12-20T11:23:41+00:00"
       },
       {
         "title": "今週の【早わかり株式市況】反発、AI・半導体関連が買われ6万円台回復 - 株探",
@@ -341,7 +341,7 @@
     ]
   },
   "weather": {
-    "temp": 3.6,
+    "temp": 3.7,
     "code": 3,
     "max": 5.7,
     "min": 3.4,
