@@ -1,3 +1,7 @@
-## We're sorry...
+About this page
 
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
+Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot. Why did this happen?
+
+IP address: 2600:1900:0:2d06::800
+Time: 2026-12-21T22:38:21Z
+URL: https://news.google.com/rss/articles/CBMibEFVX3lxTFB1aEdTLUxqMzRWNGRJWkFuUi10NHNpX3ZaXzdud19ETjVTbnNvRjVGMEpkYjJQZ0pueC1UTHV3aEdJUHFpdzhFak9VSGY4dFdGVEtxcE1keWhkMzROMUViR2FtZkt2T3Z1TDFIMQ?oc=5
