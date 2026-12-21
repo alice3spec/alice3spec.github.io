@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:48:15.204834+09:00",
+  "updated": "2026-12-22T05:53:16.234477+09:00",
   "feeds": {
     "kabu": [
       {
@@ -39,15 +39,15 @@
         "body": "a05.txt"
       },
       {
-        "title": "日経平均、「27年後半回復も最高値更新は28年」 SMBC日興・吉野豊氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1aEdTLUxqMzRWNGRJWkFuUi10NHNpX3ZaXzdud19ETjVTbnNvRjVGMEpkYjJQZ0pueC1UTHV3aEdJUHFpdzhFak9VSGY4dFdGVEtxcE1keWhkMzROMUViR2FtZkt2T3Z1TDFIMQ?oc=5",
-        "date": "2026-12-20T23:20:00+00:00",
-        "body": "a06.txt"
-      },
-      {
         "title": "三菱重工が続伸、初の防衛産業戦略決定を好感（21日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZkRHbXBXQ2FWdHZQTHYxVXlVQWFVZEE5THZaT05OQ1BRTDFMM3NVS25hV1J5ODA1U3RmS1pja2JJWHJPXzZiM0R3azdtdGY0aUlXaVJvVGlWdXN2YXBhNjViSzhyQ2ZaYjJBVg?oc=5",
         "date": "2026-12-21T07:30:00+00:00",
+        "body": "a06.txt"
+      },
+      {
+        "title": "日経平均、「27年後半回復も最高値更新は28年」 SMBC日興・吉野豊氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1aEdTLUxqMzRWNGRJWkFuUi10NHNpX3ZaXzdud19ETjVTbnNvRjVGMEpkYjJQZ0pueC1UTHV3aEdJUHFpdzhFak9VSGY4dFdGVEtxcE1keWhkMzROMUViR2FtZkt2T3Z1TDFIMQ?oc=5",
+        "date": "2026-12-20T23:20:00+00:00",
         "body": "a07.txt"
       },
       {
@@ -63,16 +63,15 @@
         "body": "a09.txt"
       },
       {
-        "title": "2040年の日経平均株価は「24万円」に到達する可能性があると予想 その根拠は？ 野村アセットマネジメント・石黒英之 - 野村證券",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjNUtSeTRZXzBWU1JWT2ZMUEVTOVk1empBOEdBck5QNktTU1dPcXhHdmpPWjFrdWU4WFppMkpqaHlBaHlEbG9aN3ZQc21NOGhpaWtFYV9PdkNBMG9qYkVN?oc=5",
+        "title": "日本株、11月に大底となる可能性もV字回復は見込まず 注目セクターは銀行・建設 野村證券ストラテジストが解説 - 野村證券",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91QTk5bmo0NTJjZ3R5TTJZdjdJRHM2RTRZWlVsS0w4WXFkUkRSd3ZQOTA5S2ljWTFRb05Ra2hDRV9DdjdNTnFfcVVwVTMtZ0VYWUpKaXNxcG9uVmxKVjBj?oc=5",
         "date": "2026-12-18T08:00:00+00:00",
         "body": "a10.txt"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-21T12:36:43+00:00",
-        "body": "a11.txt"
+        "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+        "date": "2026-12-21T16:29:12+00:00"
       }
     ],
     "ai": [
@@ -464,7 +463,7 @@
     "rain": null
   },
   "index": {
-    "price": 61390.0,
+    "price": 61415.0,
     "prev": 61465.0,
     "points": [
       [
@@ -2270,20 +2269,27 @@
         "12/22 05:35",
         61390.0,
         61380.0,
-        61390.0,
+        61395.0,
         61380.0
       ],
       [
-        "12/22 05:37",
-        61390.0,
-        61390.0,
-        61390.0,
-        61390.0
+        "12/22 05:40",
+        61415.0,
+        61400.0,
+        61455.0,
+        61400.0
+      ],
+      [
+        "12/22 05:42",
+        61415.0,
+        61415.0,
+        61415.0,
+        61415.0
       ]
     ]
   },
   "gold": {
-    "price": 3633.1,
+    "price": 3634.0,
     "prev": 3677.9,
     "points": [
       [
@@ -4087,26 +4093,33 @@
       ],
       [
         "12/22 05:35",
-        3633.1,
+        3633.3,
         3631.4,
         3634.4,
         3631.3
       ],
       [
-        "12/22 05:38",
+        "12/22 05:40",
+        3634.2,
         3633.1,
-        3633.1,
-        3633.1,
-        3633.1
+        3636.3,
+        3631.9
+      ],
+      [
+        "12/22 05:43",
+        3634.0,
+        3634.0,
+        3634.0,
+        3634.0
       ]
     ]
   },
   "fx": {
-    "price": 161.674,
+    "price": 161.67,
     "prev": 161.779
   },
   "topix": {
-    "price": 151.66,
+    "price": 151.974,
     "prev": 154.0
   },
   "ver": "v62"
