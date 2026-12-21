@@ -139,8 +139,6 @@ Special PR
 
 ITmedia NEWS SNS
 
-> ITmedia News
-
 インフォメーション
 
 注目情報をチェック
@@ -166,4 +164,6 @@ ITmediaNEWSをフォロー
 *   広告案内
 *   お問い合わせ
 *   プライバシーポリシー
-*   RS
+*   RSS
+*   運営会社
+*   採
