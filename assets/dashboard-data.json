@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:23:07.700730+09:00",
+  "updated": "2026-12-22T21:28:09.351568+09:00",
   "feeds": {
     "kabu": [
       {
@@ -16,7 +16,8 @@
       {
         "title": "明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rUEJEc2tzdjVhbWFFRFhfQkxzcGpxN1pBY2s3NkhhZDF5SVdmRUE1UFU5WFdUREVveU9OSGZZb3pwOHhEMnppNmV2WUdDUzJsNGRrNzdLUHNEa3ozcVBMcw?oc=5",
-        "date": "2026-12-22T08:30:00+00:00"
+        "date": "2026-12-22T08:30:00+00:00",
+        "body": "a02.txt"
       },
       {
         "title": "【日本株・相場展望】2027年は「前半辛抱、後半逆襲」日経平均7万円の壁と魔の7年を越えて - マネクリ",
@@ -43,15 +44,9 @@
         "body": "a06.txt"
       },
       {
-        "title": "日経平均株価、2027年は「未辛抱」 AI相場とアンラッキー7に注意 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WS01vY1RfRml2a1R4bkFRWkVKb05ndnVXTTA5SkJTQ1d2VzZzZmU3Z0lsYVdIcGM2bnlkdGY5M2RMekYzcjZibHNvYWJfZjNnUjZkcVpKeFNIb2Q1NDJZSzNRalp4ajVhc1lXYg?oc=5",
-        "date": "2026-12-21T23:43:01+00:00"
-      },
-      {
         "title": "タムロン急落 ソニーが買収提案撤回（22日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QU25xUkprU0tjWkZsWG1FdzZ1bURUWTBIWVBqVGJYbTA3N2lYS2Jja0hkMl9hckhOUVBQZzZ4eHFQRVg5SjBjT28xQmVJSERVY18tVk52VFNwUWpWdS1oZkQ4OGlBdTRXdzNDeg?oc=5",
-        "date": "2026-12-22T07:30:31+00:00",
-        "body": "a08.txt"
+        "date": "2026-12-22T07:30:31+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝新章突入のサイバー防衛、耐量子が主役へ - 株探",
@@ -59,15 +54,19 @@
         "date": "2026-12-21T08:30:00+00:00"
       },
       {
+        "title": "日経平均株価、2027年は「未辛抱」 AI相場とアンラッキー7に注意 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WS01vY1RfRml2a1R4bkFRWkVKb05ndnVXTTA5SkJTQ1d2VzZzZmU3Z0lsYVdIcGM2bnlkdGY5M2RMekYzcjZibHNvYWJfZjNnUjZkcVpKeFNIb2Q1NDJZSzNRalp4ajVhc1lXYg?oc=5",
+        "date": "2026-12-21T23:43:01+00:00"
+      },
+      {
         "title": "日経平均は反落、半導体関連株が重しもTOPIXは上昇／相場概況(フィスコ) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS0tmdmhqdl92T080MjExNnY2UkNmT3BoQVR1bGFBbWNudU9mb3BmUVhsWFpCYlpTdVVXTnR1WWhjSGJ0TzYzelN0d09MZ1R3d1l3eXowSi03VmNBNWprMGpzbWJpbUJmZzBIZDVybTB5U1ZERFV4M3huelRxR0VsSlNlUmFySUE?oc=5",
         "date": "2026-12-22T06:47:03+00:00"
       },
       {
-        "title": "日経平均株価、4日ぶり反落 終値は425円安の6万1013円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GWTZTLWcyRU16aENkNzdOUWpOLTZrN0QyNmM5NWhjSDAxdVFiaWp5bUg0TmQxYktCT05QTnpJalpicFFrRDgzY2xwUGItY2ZCanN2VDRUamxlcHdvUmhZTEhYNUI2WHltb2p1LQ?oc=5",
-        "date": "2026-12-22T00:07:19+00:00",
-        "body": "a11.txt"
+        "title": "株価指数先物【引け後】 52週線の早期回復を見極めたいところ - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rbUlfUHBkdDFuc3dQSV9seHFqYjI1V1lJeTFHZGVSd0RuSGFWLW9pVG01LXRsc2tjSUlaTGVsUXRwSG85NUhLdXRMdFk3SVFQQlVaZ05IYUNUNzZkZmRIZg?oc=5",
+        "date": "2026-12-22T09:53:16+00:00"
       }
     ],
     "ai": [
@@ -327,16 +326,15 @@
         "body": "a53.txt"
       },
       {
-        "title": "織田翔希 松坂大輔氏の助言に感謝",
-        "link": "https://news.yahoo.co.jp/pickup/6607232?source=rss",
-        "date": "2026-12-22T11:19:40+00:00",
+        "title": "「北の富士」への改名に反響 心境",
+        "link": "https://news.yahoo.co.jp/pickup/6607236?source=rss",
+        "date": "2026-12-22T12:11:03+00:00",
         "body": "a54.txt"
       },
       {
-        "title": "映画ちいかわの特典発表 3万種超",
-        "link": "https://news.yahoo.co.jp/pickup/6607214?source=rss",
-        "date": "2026-12-22T09:01:20+00:00",
-        "body": "a55.txt"
+        "title": "織田翔希 松坂大輔氏の助言に感謝",
+        "link": "https://news.yahoo.co.jp/pickup/6607232?source=rss",
+        "date": "2026-12-22T11:19:40+00:00"
       }
     ]
   },
@@ -458,7 +456,7 @@
     "rain": null
   },
   "index": {
-    "price": 60555.0,
+    "price": 60545.0,
     "prev": 61520.0,
     "points": [
       [
@@ -469,18 +467,11 @@
         61525.0
       ],
       [
-        "12/22 08:00",
-        61590.0,
-        61590.0,
-        61590.0,
-        61590.0
-      ],
-      [
         "12/22 08:05",
         61660.0,
-        61595.0,
+        61600.0,
         61660.0,
-        61595.0
+        61600.0
       ],
       [
         "12/22 08:10",
@@ -582,17 +573,17 @@
       ],
       [
         "12/22 09:20",
-        61425.0,
+        61395.0,
         61360.0,
-        61425.0,
+        61465.0,
         61355.0
       ],
       [
         "12/22 09:25",
         61405.0,
-        61350.0,
+        61400.0,
         61405.0,
-        61350.0
+        61335.0
       ],
       [
         "12/22 09:30",
@@ -743,23 +734,23 @@
       ],
       [
         "12/22 11:15",
-        61640.0,
+        61655.0,
         61710.0,
         61725.0,
         61640.0
       ],
       [
         "12/22 11:20",
-        61630.0,
+        61650.0,
         61640.0,
-        61640.0,
-        61625.0
+        61650.0,
+        61600.0
       ],
       [
         "12/22 11:25",
         61610.0,
-        61625.0,
-        61625.0,
+        61640.0,
+        61640.0,
         61600.0
       ],
       [
@@ -1108,7 +1099,7 @@
       [
         "12/22 15:40",
         61050.0,
-        61070.0,
+        61075.0,
         61085.0,
         61045.0
       ],
@@ -1262,7 +1253,7 @@
       [
         "12/22 17:30",
         60785.0,
-        60810.0,
+        60805.0,
         60830.0,
         60785.0
       ],
@@ -1381,7 +1372,7 @@
       [
         "12/22 18:55",
         60660.0,
-        60645.0,
+        60640.0,
         60680.0,
         60640.0
       ],
@@ -1569,22 +1560,29 @@
       ],
       [
         "12/22 21:10",
-        60555.0,
+        60550.0,
         60560.0,
         60560.0,
         60540.0
       ],
       [
-        "12/22 21:12",
-        60555.0,
-        60555.0,
-        60555.0,
-        60555.0
+        "12/22 21:15",
+        60545.0,
+        60540.0,
+        60545.0,
+        60540.0
+      ],
+      [
+        "12/22 21:17",
+        60545.0,
+        60545.0,
+        60545.0,
+        60545.0
       ]
     ]
   },
   "gold": {
-    "price": 3606.3,
+    "price": 3606.5,
     "prev": 3634.6,
     "points": [
       [
@@ -2695,22 +2693,29 @@
       ],
       [
         "12/22 21:10",
-        3606.5,
+        3606.0,
         3606.8,
         3607.1,
         3605.0
       ],
       [
-        "12/22 21:13",
+        "12/22 21:15",
+        3606.5,
         3606.3,
-        3606.3,
-        3606.3,
-        3606.3
+        3607.1,
+        3605.8
+      ],
+      [
+        "12/22 21:17",
+        3606.5,
+        3606.5,
+        3606.5,
+        3606.5
       ]
     ]
   },
   "fx": {
-    "price": 161.632,
+    "price": 161.607,
     "prev": 161.654
   },
   "topix": {
