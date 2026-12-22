@@ -56,11 +56,21 @@ SNSでシェア
 
 Special PR
 
+advertisement
+
 ## この記事の著者
 
 金融・FintechとAIを取材するジャーナリスト。アイティメディアでテクノロジー媒体とビジネス媒体の創刊編集長、取締役を歴任し、2023年に独立。技術と事業の両方の現場を見てきた経験から、AIや金融サービスを経営視点で追う。YouTube「記者とデスク」（ https://www.youtube.com/@kisyatodesk ）を運営。
 
 ## 関連記事
+
+今、あなたにオススメ
+
+PR(Panasonic)
+
+PR(TechTargetジャパン)
+
+PR(ITmedia エンタープライズ)
 
 Special PR
 
@@ -102,8 +112,6 @@ Special PR
 10.   10 OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に
 
 ITmedia NEWS SNS
-
-> ITmedia News
 
 インフォメーション
 
