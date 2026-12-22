@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:08:09.732059+09:00",
+  "updated": "2026-12-23T07:13:07.868678+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,14 +8,15 @@
         "date": "2026-12-21T22:30:00+00:00"
       },
       {
-        "title": "〔株式・今日の見通し〕続落スタートか＝半導体輸出規制を警戒（23日）(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWUQ2Q3ZnelpXazB4YzRxWmRMWERsYXF4R0Y0MFRCUUVzdEs1Vm9qZUgtSmJibWh1bGpsMDhYUGhkd09Ddk9DNTFPSkc0dzN4QUdPQmU5LVBJZ241WGhMa0dhMzZDNElrRUdGS1pRNFM1LV8wSEc5RF9sWFhXVzdycTJGRE4wdWc?oc=5",
-        "date": "2026-12-22T22:03:18+00:00"
-      },
-      {
         "title": "明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rUEJEc2tzdjVhbWFFRFhfQkxzcGpxN1pBY2s3NkhhZDF5SVdmRUE1UFU5WFdUREVveU9OSGZZb3pwOHhEMnppNmV2WUdDUzJsNGRrNzdLUHNEa3ozcVBMcw?oc=5",
         "date": "2026-12-22T08:30:00+00:00",
+        "body": "a01.txt"
+      },
+      {
+        "title": "日経平均は反落、半導体関連株が重しもTOPIXは上昇／相場概況(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS0tmdmhqdl92T080MjExNnY2UkNmT3BoQVR1bGFBbWNudU9mb3BmUVhsWFpCYlpTdVVXTnR1WWhjSGJ0TzYzelN0d09MZ1R3d1l3eXowSi03VmNBNWprMGpzbWJpbUJmZzBIZDVybTB5U1ZERFV4M3huelRxR0VsSlNlUmFySUE?oc=5",
+        "date": "2026-12-22T06:47:03+00:00",
         "body": "a02.txt"
       },
       {
@@ -25,26 +26,14 @@
         "body": "a03.txt"
       },
       {
-        "title": "タムロン急落 ソニーが買収提案撤回（22日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QU25xUkprU0tjWkZsWG1FdzZ1bURUWTBIWVBqVGJYbTA3N2lYS2Jja0hkMl9hckhOUVBQZzZ4eHFQRVg5SjBjT28xQmVJSERVY18tVk52VFNwUWpWdS1oZkQ4OGlBdTRXdzNDeg?oc=5",
-        "date": "2026-12-22T07:30:31+00:00"
-      },
-      {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月22日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jNDF5RUppVThDUWs5aVpTTUVIOHQ2amJPeWRWdXRicnRYMGcxa1hPM3NlUWFHVm1uM040NURtcTdRcTZwMlZSODhZX29uVG1tOG9vbzctTGRfd29meVdOUA?oc=5",
         "date": "2026-12-21T23:32:16+00:00"
       },
       {
-        "title": "日経平均終値425円安 売り限定的、底入れサインで年明け上値期待 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GTzlaR0pwRDNFcHJtNHdvU1dhRXVYaXd5MkdoT0tsWWh5LXYyUUVDZGtNOS04aGFtbWlWN0RVOTAwM01iT2c3WDZtamR4LVRKdEZUeWpRR3k1YWFjMS0zQ2wwX2l3Ymx2MzZPUw?oc=5",
-        "date": "2026-12-22T02:59:02+00:00",
-        "body": "a06.txt"
-      },
-      {
-        "title": "三菱重工が続伸、初の防衛産業戦略決定を好感（21日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZkRHbXBXQ2FWdHZQTHYxVXlVQWFVZEE5THZaT05OQ1BRTDFMM3NVS25hV1J5ODA1U3RmS1pja2JJWHJPXzZiM0R3azdtdGY0aUlXaVJvVGlWdXN2YXBhNjViSzhyQ2ZaYjJBVg?oc=5",
-        "date": "2026-12-21T07:30:00+00:00",
-        "body": "a07.txt"
+        "title": "タムロン急落 ソニーが買収提案撤回（22日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QU25xUkprU0tjWkZsWG1FdzZ1bURUWTBIWVBqVGJYbTA3N2lYS2Jja0hkMl9hckhOUVBQZzZ4eHFQRVg5SjBjT28xQmVJSERVY18tVk52VFNwUWpWdS1oZkQ4OGlBdTRXdzNDeg?oc=5",
+        "date": "2026-12-22T07:30:31+00:00"
       },
       {
         "title": "日経平均株価、2027年は「未辛抱」 AI相場とアンラッキー7に注意 - 日本経済新聞",
@@ -52,20 +41,31 @@
         "date": "2026-12-21T23:43:01+00:00"
       },
       {
-        "title": "日経平均は反落、半導体関連株が重しもTOPIXは上昇／相場概況(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS0tmdmhqdl92T080MjExNnY2UkNmT3BoQVR1bGFBbWNudU9mb3BmUVhsWFpCYlpTdVVXTnR1WWhjSGJ0TzYzelN0d09MZ1R3d1l3eXowSi03VmNBNWprMGpzbWJpbUJmZzBIZDVybTB5U1ZERFV4M3huelRxR0VsSlNlUmFySUE?oc=5",
-        "date": "2026-12-22T06:47:03+00:00"
+        "title": "明日の株式相場に向けて＝新章突入のサイバー防衛、耐量子が主役へ - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaeEM1SkRsMnF1d3lHbFNPYk44czJLWkFpMi1lVzgyeVZPcURKZmN4NVZWdkh5WU5ueWRMNU9Cc2wwNU5uOVlSZmsyaG5PMVlmanVfckpFWnRsS1p4TTd6Zw?oc=5",
+        "date": "2026-12-21T08:30:00+00:00"
       },
       {
-        "title": "アンソロピック株、指数採用が「売り時」に AI相場に警戒 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QTlg2bV84Mzl0RjJhd3dPellnTGtEWUtQS0ZBMmpuTVlkMVJwc1FxOFhXN1ctM016Wk1kUU5fV1J2SElCby16RDEyQVUzNm44RU1GOE16WmktWjNJWVVCVXJ4RzZnb3RqOThrNw?oc=5",
-        "date": "2026-12-22T21:53:10+00:00",
-        "body": "a10.txt"
+        "title": "三菱重工が続伸、初の防衛産業戦略決定を好感（21日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZkRHbXBXQ2FWdHZQTHYxVXlVQWFVZEE5THZaT05OQ1BRTDFMM3NVS25hV1J5ODA1U3RmS1pja2JJWHJPXzZiM0R3azdtdGY0aUlXaVJvVGlWdXN2YXBhNjViSzhyQ2ZaYjJBVg?oc=5",
+        "date": "2026-12-21T07:30:00+00:00",
+        "body": "a08.txt"
+      },
+      {
+        "title": "東証14時 日経平均は引き続き安い 先物主導、400円超安からは下げ渋る - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OWkcwX3BUTG5fa01DWEpkYTNJNmtWWndSTmdzdEhTR0ZUOWtMTWVDeW1pYU1LeUVfZy1EVXJpX3FaZWwtZ2MyekZDZWxXb1g1ejNJV1lBMERkT0pqWFdpQlJNZFIyLUprMTAtRA?oc=5",
+        "date": "2026-12-22T05:13:07+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "1970-01-01T00:00:00+00:00"
+        "date": "2026-12-22T15:25:13+00:00",
+        "body": "a10.txt"
+      },
+      {
+        "title": "【日本株・相場展望】2027年は「前半辛抱、後半逆襲」日経平均7万円の壁と魔の7年を越えて - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9heF9ReEVJTTZlcF9YRU41WTBzMkpiQ2hpRmdiTFB6TXkxTmhlekZiLW9tUWhiQ2xMSWdOOUFjOG1ZQlZPdEJHOUdfYzdUT1hlUmtYMtIBV0FVX3lxTE8zbklGWHlnREtfVmo0bmtoS1RocnpINW1ZTWVMMC1tYlRGQ3pZRERjcnNEN1dORXltZVlXTGpqTkJMTEl5UVdWN3dGTHJNMzJ5UnBud1hacw?oc=5",
+        "date": "2026-12-22T07:50:00+00:00"
       }
     ],
     "ai": [
@@ -218,56 +218,56 @@
     ],
     "gadget": [
       {
-        "title": "アメ車とファミコン世代に…懐かしさ感じる8BitDoのキーボード＆マウス",
-        "link": "https://www.gizmodo.jp/article/8bitdo_riviera-keyboard-mouse-set/",
-        "date": "2026-12-22T22:00:00+00:00"
-      },
-      {
         "title": "ノートパソコン、充電つなぎっぱなしにしてる？ 今すぐ抜いて",
         "link": "https://www.gizmodo.jp/article/2612-unplug-laptop-charger/",
-        "date": "2026-12-22T14:00:00+00:00"
+        "date": "2026-12-22T14:00:00+00:00",
+        "body": "a36.txt"
       },
       {
         "title": "温暖化を逆転させることってできるの？専門家5人に聞いてみた",
         "link": "https://www.gizmodo.jp/article/what-will-it-take-to-pull-enough-co2-from-the-sky-to-reverse-global-warming/",
-        "date": "2026-12-22T13:00:00+00:00"
+        "date": "2026-12-22T13:00:00+00:00",
+        "body": "a37.txt"
       },
       {
         "title": "AIを言い負かしたいなら、日本語でキレるのがいちばん？ 12言語で比べてみた",
         "link": "https://www.gizmodo.jp/article/ai_japanese_sycophancy_experiment/",
-        "date": "2026-12-22T12:30:00+00:00"
+        "date": "2026-12-22T12:30:00+00:00",
+        "body": "a38.txt"
       },
       {
         "title": "iPhoneユーザーは早め更新を。iOS 27.3.1で「攻撃に使われた可能性」のある脆弱性を修正",
         "link": "https://www.gizmodo.jp/article/2612-ios-27-3-1-security-update/",
-        "date": "2026-12-22T11:30:00+00:00"
+        "date": "2026-12-22T11:30:00+00:00",
+        "body": "a39.txt"
       },
       {
         "title": "AIが降臨したので、神様は実家に帰ります。落合陽一の個展「天孫帰るってよ？」に行ってきた",
         "link": "https://www.gizmodo.jp/article/ochiai-yoichi-tenson-kaeru-tteyo-report/",
-        "date": "2026-12-22T11:15:00+00:00"
+        "date": "2026-12-22T11:15:00+00:00",
+        "body": "a40.txt"
       },
       {
         "title": "神様が去った後に、何が残るのか。落合陽一「天孫帰るってよ？」考察",
         "link": "https://www.gizmodo.jp/article/ochiai-yoichi-tenson-kaeru-tteyo-kosatsu/",
-        "date": "2026-12-22T11:15:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-22T11:15:00+00:00"
       },
       {
         "title": "パッカブル仕様ってありがたい。ハイキングで体感した軽くてあったかいACGのダウン",
         "link": "https://www.gizmodo.jp/article/nike-acg_lava-flow-ultralight_review/",
-        "date": "2026-12-22T11:00:00+00:00"
+        "date": "2026-12-22T11:00:00+00:00",
+        "body": "a42.txt"
       },
       {
         "title": "超ミニテーブルでも、スマートグラス＆トラックボール付きキーボードなら戦える",
         "link": "https://www.gizmodo.jp/article/2612-smart-glasses-trackball-keyboard-setup/",
-        "date": "2026-12-22T10:30:00+00:00"
+        "date": "2026-12-22T10:30:00+00:00",
+        "body": "a43.txt"
       },
       {
         "title": "求めてたもの9/10はあるのに…。スマホに貼れる電子書籍リーダー「BOOX Picco」の最大の課題はソフトウェア",
         "link": "https://www.gizmodo.jp/article/boox-picco-review/",
-        "date": "2026-12-22T10:00:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-22T10:00:00+00:00"
       },
       {
         "title": "電源タップの充電器、全部抜く。合計160Wで5ポートありゃ十分でしょう！",
@@ -277,7 +277,13 @@
       {
         "title": "スペック表を鵜呑みにしない男。ブロワーの実力を測定器から自作して検証",
         "link": "https://www.gizmodo.jp/article/2612-diy-anemometer-blower-test/",
-        "date": "2026-12-22T08:00:00+00:00"
+        "date": "2026-12-22T08:00:00+00:00",
+        "body": "a46.txt"
+      },
+      {
+        "title": "部屋干し場所を110円で増やした。ドア枠からハンガーがずり落ちないの、助かるー！",
+        "link": "https://www.gizmodo.jp/article/2612-daiso-hanger-stopper-review/",
+        "date": "2026-12-22T07:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -452,7 +458,7 @@
     }
   },
   "index": {
-    "price": 60925.0,
+    "price": 60965.0,
     "prev": 61520.0,
     "points": [
       [
@@ -2381,16 +2387,16 @@
         60925.0
       ],
       [
-        "12/23 06:57",
-        60925.0,
-        60925.0,
-        60925.0,
-        60925.0
+        "12/23 06:58",
+        60965.0,
+        60965.0,
+        60965.0,
+        60965.0
       ]
     ]
   },
   "gold": {
-    "price": 3616.2,
+    "price": 3615.8,
     "prev": 3634.6,
     "points": [
       [
@@ -4320,22 +4326,22 @@
       ],
       [
         "12/23 06:55",
-        3616.2,
+        3615.7,
         3615.4,
         3616.3,
         3615.3
       ],
       [
-        "12/23 06:57",
-        3616.2,
-        3616.2,
-        3616.2,
-        3616.2
+        "12/23 06:59",
+        3615.8,
+        3615.8,
+        3615.8,
+        3615.8
       ]
     ]
   },
   "fx": {
-    "price": 161.617,
+    "price": 161.611,
     "prev": 161.654
   },
   "topix": {
