@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:18:08.365436+09:00",
+  "updated": "2026-12-23T22:23:09.027795+09:00",
   "feeds": {
     "kabu": [
       {
@@ -11,7 +11,8 @@
       {
         "title": "明日の株式相場に向けて＝評価変貌の自動車株に部品株は追従できるか - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWWxHaXBtdC1ibEsxa0N0VlRGZ2tuVmlPQXNFUHBYRGY5MHlVZmtncGF6NkNtcmRKTjBWVF9PbnN2NkYyNGRPY0hoSjZ3aUNnM0dHdTIyRFZTb3N5X1pxbw?oc=5",
-        "date": "2026-12-23T08:54:00+00:00"
+        "date": "2026-12-23T08:54:00+00:00",
+        "body": "a01.txt"
       },
       {
         "title": "２３日の東京株式市場見通し＝ＴＯＰＩＸ優位の展開か(ウエルスアドバイザー) - Yahoo!ファイナンス",
@@ -24,14 +25,14 @@
         "date": "2026-12-23T07:27:00+00:00"
       },
       {
-        "title": "東証10時 日経平均は下げ渋り 押し目買い、キオクシアが高い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KSElqd2Z6SGNGSUZWRXVIb05FQnFWUkZUeHZvT1FudWdsMlBCYkxuS2RzdkFaV0oyaDNSQk96aW1CYW5wbXk4dFBya0hyZGpDU1NFemp1VXhiV2oxaXYwODhVeEcwR1QzUG1zeA?oc=5",
-        "date": "2026-12-23T01:11:19+00:00"
-      },
-      {
         "title": "明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rUEJEc2tzdjVhbWFFRFhfQkxzcGpxN1pBY2s3NkhhZDF5SVdmRUE1UFU5WFdUREVveU9OSGZZb3pwOHhEMnppNmV2WUdDUzJsNGRrNzdLUHNEa3ozcVBMcw?oc=5",
         "date": "2026-12-22T08:30:00+00:00"
+      },
+      {
+        "title": "東証10時 日経平均は下げ渋り 押し目買い、キオクシアが高い - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KSElqd2Z6SGNGSUZWRXVIb05FQnFWUkZUeHZvT1FudWdsMlBCYkxuS2RzdkFaV0oyaDNSQk96aW1CYW5wbXk4dFBya0hyZGpDU1NFemp1VXhiV2oxaXYwODhVeEcwR1QzUG1zeA?oc=5",
+        "date": "2026-12-23T01:11:19+00:00"
       },
       {
         "title": "日経平均株価は続落 終値は816円安の6万196円 - 日本経済新聞",
@@ -39,14 +40,15 @@
         "date": "2026-12-23T00:05:44+00:00"
       },
       {
+        "title": "日経平均株価、2027年は「未辛抱」 AI相場とアンラッキー7に注意 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WS01vY1RfRml2a1R4bkFRWkVKb05ndnVXTTA5SkJTQ1d2VzZzZmU3Z0lsYVdIcGM2bnlkdGY5M2RMekYzcjZibHNvYWJfZjNnUjZkcVpKeFNIb2Q1NDJZSzNRalp4ajVhc1lXYg?oc=5",
+        "date": "2026-12-21T23:43:01+00:00",
+        "body": "a07.txt"
+      },
+      {
         "title": "三菱重工が続伸、初の防衛産業戦略決定を好感（21日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uZkRHbXBXQ2FWdHZQTHYxVXlVQWFVZEE5THZaT05OQ1BRTDFMM3NVS25hV1J5ODA1U3RmS1pja2JJWHJPXzZiM0R3azdtdGY0aUlXaVJvVGlWdXN2YXBhNjViSzhyQ2ZaYjJBVg?oc=5",
         "date": "2026-12-21T07:30:00+00:00"
-      },
-      {
-        "title": "【日本株・相場展望】2027年は「前半辛抱、後半逆襲」日経平均7万円の壁と魔の7年を越えて - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9heF9ReEVJTTZlcF9YRU41WTBzMkpiQ2hpRmdiTFB6TXkxTmhlekZiLW9tUWhiQ2xMSWdOOUFjOG1ZQlZPdEJHOUdfYzdUT1hlUmtYMtIBV0FVX3lxTE8zbklGWHlnREtfVmo0bmtoS1RocnpINW1ZTWVMMC1tYlRGQ3pZRERjcnNEN1dORXltZVlXTGpqTkJMTEl5UVdWN3dGTHJNMzJ5UnBud1hacw?oc=5",
-        "date": "2026-12-22T07:50:00+00:00"
       },
       {
         "title": "米ハイテク安が波及、日経平均-1.10%【今日の市場はどう動いた？】 - Yahoo!ファイナンス",
@@ -56,12 +58,12 @@
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-23T09:01:07+00:00"
+        "date": "2026-12-23T11:27:52+00:00"
       },
       {
-        "title": "(NEXT FUNDS)日経225連動型上場投信【1321】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83enVvUEFmamhtZHBSbkZoVC0xanlsQUp3NW5TRzJITTJucFRVVWZJOWE1T293TGt5ekMtcWh2YWw4c3NaVnRoYk9USFotcmZVVWc?oc=5",
-        "date": "2026-12-23T07:45:40+00:00",
+        "title": "日経平均終値816円安 米国の半導体輸出規制を懸念 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xcTAwQjl1SkFOcHIwcWVVZDhVbzZaRTBqeE9vTkxvdVlQYTVsVDFPZTJUZm5jRkpsc0NnY05CcGlaYUFxUFN2TnE3N19qM0hZbU5CQXlKemZYUTU3YkhLazVvSGN6YXZuT0xzaw?oc=5",
+        "date": "2026-12-23T02:41:35+00:00",
         "body": "a11.txt"
       }
     ],
@@ -69,7 +71,8 @@
       {
         "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
-        "date": "2026-12-23T09:22:23+00:00"
+        "date": "2026-12-23T09:22:23+00:00",
+        "body": "a12.txt"
       },
       {
         "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
@@ -126,7 +129,8 @@
       {
         "title": "大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
-        "date": "2026-12-22T23:00:00+00:00"
+        "date": "2026-12-22T23:00:00+00:00",
+        "body": "a22.txt"
       },
       {
         "title": "問うべきは「AIを信頼できるか」ではない　AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
@@ -242,7 +246,8 @@
       {
         "title": "「寝ながらモード」ありがたい。この布団乾燥機、寝ているときも布団をポカポカにしてくれます",
         "link": "https://www.gizmodo.jp/article/2612-iris-futon-dryer-kararie-twin/",
-        "date": "2026-12-23T09:00:00+00:00"
+        "date": "2026-12-23T09:00:00+00:00",
+        "body": "a42.txt"
       },
       {
         "title": "木材をプラスチックみたいに加工→ナイロンより強くなった",
@@ -257,7 +262,8 @@
       {
         "title": "DAWの時代にあえて4トラック。カセットMTRをデジタルで再現",
         "link": "https://www.gizmodo.jp/article/2612-digital-cassette-mtr-4-track/",
-        "date": "2026-12-23T06:00:00+00:00"
+        "date": "2026-12-23T06:00:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "iPhone裏に吸着。撮影からPC編集まで完結するドック兼SSDケース",
@@ -306,15 +312,15 @@
         "body": "a53.txt"
       },
       {
+        "title": "フィギュア・ザギトワが競技引退",
+        "link": "https://news.yahoo.co.jp/pickup/6607373?source=rss",
+        "date": "2026-12-23T13:15:34+00:00"
+      },
+      {
         "title": "イーストウッドさん死去 喪失感",
         "link": "https://news.yahoo.co.jp/pickup/6607372?source=rss",
         "date": "2026-12-23T12:45:13+00:00",
-        "body": "a54.txt"
-      },
-      {
-        "title": "実写版「ゼルダ」任天堂の勝算は",
-        "link": "https://news.yahoo.co.jp/pickup/6607354?source=rss",
-        "date": "2026-12-23T12:40:20+00:00"
+        "body": "a55.txt"
       }
     ]
   },
@@ -439,7 +445,7 @@
     }
   },
   "index": {
-    "price": 60510.0,
+    "price": 60500.0,
     "prev": 60965.0,
     "points": [
       [
@@ -487,7 +493,7 @@
       [
         "12/23 08:30",
         60860.0,
-        60880.0,
+        60885.0,
         60895.0,
         60840.0
       ],
@@ -508,7 +514,7 @@
       [
         "12/23 08:45",
         60905.0,
-        60875.0,
+        60885.0,
         60930.0,
         60805.0
       ],
@@ -529,7 +535,7 @@
       [
         "12/23 09:00",
         60860.0,
-        60870.0,
+        60875.0,
         60930.0,
         60790.0
       ],
@@ -564,7 +570,7 @@
       [
         "12/23 09:25",
         61020.0,
-        60935.0,
+        60960.0,
         61020.0,
         60895.0
       ],
@@ -599,7 +605,7 @@
       [
         "12/23 09:50",
         60840.0,
-        60835.0,
+        60840.0,
         60860.0,
         60815.0
       ],
@@ -711,14 +717,14 @@
       [
         "12/23 11:10",
         60560.0,
-        60560.0,
+        60555.0,
         60585.0,
         60545.0
       ],
       [
         "12/23 11:15",
         60555.0,
-        60615.0,
+        60610.0,
         60615.0,
         60545.0
       ],
@@ -753,7 +759,7 @@
       [
         "12/23 11:40",
         60500.0,
-        60510.0,
+        60505.0,
         60540.0,
         60500.0
       ],
@@ -774,7 +780,7 @@
       [
         "12/23 11:55",
         60460.0,
-        60500.0,
+        60485.0,
         60505.0,
         60460.0
       ],
@@ -815,7 +821,7 @@
       ],
       [
         "12/23 12:25",
-        60355.0,
+        60360.0,
         60420.0,
         60420.0,
         60345.0
@@ -1026,7 +1032,7 @@
       [
         "12/23 15:00",
         60375.0,
-        60310.0,
+        60305.0,
         60380.0,
         60305.0
       ],
@@ -1068,7 +1074,7 @@
       [
         "12/23 15:30",
         60300.0,
-        60350.0,
+        60345.0,
         60350.0,
         60280.0
       ],
@@ -1110,7 +1116,7 @@
       [
         "12/23 16:00",
         60415.0,
-        60355.0,
+        60350.0,
         60415.0,
         60340.0
       ],
@@ -1194,7 +1200,7 @@
       [
         "12/23 17:00",
         60525.0,
-        60650.0,
+        60670.0,
         60670.0,
         60525.0
       ],
@@ -1537,7 +1543,7 @@
       [
         "12/23 21:05",
         60480.0,
-        60485.0,
+        60495.0,
         60525.0,
         60480.0
       ],
@@ -1620,22 +1626,29 @@
       ],
       [
         "12/23 22:05",
-        60510.0,
+        60500.0,
         60485.0,
         60510.0,
         60485.0
       ],
       [
-        "12/23 22:06",
+        "12/23 22:10",
+        60500.0,
+        60500.0,
         60510.0,
-        60510.0,
-        60510.0,
-        60510.0
+        60495.0
+      ],
+      [
+        "12/23 22:12",
+        60500.0,
+        60500.0,
+        60500.0,
+        60500.0
       ]
     ]
   },
   "gold": {
-    "price": 3615.3,
+    "price": 3612.6,
     "prev": 3615.8,
     "points": [
       [
@@ -2823,22 +2836,29 @@
       ],
       [
         "12/23 22:05",
-        3615.5,
+        3615.6,
         3615.7,
         3617.5,
         3614.9
       ],
       [
-        "12/23 22:08",
-        3615.3,
-        3615.3,
-        3615.3,
-        3615.3
+        "12/23 22:10",
+        3611.6,
+        3615.4,
+        3615.4,
+        3611.4
+      ],
+      [
+        "12/23 22:13",
+        3612.6,
+        3612.6,
+        3612.6,
+        3612.6
       ]
     ]
   },
   "fx": {
-    "price": 161.792,
+    "price": 161.795,
     "prev": 161.59
   },
   "topix": {
