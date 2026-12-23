@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:38:07.778526+09:00",
+  "updated": "2026-12-23T16:43:12.122997+09:00",
   "feeds": {
     "kabu": [
       {
@@ -88,7 +88,8 @@
       {
         "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
-        "date": "2026-12-23T01:55:30+00:00"
+        "date": "2026-12-23T01:55:30+00:00",
+        "body": "a15.txt"
       },
       {
         "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
@@ -137,7 +138,8 @@
       {
         "title": "「ウマ娘」サービス再開　予告通り2週間でAWSに移行",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
-        "date": "2026-12-23T05:33:00+00:00"
+        "date": "2026-12-23T05:33:00+00:00",
+        "body": "a24.txt"
       },
       {
         "title": "医師の個人情報が漏えい　日本専門医機構の委託先にサイバー攻撃　氏名や住所、パスワードなど流出の可能性",
@@ -206,76 +208,69 @@
     ],
     "gadget": [
       {
+        "title": "「ネギ抜き大盛り」もスムーズ。カウンター用翻訳機「ポケトーク X」がうどん屋さんを救う",
+        "link": "https://www.gizmodo.jp/article/2612-poketalk-x-counter-translator/",
+        "date": "2026-12-23T07:35:00+00:00"
+      },
+      {
         "title": "DAWの時代にあえて4トラック。カセットMTRをデジタルで再現",
         "link": "https://www.gizmodo.jp/article/2612-digital-cassette-mtr-4-track/",
         "date": "2026-12-23T06:00:00+00:00",
-        "body": "a36.txt"
+        "body": "a37.txt"
       },
       {
         "title": "iPhone裏に吸着。撮影からPC編集まで完結するドック兼SSDケース",
         "link": "https://www.gizmodo.jp/article/orico_magnetic-ssd-dock_iphone/",
         "date": "2026-12-23T06:00:00+00:00",
-        "body": "a37.txt"
+        "body": "a38.txt"
       },
       {
         "title": "「スペックの引き算」で見えた。4万2800円のCMF Phone 2 Proが「ちょうどいい」と思えた理由",
         "link": "https://www.gizmodo.jp/article/2612-lht-cmf-phone-2-pro-review-adq/",
-        "date": "2026-12-23T05:35:00+00:00",
-        "body": "a38.txt"
+        "date": "2026-12-23T05:35:00+00:00"
       },
       {
         "title": "問：Metaのスマートグラスでビデオ通話をすると、どうなる？ 答：顔が映ります",
         "link": "https://www.gizmodo.jp/article/2612-meta-ray-ban-display-hologram/",
         "date": "2026-12-23T05:00:00+00:00",
-        "body": "a39.txt"
+        "body": "a40.txt"
       },
       {
         "title": "Museがあなたのメルカリライフをサポート。商品検索も出品管理もお任せ",
         "link": "https://www.gizmodo.jp/article/2612-muse-mercari-support/",
-        "date": "2026-12-23T04:30:00+00:00",
-        "body": "a40.txt"
+        "date": "2026-12-23T04:30:00+00:00"
       },
       {
         "title": "NVIDIAが温室効果ガス削減の団体から脱退。理由は、もう達成したから",
         "link": "https://www.gizmodo.jp/article/2612-nvidia-leaves-sbti-after-meeting-emissions-goals-early/",
-        "date": "2026-12-23T04:00:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-23T04:00:00+00:00"
       },
       {
         "title": "ポッピィーのいる生活。家電を操作してくれるし、話し相手にもなってくれる",
         "link": "https://www.gizmodo.jp/article/2612-aladdin-x-home-hub-poppy/",
-        "date": "2026-12-23T03:30:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-23T03:30:00+00:00"
       },
       {
         "title": "GPSなしで誤差約2m。景色から現在地を割り出すMITの新技術",
         "link": "https://www.gizmodo.jp/article/2612-mit-meridian-gps-free-navigation/",
         "date": "2026-12-23T03:15:00+00:00",
-        "body": "a43.txt"
+        "body": "a44.txt"
       },
       {
         "title": "PS5に「大量のホコリを食べさせる、突き落とす、キンキンに冷やす」などの暴行。信頼性試験の内容が公開",
         "link": "https://www.gizmodo.jp/article/ps5-reliability-testing/",
-        "date": "2026-12-23T03:00:00+00:00",
-        "body": "a44.txt"
+        "date": "2026-12-23T03:00:00+00:00"
       },
       {
         "title": "もはや走る高級マンション。この豪華すぎるトラックで暮らしたい",
         "link": "https://www.gizmodo.jp/article/2612-brabus-big-boy-1200/",
         "date": "2026-12-23T02:35:00+00:00",
-        "body": "a45.txt"
+        "body": "a46.txt"
       },
       {
         "title": "Xmasプレゼントに。初めての楽器にふさわしいFender × Loogのコラボモデル",
         "link": "https://www.gizmodo.jp/article/fender_loog_childrens_guitar/",
-        "date": "2026-12-23T02:00:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "あの正方形スマホの後継機が発表。手のひらサイズの可能性は終わらないッ",
-        "link": "https://www.gizmodo.jp/article/ikko_mindone-2/",
-        "date": "2026-12-23T01:00:00+00:00",
-        "body": "a47.txt"
+        "date": "2026-12-23T02:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -448,7 +443,7 @@
     }
   },
   "index": {
-    "price": 60595.0,
+    "price": 60615.0,
     "prev": 60965.0,
     "points": [
       [
@@ -985,22 +980,29 @@
       ],
       [
         "12/23 16:25",
-        60595.0,
+        60570.0,
         60605.0,
         60615.0,
-        60595.0
+        60570.0
       ],
       [
-        "12/23 16:27",
-        60595.0,
-        60595.0,
-        60595.0,
-        60595.0
+        "12/23 16:30",
+        60615.0,
+        60590.0,
+        60620.0,
+        60590.0
+      ],
+      [
+        "12/23 16:32",
+        60615.0,
+        60615.0,
+        60615.0,
+        60615.0
       ]
     ]
   },
   "gold": {
-    "price": 3616.0,
+    "price": 3616.1,
     "prev": 3615.8,
     "points": [
       [
@@ -1565,22 +1567,29 @@
       ],
       [
         "12/23 16:25",
-        3616.0,
+        3615.0,
         3616.8,
         3617.2,
-        3615.5
+        3614.5
       ],
       [
-        "12/23 16:27",
+        "12/23 16:30",
         3616.0,
-        3616.0,
-        3616.0,
-        3616.0
+        3615.6,
+        3617.8,
+        3615.1
+      ],
+      [
+        "12/23 16:33",
+        3616.1,
+        3616.1,
+        3616.1,
+        3616.1
       ]
     ]
   },
   "fx": {
-    "price": 161.727,
+    "price": 161.712,
     "prev": 161.59
   },
   "topix": {
