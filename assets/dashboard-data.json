@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:28:08.842228+09:00",
+  "updated": "2026-12-24T08:33:08.537093+09:00",
   "feeds": {
     "kabu": [
       {
@@ -20,7 +20,8 @@
       {
         "title": "（まとめ）日経平均は816円安の60,196円で続落　米国での半導体輸出規制法案可決の影響で関連株を中心に売りが優勢 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RTUZ1QWdhczBaTWlTTnNWNGRYYkxQVnNxY2xNVFBuRDRrLW1QanJwejdxdGZrS1JVUDZJQ1R2NkRZV3lTWmNWRVRYZHJwaHNJbng2NNIBV0FVX3lxTFBNbDZPTEV3aWZfZFJQZGItTDR3b1UySHBGSFQyenZBXzV5TkZNNVFrN0RacEhDd0lmVm9ZZFBPUzZETWxWck1MaE1jOWVHWGlVdnBQdFQyQQ?oc=5",
-        "date": "2026-12-23T07:27:00+00:00"
+        "date": "2026-12-23T07:27:00+00:00",
+        "body": "a03.txt"
       },
       {
         "title": "日経平均株価、米株高や米中の貿易休戦延長が追い風（先読み株式相場） - 日本経済新聞",
@@ -29,9 +30,15 @@
         "body": "a04.txt"
       },
       {
+        "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
+        "date": "2026-12-23T23:15:00+00:00"
+      },
+      {
         "title": "シカゴ日本株先物概況・23日 日経平均先物は305円高の6万1095円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02aG5oMlNQdWxfNV9LeU9zMnphMzRLV0R3N2YyaUtMZkF0bFFHUTZwRkszcXlsX2F6VjJ0V1M2TFIxS1A2R0tvRWZpNzA5ODZaNDBYaEtHOURoel9BUXJBNWpTZ3VsNmJvZVBPWA?oc=5",
-        "date": "2026-12-23T22:46:18+00:00"
+        "date": "2026-12-23T22:46:18+00:00",
+        "body": "a06.txt"
       },
       {
         "title": "東証10時 日経平均は下げ渋り 押し目買い、キオクシアが高い - 日本経済新聞",
@@ -39,19 +46,14 @@
         "date": "2026-12-23T01:11:19+00:00"
       },
       {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月22日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jNDF5RUppVThDUWs5aVpTTUVIOHQ2amJPeWRWdXRicnRYMGcxa1hPM3NlUWFHVm1uM040NURtcTdRcTZwMlZSODhZX29uVG1tOG9vbzctTGRfd29meVdOUA?oc=5",
-        "date": "2026-12-21T23:32:16+00:00"
-      },
-      {
-        "title": "日経平均、11年ぶりの6月高値 年末もAI売りでアノマリー不発 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DSWs4bHRkQWdYZ25iSHpOd2tOSW5HcG1rak93ZUZsa0dnSVZKX1VSVEZGYzhRWnZ4YjkyM1VfMUMtcVI2eHVnamFKR29sbFc2YTZaa0xVamNKeHl6UXFLekNNUW00d21wX3UzUg?oc=5",
-        "date": "2026-12-23T05:37:16+00:00"
-      },
-      {
         "title": "日経平均株価は続落 終値は816円安の6万196円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQmFxZnZLd204VFhjbm1mVlJBVDJuUzViMGNtR1Fud2xQdTVPV1RsRDI5OExqRklhOEt0OTBySS1xaFcxdk1FQkttaUJzMHlHSl9ZMVJuaGtNWkpRRjNfVVlha0Z6NEs5dHVRTQ?oc=5",
         "date": "2026-12-23T00:05:44+00:00"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月22日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jNDF5RUppVThDUWs5aVpTTUVIOHQ2amJPeWRWdXRicnRYMGcxa1hPM3NlUWFHVm1uM040NURtcTdRcTZwMlZSODhZX29uVG1tOG9vbzctTGRfd29meVdOUA?oc=5",
+        "date": "2026-12-21T23:32:16+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -60,156 +62,143 @@
         "body": "a10.txt"
       },
       {
-        "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
-        "date": "2026-12-23T23:15:00+00:00"
+        "title": "(NEXT FUNDS)日経225連動型上場投信【1321】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83enVvUEFmamhtZHBSbkZoVC0xanlsQUp3NW5TRzJITTJucFRVVWZJOWE1T293TGt5ekMtcWh2YWw4c3NaVnRoYk9USFotcmZVVWc?oc=5",
+        "date": "2026-12-23T16:43:14+00:00"
       }
     ],
     "ai": [
       {
+        "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
+        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+        "date": "2026-12-23T23:00:00+00:00"
+      },
+      {
+        "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
+        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+        "date": "2026-12-23T23:00:00+00:00",
+        "body": "a13.txt"
+      },
+      {
         "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
         "link": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
-        "date": "2026-12-23T22:00:00+00:00",
-        "body": "a12.txt"
+        "date": "2026-12-23T22:00:00+00:00"
       },
       {
         "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
         "link": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
         "date": "2026-12-23T22:00:00+00:00",
-        "body": "a13.txt"
+        "body": "a15.txt"
       },
       {
         "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
         "link": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
-        "date": "2026-12-23T22:00:00+00:00",
-        "body": "a14.txt"
+        "date": "2026-12-23T22:00:00+00:00"
       },
       {
         "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
-        "date": "2026-12-23T09:22:23+00:00",
-        "body": "a15.txt"
+        "date": "2026-12-23T09:22:23+00:00"
       },
       {
         "title": "人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
         "link": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
         "date": "2026-12-23T08:50:00+00:00",
-        "body": "a16.txt"
+        "body": "a18.txt"
       },
       {
         "title": "個人向けAI「Muse」、日本では何に使われている？　上位3つの用途は",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
-        "date": "2026-12-23T07:33:44+00:00",
-        "body": "a17.txt"
+        "date": "2026-12-23T07:33:44+00:00"
       },
       {
         "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
-        "date": "2026-12-23T07:23:43+00:00",
-        "body": "a18.txt"
+        "date": "2026-12-23T07:23:43+00:00"
       },
       {
         "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
-        "date": "2026-12-23T07:19:01+00:00",
-        "body": "a19.txt"
+        "date": "2026-12-23T07:19:01+00:00"
       },
       {
         "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-        "date": "2026-12-23T02:16:25+00:00",
-        "body": "a20.txt"
+        "date": "2026-12-23T02:16:25+00:00"
       },
       {
         "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
         "date": "2026-12-23T01:55:30+00:00",
-        "body": "a21.txt"
-      },
-      {
-        "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
-        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
-        "date": "2026-12-23T00:00:00+00:00",
-        "body": "a22.txt"
-      },
-      {
-        "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
-        "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
-        "date": "2026-12-23T00:00:00+00:00",
         "body": "a23.txt"
       }
     ],
     "it": [
       {
+        "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり",
+        "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+        "date": "2026-12-23T23:00:00+00:00",
+        "body": "a24.txt"
+      },
+      {
+        "title": "“生成AIで資料作成”……で大失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+        "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
+        "date": "2026-12-23T23:00:00+00:00"
+      },
+      {
         "title": "ケンタッキー、最大1745万人分の会員情報流出か　外部データ分析サービスに不正アクセス",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
         "date": "2026-12-23T22:43:19+00:00",
-        "body": "a24.txt"
+        "body": "a26.txt"
       },
       {
         "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい　課金履歴など",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
         "date": "2026-12-23T22:26:15+00:00",
-        "body": "a25.txt"
+        "body": "a27.txt"
       },
       {
         "title": "SpaceX、ウクライナでのStarlink利用制限を認める　契約外の軍事利用が理由",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
         "date": "2026-12-23T22:18:36+00:00",
-        "body": "a26.txt"
+        "body": "a28.txt"
       },
       {
         "title": "「ウマ娘」サービス再開　予告通り2週間でAWSに移行",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
-        "date": "2026-12-23T05:33:00+00:00",
-        "body": "a27.txt"
+        "date": "2026-12-23T05:33:00+00:00"
       },
       {
         "title": "医師の個人情報が漏えい　日本専門医機構の委託先にサイバー攻撃　氏名や住所、パスワードなど流出の可能性",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004333/",
-        "date": "2026-12-23T05:26:44+00:00",
-        "body": "a28.txt"
+        "date": "2026-12-23T05:26:44+00:00"
       },
       {
         "title": "みずほも「iOS 18未満」の対応終了へ　不正送金対策、3メガそろって「iOS更新」求める",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
-        "date": "2026-12-23T05:16:15+00:00",
-        "body": "a29.txt"
+        "date": "2026-12-23T05:16:15+00:00"
       },
       {
         "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
         "date": "2026-12-23T02:16:25+00:00",
-        "body": "a30.txt"
+        "body": "a32.txt"
       },
       {
         "title": "「不正アクセス受けた」企業13.2％　2年で4ポイントの急増　対策は「ソフト導入」",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
-        "date": "2026-12-23T01:55:26+00:00",
-        "body": "a31.txt"
+        "date": "2026-12-23T01:55:26+00:00"
       },
       {
         "title": "ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
-        "date": "2026-12-22T23:42:04+00:00",
-        "body": "a32.txt"
+        "date": "2026-12-22T23:42:04+00:00"
       },
       {
         "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
         "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
         "date": "2026-12-22T23:39:45+00:00",
-        "body": "a33.txt"
-      },
-      {
-        "title": "”こっそり持ち込みAI”のリスク　漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
-        "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
-        "date": "2026-12-22T23:00:00+00:00",
-        "body": "a34.txt"
-      },
-      {
-        "title": "NHK ONEに不正アクセス、個人情報1871件流出　パスワードが不正に再設定される",
-        "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
-        "date": "2026-12-22T22:58:03+00:00"
+        "body": "a35.txt"
       }
     ],
     "gadget": [
@@ -273,7 +262,8 @@
       {
         "title": "「寝ながらモード」ありがたい。この布団乾燥機、寝ているときも布団をポカポカにしてくれます",
         "link": "https://www.gizmodo.jp/article/2612-iris-futon-dryer-kararie-twin/",
-        "date": "2026-12-23T09:00:00+00:00"
+        "date": "2026-12-23T09:00:00+00:00",
+        "body": "a46.txt"
       },
       {
         "title": "木材をプラスチックみたいに加工→ナイロンより強くなった",
@@ -331,8 +321,8 @@
     ]
   },
   "weather": {
-    "temp": 8.6,
-    "code": 0,
+    "temp": 8.8,
+    "code": 1,
     "max": 14.8,
     "min": 7.1,
     "hours": [
@@ -499,7 +489,7 @@
       [
         "12/23 08:30",
         60860.0,
-        60880.0,
+        60885.0,
         60895.0,
         60840.0
       ],
@@ -520,7 +510,7 @@
       [
         "12/23 08:45",
         60905.0,
-        60875.0,
+        60885.0,
         60930.0,
         60805.0
       ],
@@ -541,7 +531,7 @@
       [
         "12/23 09:00",
         60860.0,
-        60870.0,
+        60875.0,
         60930.0,
         60790.0
       ],
@@ -576,7 +566,7 @@
       [
         "12/23 09:25",
         61020.0,
-        60935.0,
+        60960.0,
         61020.0,
         60895.0
       ],
@@ -611,7 +601,7 @@
       [
         "12/23 09:50",
         60840.0,
-        60835.0,
+        60840.0,
         60860.0,
         60815.0
       ],
@@ -723,14 +713,14 @@
       [
         "12/23 11:10",
         60560.0,
-        60560.0,
+        60555.0,
         60585.0,
         60545.0
       ],
       [
         "12/23 11:15",
         60555.0,
-        60615.0,
+        60610.0,
         60615.0,
         60545.0
       ],
@@ -765,7 +755,7 @@
       [
         "12/23 11:40",
         60500.0,
-        60510.0,
+        60505.0,
         60540.0,
         60500.0
       ],
@@ -786,7 +776,7 @@
       [
         "12/23 11:55",
         60460.0,
-        60500.0,
+        60485.0,
         60505.0,
         60460.0
       ],
@@ -827,7 +817,7 @@
       ],
       [
         "12/23 12:25",
-        60355.0,
+        60360.0,
         60420.0,
         60420.0,
         60345.0
@@ -1038,7 +1028,7 @@
       [
         "12/23 15:00",
         60375.0,
-        60310.0,
+        60305.0,
         60380.0,
         60305.0
       ],
@@ -1080,7 +1070,7 @@
       [
         "12/23 15:30",
         60300.0,
-        60350.0,
+        60345.0,
         60350.0,
         60280.0
       ],
@@ -1122,7 +1112,7 @@
       [
         "12/23 16:00",
         60415.0,
-        60355.0,
+        60350.0,
         60415.0,
         60340.0
       ],
@@ -1206,7 +1196,7 @@
       [
         "12/23 17:00",
         60525.0,
-        60650.0,
+        60670.0,
         60670.0,
         60525.0
       ],
@@ -1549,7 +1539,7 @@
       [
         "12/23 21:05",
         60480.0,
-        60485.0,
+        60495.0,
         60525.0,
         60480.0
       ],
@@ -1752,7 +1742,7 @@
       [
         "12/23 23:30",
         60340.0,
-        60345.0,
+        60330.0,
         60380.0,
         60265.0
       ],
@@ -1864,7 +1854,7 @@
       [
         "12/24 00:50",
         60435.0,
-        60440.0,
+        60435.0,
         60465.0,
         60415.0
       ],
@@ -2200,7 +2190,7 @@
       [
         "12/24 04:50",
         60775.0,
-        60775.0,
+        60770.0,
         60785.0,
         60770.0
       ],
@@ -2270,7 +2260,7 @@
       [
         "12/24 05:40",
         60865.0,
-        60895.0,
+        60900.0,
         60900.0,
         60865.0
       ],
@@ -2284,14 +2274,14 @@
       [
         "12/24 05:50",
         61030.0,
-        60930.0,
+        60920.0,
         61055.0,
         60895.0
       ],
       [
         "12/24 05:55",
         61065.0,
-        61030.0,
+        61025.0,
         61155.0,
         61010.0
       ],
@@ -2333,7 +2323,7 @@
       [
         "12/24 06:25",
         61075.0,
-        61070.0,
+        61075.0,
         61090.0,
         61070.0
       ],
@@ -2368,7 +2358,7 @@
       [
         "12/24 06:55",
         61150.0,
-        61120.0,
+        61115.0,
         61230.0,
         61110.0
       ],
@@ -2395,13 +2385,20 @@
       ],
       [
         "12/24 08:15",
-        61315.0,
+        61285.0,
         61300.0,
         61325.0,
-        61290.0
+        61285.0
       ],
       [
-        "12/24 08:17",
+        "12/24 08:20",
+        61315.0,
+        61300.0,
+        61315.0,
+        61300.0
+      ],
+      [
+        "12/24 08:21",
         61315.0,
         61315.0,
         61315.0,
@@ -2410,7 +2407,7 @@
     ]
   },
   "gold": {
-    "price": 3642.2,
+    "price": 3641.9,
     "prev": 3615.8,
     "points": [
       [
@@ -4368,22 +4365,29 @@
       ],
       [
         "12/24 08:15",
-        3642.9,
+        3643.2,
         3643.4,
         3643.7,
         3641.9
       ],
       [
-        "12/24 08:18",
-        3642.2,
-        3642.2,
-        3642.2,
-        3642.2
+        "12/24 08:20",
+        3642.6,
+        3642.9,
+        3642.9,
+        3641.0
+      ],
+      [
+        "12/24 08:23",
+        3641.9,
+        3641.9,
+        3641.9,
+        3641.9
       ]
     ]
   },
   "fx": {
-    "price": 161.819,
+    "price": 161.815,
     "prev": 161.59
   },
   "topix": {
