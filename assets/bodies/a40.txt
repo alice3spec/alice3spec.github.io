@@ -1,48 +1,32 @@
-薄さ5.3mm、重さ130g。タッチパッド付きの折りたたみキーボード、モバイル極まってる
+あの正方形スマホの後継機が発表。手のひらサイズの可能性は終わらないッ
 
-Dec 23,2026 08:00 3,224
+Dec 23,2026 10:00
 
-三浦一紀 ( GIZMODOライター )
+ヤマダユウス型 ( GIZMODOライター )
 
-Image: GREEN FUNDING
+Image: X
 
-薄くて軽いって、やっぱり正義。
+このサイズからしか得られない"良さ"、あるよね。
 
-折りたたみスマートフォンの出現、特にiPhone Duoが発売されてから、注目されている折りたたみキーボード。折りたたみスマホと折りたたみキーボードで、どこでもオフィスが手軽に構築できるのは、やっぱり魅力的です。
+スマホといえば縦長。その常識をぶち壊してくれた正方形Androidスマホ「iKKO MindOne」の後継機がアナウンスされました。
 
-そこで重要になるのが、キーボードの選択。僕もいくつか折りたたみキーボードを持っていて、使い分けていますが、またひとつ気になるキーボードが出てきました。
+## 気になる数々のディテール
 
-Advertisement
+その名は「iKKO MindOne II」。
 
-Mospaceの「JDC-F07」です。
+> 🔥 5G Small Phone is here…!! First look at the iKKO MindOne II — next-gen card-sized phone! We’ll let you guess the rest of the upgrades in the comments, so here’s your first big hint: 5G is FINALLY here, powered by this year’s latest chipset! 🚀 To our MindOne community ❤️ — This upgrade exists because of you. We heard every piece of feedback, and for the things that couldn’t be fixed by software alone, we built them straight into the hardware. We’ll keep supporting MindOne, AND yes, there will be a dedicated upgrade policy just for existing owners! 🙌 To everyone who’s been waiting for a 5G small phone: we’re here. 🎉 Drop your boldest guesses below! 👇 #ikko #mindone #smartphone #phone #miniphone
+>
+> — iKKO (@ikkotech) December 20, 2026
 
-## この薄さ、ほんとうなのか
+ポストアクティビティを見ると「後継機が出るの!?」「5Gキタ」「カメラ横の丸いのなに？」などなど、色んな意味で驚きのリアクションが。こういうトガったモデルで後継機が出るのって珍しいですよね。
 
-Image: GREEN FUNDING
+色々な進化ポイントがあるようですが、ポストでは5G通信とSoCのアップデートが明かされています。「今年最新のチップセット」を積んでるとのことで、Dimensity 7000〜8000番台あたりでしょうか。従来モデルは4G専用のMediaTek Helio G99でした。
 
-このキーボード、US配列の折りたたみキーボードなんですが、とにかく薄い。広げたときの薄さ、5.3mmです。ということは、折りたたんでも1cmちょっと。めちゃくちゃ薄いんですよ。
+他にもユーザーからのフィードバックを参考にし、ソフトウェアで解決できなかった点はハードウェアに組み込んでいるとも。特にフリップカメラの部分、カメラが筐体に食い込んでるようにも見えますが、薄型のための狙った設計？
 
-そして、重量も130gと軽量。持ち運ぶことを前提にして考えるなら、この薄さと軽さは魅力的すぎます。
+従来モデルと同様に、質感も良さげですね。iKKOのXをフォローして、リリースや価格の情報を座して待つとしましょう。今回もクラファンになる可能性もありますね。
 
-Image: GREEN FUNDING
-
-しかも、右側にはタッチパッドを搭載。それほど大きくはありませんが、ちょっとしたカーソル操作やタッチジェスチャーならお手のもの。
-
-65キー仕様なので、一般的なキーボードとほぼ同じキーが配置されています。ただし、キーピッチはちょっと狭め。ここはモバイル用と割り切りましょう。
-
-対応しているのは、iOS、Android、Windows。3台まで接続できて、切り替えて使用できます。
-
-個人的には、タッチパッドをなくしたフルキーピッチでこのサイズ感を実現してくれたらなあと。スマホやタブレットなら、画面のタッチ操作と併用できるので、タッチパッドはマストではないと思うので。
-
-## 6,480円からクラファン中
-
-Image: GREEN FUNDING
-
-このキーボード、現在GREEN FUNDINGでクラウドファンディング中。超早割なら6,480円から支援できます。すでに目標額は達成されているので、おそらく製品化されるはず。
-
-スマホやタブレットで、ちょこっと作業をしたい。そんなときにちょうどいキーボードではないでしょうか。うーん、この薄さと軽さ、体験してみたいな。
-
-Source: GREEN FUNDING
+Source: X
 
 Advertisement
 
