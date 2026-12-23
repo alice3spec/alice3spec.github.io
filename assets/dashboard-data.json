@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:33:10.166793+09:00",
+  "updated": "2026-12-23T10:38:07.613086+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,65 +9,67 @@
         "body": "a00.txt"
       },
       {
-        "title": "日経平均、400円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2V1bjNhMHJKd01DM1hoYklVeVJadkF6dnI2SVpyY3VvVVVlWE1PLTQ5ZV9KeWlWV3hFVjBwSkRHblVWQVpua2JacUVEN0xpc21SZ1g4ZF9WcDYxWWg0dnRwTVVodGdKdGR6blBhZUxrOWRpajJBZUcxYkJVSlNwUm5VWlZycW8?oc=5",
-        "date": "2026-12-23T01:29:40+00:00"
+        "title": "日経平均、500円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHJXMjN5MEc5Q0J6XzRkaVEzWnF3TXdnQVc4dGRjVENtVjRaZmRqMkdGTG1JMWVxc2xJQWVnOE1UQ1BkTU5WaGJLMmd6cDZmbHFjZHRyOXlQSHFkM1M5UHF6djVDdXlvanpHQ0ZOYlpfLVBnckw3aHFVWmtJM0NZOHcyaXpGQnM?oc=5",
+        "date": "2026-12-23T01:33:37+00:00"
       },
       {
         "title": "東証10時 日経平均は下げ渋り 押し目買い、キオクシアが高い - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KSElqd2Z6SGNGSUZWRXVIb05FQnFWUkZUeHZvT1FudWdsMlBCYkxuS2RzdkFaV0oyaDNSQk96aW1CYW5wbXk4dFBya0hyZGpDU1NFemp1VXhiV2oxaXYwODhVeEcwR1QzUG1zeA?oc=5",
-        "date": "2026-12-23T01:11:19+00:00"
+        "date": "2026-12-23T01:11:19+00:00",
+        "body": "a02.txt"
+      },
+      {
+        "title": "日経平均、400円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2V1bjNhMHJKd01DM1hoYklVeVJadkF6dnI2SVpyY3VvVVVlWE1PLTQ5ZV9KeWlWV3hFVjBwSkRHblVWQVpua2JacUVEN0xpc21SZ1g4ZF9WcDYxWWg0dnRwTVVodGdKdGR6blBhZUxrOWRpajJBZUcxYkJVSlNwUm5VWlZycW8?oc=5",
+        "date": "2026-12-23T01:29:40+00:00",
+        "body": "a03.txt"
       },
       {
         "title": "明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rUEJEc2tzdjVhbWFFRFhfQkxzcGpxN1pBY2s3NkhhZDF5SVdmRUE1UFU5WFdUREVveU9OSGZZb3pwOHhEMnppNmV2WUdDUzJsNGRrNzdLUHNEa3ozcVBMcw?oc=5",
         "date": "2026-12-22T08:30:00+00:00",
-        "body": "a03.txt"
+        "body": "a04.txt"
       },
       {
         "title": "【日本株】2027年も「1月効果」は期待できるか？ - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xSlJwZmZJZkVSSzlOcW5ycTFuYW9nRXJRTE44b2dJSFllQWtVTzdaLVhNV1JuNDhvcURxWG9tdlhZU0JoMjZVWUV1cnJoanlVYzdvLdIBV0FVX3lxTE9QaGY5OFUwQl9USjF1Umo3Tm9WVVVOOGh4RGxNTE5RcFIxZlo4SjVTOVN3VTEtZzk2cTlib1lkekhiY0RaY0l4Y1ozMjhqZW5tMWpDSkl5OA?oc=5",
         "date": "2026-12-21T07:15:00+00:00",
-        "body": "a04.txt"
+        "body": "a05.txt"
       },
       {
         "title": "日経平均は続落もＴＯＰＩＸプラス転換＝２３日寄り付き(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWm44Tk1KNWFnR0hENGI4ZzI5RC1nQmRjMVJVdlNHc3hMeWZBbWN4emRTZlNOQzhYRVdkcU82NWNrejZDMklickVUcE9sQ21MUzRuTUlZaHg4bW14REtUUVBrS09tVHc5ZGpZTXJyV1pFakRMS3U4YUZyVUM0dHhEaW0tZ3M4cnc?oc=5",
-        "date": "2026-12-23T00:14:43+00:00"
+        "date": "2026-12-23T00:14:43+00:00",
+        "body": "a06.txt"
       },
       {
         "title": "日経平均株価、下げ幅一時300円超 米ハイテク株安で売り先行 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQmFxZnZLd204VFhjbm1mVlJBVDJuUzViMGNtR1Fud2xQdTVPV1RsRDI5OExqRklhOEt0OTBySS1xaFcxdk1FQkttaUJzMHlHSl9ZMVJuaGtNWkpRRjNfVVlha0Z6NEs5dHVRTQ?oc=5",
         "date": "2026-12-23T00:05:44+00:00",
-        "body": "a06.txt"
+        "body": "a07.txt"
       },
       {
         "title": "２３日の東京株式市場見通し＝ＴＯＰＩＸ優位の展開か(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX3BDNG4tVG83Q2J4VzFkWnB2ak81WUoxMndmTFZQdXh6YU5Dc3VVRlBZbHRnNDRvZ0xnN3FwUjRieHVHS3cxMWxtM2VwaWxVTGRVblI1SUx3U0JhTXZzYW1PdWxvWmF0WWNTTnhiSEZqNUo3RkdNZzlwUG44cFhIV29pQjNTdWc?oc=5",
         "date": "2026-12-22T22:46:29+00:00",
-        "body": "a07.txt"
+        "body": "a08.txt"
       },
       {
         "title": "タムロン急落 ソニーが買収提案撤回（22日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QU25xUkprU0tjWkZsWG1FdzZ1bURUWTBIWVBqVGJYbTA3N2lYS2Jja0hkMl9hckhOUVBQZzZ4eHFQRVg5SjBjT28xQmVJSERVY18tVk52VFNwUWpWdS1oZkQ4OGlBdTRXdzNDeg?oc=5",
-        "date": "2026-12-22T07:30:31+00:00",
-        "body": "a08.txt"
+        "date": "2026-12-22T07:30:31+00:00"
       },
       {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月22日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jNDF5RUppVThDUWs5aVpTTUVIOHQ2amJPeWRWdXRicnRYMGcxa1hPM3NlUWFHVm1uM040NURtcTdRcTZwMlZSODhZX29uVG1tOG9vbzctTGRfd29meVdOUA?oc=5",
-        "date": "2026-12-21T23:32:16+00:00"
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-23T01:02:19+00:00"
       },
       {
         "title": "（朝）米国市場は3指数揃って下落　半導体輸出規制を強化する法案が可決され関連株を中心に売りが優勢の展開 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGSWtRd1RIMU9Sck1sZmk2ODB4azlYNzZlbjBfbF9lNy1oQmp3SHBUa2FhbU5rSjVfMHR0aHZGVjhOeE45dDZQWHFxVnBpOHJHOWM2b9IBV0FVX3lxTE9WTlQ3ODZ5dkx5LTZCaGkzR0l5MkQtX3c4aUgxdy1jUXVOMFpCNE55VkFLNWdHYzdwZ3Z2QTR6eWdzRVJISVBTTHNBZTVZNWhRTjgwbkxMQQ?oc=5",
         "date": "2026-12-22T23:05:00+00:00",
-        "body": "a10.txt"
-      },
-      {
-        "title": "東証寄り付き 日経平均は続落 一時300円安、米ハイテク株安が重荷 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0OFNLdm1mYmlTNU1FdVdIVjhNam5LSXk1M0pWVXh3ZXZpOGZucFdRUm1hTXU2ODNOTHY1LUR3UHJ0Vnl3U0l2UkVVWk1weVB3d2JaWWhCQjBIN0VPdXQtcURzNlYwVzYwWlF2NQ?oc=5",
-        "date": "2026-12-23T00:25:12+00:00"
+        "body": "a11.txt"
       }
     ],
     "ai": [
@@ -222,7 +224,8 @@
       {
         "title": "あの正方形スマホの後継機が発表。手のひらサイズの可能性は終わらないッ",
         "link": "https://www.gizmodo.jp/article/ikko_mindone-2/",
-        "date": "2026-12-23T01:00:00+00:00"
+        "date": "2026-12-23T01:00:00+00:00",
+        "body": "a36.txt"
       },
       {
         "title": "薄さ5.3mm、重さ130g。タッチパッド付きの折りたたみキーボード、モバイル極まってる",
@@ -459,7 +462,7 @@
     }
   },
   "index": {
-    "price": 60860.0,
+    "price": 60750.0,
     "prev": 60965.0,
     "points": [
       [
@@ -666,16 +669,23 @@
         60860.0
       ],
       [
-        "12/23 10:20",
-        60860.0,
-        60860.0,
-        60860.0,
-        60860.0
+        "12/23 10:25",
+        60750.0,
+        60785.0,
+        60785.0,
+        60750.0
+      ],
+      [
+        "12/23 10:27",
+        60750.0,
+        60750.0,
+        60750.0,
+        60750.0
       ]
     ]
   },
   "gold": {
-    "price": 3615.8,
+    "price": 3615.4,
     "prev": 3615.8,
     "points": [
       [
@@ -876,22 +886,29 @@
       ],
       [
         "12/23 10:20",
-        3614.4,
+        3613.7,
         3616.6,
         3616.7,
-        3614.2
+        3613.4
       ],
       [
-        "12/23 10:23",
-        3615.8,
-        3615.8,
-        3615.8,
-        3615.8
+        "12/23 10:25",
+        3614.3,
+        3614.2,
+        3615.7,
+        3613.9
+      ],
+      [
+        "12/23 10:28",
+        3615.4,
+        3615.4,
+        3615.4,
+        3615.4
       ]
     ]
   },
   "fx": {
-    "price": 161.644,
+    "price": 161.656,
     "prev": 161.59
   },
   "topix": {
