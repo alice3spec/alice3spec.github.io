@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:33:12.046503+09:00",
+  "updated": "2026-12-24T04:38:12.651994+09:00",
   "feeds": {
     "kabu": [
       {
@@ -33,14 +33,15 @@
         "body": "a04.txt"
       },
       {
+        "title": "アドバンテスト続落、米NVIDIA株の下落が波及（23日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XVUxZWmd6S29aaTBvdTNTcmRNX3YxWVpLRmRoWWZ0TGkzM0Q2dEpfLUR3UlJNXzRZY2xKejNVV3VMSlJ6UnoyX0RHRHBmWEV0Y29IWHhwLVZRWWhXRk9maU1QSDVTdzMtc2YxZw?oc=5",
+        "date": "2026-12-23T07:30:00+00:00",
+        "body": "a05.txt"
+      },
+      {
         "title": "日経平均、11年ぶりの6月高値 年末もAI売りでアノマリー不発 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DSWs4bHRkQWdYZ25iSHpOd2tOSW5HcG1rak93ZUZsa0dnSVZKX1VSVEZGYzhRWnZ4YjkyM1VfMUMtcVI2eHVnamFKR29sbFc2YTZaa0xVamNKeHl6UXFLekNNUW00d21wX3UzUg?oc=5",
         "date": "2026-12-23T05:37:16+00:00"
-      },
-      {
-        "title": "アドバンテスト続落、米NVIDIA株の下落が波及（23日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XVUxZWmd6S29aaTBvdTNTcmRNX3YxWVpLRmRoWWZ0TGkzM0Q2dEpfLUR3UlJNXzRZY2xKejNVV3VMSlJ6UnoyX0RHRHBmWEV0Y29IWHhwLVZRWWhXRk9maU1QSDVTdzMtc2YxZw?oc=5",
-        "date": "2026-12-23T07:30:00+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す - 株探",
@@ -49,14 +50,15 @@
         "body": "a07.txt"
       },
       {
-        "title": "米ハイテク安が波及、日経平均-1.10%【今日の市場はどう動いた？】 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZW41Wjd3NkQ2Mm9BaWxGS0Vza1Nzcm5mdXBtRHZWUnlnZ09McUxueGVuRmtKbmFhY3hOTDB1V2JfSlhCSDBhb0xzSFJnckpkTVFQTDZGVEJ0UGZoZnJ0ZmhCUVA?oc=5",
-        "date": "2026-12-23T03:10:10+00:00"
-      },
-      {
         "title": "日経平均、816円97銭安の6万0196円63銭で終了＝東京株式（時事通信） - Yahoo!ニュース",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SczZ0aG5ubGs5c0lodGN2aFEtbWVfZ1NFVGs0eDhYZndLOGRjeTNsTDhHd3JQY3M3d29mbWctZmlGU2lvTS1DZllfV1RnaFpYZFBqeHUxbjJlYWNEYzBDTGRLU1lWUy1ncEpoU1prTjN1R20yTFI2b2RfNWNzMWM?oc=5",
         "date": "2026-12-23T07:00:26+00:00"
+      },
+      {
+        "title": "米ハイテク安が波及、日経平均-1.10%【今日の市場はどう動いた？】 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZW41Wjd3NkQ2Mm9BaWxGS0Vza1Nzcm5mdXBtRHZWUnlnZ09McUxueGVuRmtKbmFhY3hOTDB1V2JfSlhCSDBhb0xzSFJnckpkTVFQTDZGVEJ0UGZoZnJ0ZmhCUVA?oc=5",
+        "date": "2026-12-23T03:10:10+00:00",
+        "body": "a09.txt"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -464,7 +466,7 @@
     }
   },
   "index": {
-    "price": 60730.0,
+    "price": 60745.0,
     "prev": 60965.0,
     "points": [
       [
@@ -2176,16 +2178,23 @@
         60730.0
       ],
       [
-        "12/24 04:22",
-        60730.0,
-        60730.0,
-        60730.0,
-        60730.0
+        "12/24 04:25",
+        60745.0,
+        60735.0,
+        60745.0,
+        60735.0
+      ],
+      [
+        "12/24 04:26",
+        60745.0,
+        60745.0,
+        60745.0,
+        60745.0
       ]
     ]
   },
   "gold": {
-    "price": 3620.9,
+    "price": 3620.4,
     "prev": 3615.8,
     "points": [
       [
@@ -3898,26 +3907,33 @@
       ],
       [
         "12/24 04:20",
-        3621.1,
+        3620.9,
         3621.4,
         3621.9,
         3620.5
       ],
       [
-        "12/24 04:23",
-        3620.9,
-        3620.9,
-        3620.9,
-        3620.9
+        "12/24 04:25",
+        3621.8,
+        3621.1,
+        3621.8,
+        3620.1
+      ],
+      [
+        "12/24 04:28",
+        3620.4,
+        3620.4,
+        3620.4,
+        3620.4
       ]
     ]
   },
   "fx": {
-    "price": 161.83,
+    "price": 161.822,
     "prev": 161.59
   },
   "topix": {
-    "price": 156.04,
+    "price": 155.9,
     "prev": 150.35
   },
   "ver": "v62"
