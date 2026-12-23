@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T11:53:08.643518+09:00",
+  "updated": "2026-12-23T11:58:13.317536+09:00",
   "feeds": {
     "kabu": [
       {
@@ -11,12 +11,14 @@
       {
         "title": "日経平均、671円63銭安の6万0341円97銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOVNzS1pndGVEX3E1RERiOHowRUpMSzFrMnJWTUhYZ2JjU1J5am8wNW8wSjJqVkJrd0FMUktpbXJyNU16UEF5NWRLSjlNSkc1dWdlU2tZejVlTk9Tdi01VGZlTkFuUmQzN0xXbnpFR1ItUEs1ZEY1eTNoeXVaOFRfVk1ZczR0d28?oc=5",
-        "date": "2026-12-23T02:32:30+00:00"
+        "date": "2026-12-23T02:32:30+00:00",
+        "body": "a01.txt"
       },
       {
         "title": "日経平均株価、午前671円安 米国の半導体輸出規制を懸念 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xcTAwQjl1SkFOcHIwcWVVZDhVbzZaRTBqeE9vTkxvdVlQYTVsVDFPZTJUZm5jRkpsc0NnY05CcGlaYUFxUFN2TnE3N19qM0hZbU5CQXlKemZYUTU3YkhLazVvSGN6YXZuT0xzaw?oc=5",
-        "date": "2026-12-23T02:41:35+00:00"
+        "date": "2026-12-23T02:41:35+00:00",
+        "body": "a02.txt"
       },
       {
         "title": "明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す - 株探",
@@ -26,7 +28,8 @@
       {
         "title": "（まとめ）日経平均は425円安の61,013円で反落　半導体関連銘柄を中心に売り - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxUE1aejcxVnRNemRpZURJLXMzSmRPUDNzTEVCXzk2ZlJycktlZ1loQmNaU2s1TzVqcjJzWHBPTF93T1VCemw5ck1tVWljbGV0NHRhZtIBV0FVX3lxTE83dnpKTk9XUllTX0haNDJxOUxjRFFXNGhqQlB0TjdwNi1kcVRfUEc3SWtTa2VUdXFhenRzaHNnQXhSV29yZG1WY1VKTXRJRllPcHFiNVlURQ?oc=5",
-        "date": "2026-12-22T07:25:00+00:00"
+        "date": "2026-12-22T07:25:00+00:00",
+        "body": "a04.txt"
       },
       {
         "title": "東証10時 日経平均は下げ渋り 押し目買い、キオクシアが高い - 日本経済新聞",
@@ -45,25 +48,25 @@
         "date": "2026-12-22T07:30:31+00:00"
       },
       {
-        "title": "日経平均終値425円安 売り限定的、底入れサインで年明け上値期待 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GTzlaR0pwRDNFcHJtNHdvU1dhRXVYaXd5MkdoT0tsWWh5LXYyUUVDZGtNOS04aGFtbWlWN0RVOTAwM01iT2c3WDZtamR4LVRKdEZUeWpRR3k1YWFjMS0zQ2wwX2l3Ymx2MzZPUw?oc=5",
-        "date": "2026-12-22T02:59:02+00:00"
-      },
-      {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月22日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jNDF5RUppVThDUWs5aVpTTUVIOHQ2amJPeWRWdXRicnRYMGcxa1hPM3NlUWFHVm1uM040NURtcTdRcTZwMlZSODhZX29uVG1tOG9vbzctTGRfd29meVdOUA?oc=5",
         "date": "2026-12-21T23:32:16+00:00"
       },
       {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-23T01:14:20+00:00",
-        "body": "a10.txt"
+        "title": "日経平均株価、2027年は「未辛抱」 AI相場とアンラッキー7に注意 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WS01vY1RfRml2a1R4bkFRWkVKb05ndnVXTTA5SkJTQ1d2VzZzZmU3Z0lsYVdIcGM2bnlkdGY5M2RMekYzcjZibHNvYWJfZjNnUjZkcVpKeFNIb2Q1NDJZSzNRalp4ajVhc1lXYg?oc=5",
+        "date": "2026-12-21T23:43:01+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-22T23:17:56+00:00"
+        "title": "日経平均、600円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTmdmWFQxODVrUGpjVWxoWWFUSlozYjZIMWR3S1JEYnozTFBOdVdzMElJNlZFOFc3WFVaZDlZUHNHeV9oMTh2TUFSMFJhWUhXT291RUF5T1dKdFVFenF0X1FLZ1lhX0w4SUxBV2pRRnlEZk9xXy1aS3FkNEFCejNsN2U3ekFKcWc?oc=5",
+        "date": "2026-12-23T01:37:36+00:00"
+      },
+      {
+        "title": "（朝）米国市場は3指数揃って下落　半導体輸出規制を強化する法案が可決され関連株を中心に売りが優勢の展開 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGSWtRd1RIMU9Sck1sZmk2ODB4azlYNzZlbjBfbF9lNy1oQmp3SHBUa2FhbU5rSjVfMHR0aHZGVjhOeE45dDZQWHFxVnBpOHJHOWM2b9IBV0FVX3lxTE9WTlQ3ODZ5dkx5LTZCaGkzR0l5MkQtX3c4aUgxdy1jUXVOMFpCNE55VkFLNWdHYzdwZ3Z2QTR6eWdzRVJISVBTTHNBZTVZNWhRTjgwbkxMQQ?oc=5",
+        "date": "2026-12-22T23:05:00+00:00",
+        "body": "a11.txt"
       }
     ],
     "ai": [
@@ -128,7 +131,8 @@
       {
         "title": "“AI覆面調査員”が探るサイバー犯罪者取引　横浜国大セキュリティ研究で見えた闇市場の実態",
         "link": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
-        "date": "2026-12-22T22:00:00+00:00"
+        "date": "2026-12-22T22:00:00+00:00",
+        "body": "a22.txt"
       },
       {
         "title": "データセンターのために「人工太陽」をつくるのか？　細田守監督と核融合ベンチャーCEOが描く、人類の次章",
@@ -265,7 +269,8 @@
       {
         "title": "AIが降臨したので、神様は実家に帰ります。落合陽一の個展「天孫帰るってよ？」に行ってきた",
         "link": "https://www.gizmodo.jp/article/ochiai-yoichi-tenson-kaeru-tteyo-report/",
-        "date": "2026-12-22T11:15:00+00:00"
+        "date": "2026-12-22T11:15:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "神様が去った後に、何が残るのか。落合陽一「天孫帰るってよ？」考察",
@@ -326,7 +331,8 @@
       {
         "title": "紅白OP芦田愛菜や二宮和也ら歌唱",
         "link": "https://news.yahoo.co.jp/pickup/6607284?source=rss",
-        "date": "2026-12-23T01:41:20+00:00"
+        "date": "2026-12-23T01:41:20+00:00",
+        "body": "a55.txt"
       }
     ]
   },
@@ -764,13 +770,20 @@
       ],
       [
         "12/23 11:40",
-        60535.0,
+        60500.0,
         60505.0,
         60540.0,
-        60505.0
+        60500.0
       ],
       [
-        "12/23 11:42",
+        "12/23 11:45",
+        60535.0,
+        60510.0,
+        60545.0,
+        60510.0
+      ],
+      [
+        "12/23 11:47",
         60535.0,
         60535.0,
         60535.0,
@@ -779,13 +792,13 @@
     ]
   },
   "gold": {
-    "price": 3625.2,
+    "price": 3625.1,
     "prev": 3615.8,
     "points": [
       [
         "12/23 08:00",
         3618.0,
-        3618.4,
+        3618.6,
         3621.0,
         3615.5
       ],
@@ -798,7 +811,7 @@
       ],
       [
         "12/23 08:10",
-        3622.3,
+        3621.9,
         3619.2,
         3622.6,
         3619.2
@@ -806,14 +819,14 @@
       [
         "12/23 08:15",
         3619.0,
-        3622.1,
+        3622.0,
         3622.4,
         3618.7
       ],
       [
         "12/23 08:20",
         3620.1,
-        3619.1,
+        3618.8,
         3620.7,
         3618.8
       ],
@@ -841,14 +854,14 @@
       [
         "12/23 08:40",
         3617.8,
-        3619.5,
+        3620.1,
         3620.1,
         3617.6
       ],
       [
         "12/23 08:45",
         3617.1,
-        3617.4,
+        3617.8,
         3617.8,
         3616.4
       ],
@@ -869,14 +882,14 @@
       [
         "12/23 09:00",
         3619.9,
-        3620.0,
+        3620.1,
         3621.0,
         3618.4
       ],
       [
         "12/23 09:05",
         3618.7,
-        3619.1,
+        3619.0,
         3619.5,
         3617.4
       ],
@@ -896,29 +909,29 @@
       ],
       [
         "12/23 09:20",
-        3615.1,
-        3616.0,
+        3614.8,
+        3615.7,
         3616.2,
         3613.9
       ],
       [
         "12/23 09:25",
         3617.4,
-        3615.1,
+        3615.3,
         3618.7,
         3614.9
       ],
       [
         "12/23 09:30",
         3617.5,
-        3617.4,
+        3617.5,
         3620.1,
         3617.0
       ],
       [
         "12/23 09:35",
         3616.9,
-        3617.7,
+        3617.6,
         3617.8,
         3616.7
       ],
@@ -952,15 +965,15 @@
       ],
       [
         "12/23 10:00",
-        3617.6,
-        3619.5,
+        3617.4,
+        3620.4,
         3624.5,
         3616.5
       ],
       [
         "12/23 10:05",
         3617.5,
-        3617.5,
+        3617.7,
         3620.1,
         3615.6
       ],
@@ -973,7 +986,7 @@
       ],
       [
         "12/23 10:15",
-        3616.6,
+        3616.9,
         3613.1,
         3616.9,
         3609.6
@@ -981,7 +994,7 @@
       [
         "12/23 10:20",
         3613.7,
-        3616.6,
+        3616.5,
         3616.7,
         3613.4
       ],
@@ -1029,8 +1042,8 @@
       ],
       [
         "12/23 10:55",
-        3612.9,
-        3615.3,
+        3613.0,
+        3615.4,
         3616.0,
         3612.8
       ],
@@ -1051,7 +1064,7 @@
       [
         "12/23 11:10",
         3622.9,
-        3620.7,
+        3620.2,
         3623.3,
         3619.4
       ],
@@ -1079,7 +1092,7 @@
       [
         "12/23 11:30",
         3625.1,
-        3622.2,
+        3620.8,
         3626.4,
         3620.7
       ],
@@ -1092,22 +1105,29 @@
       ],
       [
         "12/23 11:40",
-        3625.1,
-        3625.1,
+        3622.4,
+        3625.5,
         3626.0,
-        3623.9
+        3622.4
       ],
       [
-        "12/23 11:43",
-        3625.2,
-        3625.2,
-        3625.2,
-        3625.2
+        "12/23 11:45",
+        3624.8,
+        3622.4,
+        3625.5,
+        3621.4
+      ],
+      [
+        "12/23 11:48",
+        3625.1,
+        3625.1,
+        3625.1,
+        3625.1
       ]
     ]
   },
   "fx": {
-    "price": 161.662,
+    "price": 161.65,
     "prev": 161.59
   },
   "topix": {
