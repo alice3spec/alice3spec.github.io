@@ -1,34 +1,32 @@
-アメ車とファミコン世代に…懐かしさ感じる8BitDoのキーボード＆マウス
+あの正方形スマホの後継機が発表。手のひらサイズの可能性は終わらないッ
 
-Dec 23,2026 07:00
+Dec 23,2026 10:00
 
-KYLE BARR - GIZMODO US［原文］（湯木進悟 / GIZMODOライター ）
+ヤマダユウス型 ( GIZMODOライター )
 
-Image: 8BitDo
+Image: X
 
-ノスタルジックに気分を上げろ！
+このサイズからしか得られない"良さ"、あるよね。
 
-レトロデザインのコンピューターならびにゲーム周辺機器を販売している8BitDo。新たに来年1月開催のCES 2027へ出展予定の「Riviera Keyboard Mouse Set」をリリースしましたよ。
+スマホといえば縦長。その常識をぶち壊してくれた正方形Androidスマホ「iKKO MindOne」の後継機がアナウンスされました。
 
-## 懐かしのアメ車がデザインに
+## 気になる数々のディテール
 
-Riviera Keyboard Mouse Setは、1960年代にGMから発売されたBuick Riviera（ビューイック・リビエラ）を想起させる、古き良きカクカクのアメ車のようなキーボードデザイン。いたるところにメタリックなフィニッシュを採用した、デスクトップで存在感いっぱいのキーボードとマウスのセットになっています。
+その名は「iKKO MindOne II」。
 
-Image: 8BitDo
+> 🔥 5G Small Phone is here…!! First look at the iKKO MindOne II — next-gen card-sized phone! We’ll let you guess the rest of the upgrades in the comments, so here’s your first big hint: 5G is FINALLY here, powered by this year’s latest chipset! 🚀 To our MindOne community ❤️ — This upgrade exists because of you. We heard every piece of feedback, and for the things that couldn’t be fixed by software alone, we built them straight into the hardware. We’ll keep supporting MindOne, AND yes, there will be a dedicated upgrade policy just for existing owners! 🙌 To everyone who’s been waiting for a 5G small phone: we’re here. 🎉 Drop your boldest guesses below! 👇 #ikko #mindone #smartphone #phone #miniphone
+>
+> — iKKO (@ikkotech) December 20, 2026
 
-これまたレトロな1980年代のホームコンピューターとなるCommodore 64（コモドール64）を思い出す人もいることでしょう。あるいは初代ファミコンのようなカラーリングにグッとくる世代も。どちらもピンとこないなら、バットモービルを思わせるキーボードの横に、変わったミッキーのようなマウスが寄り添っている感覚だったり？
+ポストアクティビティを見ると「後継機が出るの!?」「5Gキタ」「カメラ横の丸いのなに？」などなど、色んな意味で驚きのリアクションが。こういうトガったモデルで後継機が出るのって珍しいですよね。
 
-## コスパ最強なのでは？
+色々な進化ポイントがあるようですが、ポストでは5G通信とSoCのアップデートが明かされています。「今年最新のチップセット」を積んでるとのことで、Dimensity 7000〜8000番台あたりでしょうか。従来モデルは4G専用のMediaTek Helio G99でした。
 
-遊び心いっぱいのセットに感じられるものの、実はデザインのコラボは、そうそうたる顔ぶれ。まず、あの元祖Macを特徴づけるデザイン言語のSnow White（スノーホワイト）の定義に、スティーブ・ジョブズ氏とともに携わったとされる、Frog創業者のHartmut Esslinger氏が全面協力しています。
+他にもユーザーからのフィードバックを参考にし、ソフトウェアで解決できなかった点はハードウェアに組み込んでいるとも。特にフリップカメラの部分、カメラが筐体に食い込んでるようにも見えますが、薄型のための狙った設計？
 
-Image: 8BitDo
+従来モデルと同様に、質感も良さげですね。iKKOのXをフォローして、リリースや価格の情報を座して待つとしましょう。今回もクラファンになる可能性もありますね。
 
-フロッピーディスク世代にもグッとくるデザイナー力作。ただ8BitDoが目指すのは、レトロなデザインが目を引くだけでない、打鍵感にまでこだわる性能と評価されてきました。Riviera Keyboard Mouse Setも、パーツメーカーのHUANOと共同開発した「Riviera Linear」を装備し、ガスケットマウントのキーボードで快適なタイピングを実現。マウスのマイクロスイッチにも共同開発パーツが採用され、味わい深い左右クリック感を堪能できるとアピールされていますね。
-
-キーボード、マウスともにワイヤレス対応。来年1月25日に199.99ドル（約3万2,000円）で販売開始となります。実際の使用感はCES会場で触ってみるまでわかりませんが、このコラボレーションで誕生した渋いデザインのセットが、200ドルで手に入ってしまうならお得では？ なお、Windows＆Androidのみに対応で、Macには非対応というのが残念なところでしょうか〜。
-
-Source: 8BitDo
+Source: X
 
 Advertisement
 
