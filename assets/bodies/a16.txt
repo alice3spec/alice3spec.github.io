@@ -94,9 +94,9 @@ advertisement
 
 今、あなたにオススメ
 
-PR(ソフトバンク株式会社)
+PR(Panasonic)
 
-PR(ITmedia エンタープライズ)
+PR(TechTargetジャパン)
 
 PR(TechTargetジャパン)
 
@@ -124,4 +124,4 @@ Special PR
 
 「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内 組織限定でプログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？
 
-本
+本日の新
