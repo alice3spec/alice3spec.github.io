@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T04:33:09.504103+09:00",
+  "updated": "2026-12-25T04:38:12.300118+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,15 +9,15 @@
         "body": "a00.txt"
       },
       {
-        "title": "明日の株式相場に向けて＝年末に駆け巡る自動車再編思惑、「日産自」の急反騰なるか - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FX2ZwX2w4dFduc0F2UHdrdGdtTjR1ZFRFS3p0MDBtd3NfeV92aFlrUDEySVFhMzA1YjlhTEpKd0xtdWFfUVFXOU9VUlNsQ3RPVEpfZ2FJNGJhYkU1U2RaaQ?oc=5",
-        "date": "2026-12-24T08:32:00+00:00",
-        "body": "a01.txt"
-      },
-      {
         "title": "２４日の東京株式市場見通し＝日経平均は前日下げを埋め戻し(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUNWSzlsaTIwNnFXVXVGU3JsaWNmS2Fpb0dydXA2Q2xUcXJHUGRSVXVHUElSY2lQeEF2T2N0TllpS1RtZkZyMnVKd0xBS3lKVVc1U2JEMXlvTGVzNzJCM0M2TVVtSHZ5SldoZnplT0FyNkg0WG1RX3l3WlJpUmg0ZkxVUDc0R1k?oc=5",
         "date": "2026-12-23T22:47:24+00:00"
+      },
+      {
+        "title": "明日の株式相場に向けて＝年末に駆け巡る自動車再編思惑、「日産自」の急反騰なるか - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FX2ZwX2w4dFduc0F2UHdrdGdtTjR1ZFRFS3p0MDBtd3NfeV92aFlrUDEySVFhMzA1YjlhTEpKd0xtdWFfUVFXOU9VUlNsQ3RPVEpfZ2FJNGJhYkU1U2RaaQ?oc=5",
+        "date": "2026-12-24T08:32:00+00:00",
+        "body": "a02.txt"
       },
       {
         "title": "【日本株・相場展望】2027年の日経平均株価は「年初軟調、年後半上昇」へ。最高益更新見通しのタクマ（6013）など注目すべき小型・成長株3銘柄 - マネクリ",
@@ -2083,7 +2083,7 @@
     ]
   },
   "fx": {
-    "price": 161.91,
+    "price": 161.92,
     "prev": 161.767
   },
   "topix": {
