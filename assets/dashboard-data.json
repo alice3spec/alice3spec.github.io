@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:53:07.824161+09:00",
+  "updated": "2026-12-24T13:58:08.720262+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,14 +9,15 @@
         "body": "a00.txt"
       },
       {
+        "title": "２４日の東京株式市場見通し＝日経平均は前日下げを埋め戻し(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUNWSzlsaTIwNnFXVXVGU3JsaWNmS2Fpb0dydXA2Q2xUcXJHUGRSVXVHUElSY2lQeEF2T2N0TllpS1RtZkZyMnVKd0xBS3lKVVc1U2JEMXlvTGVzNzJCM0M2TVVtSHZ5SldoZnplT0FyNkg0WG1RX3l3WlJpUmg0ZkxVUDc0R1k?oc=5",
+        "date": "2026-12-23T22:47:24+00:00",
+        "body": "a01.txt"
+      },
+      {
         "title": "日経平均終値816円安 米国の半導体輸出規制を懸念 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xcTAwQjl1SkFOcHIwcWVVZDhVbzZaRTBqeE9vTkxvdVlQYTVsVDFPZTJUZm5jRkpsc0NnY05CcGlaYUFxUFN2TnE3N19qM0hZbU5CQXlKemZYUTU3YkhLazVvSGN6YXZuT0xzaw?oc=5",
         "date": "2026-12-23T02:41:35+00:00"
-      },
-      {
-        "title": "２４日の東京株式市場見通し＝日経平均は前日下げを埋め戻し(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUNWSzlsaTIwNnFXVXVGU3JsaWNmS2Fpb0dydXA2Q2xUcXJHUGRSVXVHUElSY2lQeEF2T2N0TllpS1RtZkZyMnVKd0xBS3lKVVc1U2JEMXlvTGVzNzJCM0M2TVVtSHZ5SldoZnplT0FyNkg0WG1RX3l3WlJpUmg0ZkxVUDc0R1k?oc=5",
-        "date": "2026-12-23T22:47:24+00:00"
       },
       {
         "title": "日経平均株価、午前320円高 サンタラリー阻む「6万1000円の壁」 - 日本経済新聞",
@@ -52,9 +53,9 @@
         "date": "2026-12-21T23:32:16+00:00"
       },
       {
-        "title": "日経平均は反発、米半導体規制を巡る警戒感が後退／ランチタイムコメント(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV3J0bVlhRll0ck1HckFMVEdSRmFSdjdBV1JnTmlzU1FsbVVfSnNmZUJLYVJJZ1l6cTZZRWR6d3NZandmZzlBalhfUjZHNW5CWmdfT25HQTB1dThDWXNUcm9aeFlNMUNCVGJ5T1pLeFQ4OFIyLWRld0JtNzhJSXM4RGNpT2xMMzA?oc=5",
-        "date": "2026-12-24T03:08:45+00:00",
+        "title": "シカゴ日本株先物概況・23日 日経平均先物は305円高の6万1095円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02aG5oMlNQdWxfNV9LeU9zMnphMzRLV0R3N2YyaUtMZkF0bFFHUTZwRkszcXlsX2F6VjJ0V1M2TFIxS1A2R0tvRWZpNzA5ODZaNDBYaEtHOURoel9BUXJBNWpTZ3VsNmJvZVBPWA?oc=5",
+        "date": "2026-12-23T22:46:18+00:00",
         "body": "a09.txt"
       },
       {
@@ -63,9 +64,10 @@
         "date": "2026-12-24T02:56:34+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-24T01:55:13+00:00"
+        "title": "東証前引け 日経平均は反発 米中の貿易休戦延長が支え - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WeExkTlZaUmZlOUh3RFdSTV9CN081WGl0OFhaN1o5VVFnN3JvUmxkcUtBRkxkandpZlVQajZBZVdOdmFTajFkdC01bGxXVElqRGJsUnVxYkVEeUM3S1VxUnRmMlhqUWhsM1JEdA?oc=5",
+        "date": "2026-12-24T03:05:50+00:00",
+        "body": "a11.txt"
       }
     ],
     "ai": [
@@ -266,7 +268,8 @@
       {
         "title": "HPの学校向けPCが発熱事故。しかも日本とアメリカで発生",
         "link": "https://www.gizmodo.jp/article/2612-hp-chromebook-overheating-issue/",
-        "date": "2026-12-24T01:45:00+00:00"
+        "date": "2026-12-24T01:45:00+00:00",
+        "body": "a44.txt"
       },
       {
         "title": "サイバー被害の駆け込み先がパンク。AI攻撃でアメリカの対応現場がパンク",
@@ -319,7 +322,8 @@
       {
         "title": "巨人 阿部前監督の球団復帰を発表",
         "link": "https://news.yahoo.co.jp/pickup/6607424?source=rss",
-        "date": "2026-12-24T04:19:59+00:00"
+        "date": "2026-12-24T04:19:59+00:00",
+        "body": "a53.txt"
       },
       {
         "title": "菅野智之が巨人に復帰 球団発表",
@@ -456,7 +460,7 @@
     }
   },
   "index": {
-    "price": 60675.0,
+    "price": 60670.0,
     "prev": 61150.0,
     "points": [
       [
@@ -538,7 +542,7 @@
       ],
       [
         "12/24 08:55",
-        61025.0,
+        61040.0,
         61095.0,
         61110.0,
         60995.0
@@ -546,7 +550,7 @@
       [
         "12/24 09:00",
         61100.0,
-        61015.0,
+        60970.0,
         61100.0,
         60925.0
       ],
@@ -840,7 +844,7 @@
       [
         "12/24 12:30",
         60685.0,
-        60770.0,
+        60775.0,
         60790.0,
         60685.0
       ],
@@ -936,16 +940,23 @@
         60675.0
       ],
       [
-        "12/24 13:42",
-        60675.0,
-        60675.0,
-        60675.0,
-        60675.0
+        "12/24 13:45",
+        60670.0,
+        60660.0,
+        60670.0,
+        60660.0
+      ],
+      [
+        "12/24 13:46",
+        60670.0,
+        60670.0,
+        60670.0,
+        60670.0
       ]
     ]
   },
   "gold": {
-    "price": 3654.5,
+    "price": 3654.2,
     "prev": 3641.4,
     "points": [
       [
@@ -1426,22 +1437,29 @@
       ],
       [
         "12/24 13:40",
-        3654.5,
+        3653.1,
         3653.7,
         3655.4,
-        3653.5
+        3652.8
       ],
       [
-        "12/24 13:42",
-        3654.5,
-        3654.5,
-        3654.5,
-        3654.5
+        "12/24 13:45",
+        3654.8,
+        3652.8,
+        3654.8,
+        3652.7
+      ],
+      [
+        "12/24 13:48",
+        3654.2,
+        3654.2,
+        3654.2,
+        3654.2
       ]
     ]
   },
   "fx": {
-    "price": 161.823,
+    "price": 161.832,
     "prev": 161.767
   },
   "topix": {
