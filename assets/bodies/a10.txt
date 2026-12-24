@@ -87,7 +87,7 @@ advertisement
 
 PR(Panasonic)
 
-PR(TechTargetジャパン)
+PR(ITmedia エンタープライズ)
 
 PR(TechTargetジャパン)
 
@@ -129,5 +129,3 @@ Special PR
 8.   8 中国メーカー、出荷前のAndroid端末に犯罪用のバックドアを設置か Googleが取引停止
 9.   9 Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性
 10.   10 メルカリの出品を「Muse」へお願いできるように 価格変更も20％以内ならお任せ可能
-
-I
