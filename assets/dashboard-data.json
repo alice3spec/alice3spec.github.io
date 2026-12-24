@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:53:09.521351+09:00",
+  "updated": "2026-12-24T21:58:12.512570+09:00",
   "feeds": {
     "kabu": [
       {
@@ -23,7 +23,8 @@
       {
         "title": "【日本株・相場展望】2027年の日経平均株価は「年初軟調、年後半上昇」へ。最高益更新見通しのタクマ（6013）など注目すべき小型・成長株3銘柄 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SczZsM0FZQW5JWGtNeVVUUzZPajRrbkNFU29IRlJwN09jLTVQblRvSXVsQndiYTU3bmxEMElOOVExQnpJRl9ueXFVRVExYl9VQnpqWtIBV0FVX3lxTFB3VnVwcEViUlBlUjBxal9HaEU3WXRZWXFyaG9Wa0ZTWGYwcm9VS2RTNXlIMjZCVEt1eEhkT1A5OXBYenJveDZMUXJFaWZmVmJqSkZOWi14QQ?oc=5",
-        "date": "2026-12-23T15:00:00+00:00"
+        "date": "2026-12-23T15:00:00+00:00",
+        "body": "a03.txt"
       },
       {
         "title": "日産自動車株が一時14.5%高 ホンダ・トヨタと組んで経営再建に期待（24日の株式市場） - 日本経済新聞",
@@ -42,15 +43,14 @@
         "body": "a06.txt"
       },
       {
+        "title": "明日の株式相場に向けて＝評価変貌の自動車株に部品株は追従できるか - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWWxHaXBtdC1ibEsxa0N0VlRGZ2tuVmlPQXNFUHBYRGY5MHlVZmtncGF6NkNtcmRKTjBWVF9PbnN2NkYyNGRPY0hoSjZ3aUNnM0dHdTIyRFZTb3N5X1pxbw?oc=5",
+        "date": "2026-12-23T08:54:00+00:00"
+      },
+      {
         "title": "日経平均株価は続落 終値は816円安の6万196円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQmFxZnZLd204VFhjbm1mVlJBVDJuUzViMGNtR1Fud2xQdTVPV1RsRDI5OExqRklhOEt0OTBySS1xaFcxdk1FQkttaUJzMHlHSl9ZMVJuaGtNWkpRRjNfVVlha0Z6NEs5dHVRTQ?oc=5",
         "date": "2026-12-23T00:05:44+00:00"
-      },
-      {
-        "title": "明日の株式相場に向けて＝評価変貌の自動車株に部品株は追従できるか - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uWWxHaXBtdC1ibEsxa0N0VlRGZ2tuVmlPQXNFUHBYRGY5MHlVZmtncGF6NkNtcmRKTjBWVF9PbnN2NkYyNGRPY0hoSjZ3aUNnM0dHdTIyRFZTb3N5X1pxbw?oc=5",
-        "date": "2026-12-23T08:54:00+00:00",
-        "body": "a08.txt"
       },
       {
         "title": "日経平均は456円高、今晩の米株式市場は短縮取引(フィスコ) - Yahoo!ファイナンス",
@@ -164,7 +164,8 @@
       {
         "title": "じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-        "date": "2026-12-24T03:47:28+00:00"
+        "date": "2026-12-24T03:47:28+00:00",
+        "body": "a27.txt"
       },
       {
         "title": "競輪の基幹システムに不正アクセス、24日の全レース中止　「競輪公式投票CTC」会員情報流出か",
@@ -955,7 +956,7 @@
     ]
   },
   "gold": {
-    "price": 3654.5,
+    "price": 3653.3,
     "prev": 3641.4,
     "points": [
       [
@@ -1465,7 +1466,7 @@
     ]
   },
   "fx": {
-    "price": 161.956,
+    "price": 161.952,
     "prev": 161.767
   },
   "topix": {
