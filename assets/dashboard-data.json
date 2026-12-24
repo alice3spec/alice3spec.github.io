@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:08:13.068959+09:00",
+  "updated": "2026-12-24T18:13:11.288224+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,9 +9,9 @@
         "body": "a00.txt"
       },
       {
-        "title": "日経平均寄与度ランキング（大引け）～日経平均は3日ぶり反発、ソフトバンクGやTDKが2銘柄で約132円分押し上げ(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0JXRXZjZzhsclBoQnN5SW8xOGJTNnBZaXowcDNmX29nWERqX3pjenlvcmFpZ3NfYU1EQURYYi02eU5yZEQ4U2ZOQ1praG5PcC1MSU40ZGFTMGEzSUdrYzVEX3JNS2VVUnhFRFlYMzQyTDJ6N3hmb0NXaTRGUUNkaHQ2d3NWQkU?oc=5",
-        "date": "2026-12-24T07:40:31+00:00",
+        "title": "２４日の東京株式市場見通し＝日経平均は前日下げを埋め戻し(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUNWSzlsaTIwNnFXVXVGU3JsaWNmS2Fpb0dydXA2Q2xUcXJHUGRSVXVHUElSY2lQeEF2T2N0TllpS1RtZkZyMnVKd0xBS3lKVVc1U2JEMXlvTGVzNzJCM0M2TVVtSHZ5SldoZnplT0FyNkg0WG1RX3l3WlJpUmg0ZkxVUDc0R1k?oc=5",
+        "date": "2026-12-23T22:47:24+00:00",
         "body": "a01.txt"
       },
       {
@@ -27,33 +27,31 @@
         "body": "a03.txt"
       },
       {
+        "title": "日経平均寄与度ランキング（大引け）～日経平均は3日ぶり反発、ソフトバンクGやTDKが2銘柄で約132円分押し上げ(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0JXRXZjZzhsclBoQnN5SW8xOGJTNnBZaXowcDNmX29nWERqX3pjenlvcmFpZ3NfYU1EQURYYi02eU5yZEQ4U2ZOQ1praG5PcC1MSU40ZGFTMGEzSUdrYzVEX3JNS2VVUnhFRFlYMzQyTDJ6N3hmb0NXaTRGUUNkaHQ2d3NWQkU?oc=5",
+        "date": "2026-12-24T07:40:31+00:00",
+        "body": "a04.txt"
+      },
+      {
         "title": "日産自動車株が一時14.5%高 ホンダ・トヨタと組んで経営再建に期待（24日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbG5XaHVYN3Q1LWljeW12eDdUaTF5RmlaWERfZ2k1V1p6LXhBajJ2Q1BBcUpxUU5SRWl6eTJha2xfU21wX0FxeUtlMnA2UDRaREFLSVM4NEVoME5RdHdmY1Z4b2NiRW8yTmFQcQ?oc=5",
-        "date": "2026-12-24T07:31:47+00:00",
-        "body": "a04.txt"
+        "date": "2026-12-24T07:31:47+00:00"
       },
       {
         "title": "日経平均終値418円高 サンタラリー阻む「6万1000円の壁」 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzNHN0ZHJYdDVzbnhRQTRVSTBLSlg3cThNZm1mWlpWc19URU5mQ1FoNmljVGVKQ2xQODRPb3Bqb1QtendJMFcwY1M2YjRlX29tejVvOHhpSnlMOXp5cVAyS201SmFFbVpDOWpZWA?oc=5",
         "date": "2026-12-24T02:49:05+00:00",
-        "body": "a05.txt"
+        "body": "a06.txt"
       },
       {
         "title": "日経平均は反発、米半導体規制への警戒感後退で買い広がる／相場概況(フィスコ) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUV9Fb0RPYnVEenhMTzI5N1M3NnlsTzhzb01zQlhlenZOVThydWt4N1pXLUJrb21FYjRWY2NaQnpSZTVmeVU2Y3VXc2N5Tnc2eXpRdm1lSmxGNkNYOU1DbXkyN1UwUXNTRS1ZZjB6YUtMWENLOFMyQXUzZmRyRGlreEI4dGRrTUU?oc=5",
-        "date": "2026-12-24T07:09:48+00:00",
-        "body": "a06.txt"
+        "date": "2026-12-24T07:09:48+00:00"
       },
       {
         "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
         "date": "2026-12-23T23:15:00+00:00",
-        "body": "a07.txt"
-      },
-      {
-        "title": "２４日の東京株式市場見通し＝日経平均は前日下げを埋め戻し(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUNWSzlsaTIwNnFXVXVGU3JsaWNmS2Fpb0dydXA2Q2xUcXJHUGRSVXVHUElSY2lQeEF2T2N0TllpS1RtZkZyMnVKd0xBS3lKVVc1U2JEMXlvTGVzNzJCM0M2TVVtSHZ5SldoZnplT0FyNkg0WG1RX3l3WlJpUmg0ZkxVUDc0R1k?oc=5",
-        "date": "2026-12-23T22:47:24+00:00",
         "body": "a08.txt"
       },
       {
@@ -64,7 +62,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-24T04:55:35+00:00"
+        "date": "2026-12-24T03:56:41+00:00"
       },
       {
         "title": "熱狂と懐疑生んだAI相場 日経平均7万円突破、新産業の「芽」育つ - 日本経済新聞",
@@ -115,7 +113,8 @@
       {
         "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
-        "date": "2026-12-24T00:30:00+00:00"
+        "date": "2026-12-24T00:30:00+00:00",
+        "body": "a19.txt"
       },
       {
         "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
@@ -224,7 +223,8 @@
       {
         "title": "DIY経験で可。ロケット工場のバイト、北海道大樹町で募集中。時給1,300円から",
         "link": "https://www.gizmodo.jp/article/interstellar-rocket-factory-job/",
-        "date": "2026-12-24T08:00:00+00:00"
+        "date": "2026-12-24T08:00:00+00:00",
+        "body": "a37.txt"
       },
       {
         "title": "2027年最初のお祭り「CES」！ ギズモードでは現地からの最新情報をお届けします",
@@ -245,7 +245,8 @@
       {
         "title": "山崎実業のこれでキッチン汚れなくなった。「必要なときに必要な分だけ防げる」が大正解だった",
         "link": "https://www.gizmodo.jp/article/2612-yamazakijitsugyo-range-guard/",
-        "date": "2026-12-24T05:35:00+00:00"
+        "date": "2026-12-24T05:35:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "Adobe Camera Rawがフィルムのネガ変換に対応。ロール丸ごと一気にポジ化",
@@ -255,7 +256,8 @@
       {
         "title": "Metaがデータセンター建設→なぜか教師のボーナスが年1250万円に跳ね上がる",
         "link": "https://www.gizmodo.jp/article/meta-data-center-teacher-bonuses-louisiana/",
-        "date": "2026-12-24T04:30:00+00:00"
+        "date": "2026-12-24T04:30:00+00:00",
+        "body": "a43.txt"
       },
       {
         "title": "いま何ワットで充電中？ 顔を見て察しろというエレコムのUSB-Cケーブル",
@@ -265,7 +267,8 @@
       {
         "title": "年明け最初にくるのはNothing Phone (5a) Liteか⁉︎",
         "link": "https://www.gizmodo.jp/article/nothing_phone-5a-lite/",
-        "date": "2026-12-24T03:30:00+00:00"
+        "date": "2026-12-24T03:30:00+00:00",
+        "body": "a45.txt"
       },
       {
         "title": "イブの夜は今年最大の「スーパームーン」。サンタさんも夜空が明るくて助かるでしょう",
@@ -449,7 +452,7 @@
     }
   },
   "index": {
-    "price": 60830.0,
+    "price": 60805.0,
     "prev": 61150.0,
     "points": [
       [
@@ -531,7 +534,7 @@
       ],
       [
         "12/24 08:55",
-        61025.0,
+        61040.0,
         61095.0,
         61110.0,
         60995.0
@@ -539,7 +542,7 @@
       [
         "12/24 09:00",
         61100.0,
-        61015.0,
+        60970.0,
         61100.0,
         60925.0
       ],
@@ -833,7 +836,7 @@
       [
         "12/24 12:30",
         60685.0,
-        60770.0,
+        60775.0,
         60790.0,
         60685.0
       ],
@@ -952,13 +955,13 @@
     ]
   },
   "gold": {
-    "price": 3671.8,
+    "price": 3672.4,
     "prev": 3641.4,
     "points": [
       [
         "12/24 08:00",
         3637.9,
-        3641.6,
+        3641.3,
         3642.0,
         3635.8
       ],
@@ -979,7 +982,7 @@
       [
         "12/24 08:15",
         3643.2,
-        3643.1,
+        3643.4,
         3643.7,
         3641.9
       ],
@@ -992,7 +995,7 @@
       ],
       [
         "12/24 08:25",
-        3640.6,
+        3640.7,
         3644.2,
         3644.3,
         3639.7
@@ -1000,14 +1003,14 @@
       [
         "12/24 08:30",
         3642.5,
-        3641.2,
+        3640.7,
         3643.0,
         3640.7
       ],
       [
         "12/24 08:35",
         3640.0,
-        3642.3,
+        3642.4,
         3642.4,
         3638.6
       ],
@@ -1034,7 +1037,7 @@
       ],
       [
         "12/24 08:55",
-        3632.5,
+        3632.3,
         3633.0,
         3633.5,
         3630.9
@@ -1083,15 +1086,15 @@
       ],
       [
         "12/24 09:30",
-        3632.5,
-        3632.2,
+        3632.9,
+        3632.1,
         3632.9,
         3630.7
       ],
       [
         "12/24 09:35",
         3632.9,
-        3632.2,
+        3632.3,
         3632.9,
         3629.7
       ],
@@ -1118,7 +1121,7 @@
       ],
       [
         "12/24 09:55",
-        3627.6,
+        3627.4,
         3628.6,
         3628.6,
         3626.8
@@ -1126,7 +1129,7 @@
       [
         "12/24 10:00",
         3628.1,
-        3628.0,
+        3627.7,
         3629.0,
         3621.7
       ],
@@ -1160,7 +1163,7 @@
       ],
       [
         "12/24 10:25",
-        3622.4,
+        3621.8,
         3624.8,
         3625.1,
         3621.4
@@ -1182,7 +1185,7 @@
       [
         "12/24 10:40",
         3635.2,
-        3629.5,
+        3629.6,
         3636.3,
         3627.4
       ],
@@ -1210,7 +1213,7 @@
       [
         "12/24 11:00",
         3640.4,
-        3636.8,
+        3637.1,
         3641.3,
         3636.4
       ],
@@ -1224,7 +1227,7 @@
       [
         "12/24 11:10",
         3638.6,
-        3638.8,
+        3638.9,
         3640.6,
         3636.4
       ],
@@ -1252,7 +1255,7 @@
       [
         "12/24 11:30",
         3636.2,
-        3640.6,
+        3640.7,
         3641.7,
         3635.6
       ],
@@ -1265,8 +1268,8 @@
       ],
       [
         "12/24 11:40",
-        3640.1,
-        3637.6,
+        3640.0,
+        3637.7,
         3641.0,
         3636.6
       ],
@@ -1279,7 +1282,7 @@
       ],
       [
         "12/24 11:50",
-        3646.9,
+        3647.1,
         3647.2,
         3649.8,
         3645.4
@@ -1301,7 +1304,7 @@
       [
         "12/24 12:05",
         3643.8,
-        3647.5,
+        3647.6,
         3647.6,
         3643.8
       ],
@@ -1336,14 +1339,14 @@
       [
         "12/24 12:30",
         3648.0,
-        3647.5,
+        3647.1,
         3649.7,
         3645.6
       ],
       [
         "12/24 12:35",
         3649.3,
-        3648.8,
+        3648.5,
         3650.3,
         3648.4
       ],
@@ -1391,7 +1394,7 @@
       ],
       [
         "12/24 13:10",
-        3653.4,
+        3653.5,
         3648.6,
         3653.9,
         3648.4
@@ -1399,7 +1402,7 @@
       [
         "12/24 13:15",
         3654.4,
-        3653.6,
+        3653.3,
         3654.8,
         3652.8
       ],
@@ -1420,7 +1423,7 @@
       [
         "12/24 13:30",
         3653.7,
-        3654.8,
+        3655.0,
         3655.8,
         3653.6
       ],
