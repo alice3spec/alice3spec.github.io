@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:38:10.639768+09:00",
+  "updated": "2026-12-24T18:43:08.234839+09:00",
   "feeds": {
     "kabu": [
       {
@@ -61,7 +61,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-24T03:56:41+00:00"
+        "date": "2026-12-24T04:55:35+00:00"
       },
       {
         "title": "熱狂と懐疑生んだAI相場 日経平均7万円突破、新産業の「芽」育つ - 日本経済新聞",
@@ -109,7 +109,8 @@
       {
         "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
         "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-        "date": "2026-12-24T00:40:42+00:00"
+        "date": "2026-12-24T00:40:42+00:00",
+        "body": "a18.txt"
       },
       {
         "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
@@ -226,12 +227,14 @@
       {
         "title": "DIY経験で可。ロケット工場のバイト、北海道大樹町で募集中。時給1,300円から",
         "link": "https://www.gizmodo.jp/article/interstellar-rocket-factory-job/",
-        "date": "2026-12-24T08:00:00+00:00"
+        "date": "2026-12-24T08:00:00+00:00",
+        "body": "a37.txt"
       },
       {
         "title": "2027年最初のお祭り「CES」！ ギズモードでは現地からの最新情報をお届けします",
         "link": "https://www.gizmodo.jp/article/2612-ces-2027-gizmodo-coverage/",
-        "date": "2026-12-24T07:30:00+00:00"
+        "date": "2026-12-24T07:30:00+00:00",
+        "body": "a38.txt"
       },
       {
         "title": "コンセントが刺さらない！ は、回転する電源タップで解決だ",
@@ -282,7 +285,8 @@
       {
         "title": "iOS 27、実は「探す」が大進化。「この時間だけ、探していいよ」ができる",
         "link": "https://www.gizmodo.jp/article/ios-27_find_my-temporary_sharing/",
-        "date": "2026-12-24T03:00:00+00:00"
+        "date": "2026-12-24T03:00:00+00:00",
+        "body": "a47.txt"
       }
     ],
     "yahoo": [
@@ -453,7 +457,7 @@
     }
   },
   "index": {
-    "price": 60815.0,
+    "price": 60805.0,
     "prev": 61150.0,
     "points": [
       [
@@ -535,7 +539,7 @@
       ],
       [
         "12/24 08:55",
-        61040.0,
+        61025.0,
         61095.0,
         61110.0,
         60995.0
@@ -543,7 +547,7 @@
       [
         "12/24 09:00",
         61100.0,
-        60970.0,
+        61015.0,
         61100.0,
         60925.0
       ],
@@ -837,7 +841,7 @@
       [
         "12/24 12:30",
         60685.0,
-        60775.0,
+        60770.0,
         60790.0,
         60685.0
       ],
@@ -956,7 +960,7 @@
     ]
   },
   "gold": {
-    "price": 3671.7,
+    "price": 3667.3,
     "prev": 3641.4,
     "points": [
       [
@@ -1466,7 +1470,7 @@
     ]
   },
   "fx": {
-    "price": 161.925,
+    "price": 161.937,
     "prev": 161.767
   },
   "topix": {
