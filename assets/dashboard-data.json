@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:28:10.171832+09:00",
+  "updated": "2026-12-25T05:33:08.696603+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,28 +9,25 @@
         "body": "a00.txt"
       },
       {
+        "title": "日経平均株価、27年末に7万7250円 アストリスのニューマン氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zX2xxMG8zRXpTdHdhOFVTRnNnTGdvalhuX05ua1pRNjQ1aUZOVllLYnREdXpmTl9QRWppRm9pRlBWSE5xV0VnT3c1ZjduRG9GeEw0MWVxU2pYbUJBaTRvRmU1alhzaVk0Wmh0UQ?oc=5",
+        "date": "2026-12-24T19:00:00+00:00"
+      },
+      {
         "title": "明日の株式相場に向けて＝年末に駆け巡る自動車再編思惑、「日産自」の急反騰なるか - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FX2ZwX2w4dFduc0F2UHdrdGdtTjR1ZFRFS3p0MDBtd3NfeV92aFlrUDEySVFhMzA1YjlhTEpKd0xtdWFfUVFXOU9VUlNsQ3RPVEpfZ2FJNGJhYkU1U2RaaQ?oc=5",
         "date": "2026-12-24T08:32:00+00:00",
-        "body": "a01.txt"
+        "body": "a02.txt"
       },
       {
         "title": "２４日の東京株式市場見通し＝日経平均は前日下げを埋め戻し(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUNWSzlsaTIwNnFXVXVGU3JsaWNmS2Fpb0dydXA2Q2xUcXJHUGRSVXVHUElSY2lQeEF2T2N0TllpS1RtZkZyMnVKd0xBS3lKVVc1U2JEMXlvTGVzNzJCM0M2TVVtSHZ5SldoZnplT0FyNkg0WG1RX3l3WlJpUmg0ZkxVUDc0R1k?oc=5",
-        "date": "2026-12-23T22:47:24+00:00",
-        "body": "a02.txt"
+        "date": "2026-12-23T22:47:24+00:00"
       },
       {
         "title": "【日本株・相場展望】2027年の日経平均株価は「年初軟調、年後半上昇」へ。最高益更新見通しのタクマ（6013）など注目すべき小型・成長株3銘柄 - マネクリ",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SczZsM0FZQW5JWGtNeVVUUzZPajRrbkNFU29IRlJwN09jLTVQblRvSXVsQndiYTU3bmxEMElOOVExQnpJRl9ueXFVRVExYl9VQnpqWtIBV0FVX3lxTFB3VnVwcEViUlBlUjBxal9HaEU3WXRZWXFyaG9Wa0ZTWGYwcm9VS2RTNXlIMjZCVEt1eEhkT1A5OXBYenJveDZMUXJFaWZmVmJqSkZOWi14QQ?oc=5",
-        "date": "2026-12-23T15:00:00+00:00",
-        "body": "a03.txt"
-      },
-      {
-        "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
-        "date": "2026-12-23T23:15:00+00:00",
-        "body": "a04.txt"
+        "date": "2026-12-23T15:00:00+00:00"
       },
       {
         "title": "日経平均終値418円高 サンタラリー阻む「6万1000円の壁」 - 日本経済新聞",
@@ -39,27 +36,24 @@
         "body": "a05.txt"
       },
       {
+        "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
+        "date": "2026-12-23T23:15:00+00:00"
+      },
+      {
         "title": "日産自動車株が一時14.5%高 ホンダ・トヨタと組んで経営再建に期待（24日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbG5XaHVYN3Q1LWljeW12eDdUaTF5RmlaWERfZ2k1V1p6LXhBajJ2Q1BBcUpxUU5SRWl6eTJha2xfU21wX0FxeUtlMnA2UDRaREFLSVM4NEVoME5RdHdmY1Z4b2NiRW8yTmFQcQ?oc=5",
-        "date": "2026-12-24T07:31:47+00:00",
-        "body": "a06.txt"
+        "date": "2026-12-24T07:31:47+00:00"
       },
       {
         "title": "日経平均株価は続落 終値は816円安の6万196円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQmFxZnZLd204VFhjbm1mVlJBVDJuUzViMGNtR1Fud2xQdTVPV1RsRDI5OExqRklhOEt0OTBySS1xaFcxdk1FQkttaUJzMHlHSl9ZMVJuaGtNWkpRRjNfVVlha0Z6NEs5dHVRTQ?oc=5",
-        "date": "2026-12-23T00:05:44+00:00",
-        "body": "a07.txt"
+        "date": "2026-12-23T00:05:44+00:00"
       },
       {
         "title": "東証14時 日経平均は小動き クリスマス休暇前で参加者少なく - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pbnNSc2drQ1FfbHFlUTg3RE5jNXRxZlVad2NiME94SEhvVHVzNzkxWnJLVW9ESEhxVlBhRG5FaE1fYVR1TTJBcTI3M2J3Y1lFRGc3bkRrZmlKY25LRkpSMXhaaVA1MnB5cV8zNQ?oc=5",
-        "date": "2026-12-24T05:14:17+00:00",
-        "body": "a08.txt"
-      },
-      {
-        "title": "日経平均、11年ぶりの6月高値 年末もAI売りでアノマリー不発 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DSWs4bHRkQWdYZ25iSHpOd2tOSW5HcG1rak93ZUZsa0dnSVZKX1VSVEZGYzhRWnZ4YjkyM1VfMUMtcVI2eHVnamFKR29sbFc2YTZaa0xVamNKeHl6UXFLekNNUW00d21wX3UzUg?oc=5",
-        "date": "2026-12-23T05:37:16+00:00"
+        "date": "2026-12-24T05:14:17+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -68,9 +62,9 @@
         "body": "a10.txt"
       },
       {
-        "title": "米国株、チャートにともる「W」の底入れサイン - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NeG9Bck1iWlpJNktkeXdUUTJYb1pid3d1WFdma3hHbDNGVGlIRDdrTDN3cmNsckJ0WU5Wa0F4dzdlR1E2dHo5WkdxbFZMU3hTTF9sTEdQUGx1SEx1OUQtT1dYWTVnWGpGaUU4TA?oc=5",
-        "date": "2026-12-24T18:59:38+00:00"
+        "title": "日経平均株価、米ハイテク株安が重荷（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42WGxZMU9yS04tVF9tU19Qb1N1WWw2WmRzQnJzNUpENks3YkE1ZDdlNnBGSThqNmZPT25FR0tkUTN3VnhpZGtKc29WRzJ2VnhINlNXOUNJZl9SOW82bUZFbGV0YVZmak8yc081cg?oc=5",
+        "date": "2026-12-22T22:30:00+00:00"
       }
     ],
     "ai": [
@@ -1277,7 +1271,7 @@
       [
         "12/24 08:00",
         3637.9,
-        3641.3,
+        3641.6,
         3642.0,
         3635.8
       ],
@@ -1298,7 +1292,7 @@
       [
         "12/24 08:15",
         3643.2,
-        3643.4,
+        3643.1,
         3643.7,
         3641.9
       ],
@@ -1311,7 +1305,7 @@
       ],
       [
         "12/24 08:25",
-        3640.7,
+        3640.6,
         3644.2,
         3644.3,
         3639.7
@@ -1319,14 +1313,14 @@
       [
         "12/24 08:30",
         3642.5,
-        3640.7,
+        3641.2,
         3643.0,
         3640.7
       ],
       [
         "12/24 08:35",
         3640.0,
-        3642.4,
+        3642.3,
         3642.4,
         3638.6
       ],
@@ -1353,7 +1347,7 @@
       ],
       [
         "12/24 08:55",
-        3632.3,
+        3632.5,
         3633.0,
         3633.5,
         3630.9
@@ -1402,15 +1396,15 @@
       ],
       [
         "12/24 09:30",
-        3632.9,
-        3632.1,
+        3632.5,
+        3632.2,
         3632.9,
         3630.7
       ],
       [
         "12/24 09:35",
         3632.9,
-        3632.3,
+        3632.2,
         3632.9,
         3629.7
       ],
@@ -1437,7 +1431,7 @@
       ],
       [
         "12/24 09:55",
-        3627.4,
+        3627.6,
         3628.6,
         3628.6,
         3626.8
@@ -1445,7 +1439,7 @@
       [
         "12/24 10:00",
         3628.1,
-        3627.7,
+        3628.0,
         3629.0,
         3621.7
       ],
@@ -1479,7 +1473,7 @@
       ],
       [
         "12/24 10:25",
-        3621.8,
+        3622.4,
         3624.8,
         3625.1,
         3621.4
@@ -1501,7 +1495,7 @@
       [
         "12/24 10:40",
         3635.2,
-        3629.6,
+        3629.5,
         3636.3,
         3627.4
       ],
@@ -1529,7 +1523,7 @@
       [
         "12/24 11:00",
         3640.4,
-        3637.1,
+        3636.8,
         3641.3,
         3636.4
       ],
@@ -1543,7 +1537,7 @@
       [
         "12/24 11:10",
         3638.6,
-        3638.9,
+        3638.8,
         3640.6,
         3636.4
       ],
@@ -1571,7 +1565,7 @@
       [
         "12/24 11:30",
         3636.2,
-        3640.7,
+        3640.6,
         3641.7,
         3635.6
       ],
@@ -1584,8 +1578,8 @@
       ],
       [
         "12/24 11:40",
-        3640.0,
-        3637.7,
+        3640.1,
+        3637.6,
         3641.0,
         3636.6
       ],
@@ -1598,7 +1592,7 @@
       ],
       [
         "12/24 11:50",
-        3647.1,
+        3646.9,
         3647.2,
         3649.8,
         3645.4
@@ -1620,7 +1614,7 @@
       [
         "12/24 12:05",
         3643.8,
-        3647.6,
+        3647.5,
         3647.6,
         3643.8
       ],
@@ -1655,14 +1649,14 @@
       [
         "12/24 12:30",
         3648.0,
-        3647.1,
+        3647.5,
         3649.7,
         3645.6
       ],
       [
         "12/24 12:35",
         3649.3,
-        3648.5,
+        3648.8,
         3650.3,
         3648.4
       ],
@@ -1710,7 +1704,7 @@
       ],
       [
         "12/24 13:10",
-        3653.5,
+        3653.4,
         3648.6,
         3653.9,
         3648.4
@@ -1718,7 +1712,7 @@
       [
         "12/24 13:15",
         3654.4,
-        3653.3,
+        3653.6,
         3654.8,
         3652.8
       ],
@@ -1739,7 +1733,7 @@
       [
         "12/24 13:30",
         3653.7,
-        3655.0,
+        3654.8,
         3655.8,
         3653.6
       ],
@@ -1794,21 +1788,21 @@
       ],
       [
         "12/24 23:40",
-        3645.6,
-        3649.4,
+        3645.5,
+        3649.6,
         3650.4,
         3645.3
       ],
       [
         "12/24 23:45",
         3651.5,
-        3645.3,
+        3645.9,
         3652.0,
         3645.3
       ],
       [
         "12/24 23:50",
-        3648.6,
+        3649.1,
         3651.7,
         3651.8,
         3647.8
@@ -1830,14 +1824,14 @@
       [
         "12/25 00:05",
         3660.6,
-        3659.4,
+        3659.7,
         3662.9,
         3659.4
       ],
       [
         "12/25 00:10",
         3661.8,
-        3660.5,
+        3660.6,
         3663.3,
         3659.3
       ],
@@ -1851,7 +1845,7 @@
       [
         "12/25 00:20",
         3661.3,
-        3661.8,
+        3661.7,
         3663.4,
         3660.2
       ],
@@ -1899,7 +1893,7 @@
       ],
       [
         "12/25 00:55",
-        3649.3,
+        3649.5,
         3649.7,
         3650.4,
         3645.7
@@ -1907,7 +1901,7 @@
       [
         "12/25 01:00",
         3648.6,
-        3649.2,
+        3649.4,
         3649.4,
         3646.0
       ],
@@ -1949,7 +1943,7 @@
       [
         "12/25 01:30",
         3649.5,
-        3649.9,
+        3649.2,
         3652.5,
         3648.6
       ],
@@ -1997,7 +1991,7 @@
       ],
       [
         "12/25 02:05",
-        3647.6,
+        3647.5,
         3647.4,
         3648.3,
         3646.0
@@ -2012,7 +2006,7 @@
       [
         "12/25 02:15",
         3649.0,
-        3648.7,
+        3648.6,
         3649.4,
         3647.8
       ],
@@ -2026,7 +2020,7 @@
       [
         "12/25 02:25",
         3646.2,
-        3648.2,
+        3648.4,
         3648.5,
         3645.2
       ],
@@ -2061,20 +2055,20 @@
       [
         "12/25 02:50",
         3643.3,
-        3643.9,
+        3643.8,
         3644.4,
         3640.2
       ],
       [
         "12/25 02:55",
         3644.8,
-        3643.2,
+        3643.4,
         3645.6,
         3642.0
       ],
       [
         "12/25 03:00",
-        3646.1,
+        3646.2,
         3645.2,
         3648.2,
         3644.8
@@ -2082,7 +2076,7 @@
     ]
   },
   "fx": {
-    "price": 161.927,
+    "price": 161.929,
     "prev": 161.767
   },
   "topix": {
