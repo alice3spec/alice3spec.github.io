@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:13:14.247313+09:00",
+  "updated": "2026-12-25T05:18:08.945463+09:00",
   "feeds": {
     "kabu": [
       {
@@ -9,14 +9,15 @@
         "body": "a00.txt"
       },
       {
-        "title": "２４日の東京株式市場見通し＝日経平均は前日下げを埋め戻し(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUNWSzlsaTIwNnFXVXVGU3JsaWNmS2Fpb0dydXA2Q2xUcXJHUGRSVXVHUElSY2lQeEF2T2N0TllpS1RtZkZyMnVKd0xBS3lKVVc1U2JEMXlvTGVzNzJCM0M2TVVtSHZ5SldoZnplT0FyNkg0WG1RX3l3WlJpUmg0ZkxVUDc0R1k?oc=5",
-        "date": "2026-12-23T22:47:24+00:00"
-      },
-      {
         "title": "明日の株式相場に向けて＝年末に駆け巡る自動車再編思惑、「日産自」の急反騰なるか - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FX2ZwX2w4dFduc0F2UHdrdGdtTjR1ZFRFS3p0MDBtd3NfeV92aFlrUDEySVFhMzA1YjlhTEpKd0xtdWFfUVFXOU9VUlNsQ3RPVEpfZ2FJNGJhYkU1U2RaaQ?oc=5",
         "date": "2026-12-24T08:32:00+00:00",
+        "body": "a01.txt"
+      },
+      {
+        "title": "２４日の東京株式市場見通し＝日経平均は前日下げを埋め戻し(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUNWSzlsaTIwNnFXVXVGU3JsaWNmS2Fpb0dydXA2Q2xUcXJHUGRSVXVHUElSY2lQeEF2T2N0TllpS1RtZkZyMnVKd0xBS3lKVVc1U2JEMXlvTGVzNzJCM0M2TVVtSHZ5SldoZnplT0FyNkg0WG1RX3l3WlJpUmg0ZkxVUDc0R1k?oc=5",
+        "date": "2026-12-23T22:47:24+00:00",
         "body": "a02.txt"
       },
       {
@@ -56,9 +57,9 @@
         "body": "a08.txt"
       },
       {
-        "title": "日経平均、700円超高＝東京株式（時事通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HNTBMVlFGSnBRUld6c00zeGlORnhRUXp1NE9rZmFMUlJwbFpJQVJDOW5oU0FIb3B3MXAzbXdFa1NjZ2JJNUYwLTBKdEdfWWNKbUhHTEdXX2x2b3F3NEkxSC1fTk55WjVLVDNONTh2enVjUDRleUhsOTlqTndZUEU?oc=5",
-        "date": "2026-12-24T00:30:25+00:00"
+        "title": "日経平均、11年ぶりの6月高値 年末もAI売りでアノマリー不発 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DSWs4bHRkQWdYZ25iSHpOd2tOSW5HcG1rak93ZUZsa0dnSVZKX1VSVEZGYzhRWnZ4YjkyM1VfMUMtcVI2eHVnamFKR29sbFc2YTZaa0xVamNKeHl6UXFLekNNUW00d21wX3UzUg?oc=5",
+        "date": "2026-12-23T05:37:16+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -67,10 +68,9 @@
         "body": "a10.txt"
       },
       {
-        "title": "日経平均株価、米ハイテク株安が重荷（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42WGxZMU9yS04tVF9tU19Qb1N1WWw2WmRzQnJzNUpENks3YkE1ZDdlNnBGSThqNmZPT25FR0tkUTN3VnhpZGtKc29WRzJ2VnhINlNXOUNJZl9SOW82bUZFbGV0YVZmak8yc081cg?oc=5",
-        "date": "2026-12-22T22:30:00+00:00",
-        "body": "a11.txt"
+        "title": "米国株、チャートにともる「W」の底入れサイン - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NeG9Bck1iWlpJNktkeXdUUTJYb1pid3d1WFdma3hHbDNGVGlIRDdrTDN3cmNsckJ0WU5Wa0F4dzdlR1E2dHo5WkdxbFZMU3hTTF9sTEdQUGx1SEx1OUQtT1dYWTVnWGpGaUU4TA?oc=5",
+        "date": "2026-12-24T18:59:38+00:00"
       }
     ],
     "ai": [
@@ -347,7 +347,7 @@
     ]
   },
   "weather": {
-    "temp": 9.3,
+    "temp": 9.2,
     "code": 2,
     "max": 10.7,
     "min": 7.3,
@@ -549,7 +549,7 @@
       ],
       [
         "12/24 08:55",
-        61040.0,
+        61025.0,
         61095.0,
         61110.0,
         60995.0
@@ -557,7 +557,7 @@
       [
         "12/24 09:00",
         61100.0,
-        60970.0,
+        61015.0,
         61100.0,
         60925.0
       ],
@@ -851,7 +851,7 @@
       [
         "12/24 12:30",
         60685.0,
-        60775.0,
+        60770.0,
         60790.0,
         60685.0
       ],
@@ -983,7 +983,7 @@
       ],
       [
         "12/24 23:40",
-        61005.0,
+        61015.0,
         61010.0,
         61060.0,
         61005.0
@@ -1019,7 +1019,7 @@
       [
         "12/25 00:05",
         61095.0,
-        61065.0,
+        61070.0,
         61105.0,
         61065.0
       ],
@@ -1250,21 +1250,21 @@
       [
         "12/25 02:50",
         60925.0,
-        60920.0,
+        60900.0,
         60960.0,
         60860.0
       ],
       [
         "12/25 02:55",
         60955.0,
-        60925.0,
+        60940.0,
         60960.0,
         60835.0
       ],
       [
         "12/25 03:00",
         60955.0,
-        60955.0,
+        60945.0,
         60990.0,
         60940.0
       ]
@@ -2082,7 +2082,7 @@
     ]
   },
   "fx": {
-    "price": 161.918,
+    "price": 161.921,
     "prev": 161.767
   },
   "topix": {
