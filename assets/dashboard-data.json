@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:23:11.872506+09:00",
+  "updated": "2026-12-25T02:28:12.096406+09:00",
   "feeds": {
     "kabu": [
       {
@@ -58,18 +58,18 @@
       {
         "title": "東証14時 日経平均は小動き クリスマス休暇前で参加者少なく - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pbnNSc2drQ1FfbHFlUTg3RE5jNXRxZlVad2NiME94SEhvVHVzNzkxWnJLVW9ESEhxVlBhRG5FaE1fYVR1TTJBcTI3M2J3Y1lFRGc3bkRrZmlKY25LRkpSMXhaaVA1MnB5cV8zNQ?oc=5",
-        "date": "2026-12-24T05:14:17+00:00"
-      },
-      {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-24T14:42:38+00:00"
+        "date": "2026-12-24T05:14:17+00:00",
+        "body": "a09.txt"
       },
       {
         "title": "日経平均株価、米ハイテク株安が重荷（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42WGxZMU9yS04tVF9tU19Qb1N1WWw2WmRzQnJzNUpENks3YkE1ZDdlNnBGSThqNmZPT25FR0tkUTN3VnhpZGtKc29WRzJ2VnhINlNXOUNJZl9SOW82bUZFbGV0YVZmak8yc081cg?oc=5",
-        "date": "2026-12-22T22:30:00+00:00",
-        "body": "a11.txt"
+        "date": "2026-12-22T22:30:00+00:00"
+      },
+      {
+        "title": "東京株式（大引け）＝４１８円高、幅広く買われ値上がり銘柄数８割超 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VGxjVlFiTzFHUVhFcnZMSUtId2c0NXNQVW1iRU40SlBVRHc2Y1p1QnFZdDNGZ0dmQllfZ0VYeHRsWl9RNVRfRDI1ekt2UmNnUk11SUF2dlJxT0xqOVRFMw?oc=5",
+        "date": "2026-12-24T07:25:00+00:00"
       }
     ],
     "ai": [
@@ -466,7 +466,7 @@
     }
   },
   "index": {
-    "price": 61070.0,
+    "price": 61085.0,
     "prev": 61150.0,
     "points": [
       [
@@ -548,7 +548,7 @@
       ],
       [
         "12/24 08:55",
-        61025.0,
+        61040.0,
         61095.0,
         61110.0,
         60995.0
@@ -556,7 +556,7 @@
       [
         "12/24 09:00",
         61100.0,
-        61015.0,
+        60970.0,
         61100.0,
         60925.0
       ],
@@ -850,7 +850,7 @@
       [
         "12/24 12:30",
         60685.0,
-        60770.0,
+        60775.0,
         60790.0,
         60685.0
       ],
@@ -982,7 +982,7 @@
       ],
       [
         "12/24 23:40",
-        61015.0,
+        61005.0,
         61010.0,
         61060.0,
         61005.0
@@ -1018,7 +1018,7 @@
       [
         "12/25 00:05",
         61095.0,
-        61070.0,
+        61065.0,
         61105.0,
         61065.0
       ],
@@ -1192,22 +1192,29 @@
       ],
       [
         "12/25 02:10",
-        61065.0,
+        61060.0,
         61130.0,
         61130.0,
         61055.0
       ],
       [
-        "12/25 02:13",
-        61070.0,
-        61070.0,
-        61070.0,
-        61070.0
+        "12/25 02:15",
+        61085.0,
+        61090.0,
+        61090.0,
+        61075.0
+      ],
+      [
+        "12/25 02:17",
+        61085.0,
+        61085.0,
+        61085.0,
+        61085.0
       ]
     ]
   },
   "gold": {
-    "price": 3646.8,
+    "price": 3648.7,
     "prev": 3641.4,
     "points": [
       [
@@ -1940,26 +1947,33 @@
       ],
       [
         "12/25 02:10",
-        3647.4,
+        3649.0,
         3647.6,
-        3647.7,
+        3649.2,
         3646.5
       ],
       [
-        "12/25 02:13",
-        3646.8,
-        3646.8,
-        3646.8,
-        3646.8
+        "12/25 02:15",
+        3648.7,
+        3648.6,
+        3649.3,
+        3647.8
+      ],
+      [
+        "12/25 02:17",
+        3648.7,
+        3648.7,
+        3648.7,
+        3648.7
       ]
     ]
   },
   "fx": {
-    "price": 161.861,
+    "price": 161.857,
     "prev": 161.767
   },
   "topix": {
-    "price": 155.605,
+    "price": 155.715,
     "prev": 154.91
   },
   "ver": "v62"
