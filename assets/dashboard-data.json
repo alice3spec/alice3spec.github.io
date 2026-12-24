@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:28:08.749829+09:00",
+  "updated": "2026-12-24T13:33:07.876878+09:00",
   "feeds": {
     "kabu": [
       {
@@ -14,10 +14,9 @@
         "body": "a01.txt"
       },
       {
-        "title": "東証10時 日経平均は下げ渋り 押し目買い、キオクシアが高い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KSElqd2Z6SGNGSUZWRXVIb05FQnFWUkZUeHZvT1FudWdsMlBCYkxuS2RzdkFaV0oyaDNSQk96aW1CYW5wbXk4dFBya0hyZGpDU1NFemp1VXhiV2oxaXYwODhVeEcwR1QzUG1zeA?oc=5",
-        "date": "2026-12-23T01:11:19+00:00",
-        "body": "a02.txt"
+        "title": "日経平均株価、米ハイテク株安が重荷（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42WGxZMU9yS04tVF9tU19Qb1N1WWw2WmRzQnJzNUpENks3YkE1ZDdlNnBGSThqNmZPT25FR0tkUTN3VnhpZGtKc29WRzJ2VnhINlNXOUNJZl9SOW82bUZFbGV0YVZmak8yc081cg?oc=5",
+        "date": "2026-12-22T22:30:00+00:00"
       },
       {
         "title": "日経平均株価、午前320円高 サンタラリー阻む「6万1000円の壁」 - 日本経済新聞",
@@ -27,7 +26,8 @@
       {
         "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
-        "date": "2026-12-23T23:15:00+00:00"
+        "date": "2026-12-23T23:15:00+00:00",
+        "body": "a04.txt"
       },
       {
         "title": "日経平均株価が反発 午前終値は320円高の6万517円 - 日本経済新聞",
@@ -48,24 +48,25 @@
         "body": "a07.txt"
       },
       {
-        "title": "日経平均は反発、米半導体規制を巡る警戒感が後退／ランチタイムコメント(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV3J0bVlhRll0ck1HckFMVEdSRmFSdjdBV1JnTmlzU1FsbVVfSnNmZUJLYVJJZ1l6cTZZRWR6d3NZandmZzlBalhfUjZHNW5CWmdfT25HQTB1dThDWXNUcm9aeFlNMUNCVGJ5T1pLeFQ4OFIyLWRld0JtNzhJSXM4RGNpT2xMMzA?oc=5",
-        "date": "2026-12-24T03:08:45+00:00"
-      },
-      {
         "title": "シカゴ日本株先物概況・23日 日経平均先物は305円高の6万1095円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02aG5oMlNQdWxfNV9LeU9zMnphMzRLV0R3N2YyaUtMZkF0bFFHUTZwRkszcXlsX2F6VjJ0V1M2TFIxS1A2R0tvRWZpNzA5ODZaNDBYaEtHOURoel9BUXJBNWpTZ3VsNmJvZVBPWA?oc=5",
         "date": "2026-12-23T22:46:18+00:00"
       },
       {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-24T02:56:34+00:00"
+        "title": "日経平均、320円48銭高の6万0517円11銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzVobzdKNk41MmJ5b3JVZ1UxMXVabHlBSy1UUkRtd2JGZTlUa3dzYURSR2tSM00xSm5EVnM4STc4V1RIdVZhbGxQemZQbmprSzd4aFZTZVZoWXVhVDktLTBlLVhLQ3ZjMGduYXI0UEJqNjhfWnowS05QY3NKVFVpeXU3S21HZEU?oc=5",
+        "date": "2026-12-24T02:32:07+00:00",
+        "body": "a09.txt"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
         "date": "2026-12-24T01:55:13+00:00"
+      },
+      {
+        "title": "熱狂と懐疑生んだAI相場 日経平均7万円突破、新産業の「芽」育つ - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZaV9JMG5HT19qV2RUelR1ZzFRb01mZnBETFNJVzBiUktjNjI0V0pnSEc1SXlnZnVDSlduY3NscjdMSXdKNE0zMncycmFWOVJhZ2JwbkxSckhMYWlDWC0tV2k2a1AybVZ2QmJUYQ?oc=5",
+        "date": "2026-12-24T02:00:00+00:00"
       }
     ],
     "ai": [
@@ -125,7 +126,8 @@
       {
         "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
-        "date": "2026-12-23T23:00:00+00:00"
+        "date": "2026-12-23T23:00:00+00:00",
+        "body": "a21.txt"
       },
       {
         "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
@@ -244,12 +246,14 @@
       {
         "title": "世界184か国で外国人観光客が減ってる唯一の国はどこでしょう？",
         "link": "https://www.gizmodo.jp/article/2612-us-decline-in-foreign-tourists/",
-        "date": "2026-12-24T02:35:00+00:00"
+        "date": "2026-12-24T02:35:00+00:00",
+        "body": "a41.txt"
       },
       {
         "title": "Valkey Orbのキーキャップがカッコよすぎるので、中国に見に行ってきました",
         "link": "https://www.gizmodo.jp/article/fde1c19e-2d50-49e6-ae0a-fedafd6f5059/",
-        "date": "2026-12-24T02:00:00+00:00"
+        "date": "2026-12-24T02:00:00+00:00",
+        "body": "a42.txt"
       },
       {
         "title": "HPの学校向けPCが発熱事故。しかも日本とアメリカで発生",
@@ -260,7 +264,8 @@
       {
         "title": "サイバー被害の駆け込み先がパンク。AI攻撃でアメリカの対応現場がパンク",
         "link": "https://www.gizmodo.jp/article/us-cyber-insurance-claims-surge-due-to-ai/",
-        "date": "2026-12-24T01:30:00+00:00"
+        "date": "2026-12-24T01:30:00+00:00",
+        "body": "a44.txt"
       },
       {
         "title": "「ゲームキューブ」モチーフのキーボードが8BitDoから登場",
@@ -331,7 +336,7 @@
     ]
   },
   "weather": {
-    "temp": 14.3,
+    "temp": 14.4,
     "code": 0,
     "max": 14.8,
     "min": 7.1,
@@ -533,7 +538,7 @@
       ],
       [
         "12/24 08:55",
-        61040.0,
+        61025.0,
         61095.0,
         61110.0,
         60995.0
@@ -541,7 +546,7 @@
       [
         "12/24 09:00",
         61100.0,
-        60970.0,
+        61015.0,
         61100.0,
         60925.0
       ],
@@ -835,7 +840,7 @@
       [
         "12/24 12:30",
         60685.0,
-        60775.0,
+        60770.0,
         60790.0,
         60685.0
       ],
@@ -900,10 +905,17 @@
         60650.0,
         60650.0,
         60650.0,
-        60650.0
+        60640.0
       ],
       [
-        "12/24 13:16",
+        "12/24 13:20",
+        60650.0,
+        60645.0,
+        60650.0,
+        60640.0
+      ],
+      [
+        "12/24 13:22",
         60650.0,
         60650.0,
         60650.0,
@@ -912,7 +924,7 @@
     ]
   },
   "gold": {
-    "price": 3652.8,
+    "price": 3654.5,
     "prev": 3641.4,
     "points": [
       [
@@ -1358,17 +1370,24 @@
       ],
       [
         "12/24 13:15",
-        3652.8,
+        3654.4,
         3653.3,
         3654.8,
         3652.8
       ],
       [
-        "12/24 13:17",
-        3652.8,
-        3652.8,
-        3652.8,
-        3652.8
+        "12/24 13:20",
+        3654.6,
+        3654.4,
+        3654.8,
+        3653.7
+      ],
+      [
+        "12/24 13:23",
+        3654.5,
+        3654.5,
+        3654.5,
+        3654.5
       ]
     ]
   },
