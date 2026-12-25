@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:48:10.124509+09:00",
+  "updated": "2026-12-25T21:53:10.974335+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,9 +8,9 @@
         "date": "2026-12-24T22:31:13+00:00"
       },
       {
-        "title": "来週の株式相場に向けて＝年内６万円維持が焦点に、新年前半は「未辛抱」か - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0SlRYbW8wYVQxNnFGUDk4TktYZTBtdzR0a0NoaTZ5VG9fN3VwSkdfczk0TFJPcEI0bElwajcybzE3UUNISEpEWTNldHNXWmpxZ3k3Zk4wRFhUQkg1cm50LQ?oc=5",
-        "date": "2026-12-25T08:48:00+00:00"
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月25日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lcXREeWlRZ092WjhWQTBqZElBdFdyb0ZDQ2NtVFd1cjc2ZmVpUkw2TUFPdVV4UFI4b0pad3dlUzgtbWdFU29RLUtaSzBJUS02Z0lNMEg4Skp5NWxndFlreA?oc=5",
+        "date": "2026-12-24T23:05:00+00:00"
       },
       {
         "title": "２５日の東京株式市場見通し＝海外投資家の参加限られ小動きか(ウエルスアドバイザー) - Yahoo!ファイナンス",
@@ -18,14 +18,14 @@
         "date": "2026-12-24T22:50:36+00:00"
       },
       {
-        "title": "（まとめ）日経平均は370円安の60,245円で反落　AI半導体輸出規制が重荷に - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83VWJ6NWxJaWVyaV81ejNwZzlSNDJNeW5Pdkd4Ty1OaENiOFJCanlHekY3dEVjVGZNR2c1MkxBYWZ4UG9MMnVYdDRxNjZwV1RlRnJsctIBV0FVX3lxTE96NmFDbHdOR0U5UWwwM0FtSi1DeVpPQ1NkNDBKeUh0LXljY0prZ2ZlN3NBUU9xNTY5RWNnTkpHajVHU0ZGWTEzb29zdlZ0RzFUREdJbjJkdw?oc=5",
-        "date": "2026-12-25T07:25:00+00:00"
+        "title": "（まとめ）日経平均は418円高の60,615円で反発　米中貿易戦争の休戦延長が材料視されるも後場は伸び悩み - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YcW1yNVJJQ3BpVHE1U2pZbVRxWUdXZ19tRUxKTUJSdnZaM3N2S2xmZGZmWXBuV3dnNDVHdllOLTdRUDNGSmVjVlNGZy1qVW4tSGczMtIBV0FVX3lxTE8wT3R4cXpPc2F0d2pjS3FFcGhWWG5hazB1cFcwQkx3bjZqRmxadWU0NkhCZWt1S3NfM3o1bHZNS05DY0ljLS0xcUpFX3F5UW1qUkZrMjBKUQ?oc=5",
+        "date": "2026-12-24T07:28:00+00:00"
       },
       {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月25日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lcXREeWlRZ092WjhWQTBqZElBdFdyb0ZDQ2NtVFd1cjc2ZmVpUkw2TUFPdVV4UFI4b0pad3dlUzgtbWdFU29RLUtaSzBJUS02Z0lNMEg4Skp5NWxndFlreA?oc=5",
-        "date": "2026-12-24T23:05:00+00:00"
+        "title": "2027年日経平均株価が7万円を回復するのは｢年後半｣になる - 四季報オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxVDVVYkpUVlp4UWxMcGFBZmZDV0pUbHlEZUI3eVBvcnQ3SEx4OVp1dEpaLW9NOXpBVXBLUnJqb2FDenJBeUF0RTRqaFF1MlM2QXc5VTU0WQ?oc=5",
+        "date": "2026-12-22T09:30:00+00:00"
       },
       {
         "title": "日経平均終値370円安 最高値から半年、信用取引の期日巡る買い不発 - 日本経済新聞",
@@ -33,14 +33,9 @@
         "date": "2026-12-25T02:58:50+00:00"
       },
       {
-        "title": "日経平均株主還元株40、京セラなど7銘柄を採用 定期入れ替え - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4ZHVxMzVrNUcxWmltOXAwRUpVQ28xWS1qbklCTENEcU9RNFRFUktSOG5waWMtY0ZWcmhYXzRvcjFHYmYyRGVUNWNiMHZlTTl1XzdLRXp4SGZtZUpRQzkxdFBYV3R3OEdpX0Zzdg?oc=5",
-        "date": "2026-12-25T08:00:00+00:00"
-      },
-      {
-        "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
-        "date": "2026-12-23T23:15:00+00:00"
+        "title": "来週の株式相場に向けて＝年内６万円維持が焦点に、新年前半は「未辛抱」か - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0SlRYbW8wYVQxNnFGUDk4TktYZTBtdzR0a0NoaTZ5VG9fN3VwSkdfczk0TFJPcEI0bElwajcybzE3UUNISEpEWTNldHNXWmpxZ3k3Zk4wRFhUQkg1cm50LQ?oc=5",
+        "date": "2026-12-25T08:48:00+00:00"
       },
       {
         "title": "日経平均株価が反落 終値は370円安の6万245円 - 日本経済新聞",
@@ -48,19 +43,24 @@
         "date": "2026-12-25T00:05:07+00:00"
       },
       {
+        "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
+        "date": "2026-12-23T23:15:00+00:00"
+      },
+      {
         "title": "明日の株式相場に向けて＝年末に駆け巡る自動車再編思惑、「日産自」の急反騰なるか - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FX2ZwX2w4dFduc0F2UHdrdGdtTjR1ZFRFS3p0MDBtd3NfeV92aFlrUDEySVFhMzA1YjlhTEpKd0xtdWFfUVFXOU9VUlNsQ3RPVEpfZ2FJNGJhYkU1U2RaaQ?oc=5",
         "date": "2026-12-24T08:32:00+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-25T09:26:05+00:00"
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-25T06:31:34+00:00"
       },
       {
-        "title": "日経平均株価、米株高や米中の貿易休戦延長が追い風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lYmN5YlM2bENjM2FmbHctWWpsRDgyTndiUmg1RjZDY1ZENkJUZ3h4VUh6c3E5Zmc3YXJYYnZsWGdmVXpxRnh6RTcyZk9NeFpnNnktVHRCNG1BbkNHMnI2Z1JqTEdkQW9VOGFzdQ?oc=5",
-        "date": "2026-12-23T22:35:13+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-25T06:23:48+00:00"
       }
     ],
     "ai": [
