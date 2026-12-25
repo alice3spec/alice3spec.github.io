@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-25T10:03:11.229914+09:00",
+  "updated": "2026-12-25T10:08:10.360214+09:00",
   "feeds": {
     "kabu": [
-      {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月25日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lcXREeWlRZ092WjhWQTBqZElBdFdyb0ZDQ2NtVFd1cjc2ZmVpUkw2TUFPdVV4UFI4b0pad3dlUzgtbWdFU29RLUtaSzBJUS02Z0lNMEg4Skp5NWxndFlreA?oc=5",
-        "date": "2026-12-24T23:05:00+00:00"
-      },
       {
         "title": "日経平均株価、米半導体輸出規制の強化方針が重荷（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EVkI5Uk5IYU9kcHBqT0lfNE1RMDJmckJPR0M4cUp6a0VYYS1NdVdsc1UzczlnMnBrMjBSM0hiOWJJaDJHX0t2V01CQmtrRjhOZmlxUkQ0aTRBb2RFMVF5SlM0VTNnQjNod0RsdA?oc=5",
         "date": "2026-12-24T22:31:13+00:00",
-        "body": "a01.txt"
+        "body": "a00.txt"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月25日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lcXREeWlRZ092WjhWQTBqZElBdFdyb0ZDQ2NtVFd1cjc2ZmVpUkw2TUFPdVV4UFI4b0pad3dlUzgtbWdFU29RLUtaSzBJUS02Z0lNMEg4Skp5NWxndFlreA?oc=5",
+        "date": "2026-12-24T23:05:00+00:00"
       },
       {
         "title": "日経平均、122円03銭安の6万0493円36銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
@@ -32,15 +32,14 @@
         "body": "a04.txt"
       },
       {
+        "title": "２５日の東京株式市場見通し＝海外投資家の参加限られ小動きか(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEMyTW43SW9GY3A2NDdtU1Z4QllGNUNsWFJQM3FmZlJmVUdOYWdEZE9IbnpjM25PeDg4NUd5N0lKeEpsekQ5a3hnblJJd3hhREJPWDZfOHJabTlxOXNLNEN2QzJRN1JlVTdBWmV5cEhSbWFaNVFTaWgxY1o4cVBiUjBLa1p6SDA?oc=5",
+        "date": "2026-12-24T22:50:36+00:00"
+      },
+      {
         "title": "日経平均株価、反落で始まる 米半導体関連安で - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZOVhSUWRhSFRRbDFKZFFQc182amFXbmRNMlZvV3hfcU0yM2J4VUF4dl80UUYzbG9faXhOdVpHRzdkNWFXYWpGVFdybjlhdTNUb3JQZUtMY0JKVTV3ZzBsR2ZNOXhIWXhMWUV2NQ?oc=5",
         "date": "2026-12-25T00:05:07+00:00",
-        "body": "a05.txt"
-      },
-      {
-        "title": "２５日の東京株式市場見通し＝海外投資家の参加限られ小動きか(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEMyTW43SW9GY3A2NDdtU1Z4QllGNUNsWFJQM3FmZlJmVUdOYWdEZE9IbnpjM25PeDg4NUd5N0lKeEpsekQ5a3hnblJJd3hhREJPWDZfOHJabTlxOXNLNEN2QzJRN1JlVTdBWmV5cEhSbWFaNVFTaWgxY1o4cVBiUjBLa1p6SDA?oc=5",
-        "date": "2026-12-24T22:50:36+00:00",
         "body": "a06.txt"
       },
       {
@@ -56,9 +55,9 @@
         "body": "a08.txt"
       },
       {
-        "title": "日経平均終値418円高 サンタラリー阻む「6万1000円の壁」 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzNHN0ZHJYdDVzbnhRQTRVSTBLSlg3cThNZm1mWlpWc19URU5mQ1FoNmljVGVKQ2xQODRPb3Bqb1QtendJMFcwY1M2YjRlX29tejVvOHhpSnlMOXp5cVAyS201SmFFbVpDOWpZWA?oc=5",
-        "date": "2026-12-24T02:49:05+00:00"
+        "title": "日経平均株価、27年末に7万7250円 アストリスのニューマン氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zX2xxMG8zRXpTdHdhOFVTRnNnTGdvalhuX05ua1pRNjQ1aUZOVllLYnREdXpmTl9QRWppRm9pRlBWSE5xV0VnT3c1ZjduRG9GeEw0MWVxU2pYbUJBaTRvRmU1alhzaVk0Wmh0UQ?oc=5",
+        "date": "2026-12-24T19:00:00+00:00"
       },
       {
         "title": "シカゴ日本株先物概況・24日 日経平均先物は140円安の6万955円 - 日本経済新聞",
@@ -117,7 +116,8 @@
       {
         "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-        "date": "2026-12-24T11:25:45+00:00"
+        "date": "2026-12-24T11:25:45+00:00",
+        "body": "a19.txt"
       },
       {
         "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
@@ -175,7 +175,8 @@
       {
         "title": "「XServer VPS」全プランの申し込みを一時停止へ　在庫逼迫で　再開は27年3月",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004390/",
-        "date": "2026-12-24T12:21:18+00:00"
+        "date": "2026-12-24T12:21:18+00:00",
+        "body": "a29.txt"
       },
       {
         "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
@@ -186,12 +187,14 @@
       {
         "title": "「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
-        "date": "2026-12-24T05:40:13+00:00"
+        "date": "2026-12-24T05:40:13+00:00",
+        "body": "a31.txt"
       },
       {
         "title": "じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-        "date": "2026-12-24T03:47:28+00:00"
+        "date": "2026-12-24T03:47:28+00:00",
+        "body": "a32.txt"
       },
       {
         "title": "競輪の基幹システムに不正アクセス、24日の全レース中止　「競輪公式投票CTC」会員情報流出か",
@@ -206,7 +209,8 @@
       {
         "title": "ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
         "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
-        "date": "2026-12-24T02:21:00+00:00"
+        "date": "2026-12-24T02:21:00+00:00",
+        "body": "a35.txt"
       }
     ],
     "gadget": [
@@ -285,9 +289,9 @@
     ],
     "yahoo": [
       {
-        "title": "学校裁量で教育課程編成へ 答申",
-        "link": "https://news.yahoo.co.jp/pickup/6607518?source=rss",
-        "date": "2026-12-25T00:11:33+00:00"
+        "title": "一般会計歳出151.7兆円 閣議決定",
+        "link": "https://news.yahoo.co.jp/pickup/6607527?source=rss",
+        "date": "2026-12-25T01:02:23+00:00"
       },
       {
         "title": "半導体輸出規制 トランプ氏署名へ",
@@ -534,7 +538,7 @@
       ],
       [
         "12/24 08:55",
-        61040.0,
+        61025.0,
         61095.0,
         61110.0,
         60995.0
@@ -542,7 +546,7 @@
       [
         "12/24 09:00",
         61100.0,
-        60970.0,
+        61015.0,
         61100.0,
         60925.0
       ],
@@ -836,7 +840,7 @@
       [
         "12/24 12:30",
         60685.0,
-        60775.0,
+        60770.0,
         60790.0,
         60685.0
       ],
@@ -968,7 +972,7 @@
       ],
       [
         "12/24 23:40",
-        61005.0,
+        61015.0,
         61010.0,
         61060.0,
         61005.0
@@ -1004,7 +1008,7 @@
       [
         "12/25 00:05",
         61095.0,
-        61065.0,
+        61070.0,
         61105.0,
         61065.0
       ],
@@ -1235,21 +1239,21 @@
       [
         "12/25 02:50",
         60925.0,
-        60920.0,
+        60900.0,
         60960.0,
         60860.0
       ],
       [
         "12/25 02:55",
         60955.0,
-        60925.0,
+        60940.0,
         60960.0,
         60835.0
       ],
       [
         "12/25 03:00",
         60955.0,
-        60955.0,
+        60945.0,
         60990.0,
         60940.0
       ]
@@ -2067,7 +2071,7 @@
     ]
   },
   "fx": {
-    "price": 161.853,
+    "price": 161.883,
     "prev": 161.954
   },
   "topix": {
