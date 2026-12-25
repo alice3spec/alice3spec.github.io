@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:08:10.360214+09:00",
+  "updated": "2026-12-25T10:13:10.326626+09:00",
   "feeds": {
     "kabu": [
       {
@@ -170,7 +170,8 @@
       {
         "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
         "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-        "date": "2026-12-24T22:42:53+00:00"
+        "date": "2026-12-24T22:42:53+00:00",
+        "body": "a28.txt"
       },
       {
         "title": "「XServer VPS」全プランの申し込みを一時停止へ　在庫逼迫で　再開は27年3月",
@@ -215,76 +216,66 @@
     ],
     "gadget": [
       {
+        "title": "これはゲーム機のために生まれたラック。排熱までも対策済み",
+        "link": "https://www.gizmodo.jp/article/sanwa-game-console-storage-rack/",
+        "date": "2026-12-25T01:00:00+00:00",
+        "body": "a36.txt"
+      },
+      {
         "title": "20周年iPhone、フルガラスボディの夢はネジで砕けた…のかも？",
         "link": "https://www.gizmodo.jp/article/2612-iphone-20-anniversary-glass-design-rumors/",
-        "date": "2026-12-24T23:30:00+00:00",
-        "body": "a36.txt"
+        "date": "2026-12-24T23:30:00+00:00"
       },
       {
         "title": "INFOBARで15年ぶりガラケー回帰。ポチポチがなつかしいけど…けっこう戸惑う",
         "link": "https://www.gizmodo.jp/article/infobar-zero-review/",
-        "date": "2026-12-24T23:00:00+00:00",
-        "body": "a37.txt"
+        "date": "2026-12-24T23:00:00+00:00"
       },
       {
         "title": "免許不要、積める、こがなくていい。これ、普段の足にかなり良いんじゃない？",
         "link": "https://www.gizmodo.jp/article/2612-daisharin-libymo-electric-mobility/",
-        "date": "2026-12-24T22:00:00+00:00",
-        "body": "a38.txt"
+        "date": "2026-12-24T22:00:00+00:00"
       },
       {
         "title": "ホテル高すぎ……。「ローソンの駐車場」に泊まればいいじゃん",
         "link": "https://www.gizmodo.jp/article/2612-lawson-parking-lot-car-camping/",
-        "date": "2026-12-24T14:00:00+00:00",
-        "body": "a39.txt"
+        "date": "2026-12-24T14:00:00+00:00"
       },
       {
         "title": "NASAの探査機が捉えた、「太陽圏」の境界",
         "link": "https://www.gizmodo.jp/article/nasa_imap_heliosphere_boundary/",
         "date": "2026-12-24T13:00:00+00:00",
-        "body": "a40.txt"
+        "body": "a41.txt"
       },
       {
         "title": "税金は素通り、蛇口からお湯…データセンターが来ると得するのは誰なの？",
         "link": "https://www.gizmodo.jp/article/ridgeline-datacenter-coal-town/",
-        "date": "2026-12-24T12:30:00+00:00",
-        "body": "a41.txt"
+        "date": "2026-12-24T12:30:00+00:00"
       },
       {
         "title": "AIだけでお金は稼げるのか？ クレカを渡し、ビジネスを任せてみたら",
         "link": "https://www.gizmodo.jp/article/2612-ai-startup-experiment-deficit/",
-        "date": "2026-12-24T12:00:00+00:00",
-        "body": "a42.txt"
+        "date": "2026-12-24T12:00:00+00:00"
       },
       {
         "title": "スペースX、スターシップの「完全回収」に初成功。ロケットの再利用に一歩前進",
         "link": "https://www.gizmodo.jp/article/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today/",
-        "date": "2026-12-24T11:30:00+00:00",
-        "body": "a43.txt"
+        "date": "2026-12-24T11:30:00+00:00"
       },
       {
         "title": "中国が宇宙で「なにか」を実験。米国防総省いわく、正体は兵器？",
         "link": "https://www.gizmodo.jp/article/china-space-weapon-experiment/",
-        "date": "2026-12-24T11:00:00+00:00",
-        "body": "a44.txt"
+        "date": "2026-12-24T11:00:00+00:00"
       },
       {
         "title": "AIのせいでスマホが高い。だったら8MBのケータイにAIを入れちゃえばいいじゃん",
         "link": "https://www.gizmodo.jp/article/pmaos-2g-phone-ai/",
-        "date": "2026-12-24T10:00:00+00:00",
-        "body": "a45.txt"
+        "date": "2026-12-24T10:00:00+00:00"
       },
       {
         "title": "充電要らず、繰り返しOK。バッグのホコリを取ってくれるボール型掃除機",
         "link": "https://www.gizmodo.jp/article/2612-bag-cleaning-ball/",
-        "date": "2026-12-24T09:00:00+00:00",
-        "body": "a46.txt"
-      },
-      {
-        "title": "DIY経験で可。ロケット工場のバイト、北海道大樹町で募集中。時給1,300円から",
-        "link": "https://www.gizmodo.jp/article/interstellar-rocket-factory-job/",
-        "date": "2026-12-24T08:00:00+00:00",
-        "body": "a47.txt"
+        "date": "2026-12-24T09:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -2071,7 +2062,7 @@
     ]
   },
   "fx": {
-    "price": 161.883,
+    "price": 161.92,
     "prev": 161.954
   },
   "topix": {
