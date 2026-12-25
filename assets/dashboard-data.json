@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:13:10.954917+09:00",
+  "updated": "2026-12-25T19:18:12.574639+09:00",
   "feeds": {
     "kabu": [
       {
@@ -23,9 +23,9 @@
         "date": "2026-12-24T07:28:00+00:00"
       },
       {
-        "title": "日経平均終値370円安 最高値から半年、信用取引の期日巡る買い不発 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LX0ttY3EyODJSUnFvNkxrdmZjdXNvUVU0T1E4WkFhZ3Y4ekc4VldEeERSWUo5aVMtNzdaU3dTQmlmbGFBdVZxejZLSElCWjNZLUdEajhEcERSVHlLZVdqQ2ZKLWVGS3dtN2tvcw?oc=5",
-        "date": "2026-12-25T02:58:50+00:00"
+        "title": "来週の株式相場に向けて＝年内６万円維持が焦点に、新年前半は「未辛抱」か - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0SlRYbW8wYVQxNnFGUDk4TktYZTBtdzR0a0NoaTZ5VG9fN3VwSkdfczk0TFJPcEI0bElwajcybzE3UUNISEpEWTNldHNXWmpxZ3k3Zk4wRFhUQkg1cm50LQ?oc=5",
+        "date": "2026-12-25T08:48:00+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月25日記） - 株探",
@@ -33,9 +33,9 @@
         "date": "2026-12-24T23:05:00+00:00"
       },
       {
-        "title": "来週の株式相場に向けて＝年内６万円維持が焦点に、新年前半は「未辛抱」か - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0SlRYbW8wYVQxNnFGUDk4TktYZTBtdzR0a0NoaTZ5VG9fN3VwSkdfczk0TFJPcEI0bElwajcybzE3UUNISEpEWTNldHNXWmpxZ3k3Zk4wRFhUQkg1cm50LQ?oc=5",
-        "date": "2026-12-25T08:48:00+00:00"
+        "title": "日経平均終値370円安 最高値から半年、信用取引の期日巡る買い不発 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LX0ttY3EyODJSUnFvNkxrdmZjdXNvUVU0T1E4WkFhZ3Y4ekc4VldEeERSWUo5aVMtNzdaU3dTQmlmbGFBdVZxejZLSElCWjNZLUdEajhEcERSVHlLZVdqQ2ZKLWVGS3dtN2tvcw?oc=5",
+        "date": "2026-12-25T02:58:50+00:00"
       },
       {
         "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
@@ -294,7 +294,7 @@
     ]
   },
   "weather": {
-    "temp": 7.2,
+    "temp": 7.1,
     "code": 0,
     "max": 10.7,
     "min": 7.1,
