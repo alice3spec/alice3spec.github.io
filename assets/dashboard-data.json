@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:48:08.481295+09:00",
+  "updated": "2026-12-25T09:53:08.236917+09:00",
   "feeds": {
     "kabu": [
       {
@@ -10,12 +10,14 @@
       {
         "title": "日経平均株価、米半導体輸出規制の強化方針が重荷（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EVkI5Uk5IYU9kcHBqT0lfNE1RMDJmckJPR0M4cUp6a0VYYS1NdVdsc1UzczlnMnBrMjBSM0hiOWJJaDJHX0t2V01CQmtrRjhOZmlxUkQ0aTRBb2RFMVF5SlM0VTNnQjNod0RsdA?oc=5",
-        "date": "2026-12-24T22:31:13+00:00"
+        "date": "2026-12-24T22:31:13+00:00",
+        "body": "a01.txt"
       },
       {
-        "title": "日経平均、300円超安＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTzNzOWhOMWx6dFlaUC1pVlBHSUhMaVNjZTJ1alZCbFpzM3p0TWUwbmIxdEFpeEpQSXEySVVzRjZHN296ME84LXhEbVdSWVZ1YmFlazNiX3J1QUhHbXVCM0N1b2MzTmFLSnlHRk5vVzJsanVxU21DaWUtVHVFdE1ITmVVd3VMSGM?oc=5",
-        "date": "2026-12-25T00:33:33+00:00"
+        "title": "日経平均、122円03銭安の6万0493円36銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjVDNjVudE9CcE5IaVhIZWJDZVkzVXk2VGpiOVVEX2tYcFdFZ2N1aXNvN0hmU0gyTi02UXo2dXlQLXdQWll3VXZONkl5em5HQ0dVRjZHamNELUFsZ1RVYWhncWFxeE9tT0IxVXRDcU9YY0p6WFN1a3hnNl9lZ3NWeEFhVVNVVmM?oc=5",
+        "date": "2026-12-25T00:01:20+00:00",
+        "body": "a02.txt"
       },
       {
         "title": "【日本株・相場展望】2027年の日経平均株価は「年初軟調、年後半上昇」へ。最高益更新見通しのタクマ（6013）など注目すべき小型・成長株3銘柄 - マネクリ",
@@ -30,20 +32,16 @@
         "body": "a04.txt"
       },
       {
-        "title": "日経平均、122円03銭安の6万0493円36銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjVDNjVudE9CcE5IaVhIZWJDZVkzVXk2VGpiOVVEX2tYcFdFZ2N1aXNvN0hmU0gyTi02UXo2dXlQLXdQWll3VXZONkl5em5HQ0dVRjZHamNELUFsZ1RVYWhncWFxeE9tT0IxVXRDcU9YY0p6WFN1a3hnNl9lZ3NWeEFhVVNVVmM?oc=5",
-        "date": "2026-12-25T00:01:20+00:00"
-      },
-      {
         "title": "日経平均株価、反落で始まる 米半導体関連安で - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZOVhSUWRhSFRRbDFKZFFQc182amFXbmRNMlZvV3hfcU0yM2J4VUF4dl80UUYzbG9faXhOdVpHRzdkNWFXYWpGVFdybjlhdTNUb3JQZUtMY0JKVTV3ZzBsR2ZNOXhIWXhMWUV2NQ?oc=5",
-        "date": "2026-12-25T00:05:07+00:00"
+        "date": "2026-12-25T00:05:07+00:00",
+        "body": "a05.txt"
       },
       {
         "title": "２５日の東京株式市場見通し＝海外投資家の参加限られ小動きか(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbEMyTW43SW9GY3A2NDdtU1Z4QllGNUNsWFJQM3FmZlJmVUdOYWdEZE9IbnpjM25PeDg4NUd5N0lKeEpsekQ5a3hnblJJd3hhREJPWDZfOHJabTlxOXNLNEN2QzJRN1JlVTdBWmV5cEhSbWFaNVFTaWgxY1o4cVBiUjBLa1p6SDA?oc=5",
         "date": "2026-12-24T22:50:36+00:00",
-        "body": "a07.txt"
+        "body": "a06.txt"
       },
       {
         "title": "日経平均終値418円高 サンタラリー阻む「6万1000円の壁」 - 日本経済新聞",
@@ -56,16 +54,21 @@
         "date": "2026-12-24T08:32:00+00:00"
       },
       {
+        "title": "日経平均株価、米株高や米中の貿易休戦延長が追い風（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lYmN5YlM2bENjM2FmbHctWWpsRDgyTndiUmg1RjZDY1ZENkJUZ3h4VUh6c3E5Zmc3YXJYYnZsWGdmVXpxRnh6RTcyZk9NeFpnNnktVHRCNG1BbkNHMnI2Z1JqTEdkQW9VOGFzdQ?oc=5",
+        "date": "2026-12-23T22:35:13+00:00",
+        "body": "a09.txt"
+      },
+      {
         "title": "シカゴ日本株先物概況・24日 日経平均先物は140円安の6万955円 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBta2tXdGJTTERVcVJCdUZKakRzV1hZUVktUGVZemwwdTVPa3BfeXpNcmdvYzF1WTNYbUlpTmstT3oyTV9LNDliU2hEamxtMGpNMFZCeFhaTncybUZTQjlNY2pRVHA5RTJMX1lmcQ?oc=5",
         "date": "2026-12-24T22:42:48+00:00",
         "body": "a10.txt"
       },
       {
-        "title": "日経平均株価、米株高や米中の貿易休戦延長が追い風（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lYmN5YlM2bENjM2FmbHctWWpsRDgyTndiUmg1RjZDY1ZENkJUZ3h4VUh6c3E5Zmc3YXJYYnZsWGdmVXpxRnh6RTcyZk9NeFpnNnktVHRCNG1BbkNHMnI2Z1JqTEdkQW9VOGFzdQ?oc=5",
-        "date": "2026-12-23T22:35:13+00:00",
-        "body": "a11.txt"
+        "title": "日経平均株価、米ハイテク株安が重荷（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42WGxZMU9yS04tVF9tU19Qb1N1WWw2WmRzQnJzNUpENks3YkE1ZDdlNnBGSThqNmZPT25FR0tkUTN3VnhpZGtKc29WRzJ2VnhINlNXOUNJZl9SOW82bUZFbGV0YVZmak8yc081cg?oc=5",
+        "date": "2026-12-22T22:30:00+00:00"
       }
     ],
     "ai": [
@@ -303,7 +306,8 @@
       {
         "title": "露 日本企業社長ら16人入国禁止に",
         "link": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
-        "date": "2026-12-25T00:37:26+00:00"
+        "date": "2026-12-25T00:37:26+00:00",
+        "body": "a50.txt"
       },
       {
         "title": "逆走車が正面衝突 1人死亡3人けが",
@@ -314,7 +318,8 @@
       {
         "title": "生徒の問題行為で教員退職 課題は",
         "link": "https://news.yahoo.co.jp/pickup/6607514?source=rss",
-        "date": "2026-12-24T23:54:20+00:00"
+        "date": "2026-12-24T23:54:20+00:00",
+        "body": "a52.txt"
       },
       {
         "title": "建設労働者の「退職金」転売横行",
@@ -538,7 +543,7 @@
       ],
       [
         "12/24 08:55",
-        61040.0,
+        61025.0,
         61095.0,
         61110.0,
         60995.0
@@ -546,7 +551,7 @@
       [
         "12/24 09:00",
         61100.0,
-        60970.0,
+        61015.0,
         61100.0,
         60925.0
       ],
@@ -840,7 +845,7 @@
       [
         "12/24 12:30",
         60685.0,
-        60775.0,
+        60770.0,
         60790.0,
         60685.0
       ],
@@ -972,7 +977,7 @@
       ],
       [
         "12/24 23:40",
-        61005.0,
+        61015.0,
         61010.0,
         61060.0,
         61005.0
@@ -1008,7 +1013,7 @@
       [
         "12/25 00:05",
         61095.0,
-        61065.0,
+        61070.0,
         61105.0,
         61065.0
       ],
@@ -1239,21 +1244,21 @@
       [
         "12/25 02:50",
         60925.0,
-        60920.0,
+        60900.0,
         60960.0,
         60860.0
       ],
       [
         "12/25 02:55",
         60955.0,
-        60925.0,
+        60940.0,
         60960.0,
         60835.0
       ],
       [
         "12/25 03:00",
         60955.0,
-        60955.0,
+        60945.0,
         60990.0,
         60940.0
       ]
@@ -2071,7 +2076,7 @@
     ]
   },
   "fx": {
-    "price": 161.92,
+    "price": 161.915,
     "prev": 161.954
   },
   "topix": {
