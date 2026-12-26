@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:13:11.728869+09:00",
+  "updated": "2026-12-26T20:18:12.608840+09:00",
   "feeds": {
     "kabu": [
       {
@@ -189,11 +189,6 @@
     ],
     "gadget": [
       {
-        "title": "iPhone DuoみたいなWindowsパソコン…Lenovoが夢かなえるかも！",
-        "link": "https://www.gizmodo.jp/article/lenovo-yoga-foldable-concept-windows-pc/",
-        "date": "2026-12-26T11:00:00+00:00"
-      },
-      {
         "title": "OpenAI社員、AIに仕事を頼んだら「AI同士の合同結婚式」に招待される",
         "link": "https://www.gizmodo.jp/article/openai-ai-wedding-danny/",
         "date": "2026-12-26T10:30:00+00:00"
@@ -246,6 +241,11 @@
       {
         "title": "アプリ操作のラクさよ。ZHIYUNの60W LEDライトでブツ撮りもっと楽しくなった",
         "link": "https://www.gizmodo.jp/article/2612-zhiyun-fiveray-m60-ultra-rgb-review/",
+        "date": "2026-12-26T03:30:00+00:00"
+      },
+      {
+        "title": "衝撃…。Ankerの最新ワイヤレスモバイルバッテリーが、たった3年で重量そのままに別モノへ大進化",
+        "link": "https://www.gizmodo.jp/article/anker_maggo-power-bank-2-pro_review/",
         "date": "2026-12-26T03:30:00+00:00"
       }
     ],
