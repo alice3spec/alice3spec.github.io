@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:58:13.949857+09:00",
+  "updated": "2026-12-27T08:03:16.338530+09:00",
   "feeds": {
     "kabu": [
       {
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "うわさ好きならわかるダミーモデルクイズ：iPhone 18・iPhone 18e・iPhone Air 2、どれがどれでしょう？",
+        "link": "https://www.gizmodo.jp/article/2612-iphone-18-dummy-models-quiz/",
+        "date": "2026-12-26T23:00:00+00:00"
+      },
+      {
         "title": "パソコンも腹八分目がいい。バッテリーの劣化を抑えるAnkerの新型充電器",
         "link": "https://www.gizmodo.jp/article/2612-anker-laptop-charger-pro-battery-life/",
         "date": "2026-12-26T22:00:00+00:00"
@@ -242,18 +247,13 @@
         "title": "7,980円の「Xiaomi Smart Band 11」。わずか15.6gでバッテリーは21日持つ",
         "link": "https://www.gizmodo.jp/article/2612-xiaomi-smart-band-11/",
         "date": "2026-12-26T08:00:00+00:00"
-      },
-      {
-        "title": "集合住宅の人は買わないでください。サムスンの新型サウンドバーは床にも音を響かせる新設計",
-        "link": "https://www.gizmodo.jp/article/samsung-soundbar-q1000j/",
-        "date": "2026-12-26T07:35:00+00:00"
       }
     ],
     "yahoo": [
       {
-        "title": "日本海側中心に大雪 情報まとめ",
-        "link": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
-        "date": "2026-12-26T13:57:46+00:00"
+        "title": "日本海側中心に雪 車立ち往生警戒",
+        "link": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
+        "date": "2026-12-26T23:00:02+00:00"
       },
       {
         "title": "自民道県連 パーティー開催大幅増",
