@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:28:11.581634+09:00",
+  "updated": "2026-12-26T11:33:08.373205+09:00",
   "feeds": {
     "kabu": [
       {
@@ -18,9 +18,9 @@
         "date": "2026-12-25T19:00:00+00:00"
       },
       {
-        "title": "（まとめ）日経平均は370円安の60,245円で反落　AI半導体輸出規制が重荷に - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83VWJ6NWxJaWVyaV81ejNwZzlSNDJNeW5Pdkd4Ty1OaENiOFJCanlHekY3dEVjVGZNR2c1MkxBYWZ4UG9MMnVYdDRxNjZwV1RlRnJsctIBV0FVX3lxTE96NmFDbHdOR0U5UWwwM0FtSi1DeVpPQ1NkNDBKeUh0LXljY0prZ2ZlN3NBUU9xNTY5RWNnTkpHajVHU0ZGWTEzb29zdlZ0RzFUREdJbjJkdw?oc=5",
-        "date": "2026-12-25T07:25:00+00:00"
+        "title": "（まとめ）日経平均は418円高の60,615円で反発　米中貿易戦争の休戦延長が材料視されるも後場は伸び悩み - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YcW1yNVJJQ3BpVHE1U2pZbVRxWUdXZ19tRUxKTUJSdnZaM3N2S2xmZGZmWXBuV3dnNDVHdllOLTdRUDNGSmVjVlNGZy1qVW4tSGczMtIBV0FVX3lxTE8wT3R4cXpPc2F0d2pjS3FFcGhWWG5hazB1cFcwQkx3bjZqRmxadWU0NkhCZWt1S3NfM3o1bHZNS05DY0ljLS0xcUpFX3F5UW1qUkZrMjBKUQ?oc=5",
+        "date": "2026-12-24T07:28:00+00:00"
       },
       {
         "title": "来週の株式相場に向けて＝年内６万円維持が焦点に、新年前半は「未辛抱」か - 株探",
@@ -33,6 +33,11 @@
         "date": "2026-12-25T02:58:50+00:00"
       },
       {
+        "title": "日経平均株価、米半導体輸出規制の強化方針が重荷（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EVkI5Uk5IYU9kcHBqT0lfNE1RMDJmckJPR0M4cUp6a0VYYS1NdVdsc1UzczlnMnBrMjBSM0hiOWJJaDJHX0t2V01CQmtrRjhOZmlxUkQ0aTRBb2RFMVF5SlM0VTNnQjNod0RsdA?oc=5",
+        "date": "2026-12-24T22:31:13+00:00"
+      },
+      {
         "title": "東京エレクトロン反落 米半導体輸出規制巡り警戒（25日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kRE5jbEQ2WDMtWHZDSW03WnFaWUZvbGpqbjR3YnNQQzlrb2U5eEdCY3pRQ2R5Z2hQcElaRGpHaGczcTZBQUZZckVMOXNyR2RlUS1IV0prd0twdDdaRVlZM0FLMkRtTXZPbVQ1Tg?oc=5",
         "date": "2026-12-25T07:30:37+00:00"
@@ -41,11 +46,6 @@
         "title": "日経平均株価、2027年は「4万8000〜6万5000円のボックス」ピクテ・糸島氏 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bmFjLUFUajR5STVhV0pTMnU5a0EwdkE0dHc5V3hITWJlMWR0eE9mRS0yTTFoZFVJbWJyYUMwTnVJU1VRWU1mb3Z5X3pfVTd0LTZOZC05UTRNLTNoMmdhVnNLLTVyOWROTVhjbg?oc=5",
         "date": "2026-12-23T23:15:00+00:00"
-      },
-      {
-        "title": "日経平均株価、米半導体輸出規制の強化方針が重荷（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EVkI5Uk5IYU9kcHBqT0lfNE1RMDJmckJPR0M4cUp6a0VYYS1NdVdsc1UzczlnMnBrMjBSM0hiOWJJaDJHX0t2V01CQmtrRjhOZmlxUkQ0aTRBb2RFMVF5SlM0VTNnQjNod0RsdA?oc=5",
-        "date": "2026-12-24T22:31:13+00:00"
       },
       {
         "title": "明日の株式相場に向けて＝年末に駆け巡る自動車再編思惑、「日産自」の急反騰なるか - 株探",
