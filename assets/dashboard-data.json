@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T08:28:09.639132+09:00",
+  "updated": "2026-12-27T08:33:09.946808+09:00",
   "feeds": {
     "kabu": [
       {
@@ -65,6 +65,26 @@
     ],
     "ai": [
       {
+        "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+        "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+        "date": "2026-12-26T23:00:00+00:00"
+      },
+      {
+        "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+        "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+        "date": "2026-12-26T23:00:00+00:00"
+      },
+      {
+        "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
+        "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+        "date": "2026-12-26T23:00:00+00:00"
+      },
+      {
+        "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
+        "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+        "date": "2026-12-26T23:00:00+00:00"
+      },
+      {
         "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
         "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
         "date": "2026-12-25T23:00:00+00:00"
@@ -103,26 +123,6 @@
         "title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
         "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
         "date": "2026-12-24T23:30:00+00:00"
-      },
-      {
-        "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
-        "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
-        "date": "2026-12-24T23:00:00+00:00"
-      },
-      {
-        "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
-        "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
-        "date": "2026-12-24T22:00:00+00:00"
-      },
-      {
-        "title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
-        "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
-        "date": "2026-12-24T22:00:00+00:00"
-      },
-      {
-        "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
-        "link": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
-        "date": "2026-12-24T22:00:00+00:00"
       }
     ],
     "it": [
