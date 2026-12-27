@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T13:33:12.817534+09:00",
+  "updated": "2026-12-27T13:38:09.606169+09:00",
   "feeds": {
     "kabu": [
       {
@@ -60,7 +60,7 @@
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-26T17:47:44+00:00"
+        "date": "2026-12-27T00:45:36+00:00"
       }
     ],
     "ai": [
@@ -251,14 +251,14 @@
     ],
     "yahoo": [
       {
+        "title": "特別防衛監察 協力ためらう自衛官",
+        "link": "https://news.yahoo.co.jp/pickup/6607754?source=rss",
+        "date": "2026-12-27T00:20:24+00:00"
+      },
+      {
         "title": "厳しい寒さ 北陸や岐阜は大雪警戒",
         "link": "https://news.yahoo.co.jp/pickup/6607773?source=rss",
         "date": "2026-12-27T03:11:34+00:00"
-      },
-      {
-        "title": "新聞販売店火事 焼け跡から2遺体",
-        "link": "https://news.yahoo.co.jp/pickup/6607771?source=rss",
-        "date": "2026-12-27T02:41:19+00:00"
       },
       {
         "title": "コンゴ エボラ死者‌7000人超える",
@@ -276,9 +276,9 @@
         "date": "2026-12-27T03:25:32+00:00"
       },
       {
-        "title": "工藤監督 ガムとヒゲへの姿勢語る",
-        "link": "https://news.yahoo.co.jp/pickup/6607763?source=rss",
-        "date": "2026-12-27T01:33:37+00:00"
+        "title": "朝倉未来 タイトル戦の中止に言及",
+        "link": "https://news.yahoo.co.jp/pickup/6607779?source=rss",
+        "date": "2026-12-27T04:30:52+00:00"
       },
       {
         "title": "舞台リアルワールド 全公演中止",
