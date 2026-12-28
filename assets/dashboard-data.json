@@ -1,68 +1,7 @@
 {
-  "updated": "2026-12-28T15:48:12.655324+09:00",
+  "updated": "2026-12-28T15:53:19.706175+09:00",
   "feeds": {
-    "kabu": [
-      {
-        "title": "２８日の東京株式市場見通し＝日経平均反発へ、半導体には警戒残る(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHVwZ1lqanZ0UERxSFZBUlJ3azlkZEl4ZGo2SnhqUzlObGxyZ2RYVmE1WFBkb0R6RFRSdDEwSnpWNDBCRmFzMHdMVW9WVktGMjdKR3NxU0wxOHNZcVZ6X0FlTTFnWm9vVXFXejRLeFRRZVVpMkNGTXg2TGZreC1NanNKSFRYd0k?oc=5",
-        "date": "2026-12-27T22:47:12+00:00"
-      },
-      {
-        "title": "来週の株式相場に向けて＝年内６万円維持が焦点に、新年前半は「未辛抱」か - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0SlRYbW8wYVQxNnFGUDk4TktYZTBtdzR0a0NoaTZ5VG9fN3VwSkdfczk0TFJPcEI0bElwajcybzE3UUNISEpEWTNldHNXWmpxZ3k3Zk4wRFhUQkg1cm50LQ?oc=5",
-        "date": "2026-12-25T08:48:00+00:00"
-      },
-      {
-        "title": "日経平均、297円77銭安の5万9947円27銭で終了＝東京株式(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzVRRUV5amc1OEp2eGhidVNYMmVzTEJ2UHBaeHJzRTZDTlo2b01qR0JxYkxLR2Zna05ZOTk0Nnk3TmYzOThEd3dnd3pNOGpBdGQzamtmdnRfMVp3YlozZkVsbWNiZmM5MXFYTjFqYVNybmc4VndPRmJDMlU3TEZ6Y3pyTUotYnc?oc=5",
-        "date": "2026-12-28T06:31:54+00:00"
-      },
-      {
-        "title": "日経平均午前235円安、6万円挟み攻防 Jフロント売りに映る消費不安 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SV3FWR2Yzdi1xb2dmQ3pUMmYwMVNzQnpKRXR5YU1uemV1QnB5a19WMmx2WFRLQmZPODIwZkNDeGVuQm1mZ0cxSW1SWHktZVY2Y2p3ZnFJRXgyQVd5Rk50T1ZDaUZLNldhODJGaA?oc=5",
-        "date": "2026-12-28T02:58:54+00:00"
-      },
-      {
-        "title": "年末年始(12/28～1/8)の日経平均株価の予想レンジは、5万9000～6万2000円！ 2027年の成長テーマである｢フィジカルAI･宇宙ビジネス･レアアース｣に注目 - ダイヤモンド・オンライン",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQnItWGdSU0lzNFNEbEw2MW1ERlpJZno5d1RPOTZqWXI0R3lLYlNnMFhjRWRaLUZDd1l2aUduQ0QyblkwbEl0MTJIdURUTmJIM01V?oc=5",
-        "date": "2026-12-25T11:30:00+00:00"
-      },
-      {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比でもみ合い圏推移 - みんかぶ",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FNVNNaTU4T3BLVkwzVUo5RENVNGpSNWZmdEtham5XbWx0NkFyLTJ3ZzNTWktSRDNEX19WSTMwYXVYTUh3bU9XWg?oc=5",
-        "date": "2026-12-28T03:32:14+00:00"
-      },
-      {
-        "title": "国内株式市場見通し：年末年始は様子見ムード崩せない相場展開が続く公算(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFRGSlNPOVRLeFM4R3kwWG9YbzNqN0J2b0l1Y0dTM2hQbEQyZDNCbTZ6eThKeGEtUVY3RFVmbURJOFJwZFNYOWt1dmx2amR6WUUyZ1hWTG9xZE5oRzY0eDAwX1M2eFVuSmFZVE1JdFlCWnZYU2ZDWWpNTzJBSGN3akZPcWc3TjQ?oc=5",
-        "date": "2026-12-26T04:58:18+00:00"
-      },
-      {
-        "title": "東証14時 日経平均は6万円近辺で膠着 キオクシアは一段安 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRnM5QnhTYVNRak8yVF9ockZQWkxBZVR4OTVtbWdBVXNxV1FuM0xDQ1h0VnNQeS10VEVURGxadVlRZHBYQmxKVHI3YW1KUzZZUm4zNnowZFFqaW9QbGhoMzV6MDl1MURDUFhCZw?oc=5",
-        "date": "2026-12-28T05:11:25+00:00"
-      },
-      {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月28日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMURVbGhtRzZNODloUThyV05zSXlsZ0hxcGUwS0NueWFCdS1iVzVua2tqY21nbGZNVzFmR0hKcm10eU0xXzFUVG9yRllvTzRkT1NUdzg3SERFWUpQdnVacQ?oc=5",
-        "date": "2026-12-27T22:42:36+00:00"
-      },
-      {
-        "title": "｢AI期待復活で日経平均9万円も｣ 武者リサーチの武者氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FbWt2eUNvNFVpdVIzSHRSRXliTmVlQlZxQ1hRU3hhWHNqSF9ZS2g3X09EN1QxYVR3UVNqQjZ1aEZYWWROOFhfZmNqZEplTWVscWdkS3l6cWFjS0VZZjhXQlBOZVFFMlFBR2tJNQ?oc=5",
-        "date": "2026-12-27T23:15:00+00:00"
-      },
-      {
-        "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTldsWS1SNDBsT3FtMTdrYkttbXVWbGFTSGV2UDhNVldoXzh5VmhEOHR1V083aXBQWFNZZ3dva0FMZ2VkSWhIZ29oQlJOUzVxYzV1ZHVQUEVPQTZSUUp2VkhtWmlmZFl2ZWZyWQ?oc=5",
-        "date": "2026-12-27T22:47:57+00:00"
-      },
-      {
-        "title": "2040年の日経平均株価は「24万円」に到達する可能性があると予想 その根拠は？ 野村アセットマネジメント・石黒英之 - 野村證券",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjNUtSeTRZXzBWU1JWT2ZMUEVTOVk1empBOEdBck5QNktTU1dPcXhHdmpPWjFrdWU4WFppMkpqaHlBaHlEbG9aN3ZQc21NOGhpaWtFYV9PdkNBMG9qYkVN?oc=5",
-        "date": "2026-12-25T08:00:00+00:00"
-      }
-    ],
+    "kabu": [],
     "ai": [
       {
         "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
@@ -261,11 +200,6 @@
         "date": "2026-12-28T06:30:52+00:00"
       },
       {
-        "title": "米大統領 キューバ解放の機会ある",
-        "link": "https://news.yahoo.co.jp/pickup/6607905?source=rss",
-        "date": "2026-12-28T04:05:07+00:00"
-      },
-      {
         "title": "植松聖死刑囚 最期まで持論曲げず",
         "link": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
         "date": "2026-12-28T06:11:03+00:00"
@@ -274,6 +208,11 @@
         "title": "イオンネットスーパー 利用停止",
         "link": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
         "date": "2026-12-28T06:34:09+00:00"
+      },
+      {
+        "title": "救急車とシカ衝突 搬送25分遅れる",
+        "link": "https://news.yahoo.co.jp/pickup/6607928?source=rss",
+        "date": "2026-12-28T06:47:25+00:00"
       },
       {
         "title": "「ギュられる」AI世代の考え方",
@@ -286,9 +225,9 @@
         "date": "2026-12-28T06:25:29+00:00"
       },
       {
-        "title": "フジ生田竜聖アナ 3月末退社発表",
-        "link": "https://news.yahoo.co.jp/pickup/6607906?source=rss",
-        "date": "2026-12-28T04:24:49+00:00"
+        "title": "生田アナ 退社報告にONE PIECE愛",
+        "link": "https://news.yahoo.co.jp/pickup/6607922?source=rss",
+        "date": "2026-12-28T06:22:51+00:00"
       }
     ]
   },
@@ -410,7 +349,7 @@
     "rain": null
   },
   "index": {
-    "price": 60140.0,
+    "price": 60080.0,
     "prev": 60955.0,
     "points": [
       [
@@ -1031,22 +970,29 @@
       ],
       [
         "12/28 15:35",
-        60140.0,
+        60110.0,
         60095.0,
         60140.0,
         60090.0
       ],
       [
-        "12/28 15:38",
-        60140.0,
-        60140.0,
-        60140.0,
-        60140.0
+        "12/28 15:40",
+        60080.0,
+        60100.0,
+        60100.0,
+        60070.0
+      ],
+      [
+        "12/28 15:42",
+        60080.0,
+        60080.0,
+        60080.0,
+        60080.0
       ]
     ]
   },
   "gold": {
-    "price": 3618.5,
+    "price": 3621.2,
     "prev": 3646.1,
     "points": [
       [
@@ -1667,22 +1613,29 @@
       ],
       [
         "12/28 15:35",
-        3618.0,
+        3617.5,
         3618.3,
         3619.5,
         3617.5
       ],
       [
-        "12/28 15:38",
-        3618.5,
-        3618.5,
-        3618.5,
-        3618.5
+        "12/28 15:40",
+        3622.9,
+        3618.0,
+        3623.2,
+        3617.9
+      ],
+      [
+        "12/28 15:43",
+        3621.2,
+        3621.2,
+        3621.2,
+        3621.2
       ]
     ]
   },
   "fx": {
-    "price": 162.461,
+    "price": 162.477,
     "prev": 161.8
   },
   "topix": {
