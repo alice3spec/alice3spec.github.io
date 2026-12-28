@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:28:14.074421+09:00",
+  "updated": "2026-12-29T01:33:13.463184+09:00",
   "feeds": {
     "kabu": [
       {
@@ -16,11 +16,6 @@
         "title": "日経平均終値297円安、6万円割れ Jフロント売りに映る消費不安 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SV3FWR2Yzdi1xb2dmQ3pUMmYwMVNzQnpKRXR5YU1uemV1QnB5a19WMmx2WFRLQmZPODIwZkNDeGVuQm1mZ0cxSW1SWHktZVY2Y2p3ZnFJRXgyQVd5Rk50T1ZDaUZLNldhODJGaA?oc=5",
         "date": "2026-12-28T02:58:54+00:00"
-      },
-      {
-        "title": "（まとめ）日経平均は節目の6万円を割り込む297円安の59,947円で続落 - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTVVp4LWtYaXFSbVE4d2V6T28wQmFkSVhQWWxIREFxQ3pyLWRfQ3VwUlBYSGZVdE96YjF0a0lCRzV6cXJEYmdxeHgtazlSaFpHWmx3VNIBV0FVX3lxTE44TFBZekRXb0JJVVVrb1BUZkZmYlpDUzNpcjdlOGp0MXFSbTZTa0J0M19iN1prZXFlelNodjZyTUhtc1RxRTBpMVBhcjd5dTlkcE0yRU05bw?oc=5",
-        "date": "2026-12-28T07:32:00+00:00"
       },
       {
         "title": "日経平均の上げ幅・下げ幅、歴代上位に今年14回？ 乱高下とアルゴリズム取引の関係 - マネーフォワード",
@@ -51,6 +46,11 @@
         "title": "東京株式（大引け）＝２９７円安、半導体関連など足を引っ張るも個別物色意欲は旺盛 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lMC1iNVNjeUhyd3F6bnVMYjRLcHRPRjBydk9IM0V6ckRBYzVWS2NrSlNYWkpiamZvUU1lWGgxWnhzWG9BSmFkUzgxMlNkMGE5b1NjNW1mbEpPd1dab0VsNQ?oc=5",
         "date": "2026-12-28T07:22:00+00:00"
+      },
+      {
+        "title": "東証14時 日経平均は6万円近辺で膠着 キオクシアは一段安 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRnM5QnhTYVNRak8yVF9ockZQWkxBZVR4OTVtbWdBVXNxV1FuM0xDQ1h0VnNQeS10VEVURGxadVlRZHBYQmxKVHI3YW1KUzZZUm4zNnowZFFqaW9QbGhoMzV6MDl1MURDUFhCZw?oc=5",
+        "date": "2026-12-28T05:11:25+00:00"
       },
       {
         "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 60350.0,
+    "price": 60305.0,
     "prev": 60955.0,
     "points": [
       [
@@ -1864,22 +1864,29 @@
       ],
       [
         "12/29 01:15",
-        60350.0,
+        60355.0,
         60330.0,
-        60350.0,
+        60355.0,
         60325.0
       ],
       [
-        "12/29 01:17",
-        60350.0,
-        60350.0,
-        60350.0,
-        60350.0
+        "12/29 01:20",
+        60300.0,
+        60320.0,
+        60335.0,
+        60300.0
+      ],
+      [
+        "12/29 01:23",
+        60305.0,
+        60305.0,
+        60305.0,
+        60305.0
       ]
     ]
   },
   "gold": {
-    "price": 3605.9,
+    "price": 3606.1,
     "prev": 3646.1,
     "points": [
       [
@@ -3333,26 +3340,33 @@
       ],
       [
         "12/29 01:15",
-        3606.5,
+        3606.3,
         3606.5,
         3609.2,
         3604.8
       ],
       [
-        "12/29 01:18",
-        3605.9,
-        3605.9,
-        3605.9,
-        3605.9
+        "12/29 01:20",
+        3605.0,
+        3606.4,
+        3607.8,
+        3604.9
+      ],
+      [
+        "12/29 01:23",
+        3606.1,
+        3606.1,
+        3606.1,
+        3606.1
       ]
     ]
   },
   "fx": {
-    "price": 162.57,
+    "price": 162.581,
     "prev": 161.8
   },
   "topix": {
-    "price": 154.135,
+    "price": 154.13,
     "prev": 155.15
   },
   "ver": "v62"
