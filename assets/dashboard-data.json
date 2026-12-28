@@ -1,7 +1,68 @@
 {
-  "updated": "2026-12-28T21:48:20.040234+09:00",
+  "updated": "2026-12-28T21:53:53.097930+09:00",
   "feeds": {
-    "kabu": [],
+    "kabu": [
+      {
+        "title": "２８日の東京株式市場見通し＝日経平均反発へ、半導体には警戒残る(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHVwZ1lqanZ0UERxSFZBUlJ3azlkZEl4ZGo2SnhqUzlObGxyZ2RYVmE1WFBkb0R6RFRSdDEwSnpWNDBCRmFzMHdMVW9WVktGMjdKR3NxU0wxOHNZcVZ6X0FlTTFnWm9vVXFXejRLeFRRZVVpMkNGTXg2TGZreC1NanNKSFRYd0k?oc=5",
+        "date": "2026-12-27T22:47:12+00:00"
+      },
+      {
+        "title": "来週の株式相場に向けて＝年内６万円維持が焦点に、新年前半は「未辛抱」か - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0SlRYbW8wYVQxNnFGUDk4TktYZTBtdzR0a0NoaTZ5VG9fN3VwSkdfczk0TFJPcEI0bElwajcybzE3UUNISEpEWTNldHNXWmpxZ3k3Zk4wRFhUQkg1cm50LQ?oc=5",
+        "date": "2026-12-25T08:48:00+00:00"
+      },
+      {
+        "title": "象印マホービン続落 27年11月期純利益23%減予想(28日の株式市場) - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5feE1nVFB0RlQ4cElGalQ5N0tKcnZHQ2Z3bkpoZ1VWUFllU2tkc21ZOXFERkJYN1EzWTJxa1R4djBiYmNmWTE2VmNWdE1TTWxLeEtwZm51aTZYRHRrSEJRVmN5UnZaMkJFTDQzXw?oc=5",
+        "date": "2026-12-28T07:30:15+00:00"
+      },
+      {
+        "title": "日経平均の今週の予想レンジは5万9500円-6万1500円 - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PeHpjcmJ2TWp1VzB0eTFNWUF4TnN4LXljNm91ZndicE8xZUVZamNrWmZNNHYwcEF2NHRpdjM2bW1MbThNVE9ramJkYWRLRG5YMHphU9IBV0FVX3lxTE1mcXk0SkNQU1JYdEpid0xxQ0diOWpPUk13c2gtLW40bmpGWEtIN21vOXhNVXJTMVZrSk9hZ3ZGaWMxcndUb1VBNUJsS2NsRmR4UE9QN0t4aw?oc=5",
+        "date": "2026-12-27T23:55:00+00:00"
+      },
+      {
+        "title": "日経平均の上げ幅・下げ幅、歴代上位に今年14回？ 乱高下とアルゴリズム取引の関係 - マネーフォワード",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTDFrc2plY2RzNk13VzZSc2RJRWo4ek1kekRNNC04azI1T3FCb04yOUx5RktISTdPQ0FhS2VMM19BcTNBdmtLcENrX09hc3ZYeFgwR2ktbW8?oc=5",
+        "date": "2026-12-28T10:30:00+00:00"
+      },
+      {
+        "title": "年末年始(12/28～1/8)の日経平均株価の予想レンジは、5万9000～6万2000円！ 2027年の成長テーマである｢フィジカルAI･宇宙ビジネス･レアアース｣に注目 - ダイヤモンド・オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQnItWGdSU0lzNFNEbEw2MW1ERlpJZno5d1RPOTZqWXI0R3lLYlNnMFhjRWRaLUZDd1l2aUduQ0QyblkwbEl0MTJIdURUTmJIM01V?oc=5",
+        "date": "2026-12-25T11:30:00+00:00"
+      },
+      {
+        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比でもみ合い圏推移 - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FNVNNaTU4T3BLVkwzVUo5RENVNGpSNWZmdEtham5XbWx0NkFyLTJ3ZzNTWktSRDNEX19WSTMwYXVYTUh3bU9XWg?oc=5",
+        "date": "2026-12-28T03:32:14+00:00"
+      },
+      {
+        "title": "日経平均終値297円安、6万円割れ Jフロント売りに映る消費不安 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SV3FWR2Yzdi1xb2dmQ3pUMmYwMVNzQnpKRXR5YU1uemV1QnB5a19WMmx2WFRLQmZPODIwZkNDeGVuQm1mZ0cxSW1SWHktZVY2Y2p3ZnFJRXgyQVd5Rk50T1ZDaUZLNldhODJGaA?oc=5",
+        "date": "2026-12-28T02:58:54+00:00"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月28日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMURVbGhtRzZNODloUThyV05zSXlsZ0hxcGUwS0NueWFCdS1iVzVua2tqY21nbGZNVzFmR0hKcm10eU0xXzFUVG9yRllvTzRkT1NUdzg3SERFWUpQdnVacQ?oc=5",
+        "date": "2026-12-27T22:42:36+00:00"
+      },
+      {
+        "title": "東京株式（大引け）＝２９７円安、半導体関連など足を引っ張るも個別物色意欲は旺盛 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lMC1iNVNjeUhyd3F6bnVMYjRLcHRPRjBydk9IM0V6ckRBYzVWS2NrSlNYWkpiamZvUU1lWGgxWnhzWG9BSmFkUzgxMlNkMGE5b1NjNW1mbEpPd1dab0VsNQ?oc=5",
+        "date": "2026-12-28T07:22:00+00:00"
+      },
+      {
+        "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTldsWS1SNDBsT3FtMTdrYkttbXVWbGFTSGV2UDhNVldoXzh5VmhEOHR1V083aXBQWFNZZ3dva0FMZ2VkSWhIZ29oQlJOUzVxYzV1ZHVQUEVPQTZSUUp2VkhtWmlmZFl2ZWZyWQ?oc=5",
+        "date": "2026-12-27T22:47:57+00:00"
+      },
+      {
+        "title": "2040年の日経平均株価は「24万円」に到達する可能性があると予想 その根拠は？ 野村アセットマネジメント・石黒英之 - 野村證券",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjNUtSeTRZXzBWU1JWT2ZMUEVTOVk1empBOEdBck5QNktTU1dPcXhHdmpPWjFrdWU4WFppMkpqaHlBaHlEbG9aN3ZQc21NOGhpaWtFYV9PdkNBMG9qYkVN?oc=5",
+        "date": "2026-12-25T08:00:00+00:00"
+      }
+    ],
     "ai": [
       {
         "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
@@ -128,11 +189,6 @@
     ],
     "gadget": [
       {
-        "title": "デザインに惚れて買ったソニー「MDR-3R」。期待していた何倍も音が良かった",
-        "link": "https://www.gizmodo.jp/article/2612-sony-mdr-3r-review/",
-        "date": "2026-12-28T12:45:00+00:00"
-      },
-      {
         "title": "ボタンを押そうと思った瞬間に反応。ソニーの「操作を予測する」コントローラー特許",
         "link": "https://www.gizmodo.jp/article/2612-sony-input-prediction-controller-patents/",
         "date": "2026-12-28T12:35:00+00:00"
@@ -186,6 +242,11 @@
         "title": "レンジフード上の頑固な油ホコリも、水も洗剤もなしできれいになった。半世紀愛される「サッサ」に大掃除を託す",
         "link": "https://www.gizmodo.jp/article/2612-kincho-sassa-cleaning-sheet/",
         "date": "2026-12-28T05:35:00+00:00"
+      },
+      {
+        "title": "世界に約500台。Appleが日本向けに作ったド派手Macがオークションに登場",
+        "link": "https://www.gizmodo.jp/article/2612-apple-japan-limited-powerbook-170-auction/",
+        "date": "2026-12-28T04:30:00+00:00"
       }
     ],
     "yahoo": [
@@ -232,124 +293,124 @@
     ]
   },
   "weather": {
-    "temp": 10.6,
+    "temp": 10.4,
     "code": 0,
-    "max": 11.0,
+    "max": 11.6,
     "min": 4.6,
     "hours": [
       {
-        "time": "2026-12-28T19:00",
-        "temp": 10.8,
-        "code": 0
-      },
-      {
-        "time": "2026-12-28T20:00",
-        "temp": 10.6,
-        "code": 0
-      },
-      {
         "time": "2026-12-28T21:00",
-        "temp": 10.4,
+        "temp": 10.7,
         "code": 0
       },
       {
         "time": "2026-12-28T22:00",
-        "temp": 10.3,
+        "temp": 10.4,
         "code": 0
       },
       {
         "time": "2026-12-28T23:00",
-        "temp": 10.3,
+        "temp": 10.1,
+        "code": 0
+      },
+      {
+        "time": "2026-12-29T00:00",
+        "temp": 9.8,
+        "code": 0
+      },
+      {
+        "time": "2026-12-29T01:00",
+        "temp": 10.1,
         "code": 0
       }
     ],
     "hours3": [
       {
-        "time": "2026-12-28T19:00",
-        "temp": 10.8,
-        "code": 0,
-        "mm": 0.0
-      },
-      {
-        "time": "2026-12-28T22:00",
-        "temp": 10.3,
-        "code": 0,
-        "mm": 0.0
-      },
-      {
-        "time": "2026-12-29T01:00",
-        "temp": 10.8,
-        "code": 0,
-        "mm": 0.0
-      },
-      {
-        "time": "2026-12-29T04:00",
-        "temp": 10.8,
-        "code": 0,
-        "mm": 0.0
-      },
-      {
-        "time": "2026-12-29T07:00",
-        "temp": 10.2,
-        "code": 0,
-        "mm": 0.0
-      },
-      {
-        "time": "2026-12-29T10:00",
+        "time": "2026-12-28T21:00",
         "temp": 10.7,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2026-12-29T13:00",
-        "temp": 12.2,
+        "time": "2026-12-29T00:00",
+        "temp": 9.8,
+        "code": 0,
+        "mm": 0.0
+      },
+      {
+        "time": "2026-12-29T03:00",
+        "temp": 10.7,
+        "code": 0,
+        "mm": 0.0
+      },
+      {
+        "time": "2026-12-29T06:00",
+        "temp": 11.0,
+        "code": 0,
+        "mm": 0.0
+      },
+      {
+        "time": "2026-12-29T09:00",
+        "temp": 10.9,
+        "code": 0,
+        "mm": 0.0
+      },
+      {
+        "time": "2026-12-29T12:00",
+        "temp": 12.3,
+        "code": 0,
+        "mm": 0.0
+      },
+      {
+        "time": "2026-12-29T15:00",
+        "temp": 13.3,
         "code": 0,
         "mm": 0.0
       }
     ],
     "pop3": [
       {
-        "time": "2026-12-28T19:00",
+        "time": "2026-12-28T21:00",
         "pop": 0
       },
       {
-        "time": "2026-12-28T22:00",
+        "time": "2026-12-29T00:00",
         "pop": 0
       },
       {
-        "time": "2026-12-29T01:00",
+        "time": "2026-12-29T03:00",
         "pop": 0
       },
       {
-        "time": "2026-12-29T04:00",
+        "time": "2026-12-29T06:00",
         "pop": 0
       },
       {
-        "time": "2026-12-29T07:00",
+        "time": "2026-12-29T09:00",
         "pop": 0
       },
       {
-        "time": "2026-12-29T10:00",
+        "time": "2026-12-29T12:00",
         "pop": 0
       },
       {
-        "time": "2026-12-29T13:00",
+        "time": "2026-12-29T15:00",
         "pop": 0
       },
       {
-        "time": "2026-12-29T16:00",
+        "time": "2026-12-29T18:00",
         "pop": 0
       }
     ],
     "tomorrow": {
       "code": 0,
-      "max": 13.6,
-      "min": 9.1
+      "max": 13.5,
+      "min": 9.0
     },
     "rain": null
   },
   "index": {
-    "price": 59975.0,
+    "price": 59950.0,
     "prev": 60955.0,
     "points": [
       [
@@ -1501,17 +1562,24 @@
         59960.0
       ],
       [
-        "12/28 21:38",
-        59975.0,
-        59975.0,
-        59975.0,
-        59975.0
+        "12/28 21:40",
+        59950.0,
+        59950.0,
+        59960.0,
+        59950.0
+      ],
+      [
+        "12/28 21:42",
+        59950.0,
+        59950.0,
+        59950.0,
+        59950.0
       ]
     ]
   },
   "gold": {
-    "price": 3606.4,
-    "prev": 3646.1,
+    "price": 3605.2,
+    "prev": 3646.2,
     "points": [
       [
         "12/28 08:00",
@@ -1558,7 +1626,7 @@
       [
         "12/28 08:30",
         3637.7,
-        3644.6,
+        3644.8,
         3644.9,
         3637.7
       ],
@@ -1600,7 +1668,7 @@
       [
         "12/28 09:00",
         3632.7,
-        3636.4,
+        3635.7,
         3636.6,
         3629.5
       ],
@@ -1676,7 +1744,7 @@
       ],
       [
         "12/28 09:55",
-        3648.8,
+        3648.6,
         3638.7,
         3650.4,
         3638.7
@@ -1684,7 +1752,7 @@
       [
         "12/28 10:00",
         3653.8,
-        3648.8,
+        3648.2,
         3655.9,
         3643.2
       ],
@@ -1718,7 +1786,7 @@
       ],
       [
         "12/28 10:25",
-        3638.8,
+        3639.4,
         3639.5,
         3641.5,
         3638.6
@@ -1740,14 +1808,14 @@
       [
         "12/28 10:40",
         3631.1,
-        3634.0,
+        3634.1,
         3635.3,
         3630.9
       ],
       [
         "12/28 10:45",
         3624.3,
-        3630.3,
+        3630.5,
         3631.8,
         3623.1
       ],
@@ -1768,7 +1836,7 @@
       [
         "12/28 11:00",
         3626.5,
-        3631.1,
+        3631.8,
         3633.5,
         3624.6
       ],
@@ -1817,7 +1885,7 @@
       [
         "12/28 11:35",
         3616.6,
-        3615.3,
+        3615.2,
         3618.5,
         3613.3
       ],
@@ -1831,7 +1899,7 @@
       [
         "12/28 11:45",
         3613.1,
-        3618.2,
+        3618.4,
         3618.4,
         3612.6
       ],
@@ -1844,7 +1912,7 @@
       ],
       [
         "12/28 11:55",
-        3606.0,
+        3605.7,
         3611.5,
         3611.8,
         3605.4
@@ -1886,7 +1954,7 @@
       ],
       [
         "12/28 12:25",
-        3606.0,
+        3605.8,
         3606.4,
         3607.4,
         3605.4
@@ -1998,7 +2066,7 @@
       ],
       [
         "12/28 13:45",
-        3625.6,
+        3625.5,
         3626.9,
         3627.5,
         3622.2
@@ -2034,7 +2102,7 @@
       [
         "12/28 14:10",
         3624.0,
-        3627.0,
+        3627.6,
         3627.8,
         3623.5
       ],
@@ -2062,7 +2130,7 @@
       [
         "12/28 14:30",
         3611.5,
-        3615.9,
+        3616.0,
         3617.6,
         3611.5
       ],
@@ -2124,15 +2192,15 @@
       ],
       [
         "12/28 15:15",
-        3618.0,
+        3618.2,
         3618.7,
         3620.8,
-        3618.0
+        3618.1
       ],
       [
         "12/28 15:20",
         3620.1,
-        3618.4,
+        3618.7,
         3620.6,
         3618.2
       ],
@@ -2160,7 +2228,7 @@
       [
         "12/28 15:40",
         3621.4,
-        3618.0,
+        3617.9,
         3623.2,
         3617.9
       ],
@@ -2181,14 +2249,14 @@
       [
         "12/28 15:55",
         3616.9,
-        3618.4,
+        3618.2,
         3619.8,
         3616.3
       ],
       [
         "12/28 16:00",
         3617.8,
-        3616.7,
+        3616.6,
         3618.7,
         3616.3
       ],
@@ -2209,7 +2277,7 @@
       [
         "12/28 16:15",
         3612.1,
-        3614.4,
+        3614.5,
         3614.6,
         3610.7
       ],
@@ -2265,7 +2333,7 @@
       [
         "12/28 16:55",
         3607.8,
-        3605.5,
+        3605.6,
         3609.9,
         3605.3
       ],
@@ -2335,20 +2403,20 @@
       [
         "12/28 17:45",
         3614.9,
-        3616.9,
+        3616.2,
         3618.1,
         3614.4
       ],
       [
         "12/28 17:50",
         3617.9,
-        3614.3,
+        3614.6,
         3617.9,
         3612.8
       ],
       [
         "12/28 17:55",
-        3613.2,
+        3613.1,
         3618.0,
         3618.0,
         3611.6
@@ -2356,7 +2424,7 @@
       [
         "12/28 18:00",
         3613.4,
-        3613.4,
+        3613.2,
         3614.4,
         3611.5
       ],
@@ -2370,7 +2438,7 @@
       [
         "12/28 18:10",
         3613.9,
-        3613.0,
+        3612.9,
         3614.7,
         3612.3
       ],
@@ -2392,7 +2460,7 @@
         "12/28 18:25",
         3616.6,
         3617.0,
-        3617.9,
+        3617.8,
         3614.8
       ],
       [
@@ -2404,7 +2472,7 @@
       ],
       [
         "12/28 18:35",
-        3613.2,
+        3613.1,
         3616.3,
         3616.3,
         3612.9
@@ -2419,7 +2487,7 @@
       [
         "12/28 18:45",
         3616.1,
-        3614.3,
+        3614.2,
         3617.4,
         3614.2
       ],
@@ -2516,7 +2584,7 @@
       ],
       [
         "12/28 19:55",
-        3613.7,
+        3614.0,
         3612.7,
         3615.3,
         3612.1
@@ -2545,7 +2613,7 @@
       [
         "12/28 20:15",
         3612.1,
-        3611.7,
+        3611.4,
         3612.6,
         3610.6
       ],
@@ -2566,7 +2634,7 @@
       [
         "12/28 20:30",
         3611.1,
-        3610.9,
+        3610.6,
         3613.7,
         3610.3
       ],
@@ -2656,22 +2724,29 @@
       ],
       [
         "12/28 21:35",
-        3606.4,
+        3604.6,
         3608.0,
         3608.4,
-        3605.8
+        3604.3
       ],
       [
-        "12/28 21:37",
-        3606.4,
-        3606.4,
-        3606.4,
-        3606.4
+        "12/28 21:40",
+        3605.1,
+        3604.5,
+        3606.6,
+        3602.9
+      ],
+      [
+        "12/28 21:43",
+        3605.2,
+        3605.2,
+        3605.2,
+        3605.2
       ]
     ]
   },
   "fx": {
-    "price": 162.666,
+    "price": 162.648,
     "prev": 161.8
   },
   "topix": {
