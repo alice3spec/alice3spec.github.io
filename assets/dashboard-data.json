@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T13:23:08.940375+09:00",
+  "updated": "2026-12-28T13:28:13.100540+09:00",
   "feeds": {
     "kabu": [
       {
@@ -38,11 +38,6 @@
         "date": "2026-12-26T04:58:18+00:00"
       },
       {
-        "title": "日経平均は続落、半導体関連株や内需関連株の一角に売り／ランチタイムコメント(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR0FHcDNEYjczU254RVg5QmtneUh5aGF5Zi1zSUFLamcwVmJCVUQ2UlIxeGlIWGVJZDZfdkxTam53OE1ybFk4WVFNc3FJZVVkR0cxODVTakpaV0owS0xEd09sVFNqbmVsMUFXQUNTanUzX25SemtCdnpXWnhidDktZXh4TEwtNm8?oc=5",
-        "date": "2026-12-28T03:05:14+00:00"
-      },
-      {
         "title": "｢AI期待復活で日経平均9万円も｣ 武者リサーチの武者氏 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FbWt2eUNvNFVpdVIzSHRSRXliTmVlQlZxQ1hRU3hhWHNqSF9ZS2g3X09EN1QxYVR3UVNqQjZ1aEZYWWROOFhfZmNqZEplTWVscWdkS3l6cWFjS0VZZjhXQlBOZVFFMlFBR2tJNQ?oc=5",
         "date": "2026-12-27T23:15:00+00:00"
@@ -51,6 +46,11 @@
         "title": "日経平均、235円45銭安の6万0009円59銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYV9PVW94TEVYdUxRTzVMeVp0dk1pNF96QUpkUXJBSzdFTjhTdVZvVlVNTkdablhENUZkNnNrX3VFNGRYaUpCOThYUG5tZ3FScjd3YS1lWWNfeFUzQUl2U0JheXVIWmJZa1lwMDdrSVdBSkxBLWVDcTF1MElNQmsyV3BnYUxud2s?oc=5",
         "date": "2026-12-28T02:32:31+00:00"
+      },
+      {
+        "title": "日経平均株価が続落 午前終値235円安の6万9円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSUnFxTTVLcGRmT290UDhnbUlSNXRkQVZwVTZmS1BXYmExQjJhaERhQ2doZW9OMjFGWEtMbWF4MkExWlFFMG9pTXdfUEdqemdYVU5CYk5vdTdZUEtVN0hFcWdqWjFGUlphdk1SZA?oc=5",
+        "date": "2026-12-28T02:49:19+00:00"
       },
       {
         "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
@@ -281,14 +281,14 @@
         "date": "2026-12-28T03:47:32+00:00"
       },
       {
-        "title": "「1リットルの涙」12年ぶり再放送",
-        "link": "https://news.yahoo.co.jp/pickup/6607902?source=rss",
-        "date": "2026-12-28T03:40:55+00:00"
+        "title": "アイマス声優 青木瑠璃子が結婚",
+        "link": "https://news.yahoo.co.jp/pickup/6607903?source=rss",
+        "date": "2026-12-28T04:04:01+00:00"
       },
       {
-        "title": "玉置浩二が紅白に 亡き友思い歌唱",
-        "link": "https://news.yahoo.co.jp/pickup/6607893?source=rss",
-        "date": "2026-12-28T03:17:12+00:00"
+        "title": "CUTIE STREET 紅白の大役に緊張",
+        "link": "https://news.yahoo.co.jp/pickup/6607900?source=rss",
+        "date": "2026-12-28T03:42:18+00:00"
       }
     ]
   },
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 60195.0,
+    "price": 60175.0,
     "prev": 60955.0,
     "points": [
       [
@@ -851,21 +851,28 @@
         "12/28 13:10",
         60195.0,
         60210.0,
-        60215.0,
-        60195.0
+        60220.0,
+        60190.0
       ],
       [
-        "12/28 13:11",
+        "12/28 13:15",
+        60155.0,
         60195.0,
         60195.0,
-        60195.0,
-        60195.0
+        60150.0
+      ],
+      [
+        "12/28 13:18",
+        60175.0,
+        60175.0,
+        60175.0,
+        60175.0
       ]
     ]
   },
   "gold": {
-    "price": 3604.3,
-    "prev": 3646.2,
+    "price": 3603.9,
+    "prev": 3646.1,
     "points": [
       [
         "12/28 08:00",
@@ -912,7 +919,7 @@
       [
         "12/28 08:30",
         3637.7,
-        3644.8,
+        3644.6,
         3644.9,
         3637.7
       ],
@@ -954,7 +961,7 @@
       [
         "12/28 09:00",
         3632.7,
-        3635.7,
+        3636.4,
         3636.6,
         3629.5
       ],
@@ -1030,7 +1037,7 @@
       ],
       [
         "12/28 09:55",
-        3648.6,
+        3648.8,
         3638.7,
         3650.4,
         3638.7
@@ -1038,7 +1045,7 @@
       [
         "12/28 10:00",
         3653.8,
-        3648.2,
+        3648.8,
         3655.9,
         3643.2
       ],
@@ -1072,7 +1079,7 @@
       ],
       [
         "12/28 10:25",
-        3639.4,
+        3638.8,
         3639.5,
         3641.5,
         3638.6
@@ -1094,14 +1101,14 @@
       [
         "12/28 10:40",
         3631.1,
-        3634.1,
+        3634.0,
         3635.3,
         3630.9
       ],
       [
         "12/28 10:45",
         3624.3,
-        3630.5,
+        3630.3,
         3631.8,
         3623.1
       ],
@@ -1122,7 +1129,7 @@
       [
         "12/28 11:00",
         3626.5,
-        3631.8,
+        3631.1,
         3633.5,
         3624.6
       ],
@@ -1171,7 +1178,7 @@
       [
         "12/28 11:35",
         3616.6,
-        3615.2,
+        3615.3,
         3618.5,
         3613.3
       ],
@@ -1185,7 +1192,7 @@
       [
         "12/28 11:45",
         3613.1,
-        3618.4,
+        3618.2,
         3618.4,
         3612.6
       ],
@@ -1198,7 +1205,7 @@
       ],
       [
         "12/28 11:55",
-        3605.7,
+        3606.0,
         3611.5,
         3611.8,
         3605.4
@@ -1240,7 +1247,7 @@
       ],
       [
         "12/28 12:25",
-        3605.8,
+        3606.0,
         3606.4,
         3607.4,
         3605.4
@@ -1303,22 +1310,29 @@
       ],
       [
         "12/28 13:10",
-        3605.1,
+        3604.4,
         3601.9,
         3605.2,
         3600.5
       ],
       [
-        "12/28 13:13",
-        3604.3,
-        3604.3,
-        3604.3,
-        3604.3
+        "12/28 13:15",
+        3603.7,
+        3604.1,
+        3604.9,
+        3603.1
+      ],
+      [
+        "12/28 13:18",
+        3603.9,
+        3603.9,
+        3603.9,
+        3603.9
       ]
     ]
   },
   "fx": {
-    "price": 162.241,
+    "price": 162.231,
     "prev": 161.8
   },
   "topix": {
