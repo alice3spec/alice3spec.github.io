@@ -1,68 +1,7 @@
 {
-  "updated": "2026-12-29T07:58:14.648292+09:00",
+  "updated": "2026-12-29T08:03:37.618344+09:00",
   "feeds": {
-    "kabu": [
-      {
-        "title": "２８日の東京株式市場見通し＝日経平均反発へ、半導体には警戒残る(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHVwZ1lqanZ0UERxSFZBUlJ3azlkZEl4ZGo2SnhqUzlObGxyZ2RYVmE1WFBkb0R6RFRSdDEwSnpWNDBCRmFzMHdMVW9WVktGMjdKR3NxU0wxOHNZcVZ6X0FlTTFnWm9vVXFXejRLeFRRZVVpMkNGTXg2TGZreC1NanNKSFRYd0k?oc=5",
-        "date": "2026-12-27T22:47:12+00:00"
-      },
-      {
-        "title": "〔株式・今日の見通し〕反発スタート＝買い一巡後は方向感乏しく（29日）(時事通信) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTGp4blUxMUtfSzY5WTd2amhwU0FfN29ZdW5mcmEwd0ZYb3k0UjZNZDVDLWpickhoMGo2UnpxX2NCRTZqMS1JV1hCbmxXX3pNeG94Rm9FemNKaGc2dTZQVjRxcDVmWjBuZW84RG5CQUdiUjBLTWNra0xNRkVMeFA2em1Ja0NDNVk?oc=5",
-        "date": "2026-12-28T22:14:01+00:00"
-      },
-      {
-        "title": "２９日の東京株式市場見通し＝権利落ち影響も半導体関連は買戻しへ(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXo1YUF3RDc5aVpIQ2p0djJJeU5iSXNHSGZreGhVYlJnRzEzMi1FbVkyNmIzVmRqaEJDeTdyOWJETmYzOW4zN0ZMU0VGVzRyZkVkUFNoNWlpS1FMMGJ2dndibDFVM2lFczNaeDFLemJvTFA1R2dod3dmWDhENmZWR2ZkNWlhMGM?oc=5",
-        "date": "2026-12-28T22:48:37+00:00"
-      },
-      {
-        "title": "日経平均終値297円安、6万円割れ Jフロント売りに映る消費不安 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SV3FWR2Yzdi1xb2dmQ3pUMmYwMVNzQnpKRXR5YU1uemV1QnB5a19WMmx2WFRLQmZPODIwZkNDeGVuQm1mZ0cxSW1SWHktZVY2Y2p3ZnFJRXgyQVd5Rk50T1ZDaUZLNldhODJGaA?oc=5",
-        "date": "2026-12-28T02:58:54+00:00"
-      },
-      {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月28日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMURVbGhtRzZNODloUThyV05zSXlsZ0hxcGUwS0NueWFCdS1iVzVua2tqY21nbGZNVzFmR0hKcm10eU0xXzFUVG9yRllvTzRkT1NUdzg3SERFWUpQdnVacQ?oc=5",
-        "date": "2026-12-27T22:42:36+00:00"
-      },
-      {
-        "title": "年末年始(12/28～1/8)の日経平均株価の予想レンジは、5万9000～6万2000円！ 2027年の成長テーマである｢フィジカルAI･宇宙ビジネス･レアアース｣に注目 - ダイヤモンド・オンライン",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQnItWGdSU0lzNFNEbEw2MW1ERlpJZno5d1RPOTZqWXI0R3lLYlNnMFhjRWRaLUZDd1l2aUduQ0QyblkwbEl0MTJIdURUTmJIM01V?oc=5",
-        "date": "2026-12-25T11:30:00+00:00"
-      },
-      {
-        "title": "日経平均の上げ幅・下げ幅、歴代上位に今年14回？ 乱高下とアルゴリズム取引の関係 - マネーフォワード",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRTDFrc2plY2RzNk13VzZSc2RJRWo4ek1kekRNNC04azI1T3FCb04yOUx5RktISTdPQ0FhS2VMM19BcTNBdmtLcENrX09hc3ZYeFgwR2ktbW8?oc=5",
-        "date": "2026-12-28T10:30:00+00:00"
-      },
-      {
-        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比でもみ合い圏推移 - みんかぶ",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FNVNNaTU4T3BLVkwzVUo5RENVNGpSNWZmdEtham5XbWx0NkFyLTJ3ZzNTWktSRDNEX19WSTMwYXVYTUh3bU9XWg?oc=5",
-        "date": "2026-12-28T03:32:14+00:00"
-      },
-      {
-        "title": "象印マホービン続落 27年11月期純利益23%減予想(28日の株式市場) - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5feE1nVFB0RlQ4cElGalQ5N0tKcnZHQ2Z3bkpoZ1VWUFllU2tkc21ZOXFERkJYN1EzWTJxa1R4djBiYmNmWTE2VmNWdE1TTWxLeEtwZm51aTZYRHRrSEJRVmN5UnZaMkJFTDQzXw?oc=5",
-        "date": "2026-12-28T07:30:15+00:00"
-      },
-      {
-        "title": "東証14時 日経平均は6万円近辺で膠着 キオクシアは一段安 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pRnM5QnhTYVNRak8yVF9ockZQWkxBZVR4OTVtbWdBVXNxV1FuM0xDQ1h0VnNQeS10VEVURGxadVlRZHBYQmxKVHI3YW1KUzZZUm4zNnowZFFqaW9QbGhoMzV6MDl1MURDUFhCZw?oc=5",
-        "date": "2026-12-28T05:11:25+00:00"
-      },
-      {
-        "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTldsWS1SNDBsT3FtMTdrYkttbXVWbGFTSGV2UDhNVldoXzh5VmhEOHR1V083aXBQWFNZZ3dva0FMZ2VkSWhIZ29oQlJOUzVxYzV1ZHVQUEVPQTZSUUp2VkhtWmlmZFl2ZWZyWQ?oc=5",
-        "date": "2026-12-27T22:47:57+00:00"
-      },
-      {
-        "title": "2040年の日経平均株価は「24万円」に到達する可能性があると予想 その根拠は？ 野村アセットマネジメント・石黒英之 - 野村證券",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjNUtSeTRZXzBWU1JWT2ZMUEVTOVk1empBOEdBck5QNktTU1dPcXhHdmpPWjFrdWU4WFppMkpqaHlBaHlEbG9aN3ZQc21NOGhpaWtFYV9PdkNBMG9qYkVN?oc=5",
-        "date": "2026-12-25T08:00:00+00:00"
-      }
-    ],
+    "kabu": [],
     "ai": [
       {
         "title": "ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？",
@@ -266,6 +205,11 @@
         "date": "2026-12-28T13:25:24+00:00"
       },
       {
+        "title": "防衛相 Xで訓示投稿「深く反省」",
+        "link": "https://news.yahoo.co.jp/pickup/6608002?source=rss",
+        "date": "2026-12-28T23:00:32+00:00"
+      },
+      {
         "title": "山中に女性遺体 遺棄疑い男逮捕へ",
         "link": "https://news.yahoo.co.jp/pickup/6608000?source=rss",
         "date": "2026-12-28T22:51:43+00:00"
@@ -284,11 +228,6 @@
         "title": "亀田興毅氏40歳 経営者としての今",
         "link": "https://news.yahoo.co.jp/pickup/6607994?source=rss",
         "date": "2026-12-28T22:19:10+00:00"
-      },
-      {
-        "title": "藤井風の兄・藤井空 紅白で演奏へ",
-        "link": "https://news.yahoo.co.jp/pickup/6607988?source=rss",
-        "date": "2026-12-28T14:13:57+00:00"
       }
     ]
   },
@@ -4300,7 +4239,7 @@
     ]
   },
   "fx": {
-    "price": 162.66,
+    "price": 162.693,
     "prev": 161.8
   },
   "topix": {
