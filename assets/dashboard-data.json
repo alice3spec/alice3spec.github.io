@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:38:10.535252+09:00",
+  "updated": "2026-12-30T07:43:11.958899+09:00",
   "feeds": {
     "kabu": [
       {
@@ -58,7 +58,7 @@
         "date": "2026-12-29T19:35:00+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo! JAPAN",
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
         "date": "2026-12-29T12:17:46+00:00"
       }
@@ -4272,7 +4272,7 @@
     ]
   },
   "fx": {
-    "price": 162.682,
+    "price": 162.708,
     "prev": 162.673
   },
   "topix": {
