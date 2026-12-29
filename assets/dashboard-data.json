@@ -1,7 +1,68 @@
 {
-  "updated": "2026-12-29T15:13:08.029378+09:00",
+  "updated": "2026-12-29T15:18:07.564134+09:00",
   "feeds": {
-    "kabu": [],
+    "kabu": [
+      {
+        "title": "日経平均、反発で始まる 一時500円高 米半導体株高や先物買いが支え - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IZHc1R2ZiUHVLOU5OdEZmdjAyQmd5QUNDTktTQ1ZhbHVVbDJkVFdVUWY2MThxbmtBVzFGQzRQODVtMXV4T3ZhaXdhenlBME5LT284WkNINkRZTkFrb20tLWJjdWtFSHJBTWp5UA?oc=5",
+        "date": "2026-12-29T00:07:20+00:00"
+      },
+      {
+        "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5",
+        "date": "2026-12-28T23:35:22+00:00"
+      },
+      {
+        "title": "日経平均、700円超高＝東京株式(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHRpX25RV0hBMUs2YWwtREhPbDBRMExxUUJDWkpORFFmSW5ubFFyaW5kRmJBLUNZWlZXd29kQ2I0YVA4Rnk2MU95aEtIQUFvdDcwVThSYk0zUEswS3dHZFZHYzRaS2tRNjhtaGhSVkpoOU5oNUdRbU9FVEwzQjdzeXQwUEZGa2s?oc=5",
+        "date": "2026-12-29T06:11:49+00:00"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月29日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVRVB5T2dUZUpUVjJiVG9jVnJObURTQmJyZm5PZXRiV0VVZlplMV9CM0lZSU9Fak1mbkt6OHZzOU5qVnhJU05aT1pIN0tjZXFxckdVN3hrR29jTVBLeGw1OA?oc=5",
+        "date": "2026-12-28T23:14:54+00:00"
+      },
+      {
+        "title": "日経平均は347円高でスタート、レーザーテックやNECなどが上昇 投稿日時： 2026/12/29 09:38[フィスコ] - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lLUFsaldoWVpkbzdrdWZEcEdyUHVlQVpLVmk3XzBMQXBVN1BHdnd3T25vdUNqVFFTekxfdUN0OGo4MEJqZWF3dQ?oc=5",
+        "date": "2026-12-29T00:38:20+00:00"
+      },
+      {
+        "title": "億り人の2026年 波乱の市場「38年越しの夢かなう」「難易度高かった」 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyS2RYYnM2WWlma0Y1YkFYWjItaGJObm90a1gxci03dlRNQW0yZGl4OGp1Vk9qaHhVTlZxWEZHMklldG5zdVRnNHJ6bzlpYzlEVHl2RmhlX1NPZFd3U0o3MTJ2SU1NNW5DWGhBYQ?oc=5",
+        "date": "2026-12-28T19:30:02+00:00"
+      },
+      {
+        "title": "２９日の東京株式市場見通し＝権利落ち影響も半導体関連は買戻しへ(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXo1YUF3RDc5aVpIQ2p0djJJeU5iSXNHSGZreGhVYlJnRzEzMi1FbVkyNmIzVmRqaEJDeTdyOWJETmYzOW4zN0ZMU0VGVzRyZkVkUFNoNWlpS1FMMGJ2dndibDFVM2lFczNaeDFLemJvTFA1R2dod3dmWDhENmZWR2ZkNWlhMGM?oc=5",
+        "date": "2026-12-28T22:48:37+00:00"
+      },
+      {
+        "title": "日経平均午前616円高、キューバ攻撃に動じず 年末の危ういリスクオン - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyUS1QTllfLTRLSXp1VWdkM3hFNzhVWE41VEIzOW12VWE0QzNYTjZxZVRDNjIzVmFQeTRGMjhRblhIaVF5eWt1QlI1LWpwemVueC1Ha29UMEY0SkpMWjRiaXRXMmppVWJtRnBiRg?oc=5",
+        "date": "2026-12-29T02:43:47+00:00"
+      },
+      {
+        "title": "日経平均株価、反発 午前終値は616円高の6万563円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEVlhCZjlDT25jQ1RPMmgwbUJkOVN1THNUazdCOTBFcWVXdVNoSFJyMGZtR2hSanp5NUlyQjEwLVBrX3N4c0hKQ2Zlb2F0Mkt6MEhDT2p0eEV2Slp4Z3JqMW15RWVGR1A0ajhhLQ?oc=5",
+        "date": "2026-12-29T00:03:50+00:00"
+      },
+      {
+        "title": "東証14時 日経平均は引き続き高い 薄商いも先物買いが支え - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xc3FtUkhLX2tvZkNmUHFwRVd6MUxFVndyNF9CZTMwdnV6UEppam9Gd01NVlhOMkNNWGZvbm1QS1AxdXRrOXlUREo5TFhMUkp0RmZ5SjBwdEN4b3BWTzFkXzhSRlp4TFNIWFJkYw?oc=5",
+        "date": "2026-12-29T05:10:40+00:00"
+      },
+      {
+        "title": "東京株式（後場寄り付き）＝日経平均株価は前場終値比でもみ合い圏推移 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yOHRwYkxLbllKOUNnSHVsUUg1SW91clh5QlJST0VTTExHMnpJU2xYNTF3MUVsb2NUUmgtV0JFNmNFb1RMZHd0WjFnV0ZUZG1qUnZYczdURGx2Q19TR2U2eg?oc=5",
+        "date": "2026-12-29T03:32:00+00:00"
+      },
+      {
+        "title": "東証前引け 日経平均は反発 米キューバ攻撃も半導体に買い - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xUWRNclJGaUFmMEtOWG9CNXZKYzl2Q2FRc2JaR2VESDFKUThUTjNpbmN5Nk9zYlNZckk2akN4WjBidEN3SFhUWjJTUnFQVVluM0NlMENLNm1lb0NYNUJfWmJsY09KUmVIR1lUQQ?oc=5",
+        "date": "2026-12-29T02:46:52+00:00"
+      }
+    ],
     "ai": [
       {
         "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
@@ -232,7 +293,7 @@
     ]
   },
   "weather": {
-    "temp": 13.3,
+    "temp": 13.4,
     "code": 0,
     "max": 13.6,
     "min": 9.8,
@@ -845,7 +906,7 @@
     ]
   },
   "gold": {
-    "price": 3625.3,
+    "price": 3627.4,
     "prev": 3607.0,
     "points": [
       [
@@ -1347,22 +1408,29 @@
       ],
       [
         "12/29 15:00",
-        3625.8,
+        3627.1,
         3629.1,
         3629.2,
         3625.2
       ],
       [
-        "12/29 15:03",
-        3625.3,
-        3625.3,
-        3625.3,
-        3625.3
+        "12/29 15:05",
+        3627.4,
+        3626.9,
+        3628.7,
+        3626.4
+      ],
+      [
+        "12/29 15:08",
+        3627.4,
+        3627.4,
+        3627.4,
+        3627.4
       ]
     ]
   },
   "fx": {
-    "price": 162.749,
+    "price": 162.78,
     "prev": 162.673
   },
   "topix": {
