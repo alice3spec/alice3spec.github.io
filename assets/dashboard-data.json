@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:13:16.460484+09:00",
+  "updated": "2026-12-30T02:18:18.188709+09:00",
   "feeds": {
     "kabu": [
       {
@@ -38,14 +38,14 @@
         "date": "2026-12-29T02:43:47+00:00"
       },
       {
-        "title": "2027年の日経平均 著名テクニカルアナリスト3氏、見通し分かれる - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWlZCbUg0LUMtZlFNT0pZbjQzTkVMS2hiZEJEaFZteks3RXdOMmZvRzVRem5vMGZGaWxqWFI4cm95ZmxnYldXWXhZRGdVMW0yZUZnamlzMjJpN2lYc05XWDhELWw4dUhiVmVseQ?oc=5",
-        "date": "2026-12-29T03:30:00+00:00"
-      },
-      {
         "title": "東京精密が急反発、物言う株主が株式大量保有（29日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1teWFYNVpTQ3YzdUN3NlB0bmthOU9iWWtfWFQ0QUpwZTZ6VDJDTVBDZXpmLVA4RWFUcWprVHQwZ3pwdUloQTN0X0ppVmh5ZTJJUUpTLV9RaEk1TnB6X3VMa1RsMGlsYVl0SzZVZA?oc=5",
         "date": "2026-12-29T07:30:00+00:00"
+      },
+      {
+        "title": "億り人の2026年 波乱の市場「38年越しの夢かなう」「難易度高かった」 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyS2RYYnM2WWlma0Y1YkFYWjItaGJObm90a1gxci03dlRNQW0yZGl4OGp1Vk9qaHhVTlZxWEZHMklldG5zdVRnNHJ6bzlpYzlEVHl2RmhlX1NPZFd3U0o3MTJ2SU1NNW5DWGhBYQ?oc=5",
+        "date": "2026-12-28T19:30:02+00:00"
       },
       {
         "title": "【↑】日経平均 大引け｜ 3日ぶり反発、半導体関連中心に買い優勢 (12月29日) - 株探",
@@ -293,7 +293,7 @@
     ]
   },
   "weather": {
-    "temp": 9.5,
+    "temp": 9.1,
     "code": 0,
     "max": 9.8,
     "min": 6.0,
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 60740.0,
+    "price": 60765.0,
     "prev": 60700.0,
     "points": [
       [
@@ -1905,16 +1905,23 @@
         60740.0
       ],
       [
-        "12/30 02:03",
-        60740.0,
-        60740.0,
-        60740.0,
-        60740.0
+        "12/30 02:05",
+        60765.0,
+        60765.0,
+        60770.0,
+        60765.0
+      ],
+      [
+        "12/30 02:06",
+        60765.0,
+        60765.0,
+        60765.0,
+        60765.0
       ]
     ]
   },
   "gold": {
-    "price": 3569.0,
+    "price": 3569.8,
     "prev": 3607.0,
     "points": [
       [
@@ -3431,26 +3438,33 @@
       ],
       [
         "12/30 02:00",
-        3569.1,
+        3569.3,
         3566.1,
-        3569.4,
+        3569.7,
         3565.8
       ],
       [
-        "12/30 02:03",
-        3569.0,
-        3569.0,
-        3569.0,
-        3569.0
+        "12/30 02:05",
+        3569.8,
+        3569.1,
+        3570.5,
+        3568.1
+      ],
+      [
+        "12/30 02:08",
+        3569.8,
+        3569.8,
+        3569.8,
+        3569.8
       ]
     ]
   },
   "fx": {
-    "price": 162.697,
+    "price": 162.708,
     "prev": 162.673
   },
   "topix": {
-    "price": 157.99,
+    "price": 158.11,
     "prev": 154.47
   },
   "ver": "v62"
