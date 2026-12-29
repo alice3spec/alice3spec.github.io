@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:18:08.770293+09:00",
+  "updated": "2026-12-29T12:23:13.515412+09:00",
   "feeds": {
     "kabu": [
       {
@@ -18,9 +18,9 @@
         "date": "2026-12-29T02:46:52+00:00"
       },
       {
-        "title": "日経平均前引け 反発 616円高の6万0563円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xTXFqdVhkekl5Sm41MGY2YWlCUUtPcDE5YUJWQXdlVWdKVndrNVM1d0pGNU0xV1BkM1VLV2ROQUZTV2hsYmNWbE1pVWJwYmtjaWJfMXVYMmxSZGFQN2d0UG9qLWItbElYaUFGVg?oc=5",
-        "date": "2026-12-29T02:37:56+00:00"
+        "title": "日経平均は大幅反発、半導体関連株を中心に買い優勢／ランチタイムコメント(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdDVGTktpZU5yNGV6S2h0X0dSMnBlQmFkVWw5ZExBTW5oTnItY2R6LUFqbzM1V0t2OG9ENE03NDBnX2dRUDNjZ3Vval9LZTVOSEJGRHRNWDNDdk93WU1fckwxckswbi1yXzBGTWt6YTJRaWd2LVRaWjN5UFlYNGhFSjJmdDBiM1k?oc=5",
+        "date": "2026-12-29T03:18:45+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月29日記） - 株探",
@@ -48,9 +48,9 @@
         "date": "2026-12-29T01:11:38+00:00"
       },
       {
-        "title": "日経平均終値297円安、6万円割れ Jフロント売りに映る消費不安 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SV3FWR2Yzdi1xb2dmQ3pUMmYwMVNzQnpKRXR5YU1uemV1QnB5a19WMmx2WFRLQmZPODIwZkNDeGVuQm1mZ0cxSW1SWHktZVY2Y2p3ZnFJRXgyQVd5Rk50T1ZDaUZLNldhODJGaA?oc=5",
-        "date": "2026-12-28T02:58:54+00:00"
+        "title": "日経平均前引け 反発 616円高の6万0563円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xTXFqdVhkekl5Sm41MGY2YWlCUUtPcDE5YUJWQXdlVWdKVndrNVM1d0pGNU0xV1BkM1VLV2ROQUZTV2hsYmNWbE1pVWJwYmtjaWJfMXVYMmxSZGFQN2d0UG9qLWItbElYaUFGVg?oc=5",
+        "date": "2026-12-29T02:37:56+00:00"
       },
       {
         "title": "日経平均株価、反発 午前終値は616円高の6万563円 - 日本経済新聞",
@@ -271,19 +271,19 @@
         "date": "2026-12-29T02:42:48+00:00"
       },
       {
-        "title": "食品値上げ 来年1-4月に4919品目",
-        "link": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
-        "date": "2026-12-29T02:12:01+00:00"
-      },
-      {
         "title": "PTA会費を学校で流用 保護者憤り",
         "link": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
         "date": "2026-12-29T00:31:40+00:00"
       },
       {
-        "title": "新浜レオン 会見場で膝スラ3連発",
-        "link": "https://news.yahoo.co.jp/pickup/6608023?source=rss",
-        "date": "2026-12-29T02:32:29+00:00"
+        "title": "古いiOSを狙う攻撃 広がる背景",
+        "link": "https://news.yahoo.co.jp/pickup/6608004?source=rss",
+        "date": "2026-12-28T23:28:18+00:00"
+      },
+      {
+        "title": "競技場の公認失効 選手は悲痛の声",
+        "link": "https://news.yahoo.co.jp/pickup/6608025?source=rss",
+        "date": "2026-12-29T03:07:55+00:00"
       },
       {
         "title": "「KEY TO LIT」名付け親は赤西仁",
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 60730.0,
+    "price": 60755.0,
     "prev": 60700.0,
     "points": [
       [
@@ -457,7 +457,7 @@
       ],
       [
         "12/29 08:35",
-        60750.0,
+        60770.0,
         60730.0,
         60770.0,
         60730.0
@@ -465,9 +465,9 @@
       [
         "12/29 08:40",
         60745.0,
-        60735.0,
-        60795.0,
-        60735.0
+        60780.0,
+        60790.0,
+        60740.0
       ],
       [
         "12/29 08:45",
@@ -535,9 +535,9 @@
       [
         "12/29 09:30",
         60705.0,
-        60595.0,
         60705.0,
-        60595.0
+        60705.0,
+        60705.0
       ],
       [
         "12/29 09:35",
@@ -570,7 +570,7 @@
       [
         "12/29 09:55",
         60550.0,
-        60570.0,
+        60565.0,
         60570.0,
         60520.0
       ],
@@ -633,7 +633,7 @@
       [
         "12/29 10:40",
         60550.0,
-        60540.0,
+        60550.0,
         60550.0,
         60535.0
       ],
@@ -757,16 +757,23 @@
         60730.0
       ],
       [
-        "12/29 12:07",
-        60730.0,
-        60730.0,
-        60730.0,
-        60730.0
+        "12/29 12:10",
+        60770.0,
+        60745.0,
+        60770.0,
+        60745.0
+      ],
+      [
+        "12/29 12:13",
+        60755.0,
+        60755.0,
+        60755.0,
+        60755.0
       ]
     ]
   },
   "gold": {
-    "price": 3620.9,
+    "price": 3623.0,
     "prev": 3607.0,
     "points": [
       [
@@ -1114,22 +1121,29 @@
       ],
       [
         "12/29 12:05",
-        3621.6,
+        3620.1,
         3623.6,
         3623.7,
-        3620.8
+        3619.4
       ],
       [
-        "12/29 12:08",
-        3620.9,
-        3620.9,
-        3620.9,
-        3620.9
+        "12/29 12:10",
+        3622.7,
+        3620.2,
+        3623.0,
+        3618.6
+      ],
+      [
+        "12/29 12:13",
+        3623.0,
+        3623.0,
+        3623.0,
+        3623.0
       ]
     ]
   },
   "fx": {
-    "price": 162.718,
+    "price": 162.705,
     "prev": 162.673
   },
   "topix": {
