@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:38:15.197174+09:00",
+  "updated": "2026-12-30T10:43:11.753743+09:00",
   "feeds": {
     "kabu": [
       {
@@ -53,9 +53,9 @@
         "date": "2026-12-29T03:30:00+00:00"
       },
       {
-        "title": "日経平均、反落で始まる 米半導体株安で - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pamVvcnhnNU5PdS0zQjhyVFYtbm42UjJOd0NpTGZQQjdtWDFKRVZPNGFBcmQ5OXNDYTlfX3JtMy1vVUw2Vm43VFlEQ2lYWVA0TU0xX2l3dkIwVWZtc05rMXJzMGZQOXBVUHpMUw?oc=5",
-        "date": "2026-12-30T00:10:05+00:00"
+        "title": "日経平均株価、反落で始まる AI半導体関連株に売り - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMEFqX3Z1b1dadWxHa19WMjVTRDhrZFQzeWVDTEdLNzVVTi12RnBSV2xLX0ZFOWp5STFKUGg1V1psTHFZNWg2eUFuRGwtUmNVeXJBYjNMZVpub2FHU3poMWt0TmE2bGZRVW5aSw?oc=5",
+        "date": "2026-12-30T00:05:47+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "えっ、来年のiPhoneはさらにデカくなるかもって…マジ？",
+        "link": "https://www.gizmodo.jp/article/2612-iphone-20-pro-larger-size/",
+        "date": "2026-12-30T01:30:00+00:00"
+      },
+      {
         "title": "惚れ込んだNIKEのランニングシューズをおかわり。体が重い日も弾む力で走れる相棒",
         "link": "https://www.gizmodo.jp/article/nike_vomero-plus_review/",
         "date": "2026-12-30T01:00:00+00:00"
@@ -242,11 +247,6 @@
         "title": "写真を渡すだけで完了。ミューズにメルカリ出品を頼んだら",
         "link": "https://www.gizmodo.jp/article/2612-muse-mercari-listing/",
         "date": "2026-12-29T08:00:00+00:00"
-      },
-      {
-        "title": "ブラックホールに落ちたら何が見える？→NASAが答えてくれた",
-        "link": "https://www.gizmodo.jp/article/2612-what-happens-falling-into-black-hole-nasa/",
-        "date": "2026-12-29T07:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -254,6 +254,11 @@
         "title": "米国民58%キューバ攻撃反対 米紙",
         "link": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
         "date": "2026-12-30T00:53:50+00:00"
+      },
+      {
+        "title": "正恩氏 トランプ氏に今も良い感情",
+        "link": "https://news.yahoo.co.jp/pickup/6608127?source=rss",
+        "date": "2026-12-30T00:02:24+00:00"
       },
       {
         "title": "AI時代のサイバー攻撃 どう備える",
@@ -276,19 +281,14 @@
         "date": "2026-12-30T00:56:00+00:00"
       },
       {
-        "title": "「カラオケ＋α」業界で進む変化",
-        "link": "https://news.yahoo.co.jp/pickup/6608115?source=rss",
-        "date": "2026-12-29T22:50:07+00:00"
-      },
-      {
         "title": "尚弥の全ベルト返上 会見直前決定",
         "link": "https://news.yahoo.co.jp/pickup/6608129?source=rss",
         "date": "2026-12-30T00:11:18+00:00"
       },
       {
-        "title": "名作復活「懐古主義」か フジ本音",
-        "link": "https://news.yahoo.co.jp/pickup/6608136?source=rss",
-        "date": "2026-12-30T01:08:46+00:00"
+        "title": "永山瑛太が退院 松本潤は命の恩人",
+        "link": "https://news.yahoo.co.jp/pickup/6608139?source=rss",
+        "date": "2026-12-30T01:33:44+00:00"
       }
     ]
   },
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 61130.0,
+    "price": 61275.0,
     "prev": 60620.0,
     "points": [
       [
@@ -618,22 +618,29 @@
       ],
       [
         "12/30 10:25",
-        61130.0,
+        61185.0,
         61160.0,
-        61165.0,
+        61185.0,
         61115.0
       ],
       [
-        "12/30 10:27",
-        61130.0,
-        61130.0,
-        61130.0,
-        61130.0
+        "12/30 10:30",
+        61275.0,
+        61190.0,
+        61315.0,
+        61180.0
+      ],
+      [
+        "12/30 10:33",
+        61275.0,
+        61275.0,
+        61275.0,
+        61275.0
       ]
     ]
   },
   "gold": {
-    "price": 3545.8,
+    "price": 3558.0,
     "prev": 3556.2,
     "points": [
       [
@@ -841,22 +848,29 @@
       ],
       [
         "12/30 10:25",
-        3547.0,
+        3549.8,
         3548.4,
-        3549.1,
+        3549.8,
         3545.0
       ],
       [
-        "12/30 10:28",
-        3545.8,
-        3545.8,
-        3545.8,
-        3545.8
+        "12/30 10:30",
+        3558.6,
+        3549.7,
+        3559.3,
+        3549.4
+      ],
+      [
+        "12/30 10:33",
+        3558.0,
+        3558.0,
+        3558.0,
+        3558.0
       ]
     ]
   },
   "fx": {
-    "price": 162.695,
+    "price": 162.717,
     "prev": 162.684
   },
   "topix": {
