@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:03:12.526264+09:00",
+  "updated": "2026-12-30T23:08:07.989956+09:00",
   "feeds": {
     "kabu": [
       {
@@ -53,14 +53,14 @@
         "date": "2026-12-28T23:15:00+00:00"
       },
       {
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-30T11:47:53+00:00"
+      },
+      {
         "title": "高市首相「株式市況の好調が予算増額に」 東証大納会の式典に出席 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZDRHVkhkRlh1VFZUSENnNkNXZ2FiOGg4ZlA3YkJ6Z3NYZmRXdXpvVk1iZzlVWlNNMjR0bVZLMDVrRG45RlNCMVpWdHliaDVoZ2hXNTRqaWgtbTNpTl9SZThSemhCOEZhelZsSA?oc=5",
         "date": "2026-12-30T08:20:50+00:00"
-      },
-      {
-        "title": "大納会の日経平均終値6万1060円、年間上げ幅は過去最大 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EaVN1MUdNdlhYbHNvb0wtMEtpLUctNVJvUTZTTXJYWjQwc3ZEN1Nhb3NVWWdYOXhmcTlJdjgyWmFydzdKYWVNbFAzVG5hN21VbGhJR1Z1UkNfNHJJcnU2TjkyRDUzRjRYSjQ1MQ?oc=5",
-        "date": "2026-12-30T02:56:20+00:00"
       }
     ],
     "ai": [
@@ -251,14 +251,14 @@
     ],
     "yahoo": [
       {
+        "title": "米キューバ系住民 期待と不安の声",
+        "link": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
+        "date": "2026-12-30T11:46:57+00:00"
+      },
+      {
         "title": "世田谷殺害26年 墓前で解決願う",
         "link": "https://news.yahoo.co.jp/pickup/6608212?source=rss",
         "date": "2026-12-30T10:22:55+00:00"
-      },
-      {
-        "title": "三井住友FG 印大手銀の買収発表",
-        "link": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
-        "date": "2026-12-30T11:53:09+00:00"
       },
       {
         "title": "空き巣下見か 東京など情報相次ぐ",
@@ -281,9 +281,9 @@
         "date": "2026-12-30T12:33:19+00:00"
       },
       {
-        "title": "ものまね歌手・青木隆治 結婚発表",
-        "link": "https://news.yahoo.co.jp/pickup/6608241?source=rss",
-        "date": "2026-12-30T13:47:24+00:00"
+        "title": "芦田愛菜「マルモリ」リハでミス",
+        "link": "https://news.yahoo.co.jp/pickup/6608237?source=rss",
+        "date": "2026-12-30T13:32:59+00:00"
       },
       {
         "title": "ミセス 史上初の「レコ大」4連覇",
@@ -413,7 +413,7 @@
     }
   },
   "index": {
-    "price": 61175.0,
+    "price": 61165.0,
     "prev": 60620.0,
     "points": [
       [
@@ -1650,22 +1650,29 @@
       ],
       [
         "12/30 22:50",
-        61165.0,
+        61150.0,
         61180.0,
         61185.0,
-        61160.0
+        61150.0
       ],
       [
-        "12/30 22:53",
-        61175.0,
-        61175.0,
-        61175.0,
-        61175.0
+        "12/30 22:55",
+        61165.0,
+        61150.0,
+        61180.0,
+        61150.0
+      ],
+      [
+        "12/30 22:57",
+        61165.0,
+        61165.0,
+        61165.0,
+        61165.0
       ]
     ]
   },
   "gold": {
-    "price": 3546.6,
+    "price": 3547.8,
     "prev": 3556.2,
     "points": [
       [
@@ -2918,20 +2925,27 @@
         "12/30 22:50",
         3547.9,
         3542.8,
-        3548.7,
+        3549.7,
         3542.7
       ],
       [
-        "12/30 22:53",
-        3546.6,
-        3546.6,
-        3546.6,
-        3546.6
+        "12/30 22:55",
+        3546.7,
+        3548.2,
+        3551.6,
+        3546.3
+      ],
+      [
+        "12/30 22:58",
+        3547.8,
+        3547.8,
+        3547.8,
+        3547.8
       ]
     ]
   },
   "fx": {
-    "price": 162.433,
+    "price": 162.436,
     "prev": 162.684
   },
   "topix": {
