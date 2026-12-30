@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:23:34.029630+09:00",
+  "updated": "2026-12-31T07:28:17.811529+09:00",
   "feeds": {
     "kabu": [
       {
@@ -28,14 +28,14 @@
         "date": "2026-12-30T02:31:38+00:00"
       },
       {
-        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
-        "date": "2026-12-30T07:24:30+00:00"
-      },
-      {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
         "date": "2026-12-29T23:14:15+00:00"
+      },
+      {
+        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
+        "date": "2026-12-30T07:24:30+00:00"
       },
       {
         "title": "日経平均は反落、ＴＯＰＩＸは３日続伸スタート＝３０日寄り付き(ウエルスアドバイザー) - Yahoo!ファイナンス",
@@ -4289,7 +4289,7 @@
     ]
   },
   "fx": {
-    "price": 162.305,
+    "price": 162.343,
     "prev": 162.684
   },
   "topix": {
