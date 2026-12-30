@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:08:19.250124+09:00",
+  "updated": "2026-12-30T15:13:14.911534+09:00",
   "feeds": {
     "kabu": [
       {
@@ -53,9 +53,9 @@
         "date": "2026-12-30T04:02:46+00:00"
       },
       {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-30T03:16:48+00:00"
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-30T04:34:51+00:00"
       },
       {
         "title": "東証前引け 日経平均は続伸 出遅れ銘柄に物色、AI半導体は重荷 - 日本経済新聞",
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "片手デバイス的にも。ダイヤル付きキーボード、あなたはどう使う？",
+        "link": "https://www.gizmodo.jp/article/2612-keychron-b1-max-dial-keyboard/",
+        "date": "2026-12-30T06:00:00+00:00"
+      },
+      {
         "title": "確定申告、猫の手ならぬMuseの手を借りよう。freeeとMetaが連携へ",
         "link": "https://www.gizmodo.jp/article/freee-accounting-muse-integration/",
         "date": "2026-12-30T05:00:00+00:00"
@@ -242,11 +247,6 @@
         "title": "「戻る」ボタンを押しても戻れないサイト、なくなりました",
         "link": "https://www.gizmodo.jp/article/2612-google-back-button-hijacking-penalty/",
         "date": "2026-12-29T13:00:00+00:00"
-      },
-      {
-        "title": "テンション爆上がり。2026年、“新しい風”を感じたランニングギア",
-        "link": "https://www.gizmodo.jp/article/2026-running-gear_trends/",
-        "date": "2026-12-29T12:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -281,14 +281,14 @@
         "date": "2026-12-30T05:32:22+00:00"
       },
       {
+        "title": "堂本光一 第1子誕生を発表",
+        "link": "https://news.yahoo.co.jp/pickup/6608171?source=rss",
+        "date": "2026-12-30T06:08:21+00:00"
+      },
+      {
         "title": "カエラ 夫の瑛太を支えていきたい",
         "link": "https://news.yahoo.co.jp/pickup/6608166?source=rss",
         "date": "2026-12-30T05:35:37+00:00"
-      },
-      {
-        "title": "EXOの3人契約終了 グループ脱退",
-        "link": "https://news.yahoo.co.jp/pickup/6608161?source=rss",
-        "date": "2026-12-30T05:03:59+00:00"
       }
     ]
   },
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 61165.0,
+    "price": 61145.0,
     "prev": 60620.0,
     "points": [
       [
@@ -988,16 +988,23 @@
         61140.0
       ],
       [
-        "12/30 14:57",
+        "12/30 15:00",
+        61145.0,
         61165.0,
-        61165.0,
-        61165.0,
-        61165.0
+        61170.0,
+        61120.0
+      ],
+      [
+        "12/30 15:02",
+        61145.0,
+        61145.0,
+        61145.0,
+        61145.0
       ]
     ]
   },
   "gold": {
-    "price": 3575.1,
+    "price": 3577.1,
     "prev": 3556.2,
     "points": [
       [
@@ -1583,22 +1590,29 @@
       ],
       [
         "12/30 14:55",
-        3576.8,
+        3576.6,
         3575.2,
         3576.8,
         3574.5
       ],
       [
-        "12/30 14:58",
-        3575.1,
-        3575.1,
-        3575.1,
-        3575.1
+        "12/30 15:00",
+        3577.7,
+        3576.9,
+        3578.3,
+        3574.2
+      ],
+      [
+        "12/30 15:03",
+        3577.1,
+        3577.1,
+        3577.1,
+        3577.1
       ]
     ]
   },
   "fx": {
-    "price": 162.519,
+    "price": 162.536,
     "prev": 162.684
   },
   "topix": {
