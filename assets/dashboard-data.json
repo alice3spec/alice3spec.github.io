@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:18:13.913947+09:00",
+  "updated": "2026-12-30T16:23:16.497616+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,14 +8,14 @@
         "date": "2026-12-29T23:09:52+00:00"
       },
       {
-        "title": "日経平均は続伸、自動車株や内需関連株が相場を押し上げ／相場概況(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelhaRVlDS3pOTWZaN3Yxb011WFNlQldISmhWX2doWFRoY3B4Y2lWc1RlLVZpZmVlM0tzX2pIMVg2cWpGdFpDNmdnb1B5aVZ1bWxhWDBvVGtyOXVYNjNEaVJLNTNrd2hIME9MYko3cFo2OFhZVHB1OUZ3NUdwQXVyYlRzeU5Gdnc?oc=5",
-        "date": "2026-12-30T06:46:59+00:00"
-      },
-      {
         "title": "日本株週間展望：日経平均４年連続高、新年は逆三尊完成なるか(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEVZMmk4TFJpMzdHRVhPM1JydmhuTjBQMHZNRXJ0MnhZUGlzMDRQQWRKUVRkOXZLdU53TnpVaGhMaFBzMkpLWGZrU1ZJTklFSjlSd0U4Qjc5TzhDenZoSWQyVFNQaWVsZHd6V0R3SVd0c1VNc3lWUkFENTBSYk90Nm5YSy1MMVU?oc=5",
         "date": "2026-12-30T07:00:14+00:00"
+      },
+      {
+        "title": "日経平均は続伸、自動車株や内需関連株が相場を押し上げ／相場概況(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelhaRVlDS3pOTWZaN3Yxb011WFNlQldISmhWX2doWFRoY3B4Y2lWc1RlLVZpZmVlM0tzX2pIMVg2cWpGdFpDNmdnb1B5aVZ1bWxhWDBvVGtyOXVYNjNEaVJLNTNrd2hIME9MYko3cFo2OFhZVHB1OUZ3NUdwQXVyYlRzeU5Gdnc?oc=5",
+        "date": "2026-12-30T06:46:59+00:00"
       },
       {
         "title": "304円高の6万1060円46銭＝30日の平均株価(時事通信) - Yahoo!ファイナンス",
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 61060.0,
+    "price": 61110.0,
     "prev": 60620.0,
     "points": [
       [
@@ -1080,22 +1080,29 @@
       ],
       [
         "12/30 16:05",
-        61060.0,
+        61075.0,
         61090.0,
         61090.0,
         61060.0
       ],
       [
-        "12/30 16:07",
-        61060.0,
-        61060.0,
-        61060.0,
-        61060.0
+        "12/30 16:10",
+        61110.0,
+        61080.0,
+        61115.0,
+        61080.0
+      ],
+      [
+        "12/30 16:11",
+        61110.0,
+        61110.0,
+        61110.0,
+        61110.0
       ]
     ]
   },
   "gold": {
-    "price": 3574.5,
+    "price": 3575.3,
     "prev": 3556.2,
     "points": [
       [
@@ -1779,22 +1786,29 @@
       ],
       [
         "12/30 16:05",
-        3574.8,
+        3574.4,
         3575.2,
         3576.0,
         3574.3
       ],
       [
-        "12/30 16:08",
-        3574.5,
-        3574.5,
-        3574.5,
-        3574.5
+        "12/30 16:10",
+        3573.8,
+        3574.6,
+        3576.7,
+        3573.8
+      ],
+      [
+        "12/30 16:13",
+        3575.3,
+        3575.3,
+        3575.3,
+        3575.3
       ]
     ]
   },
   "fx": {
-    "price": 162.367,
+    "price": 162.406,
     "prev": 162.684
   },
   "topix": {
