@@ -1,7 +1,68 @@
 {
-  "updated": "2026-12-30T18:28:19.307251+09:00",
+  "updated": "2026-12-30T18:33:13.165219+09:00",
   "feeds": {
-    "kabu": [],
+    "kabu": [
+      {
+        "title": "大納会の日経平均終値6万1060円、年間上げ幅は過去最大 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EaVN1MUdNdlhYbHNvb0wtMEtpLUctNVJvUTZTTXJYWjQwc3ZEN1Nhb3NVWWdYOXhmcTlJdjgyWmFydzdKYWVNbFAzVG5hN21VbGhJR1Z1UkNfNHJJcnU2TjkyRDUzRjRYSjQ1MQ?oc=5",
+        "date": "2026-12-30T02:56:20+00:00"
+      },
+      {
+        "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
+        "date": "2026-12-29T23:09:52+00:00"
+      },
+      {
+        "title": "来週の株式相場に向けて＝２７年は「ＡＩ活用」へ投資評価軸の変化なるか - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mUjIxU2RWS2R1T1lGM2EwTUhMd0UwVEJtbkEzaURmYnQyRXFjVXVqVjRuWlV4bk1CdVNYSTZUbDhxXzFSaG1kUnc0WEtPQ21DZ2VHcWw0M1laWmR0VWdUeQ?oc=5",
+        "date": "2026-12-30T08:30:00+00:00"
+      },
+      {
+        "title": "日経平均寄与度ランキング（大引け）～日経平均は続伸、ファーストリテやリクルートHDが2銘柄で約60円分押し上げ(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnpNMWlRQVE4bHIzNG1ET2xWTlpwUVQ3Z2dpRGJrenZYb3VIemM5UENzT29Sb3RiUjlOSUlHWDJvbFVBRmRCanQxRS1CVDU1Sy1jMVJQTlJ2VXNnZDR5Z1RWbXlLR25ZM2xWeVpha0lEUTRVY2hnZ055RWVMZWZyZUd5NWw0aUE?oc=5",
+        "date": "2026-12-30T07:48:39+00:00"
+      },
+      {
+        "title": "（まとめ）半導体を中心に買いが優勢となった日経平均は808円高の60,755円で高値引け - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zQ1NwYTBUX3RzZ3FITjhRdWwyeF85OEVPR29YM2hFUHp6ZWdfNGlybk5QTTZ2My1FWUdvQzBEUFJ4OTdRS0pDdHpJcENMY2J5eERWZdIBV0FVX3lxTE9mYVVvQVQxcUhWNno5VGNvRlNGempQZHRoQTM4NmFQMmlaUnc0ckRMeHVGeDF5OXRIQ0J0VEVYa3hyTkExeGxvOFlsMW9FVXF6Tmk3QmplOA?oc=5",
+        "date": "2026-12-29T07:19:00+00:00"
+      },
+      {
+        "title": "【本日の東京株式市場見通し】大納会は年越しの持ち高調整が焦点、米金利上昇とキューバ情勢を警戒 - 企業情報オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhNXlHa3U3OUxEdVJEQXk5eXg4WEEzU0hIckstZmlZcVdib1M0c1RyaGdiZXk2OFRQeVZhOFJRdHNCRU82bDRjVW1mYWdTU3VhdlZNUw?oc=5",
+        "date": "2026-12-29T22:40:45+00:00"
+      },
+      {
+        "title": "明日の株式相場に向けて＝フィジカルＡＩ本命「ヒューマノイド」に熱視線 - みんかぶ",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBycGJvWm5HZWxKSHhIQ2dkSVNJYUxKVGJxNlBBdnR4aXdsSHdFS3czOWRIZlpwX05qQllRMFlfZWEyaHRXQmc?oc=5",
+        "date": "2026-12-29T08:30:12+00:00"
+      },
+      {
+        "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OU5EUGdTeWYtX25UVE95b3hHLTY5dC1MSDU1MGRzUmszWGx5TXZTWTNiM3NkU2JCbEFvTFE2TFBkUzNwOXVVY09vblRLU1E1dUdIbHVHTEloVmdNTFRKSWZJcXpzejdES2E3dQ?oc=5",
+        "date": "2026-12-30T07:30:29+00:00"
+      },
+      {
+        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
+        "date": "2026-12-30T08:24:38+00:00"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
+        "date": "2026-12-29T23:14:15+00:00"
+      },
+      {
+        "title": "日経平均は続伸、自動車株や内需関連株が相場を押し上げ／相場概況(フィスコ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelhaRVlDS3pOTWZaN3Yxb011WFNlQldISmhWX2doWFRoY3B4Y2lWc1RlLVZpZmVlM0tzX2pIMVg2cWpGdFpDNmdnb1B5aVZ1bWxhWDBvVGtyOXVYNjNEaVJLNTNrd2hIME9MYko3cFo2OFhZVHB1OUZ3NUdwQXVyYlRzeU5Gdnc?oc=5",
+        "date": "2026-12-30T06:46:59+00:00"
+      },
+      {
+        "title": "高市首相「株式市況の好調が予算増額に」 東証大納会に2年連続出席 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZDRHVkhkRlh1VFZUSENnNkNXZ2FiOGg4ZlA3YkJ6Z3NYZmRXdXpvVk1iZzlVWlNNMjR0bVZLMDVrRG45RlNCMVpWdHliaDVoZ2hXNTRqaWgtbTNpTl9SZThSemhCOEZhelZsSA?oc=5",
+        "date": "2026-12-30T08:20:50+00:00"
+      }
+    ],
     "ai": [
       {
         "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
@@ -66,6 +127,11 @@
     ],
     "it": [
       {
+        "title": "EVで長距離帰省、普段は意識しない「帰省先の充電」　横浜⇔岡山の往復で実感した自宅充電の価値",
+        "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004476/",
+        "date": "2026-12-30T09:06:58+00:00"
+      },
+      {
         "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
         "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
         "date": "2026-12-30T05:12:48+00:00"
@@ -119,11 +185,6 @@
         "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
         "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
         "date": "2026-12-28T05:06:29+00:00"
-      },
-      {
-        "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-        "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-        "date": "2026-12-28T05:05:51+00:00"
       }
     ],
     "gadget": [
@@ -200,14 +261,14 @@
         "date": "2026-12-30T09:13:50+00:00"
       },
       {
-        "title": "東北新幹線 全線で運転を再開",
-        "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
-        "date": "2026-12-30T08:56:20+00:00"
-      },
-      {
         "title": "私的訓練「リンチのようだった」",
         "link": "https://news.yahoo.co.jp/pickup/6608192?source=rss",
         "date": "2026-12-30T08:26:12+00:00"
+      },
+      {
+        "title": "住宅ローン10年固定 3行金利下げ",
+        "link": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
+        "date": "2026-12-30T09:21:30+00:00"
       },
       {
         "title": "地面師事件で起訴 司法書士の胸中",
@@ -349,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 61055.0,
+    "price": 61060.0,
     "prev": 60620.0,
     "points": [
       [
@@ -1207,16 +1268,23 @@
         61050.0
       ],
       [
-        "12/30 18:18",
-        61055.0,
-        61055.0,
-        61055.0,
-        61055.0
+        "12/30 18:20",
+        61060.0,
+        61040.0,
+        61065.0,
+        61040.0
+      ],
+      [
+        "12/30 18:22",
+        61060.0,
+        61060.0,
+        61060.0,
+        61060.0
       ]
     ]
   },
   "gold": {
-    "price": 3563.6,
+    "price": 3562.2,
     "prev": 3556.2,
     "points": [
       [
@@ -2082,22 +2150,29 @@
       ],
       [
         "12/30 18:15",
-        3562.0,
+        3560.8,
         3564.8,
         3564.8,
-        3562.0
+        3560.7
       ],
       [
-        "12/30 18:18",
-        3563.6,
-        3563.6,
-        3563.6,
-        3563.6
+        "12/30 18:20",
+        3561.5,
+        3560.5,
+        3562.4,
+        3560.4
+      ],
+      [
+        "12/30 18:23",
+        3562.2,
+        3562.2,
+        3562.2,
+        3562.2
       ]
     ]
   },
   "fx": {
-    "price": 162.439,
+    "price": 162.422,
     "prev": 162.684
   },
   "topix": {
