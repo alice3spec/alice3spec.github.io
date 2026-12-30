@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:53:15.652452+09:00",
+  "updated": "2026-12-30T21:58:18.406557+09:00",
   "feeds": {
     "kabu": [
       {
@@ -53,14 +53,14 @@
         "date": "2026-12-28T23:15:00+00:00"
       },
       {
+        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
+        "date": "2026-12-30T10:27:37+00:00"
+      },
+      {
         "title": "高市首相「株式市況の好調が予算増額に」 東証大納会の式典に出席 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZDRHVkhkRlh1VFZUSENnNkNXZ2FiOGg4ZlA3YkJ6Z3NYZmRXdXpvVk1iZzlVWlNNMjR0bVZLMDVrRG45RlNCMVpWdHliaDVoZ2hXNTRqaWgtbTNpTl9SZThSemhCOEZhelZsSA?oc=5",
         "date": "2026-12-30T08:20:50+00:00"
-      },
-      {
-        "title": "大納会の日経平均終値6万1060円、年間上げ幅は過去最大 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EaVN1MUdNdlhYbHNvb0wtMEtpLUctNVJvUTZTTXJYWjQwc3ZEN1Nhb3NVWWdYOXhmcTlJdjgyWmFydzdKYWVNbFAzVG5hN21VbGhJR1Z1UkNfNHJJcnU2TjkyRDUzRjRYSjQ1MQ?oc=5",
-        "date": "2026-12-30T02:56:20+00:00"
       }
     ],
     "ai": [
@@ -189,11 +189,6 @@
     ],
     "gadget": [
       {
-        "title": "アプリも、アカウント登録も不要。URLを開いてヒューマノイドをつつき放題です",
-        "link": "https://www.gizmodo.jp/article/2612-highlanders-humanoid-browser-demo/",
-        "date": "2026-12-30T12:30:00+00:00"
-      },
-      {
         "title": "【あと2日】Orca echoの通常プロファイル版変換キットが激安すぎて不安になる",
         "link": "https://www.gizmodo.jp/article/2days-left-orca-echo-normal-profile/",
         "date": "2026-12-30T12:00:00+00:00"
@@ -247,6 +242,11 @@
         "title": "“幻のPS3コントローラー”を自作した猛者、現る。実際に遊べます",
         "link": "https://www.gizmodo.jp/article/ps3-boomerang-controller-diy/",
         "date": "2026-12-30T04:00:00+00:00"
+      },
+      {
+        "title": "ハッキングする側がハッキングされた。米サイバー軍の内部ネットワークに何者かが侵入",
+        "link": "https://www.gizmodo.jp/article/2612-us-cyber-command-network-breach/",
+        "date": "2026-12-30T03:30:00+00:00"
       }
     ],
     "yahoo": [
@@ -293,59 +293,59 @@
     ]
   },
   "weather": {
-    "temp": 9.1,
+    "temp": 9.5,
     "code": 2,
     "max": 10.2,
     "min": 6.3,
     "hours": [
       {
         "time": "2026-12-30T21:00",
-        "temp": 9.2,
+        "temp": 9.6,
         "code": 2
       },
       {
         "time": "2026-12-30T22:00",
-        "temp": 8.7,
-        "code": 1
+        "temp": 9.5,
+        "code": 2
       },
       {
         "time": "2026-12-30T23:00",
-        "temp": 8.0,
+        "temp": 9.1,
         "code": 2
       },
       {
         "time": "2026-12-31T00:00",
-        "temp": 7.1,
+        "temp": 8.3,
         "code": 2
       },
       {
         "time": "2026-12-31T01:00",
-        "temp": 6.9,
-        "code": 2
+        "temp": 7.4,
+        "code": 3
       }
     ],
     "hours3": [
       {
         "time": "2026-12-30T21:00",
-        "temp": 9.2,
+        "temp": 9.6,
         "code": 2,
         "mm": 0.0
       },
       {
         "time": "2026-12-31T00:00",
-        "temp": 7.1,
+        "temp": 8.3,
         "code": 2,
         "mm": 0.0
       },
       {
         "time": "2026-12-31T03:00",
-        "temp": 6.4,
-        "code": 3,
+        "temp": 6.5,
+        "code": 2,
         "mm": 0.0
       },
       {
         "time": "2026-12-31T06:00",
-        "temp": 5.5,
+        "temp": 5.6,
         "code": 0,
         "mm": 0.0
       },
@@ -357,14 +357,14 @@
       },
       {
         "time": "2026-12-31T12:00",
-        "temp": 9.1,
+        "temp": 8.8,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2026-12-31T15:00",
-        "temp": 11.0,
-        "code": 2,
+        "temp": 10.6,
+        "code": 3,
         "mm": 0.0
       }
     ],
@@ -403,17 +403,17 @@
       }
     ],
     "tomorrow": {
-      "code": 61,
-      "max": 11.9,
-      "min": 4.8
+      "code": 63,
+      "max": 11.5,
+      "min": 5.1
     },
     "rain": {
-      "time": "2026-12-31T18:00",
-      "pop": 57
+      "time": "2026-12-31T16:00",
+      "pop": 15
     }
   },
   "index": {
-    "price": 61315.0,
+    "price": 61360.0,
     "prev": 60620.0,
     "points": [
       [
@@ -1552,22 +1552,29 @@
       ],
       [
         "12/30 21:40",
-        61350.0,
+        61335.0,
         61295.0,
-        61350.0,
+        61355.0,
         61285.0
       ],
       [
-        "12/30 21:43",
-        61315.0,
-        61315.0,
-        61315.0,
-        61315.0
+        "12/30 21:45",
+        61360.0,
+        61350.0,
+        61375.0,
+        61345.0
+      ],
+      [
+        "12/30 21:48",
+        61360.0,
+        61360.0,
+        61360.0,
+        61360.0
       ]
     ]
   },
   "gold": {
-    "price": 3538.9,
+    "price": 3539.6,
     "prev": 3556.2,
     "points": [
       [
@@ -2720,22 +2727,29 @@
       ],
       [
         "12/30 21:40",
-        3539.7,
+        3540.2,
         3541.2,
         3541.3,
         3538.5
       ],
       [
-        "12/30 21:43",
-        3538.9,
-        3538.9,
-        3538.9,
-        3538.9
+        "12/30 21:45",
+        3539.8,
+        3540.0,
+        3541.3,
+        3538.5
+      ],
+      [
+        "12/30 21:48",
+        3539.6,
+        3539.6,
+        3539.6,
+        3539.6
       ]
     ]
   },
   "fx": {
-    "price": 162.499,
+    "price": 162.506,
     "prev": 162.684
   },
   "topix": {
