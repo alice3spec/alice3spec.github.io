@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:33:14.958336+09:00",
+  "updated": "2026-12-31T00:38:07.843265+09:00",
   "feeds": {
     "kabu": [
       {
@@ -33,9 +33,9 @@
         "date": "2026-12-29T23:14:15+00:00"
       },
       {
-        "title": "世界株をAI革命が翻弄、熱狂→不安の26年 日経平均最高値から失速 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVEVpeE5NQ3BIQ3ZuUEZsa05veDRUSXVETFNPZ25Obk9GUm5iRFcwR3BnQ3RDNHFRTWtsaVVzdHJ5eEc3TnNJTUdUQXhydDktS1pqRXdLRmZzSDV2Q0hOLVpiaGwwcFlaNmZKQQ?oc=5",
-        "date": "2026-12-30T09:30:00+00:00"
+        "title": "27年相場を読む 株「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSm9BU1JfSEpUWEltT1VRc1hfbEp4NjBFdDk4Sm1CNzBnVXdRX21CcTRWODBZUGNzZ3F1a2ZrbzJmNFlFcTZFSWJOd0FzYlBXUWRKZk8yeXNJQnp1TVVjYldVNWhxekt3clVKUA?oc=5",
+        "date": "2026-12-28T23:15:00+00:00"
       },
       {
         "title": "３０日の東京株式市場見通し＝売り先行も下値堅いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
@@ -43,14 +43,14 @@
         "date": "2026-12-29T22:47:33+00:00"
       },
       {
-        "title": "27年相場を読む 株「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSm9BU1JfSEpUWEltT1VRc1hfbEp4NjBFdDk4Sm1CNzBnVXdRX21CcTRWODBZUGNzZ3F1a2ZrbzJmNFlFcTZFSWJOd0FzYlBXUWRKZk8yeXNJQnp1TVVjYldVNWhxekt3clVKUA?oc=5",
-        "date": "2026-12-28T23:15:00+00:00"
-      },
-      {
         "title": "日本株週間展望：日経平均４年連続高、新年は逆三尊完成なるか(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEVZMmk4TFJpMzdHRVhPM1JydmhuTjBQMHZNRXJ0MnhZUGlzMDRQQWRKUVRkOXZLdU53TnpVaGhMaFBzMkpLWGZrU1ZJTklFSjlSd0U4Qjc5TzhDenZoSWQyVFNQaWVsZHd6V0R3SVd0c1VNc3lWUkFENTBSYk90Nm5YSy1MMVU?oc=5",
         "date": "2026-12-30T07:00:14+00:00"
+      },
+      {
+        "title": "日経平均は反落、ＴＯＰＩＸは３日続伸スタート＝３０日寄り付き(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkRXWlZUTjJVQ1NISnlXa0p2N0RFR0w3NW9lMWZ0UnNIVWhiR0FsSkFDbWlzaXotVmVaNHFWcXd4TDg0VVBIWG5lZV81aldQUjFOeHJsb3NJWVB6VzFwR1dLNFd0dVppcy1xTmw4dzhmMHBTQ3ZnMEF5R2pKcHBzanZEV2pVbDg?oc=5",
+        "date": "2026-12-30T00:12:30+00:00"
       },
       {
         "title": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念 - NHKニュース",
@@ -413,7 +413,7 @@
     }
   },
   "index": {
-    "price": 60910.0,
+    "price": 60895.0,
     "prev": 60620.0,
     "points": [
       [
@@ -1782,16 +1782,23 @@
         60910.0
       ],
       [
-        "12/31 00:23",
-        60910.0,
-        60910.0,
-        60910.0,
-        60910.0
+        "12/31 00:25",
+        60875.0,
+        60925.0,
+        60935.0,
+        60875.0
+      ],
+      [
+        "12/31 00:28",
+        60895.0,
+        60895.0,
+        60895.0,
+        60895.0
       ]
     ]
   },
   "gold": {
-    "price": 3562.6,
+    "price": 3560.4,
     "prev": 3556.2,
     "points": [
       [
@@ -3168,26 +3175,33 @@
       ],
       [
         "12/31 00:20",
-        3563.3,
+        3561.1,
         3559.5,
         3563.7,
         3558.5
       ],
       [
-        "12/31 00:23",
-        3562.6,
-        3562.6,
-        3562.6,
-        3562.6
+        "12/31 00:25",
+        3559.7,
+        3561.0,
+        3561.0,
+        3559.0
+      ],
+      [
+        "12/31 00:28",
+        3560.4,
+        3560.4,
+        3560.4,
+        3560.4
       ]
     ]
   },
   "fx": {
-    "price": 162.251,
+    "price": 162.263,
     "prev": 162.684
   },
   "topix": {
-    "price": 152.06,
+    "price": 150.29,
     "prev": 154.5
   },
   "ver": "v62"
