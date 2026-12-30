@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:18:07.727952+09:00",
+  "updated": "2026-12-30T09:23:09.505608+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,14 +8,14 @@
         "date": "2026-12-29T23:09:52+00:00"
       },
       {
+        "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5",
+        "date": "2026-12-28T23:35:22+00:00"
+      },
+      {
         "title": "日経平均は反落、ＴＯＰＩＸは３日続伸スタート＝３０日寄り付き(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkRXWlZUTjJVQ1NISnlXa0p2N0RFR0w3NW9lMWZ0UnNIVWhiR0FsSkFDbWlzaXotVmVaNHFWcXd4TDg0VVBIWG5lZV81aldQUjFOeHJsb3NJWVB6VzFwR1dLNFd0dVppcy1xTmw4dzhmMHBTQ3ZnMEF5R2pKcHBzanZEV2pVbDg?oc=5",
         "date": "2026-12-30T00:12:30+00:00"
-      },
-      {
-        "title": "日経平均は159円安、寄り後はやや下げ幅縮小(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTNjY29GS09NdWF3a3lFMkEyNzc4Q2Rwa3JRenVFeC1uNi1oazN6anhuQWhKOGxJZmRjSXJQRi1lV3A3M0hybFB4MWl2bUFMc2tTV2k3WmxYX04zX28zYVgweWJTakxRZkstamFJZ2FIenh2UHQ5REYzc1ZmY1VsWVVyWmRwN1E?oc=5",
-        "date": "2026-12-30T00:07:22+00:00"
       },
       {
         "title": "（まとめ）半導体を中心に買いが優勢となった日経平均は808円高の60,755円で高値引け - マネクリ",
@@ -48,9 +48,9 @@
         "date": "2026-12-29T03:30:00+00:00"
       },
       {
-        "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5",
-        "date": "2026-12-28T23:35:22+00:00"
+        "title": "東京株式（大引け）＝２９７円安、半導体関連など足を引っ張るも個別物色意欲は旺盛 - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lMC1iNVNjeUhyd3F6bnVMYjRLcHRPRjBydk9IM0V6ckRBYzVWS2NrSlNYWkpiamZvUU1lWGgxWnhzWG9BSmFkUzgxMlNkMGE5b1NjNW1mbEpPd1dab0VsNQ?oc=5",
+        "date": "2026-12-28T07:22:00+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
@@ -256,9 +256,9 @@
         "date": "2026-12-29T23:39:30+00:00"
       },
       {
-        "title": "路面凍結 帰省ラッシュに影響大",
-        "link": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
-        "date": "2026-12-29T22:46:00+00:00"
+        "title": "中国海警船 一部を南シナ海に融通",
+        "link": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
+        "date": "2026-12-30T00:08:57+00:00"
       },
       {
         "title": "逮捕の陸自OB「手加減していた」",
@@ -281,14 +281,14 @@
         "date": "2026-12-29T23:50:15+00:00"
       },
       {
-        "title": "慶大のアナリスト 楽天に入団へ",
-        "link": "https://news.yahoo.co.jp/pickup/6608109?source=rss",
-        "date": "2026-12-29T22:22:50+00:00"
-      },
-      {
         "title": "レコ大生放送 ハロプロ2名が欠席",
         "link": "https://news.yahoo.co.jp/pickup/6608118?source=rss",
         "date": "2026-12-29T23:02:05+00:00"
+      },
+      {
+        "title": "尚弥の全ベルト返上 会見直前決定",
+        "link": "https://news.yahoo.co.jp/pickup/6608129?source=rss",
+        "date": "2026-12-30T00:11:18+00:00"
       }
     ]
   },
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 60780.0,
+    "price": 60740.0,
     "prev": 60620.0,
     "points": [
       [
@@ -512,16 +512,23 @@
         60715.0
       ],
       [
-        "12/30 09:08",
-        60780.0,
-        60780.0,
-        60780.0,
-        60780.0
+        "12/30 09:10",
+        60715.0,
+        60750.0,
+        60750.0,
+        60715.0
+      ],
+      [
+        "12/30 09:13",
+        60740.0,
+        60740.0,
+        60740.0,
+        60740.0
       ]
     ]
   },
   "gold": {
-    "price": 3554.1,
+    "price": 3552.8,
     "prev": 3556.2,
     "points": [
       [
@@ -533,7 +540,7 @@
       ],
       [
         "12/30 08:05",
-        3556.7,
+        3556.4,
         3558.9,
         3559.1,
         3556.2
@@ -617,22 +624,29 @@
       ],
       [
         "12/30 09:05",
-        3554.1,
+        3552.5,
         3553.5,
         3554.4,
-        3553.5
+        3552.1
       ],
       [
-        "12/30 09:08",
-        3554.1,
-        3554.1,
-        3554.1,
-        3554.1
+        "12/30 09:10",
+        3552.8,
+        3552.6,
+        3553.2,
+        3551.5
+      ],
+      [
+        "12/30 09:12",
+        3552.8,
+        3552.8,
+        3552.8,
+        3552.8
       ]
     ]
   },
   "fx": {
-    "price": 162.743,
+    "price": 162.744,
     "prev": 162.684
   },
   "topix": {
