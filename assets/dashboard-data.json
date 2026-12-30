@@ -1,68 +1,7 @@
 {
-  "updated": "2026-12-30T20:23:14.697758+09:00",
+  "updated": "2026-12-30T20:28:16.347251+09:00",
   "feeds": {
-    "kabu": [
-      {
-        "title": "大納会の日経平均終値6万1060円、年間上げ幅は過去最大 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EaVN1MUdNdlhYbHNvb0wtMEtpLUctNVJvUTZTTXJYWjQwc3ZEN1Nhb3NVWWdYOXhmcTlJdjgyWmFydzdKYWVNbFAzVG5hN21VbGhJR1Z1UkNfNHJJcnU2TjkyRDUzRjRYSjQ1MQ?oc=5",
-        "date": "2026-12-30T02:56:20+00:00"
-      },
-      {
-        "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
-        "date": "2026-12-29T23:09:52+00:00"
-      },
-      {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
-        "date": "2026-12-29T23:14:15+00:00"
-      },
-      {
-        "title": "日本株週間展望：日経平均４年連続高、新年は逆三尊完成なるか(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEVZMmk4TFJpMzdHRVhPM1JydmhuTjBQMHZNRXJ0MnhZUGlzMDRQQWRKUVRkOXZLdU53TnpVaGhMaFBzMkpLWGZrU1ZJTklFSjlSd0U4Qjc5TzhDenZoSWQyVFNQaWVsZHd6V0R3SVd0c1VNc3lWUkFENTBSYk90Nm5YSy1MMVU?oc=5",
-        "date": "2026-12-30T07:00:14+00:00"
-      },
-      {
-        "title": "【本日の東京株式市場見通し】大納会は年越しの持ち高調整が焦点、米金利上昇とキューバ情勢を警戒 - 企業情報オンライン",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhNXlHa3U3OUxEdVJEQXk5eXg4WEEzU0hIckstZmlZcVdib1M0c1RyaGdiZXk2OFRQeVZhOFJRdHNCRU82bDRjVW1mYWdTU3VhdlZNUw?oc=5",
-        "date": "2026-12-29T22:40:45+00:00"
-      },
-      {
-        "title": "明日の株式相場に向けて＝フィジカルＡＩ本命「ヒューマノイド」に熱視線 - みんかぶ",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBycGJvWm5HZWxKSHhIQ2dkSVNJYUxKVGJxNlBBdnR4aXdsSHdFS3czOWRIZlpwX05qQllRMFlfZWEyaHRXQmc?oc=5",
-        "date": "2026-12-29T08:30:12+00:00"
-      },
-      {
-        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
-        "date": "2026-12-30T07:24:30+00:00"
-      },
-      {
-        "title": "来週の株式相場に向けて＝２７年は「ＡＩ活用」へ投資評価軸の変化なるか - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mUjIxU2RWS2R1T1lGM2EwTUhMd0UwVEJtbkEzaURmYnQyRXFjVXVqVjRuWlV4bk1CdVNYSTZUbDhxXzFSaG1kUnc0WEtPQ21DZ2VHcWw0M1laWmR0VWdUeQ?oc=5",
-        "date": "2026-12-30T08:30:00+00:00"
-      },
-      {
-        "title": "３０日の東京株式市場見通し＝売り先行も下値堅いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlBRcmstSjVBLXhDb3YydGFEaGZKN2ItUWlKTnQzaDFWZWRNbUpJM1N1SC16UnJwbXFDeXpRY0lMVVctNVM5YldwSTRHWnVwSFJuZW0yeUZHVElfR2hNYXFtOXI0UEJDUjEtT0lPQnBpZUc5Z0NfS1dPaGFyVi0zMnlFNXl0LVE?oc=5",
-        "date": "2026-12-29T22:47:33+00:00"
-      },
-      {
-        "title": "27年相場を読む 株「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSm9BU1JfSEpUWEltT1VRc1hfbEp4NjBFdDk4Sm1CNzBnVXdRX21CcTRWODBZUGNzZ3F1a2ZrbzJmNFlFcTZFSWJOd0FzYlBXUWRKZk8yeXNJQnp1TVVjYldVNWhxekt3clVKUA?oc=5",
-        "date": "2026-12-28T23:15:00+00:00"
-      },
-      {
-        "title": "高市首相「株式市況の好調が予算増額に」 東証大納会の式典に出席 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZDRHVkhkRlh1VFZUSENnNkNXZ2FiOGg4ZlA3YkJ6Z3NYZmRXdXpvVk1iZzlVWlNNMjR0bVZLMDVrRG45RlNCMVpWdHliaDVoZ2hXNTRqaWgtbTNpTl9SZThSemhCOEZhelZsSA?oc=5",
-        "date": "2026-12-30T08:20:50+00:00"
-      },
-      {
-        "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OU5EUGdTeWYtX25UVE95b3hHLTY5dC1MSDU1MGRzUmszWGx5TXZTWTNiM3NkU2JCbEFvTFE2TFBkUzNwOXVVY09vblRLU1E1dUdIbHVHTEloVmdNTFRKSWZJcXpzejdES2E3dQ?oc=5",
-        "date": "2026-12-30T07:30:29+00:00"
-      }
-    ],
+    "kabu": [],
     "ai": [
       {
         "title": "米Google、「Gemini 4」の2モデルでコード流出　クラウドテスト環境への不正侵入で",
@@ -1423,13 +1362,20 @@
       ],
       [
         "12/30 20:10",
-        61045.0,
+        61030.0,
         61075.0,
         61075.0,
-        61045.0
+        61030.0
       ],
       [
-        "12/30 20:12",
+        "12/30 20:15",
+        61045.0,
+        61030.0,
+        61045.0,
+        61030.0
+      ],
+      [
+        "12/30 20:16",
         61045.0,
         61045.0,
         61045.0,
@@ -1438,7 +1384,7 @@
     ]
   },
   "gold": {
-    "price": 3553.4,
+    "price": 3555.4,
     "prev": 3556.2,
     "points": [
       [
@@ -2465,22 +2411,29 @@
       ],
       [
         "12/30 20:10",
-        3553.6,
+        3553.7,
         3555.5,
         3556.0,
-        3553.3
+        3553.2
       ],
       [
-        "12/30 20:13",
-        3553.4,
-        3553.4,
-        3553.4,
-        3553.4
+        "12/30 20:15",
+        3555.7,
+        3553.3,
+        3555.7,
+        3553.2
+      ],
+      [
+        "12/30 20:18",
+        3555.4,
+        3555.4,
+        3555.4,
+        3555.4
       ]
     ]
   },
   "fx": {
-    "price": 162.463,
+    "price": 162.46,
     "prev": 162.684
   },
   "topix": {
