@@ -1,16 +1,11 @@
 {
-  "updated": "2026-12-30T09:03:08.098632+09:00",
+  "updated": "2026-12-30T09:08:10.516226+09:00",
   "feeds": {
     "kabu": [
       {
         "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
         "date": "2026-12-29T23:09:52+00:00"
-      },
-      {
-        "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5",
-        "date": "2026-12-28T23:35:22+00:00"
       },
       {
         "title": "３０日の東京株式市場見通し＝売り先行も下値堅いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
@@ -28,14 +23,14 @@
         "date": "2026-12-29T08:30:00+00:00"
       },
       {
-        "title": "東京精密が急反発、物言う株主が株式大量保有（29日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1teWFYNVpTQ3YzdUN3NlB0bmthOU9iWWtfWFQ0QUpwZTZ6VDJDTVBDZXpmLVA4RWFUcWprVHQwZ3pwdUloQTN0X0ppVmh5ZTJJUUpTLV9RaEk1TnB6X3VMa1RsMGlsYVl0SzZVZA?oc=5",
-        "date": "2026-12-29T07:30:00+00:00"
-      },
-      {
         "title": "日経平均終値808円高、キューバ攻撃に動じず 年末の危ういリスクオン - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyUS1QTllfLTRLSXp1VWdkM3hFNzhVWE41VEIzOW12VWE0QzNYTjZxZVRDNjIzVmFQeTRGMjhRblhIaVF5eWt1QlI1LWpwemVueC1Ha29UMEY0SkpMWjRiaXRXMmppVWJtRnBiRg?oc=5",
         "date": "2026-12-29T02:43:47+00:00"
+      },
+      {
+        "title": "東京精密が急反発、物言う株主が株式大量保有（29日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1teWFYNVpTQ3YzdUN3NlB0bmthOU9iWWtfWFQ0QUpwZTZ6VDJDTVBDZXpmLVA4RWFUcWprVHQwZ3pwdUloQTN0X0ppVmh5ZTJJUUpTLV9RaEk1TnB6X3VMa1RsMGlsYVl0SzZVZA?oc=5",
+        "date": "2026-12-29T07:30:00+00:00"
       },
       {
         "title": "2027年の日経平均 著名テクニカルアナリスト3氏、見通し分かれる - 日本経済新聞",
@@ -43,14 +38,19 @@
         "date": "2026-12-29T03:30:00+00:00"
       },
       {
+        "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5",
+        "date": "2026-12-28T23:35:22+00:00"
+      },
+      {
         "title": "東京株式（大引け）＝２９７円安、半導体関連など足を引っ張るも個別物色意欲は旺盛 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lMC1iNVNjeUhyd3F6bnVMYjRLcHRPRjBydk9IM0V6ckRBYzVWS2NrSlNYWkpiamZvUU1lWGgxWnhzWG9BSmFkUzgxMlNkMGE5b1NjNW1mbEpPd1dab0VsNQ?oc=5",
         "date": "2026-12-28T07:22:00+00:00"
       },
       {
-        "title": "日本製鉄株が年初来高値、割安着目の買い続く USスチールに期待も - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiaUVQSTNpMlB1cXlPMENHRzlyN0xjanhGYkV3dnUwUk1qT1FfQzJHTzBzcnlsejZvVWZvNzZZSEhtVFgzRFQyWDI2NkswLUEwcW1KX0xGOEF4TlRIbTJLX0MzTDlpNHRmZGJiYw?oc=5",
-        "date": "2026-12-29T04:18:39+00:00"
+        "title": "日経平均、191円29銭安の6万0564円52銭で始まる＝東京株式前場(時事通信) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHBiRUpxbDFIU2pvcm9CZUtMNGI0Wm9TanFFZ00zU242SHVNTkRzUnNNLUVpZjlkVzJHV3VDa0hiUGszZmhwbkZrSEMxT0dyU0lHQTNpZzVXVzhTX0xQakdqbGkydWhnY2pZS1RpZksxUGRiUGhEaTNZZmt3MWd4cnNsQl9MQVU?oc=5",
+        "date": "2026-12-30T00:01:15+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 60605.0,
+    "price": 60600.0,
     "prev": 60620.0,
     "points": [
       [
@@ -479,28 +479,35 @@
       [
         "12/30 08:45",
         60590.0,
-        60535.0,
+        60525.0,
         60595.0,
         60525.0
       ],
       [
         "12/30 08:50",
-        60610.0,
+        60595.0,
         60610.0,
         60625.0,
         60585.0
       ],
       [
-        "12/30 08:53",
-        60605.0,
-        60605.0,
-        60605.0,
-        60605.0
+        "12/30 08:55",
+        60640.0,
+        60595.0,
+        60640.0,
+        60595.0
+      ],
+      [
+        "12/30 08:58",
+        60600.0,
+        60600.0,
+        60600.0,
+        60600.0
       ]
     ]
   },
   "gold": {
-    "price": 3555.2,
+    "price": 3552.7,
     "prev": 3556.2,
     "points": [
       [
@@ -512,7 +519,7 @@
       ],
       [
         "12/30 08:05",
-        3556.7,
+        3556.4,
         3558.9,
         3559.1,
         3556.2
@@ -575,22 +582,29 @@
       ],
       [
         "12/30 08:50",
-        3555.3,
+        3555.4,
         3552.9,
-        3555.8,
+        3556.0,
         3552.6
       ],
       [
-        "12/30 08:53",
-        3555.2,
-        3555.2,
-        3555.2,
-        3555.2
+        "12/30 08:55",
+        3552.8,
+        3555.4,
+        3555.4,
+        3552.6
+      ],
+      [
+        "12/30 08:58",
+        3552.7,
+        3552.7,
+        3552.7,
+        3552.7
       ]
     ]
   },
   "fx": {
-    "price": 162.741,
+    "price": 162.753,
     "prev": 162.673
   },
   "topix": {
