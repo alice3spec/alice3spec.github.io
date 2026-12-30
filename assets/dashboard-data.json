@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:48:08.753293+09:00",
+  "updated": "2026-12-30T09:53:12.387460+09:00",
   "feeds": {
     "kabu": [
       {
@@ -8,14 +8,14 @@
         "date": "2026-12-29T23:09:52+00:00"
       },
       {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
-        "date": "2026-12-29T23:14:15+00:00"
-      },
-      {
         "title": "日経平均は反落、ＴＯＰＩＸは３日続伸スタート＝３０日寄り付き(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkRXWlZUTjJVQ1NISnlXa0p2N0RFR0w3NW9lMWZ0UnNIVWhiR0FsSkFDbWlzaXotVmVaNHFWcXd4TDg0VVBIWG5lZV81aldQUjFOeHJsb3NJWVB6VzFwR1dLNFd0dVppcy1xTmw4dzhmMHBTQ3ZnMEF5R2pKcHBzanZEV2pVbDg?oc=5",
         "date": "2026-12-30T00:12:30+00:00"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
+        "date": "2026-12-29T23:14:15+00:00"
       },
       {
         "title": "（まとめ）半導体を中心に買いが優勢となった日経平均は808円高の60,755円で高値引け - マネクリ",
@@ -28,11 +28,6 @@
         "date": "2026-12-30T00:01:15+00:00"
       },
       {
-        "title": "３０日の東京株式市場見通し＝売り先行も下値堅いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlBRcmstSjVBLXhDb3YydGFEaGZKN2ItUWlKTnQzaDFWZWRNbUpJM1N1SC16UnJwbXFDeXpRY0lMVVctNVM5YldwSTRHWnVwSFJuZW0yeUZHVElfR2hNYXFtOXI0UEJDUjEtT0lPQnBpZUc5Z0NfS1dPaGFyVi0zMnlFNXl0LVE?oc=5",
-        "date": "2026-12-29T22:47:33+00:00"
-      },
-      {
         "title": "明日の株式相場に向けて＝フィジカルＡＩ本命「ヒューマノイド」に熱視線 - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNTjRBOGt5N0FBZ2NyT0h3QmJIVDRDa3hmVDJTdlJPclVWaTZTV2dBZXF1MHVLRmozRVAtSDdQbmstUlhNLXZHTmV6MmdNcW91dS1wVWRjY2ZJZ0w2elpGQg?oc=5",
         "date": "2026-12-29T08:30:00+00:00"
@@ -43,14 +38,19 @@
         "date": "2026-12-29T02:43:47+00:00"
       },
       {
-        "title": "日経平均株価、反落で始まる 米半導体株安で売り先行 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMEFqX3Z1b1dadWxHa19WMjVTRDhrZFQzeWVDTEdLNzVVTi12RnBSV2xLX0ZFOWp5STFKUGg1V1psTHFZNWg2eUFuRGwtUmNVeXJBYjNMZVpub2FHU3poMWt0TmE2bGZRVW5aSw?oc=5",
-        "date": "2026-12-30T00:05:47+00:00"
+        "title": "３０日の東京株式市場見通し＝売り先行も下値堅いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlBRcmstSjVBLXhDb3YydGFEaGZKN2ItUWlKTnQzaDFWZWRNbUpJM1N1SC16UnJwbXFDeXpRY0lMVVctNVM5YldwSTRHWnVwSFJuZW0yeUZHVElfR2hNYXFtOXI0UEJDUjEtT0lPQnBpZUc5Z0NfS1dPaGFyVi0zMnlFNXl0LVE?oc=5",
+        "date": "2026-12-29T22:47:33+00:00"
       },
       {
         "title": "東京精密が急反発、物言う株主が株式大量保有（29日の株式市場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1teWFYNVpTQ3YzdUN3NlB0bmthOU9iWWtfWFQ0QUpwZTZ6VDJDTVBDZXpmLVA4RWFUcWprVHQwZ3pwdUloQTN0X0ppVmh5ZTJJUUpTLV9RaEk1TnB6X3VMa1RsMGlsYVl0SzZVZA?oc=5",
         "date": "2026-12-29T07:30:00+00:00"
+      },
+      {
+        "title": "2027年の日経平均 著名テクニカルアナリスト3氏、見通し分かれる - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWlZCbUg0LUMtZlFNT0pZbjQzTkVMS2hiZEJEaFZteks3RXdOMmZvRzVRem5vMGZGaWxqWFI4cm95ZmxnYldXWXhZRGdVMW0yZUZnamlzMjJpN2lYc05XWDhELWw4dUhiVmVseQ?oc=5",
+        "date": "2026-12-29T03:30:00+00:00"
       },
       {
         "title": "2027年日経平均株価「上昇基調」の鍵はAI投資と景気の持続性、テールリスクは米AI大手企業の巨額“簿外債務” - ダイヤモンド・オンライン",
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 60840.0,
+    "price": 60915.0,
     "prev": 60620.0,
     "points": [
       [
@@ -548,22 +548,29 @@
       ],
       [
         "12/30 09:35",
-        60835.0,
+        60815.0,
         60800.0,
         60860.0,
         60800.0
       ],
       [
-        "12/30 09:38",
-        60840.0,
-        60840.0,
-        60840.0,
-        60840.0
+        "12/30 09:40",
+        60915.0,
+        60865.0,
+        60915.0,
+        60860.0
+      ],
+      [
+        "12/30 09:42",
+        60915.0,
+        60915.0,
+        60915.0,
+        60915.0
       ]
     ]
   },
   "gold": {
-    "price": 3556.3,
+    "price": 3556.6,
     "prev": 3556.2,
     "points": [
       [
@@ -707,16 +714,23 @@
         3556.0
       ],
       [
-        "12/30 09:38",
-        3556.3,
-        3556.3,
-        3556.3,
-        3556.3
+        "12/30 09:40",
+        3556.2,
+        3556.1,
+        3557.1,
+        3553.8
+      ],
+      [
+        "12/30 09:43",
+        3556.6,
+        3556.6,
+        3556.6,
+        3556.6
       ]
     ]
   },
   "fx": {
-    "price": 162.722,
+    "price": 162.717,
     "prev": 162.684
   },
   "topix": {
