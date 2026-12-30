@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:08:23.217959+09:00",
+  "updated": "2026-12-30T19:13:13.036867+09:00",
   "feeds": {
     "kabu": [
       {
@@ -18,16 +18,6 @@
         "date": "2026-12-30T08:30:00+00:00"
       },
       {
-        "title": "日経平均寄与度ランキング（大引け）～日経平均は続伸、ファーストリテやリクルートHDが2銘柄で約60円分押し上げ(フィスコ) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnpNMWlRQVE4bHIzNG1ET2xWTlpwUVQ3Z2dpRGJrenZYb3VIemM5UENzT29Sb3RiUjlOSUlHWDJvbFVBRmRCanQxRS1CVDU1Sy1jMVJQTlJ2VXNnZDR5Z1RWbXlLR25ZM2xWeVpha0lEUTRVY2hnZ055RWVMZWZyZUd5NWw0aUE?oc=5",
-        "date": "2026-12-30T07:48:39+00:00"
-      },
-      {
-        "title": "（まとめ）半導体を中心に買いが優勢となった日経平均は808円高の60,755円で高値引け - マネクリ",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zQ1NwYTBUX3RzZ3FITjhRdWwyeF85OEVPR29YM2hFUHp6ZWdfNGlybk5QTTZ2My1FWUdvQzBEUFJ4OTdRS0pDdHpJcENMY2J5eERWZdIBV0FVX3lxTE9mYVVvQVQxcUhWNno5VGNvRlNGempQZHRoQTM4NmFQMmlaUnc0ckRMeHVGeDF5OXRIQ0J0VEVYa3hyTkExeGxvOFlsMW9FVXF6Tmk3QmplOA?oc=5",
-        "date": "2026-12-29T07:19:00+00:00"
-      },
-      {
         "title": "【本日の東京株式市場見通し】大納会は年越しの持ち高調整が焦点、米金利上昇とキューバ情勢を警戒 - 企業情報オンライン",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhNXlHa3U3OUxEdVJEQXk5eXg4WEEzU0hIckstZmlZcVdib1M0c1RyaGdiZXk2OFRQeVZhOFJRdHNCRU82bDRjVW1mYWdTU3VhdlZNUw?oc=5",
         "date": "2026-12-29T22:40:45+00:00"
@@ -36,11 +26,6 @@
         "title": "明日の株式相場に向けて＝フィジカルＡＩ本命「ヒューマノイド」に熱視線 - みんかぶ",
         "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBycGJvWm5HZWxKSHhIQ2dkSVNJYUxKVGJxNlBBdnR4aXdsSHdFS3czOWRIZlpwX05qQllRMFlfZWEyaHRXQmc?oc=5",
         "date": "2026-12-29T08:30:12+00:00"
-      },
-      {
-        "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OU5EUGdTeWYtX25UVE95b3hHLTY5dC1MSDU1MGRzUmszWGx5TXZTWTNiM3NkU2JCbEFvTFE2TFBkUzNwOXVVY09vblRLU1E1dUdIbHVHTEloVmdNTFRKSWZJcXpzejdES2E3dQ?oc=5",
-        "date": "2026-12-30T07:30:29+00:00"
       },
       {
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
@@ -53,14 +38,29 @@
         "date": "2026-12-30T08:24:38+00:00"
       },
       {
+        "title": "日本株週間展望：日経平均４年連続高、新年は逆三尊完成なるか(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEVZMmk4TFJpMzdHRVhPM1JydmhuTjBQMHZNRXJ0MnhZUGlzMDRQQWRKUVRkOXZLdU53TnpVaGhMaFBzMkpLWGZrU1ZJTklFSjlSd0U4Qjc5TzhDenZoSWQyVFNQaWVsZHd6V0R3SVd0c1VNc3lWUkFENTBSYk90Nm5YSy1MMVU?oc=5",
+        "date": "2026-12-30T07:00:14+00:00"
+      },
+      {
+        "title": "３０日の東京株式市場見通し＝売り先行も下値堅いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlBRcmstSjVBLXhDb3YydGFEaGZKN2ItUWlKTnQzaDFWZWRNbUpJM1N1SC16UnJwbXFDeXpRY0lMVVctNVM5YldwSTRHWnVwSFJuZW0yeUZHVElfR2hNYXFtOXI0UEJDUjEtT0lPQnBpZUc5Z0NfS1dPaGFyVi0zMnlFNXl0LVE?oc=5",
+        "date": "2026-12-29T22:47:33+00:00"
+      },
+      {
+        "title": "27年相場を読む 株「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSm9BU1JfSEpUWEltT1VRc1hfbEp4NjBFdDk4Sm1CNzBnVXdRX21CcTRWODBZUGNzZ3F1a2ZrbzJmNFlFcTZFSWJOd0FzYlBXUWRKZk8yeXNJQnp1TVVjYldVNWhxekt3clVKUA?oc=5",
+        "date": "2026-12-28T23:15:00+00:00"
+      },
+      {
         "title": "高市首相「株式市況の好調が予算増額に」 東証大納会の式典に出席 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZDRHVkhkRlh1VFZUSENnNkNXZ2FiOGg4ZlA3YkJ6Z3NYZmRXdXpvVk1iZzlVWlNNMjR0bVZLMDVrRG45RlNCMVpWdHliaDVoZ2hXNTRqaWgtbTNpTl9SZThSemhCOEZhelZsSA?oc=5",
         "date": "2026-12-30T08:20:50+00:00"
       },
       {
-        "title": "東証前引け 日経平均は続伸 出遅れ銘柄に物色、AI半導体は重荷 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sTnB0Y0xTTW9qMEVRUVQ4bE5CRFAzU1pjamQ1X3V1eWtxVXBPT2FmQlpTWTBrZjZJMGk4MU5fLWtCSjhUR1M4aW9aSE5uZ0ZZS2JDSVBjdGJ1dmQtUHlUbE5XbnBQampxRk9Yag?oc=5",
-        "date": "2026-12-30T02:59:11+00:00"
+        "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OU5EUGdTeWYtX25UVE95b3hHLTY5dC1MSDU1MGRzUmszWGx5TXZTWTNiM3NkU2JCbEFvTFE2TFBkUzNwOXVVY09vblRLU1E1dUdIbHVHTEloVmdNTFRKSWZJcXpzejdES2E3dQ?oc=5",
+        "date": "2026-12-30T07:30:29+00:00"
       }
     ],
     "ai": [
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "見た目で選んで正解。つけている感覚がないくらい軽いfinal PORTA",
+        "link": "https://www.gizmodo.jp/article/2612-final-porta-review/",
+        "date": "2026-12-30T10:00:00+00:00"
+      },
+      {
         "title": "ド迫力！SpaceXの忘年会、余興は人型ロボットのガチバトル",
         "link": "https://www.gizmodo.jp/article/2612-spacex-humanoid-robot-battle/",
         "date": "2026-12-30T09:30:00+00:00"
@@ -242,11 +247,6 @@
         "title": "えっ、来年のiPhoneはさらにデカくなるかもって…マジ？",
         "link": "https://www.gizmodo.jp/article/2612-iphone-20-pro-larger-size/",
         "date": "2026-12-30T01:30:00+00:00"
-      },
-      {
-        "title": "惚れ込んだNIKEのランニングシューズをおかわり。体が重い日も弾む力で走れる相棒",
-        "link": "https://www.gizmodo.jp/article/nike_vomero-plus_review/",
-        "date": "2026-12-30T01:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -410,7 +410,7 @@
     "rain": null
   },
   "index": {
-    "price": 61070.0,
+    "price": 61000.0,
     "prev": 60620.0,
     "points": [
       [
@@ -1318,22 +1318,29 @@
       ],
       [
         "12/30 18:55",
-        61070.0,
+        61045.0,
         61055.0,
         61080.0,
-        61055.0
+        61045.0
       ],
       [
-        "12/30 18:56",
-        61070.0,
-        61070.0,
-        61070.0,
-        61070.0
+        "12/30 19:00",
+        61000.0,
+        61050.0,
+        61050.0,
+        61000.0
+      ],
+      [
+        "12/30 19:03",
+        61000.0,
+        61000.0,
+        61000.0,
+        61000.0
       ]
     ]
   },
   "gold": {
-    "price": 3559.1,
+    "price": 3558.9,
     "prev": 3556.2,
     "points": [
       [
@@ -2255,22 +2262,29 @@
       ],
       [
         "12/30 18:55",
-        3559.1,
+        3559.7,
         3559.1,
         3560.8,
         3558.8
       ],
       [
-        "12/30 18:58",
-        3559.1,
-        3559.1,
-        3559.1,
-        3559.1
+        "12/30 19:00",
+        3559.4,
+        3559.8,
+        3560.2,
+        3558.5
+      ],
+      [
+        "12/30 19:03",
+        3558.9,
+        3558.9,
+        3558.9,
+        3558.9
       ]
     ]
   },
   "fx": {
-    "price": 162.466,
+    "price": 162.461,
     "prev": 162.684
   },
   "topix": {
