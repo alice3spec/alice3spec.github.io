@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:18:09.345013+09:00",
+  "updated": "2026-12-31T00:23:09.643736+09:00",
   "feeds": {
     "kabu": [
       {
@@ -53,9 +53,9 @@
         "date": "2026-12-30T07:00:14+00:00"
       },
       {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-30T11:47:53+00:00"
+        "title": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念 - NHKニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQnkwcXlUdHFULUZsS1JOY0VEeG1tMm5OVTZHb0E4c25wY2YySC15OVlsYlNuajkzRnJVYWs0ZEUtWEY5dHkxUzk0RVgxZFpJc2VyYkM4WWl5TmhfMDVJ?oc=5",
+        "date": "2026-12-30T10:12:00+00:00"
       },
       {
         "title": "高市首相「株式市況の好調が予算増額に」 東証大納会の式典に出席 - 日本経済新聞",
@@ -1755,13 +1755,20 @@
       ],
       [
         "12/31 00:05",
-        60910.0,
+        60935.0,
         60905.0,
-        60940.0,
+        60945.0,
         60900.0
       ],
       [
-        "12/31 00:07",
+        "12/31 00:10",
+        60910.0,
+        60935.0,
+        60935.0,
+        60910.0
+      ],
+      [
+        "12/31 00:12",
         60910.0,
         60910.0,
         60910.0,
@@ -1770,7 +1777,7 @@
     ]
   },
   "gold": {
-    "price": 3564.7,
+    "price": 3560.1,
     "prev": 3556.2,
     "points": [
       [
@@ -3126,26 +3133,33 @@
       ],
       [
         "12/31 00:05",
-        3564.4,
+        3564.0,
         3566.6,
         3569.9,
         3563.9
       ],
       [
-        "12/31 00:08",
-        3564.7,
-        3564.7,
-        3564.7,
-        3564.7
+        "12/31 00:10",
+        3561.2,
+        3564.1,
+        3564.1,
+        3559.9
+      ],
+      [
+        "12/31 00:13",
+        3560.1,
+        3560.1,
+        3560.1,
+        3560.1
       ]
     ]
   },
   "fx": {
-    "price": 162.35,
+    "price": 162.352,
     "prev": 162.684
   },
   "topix": {
-    "price": 154.225,
+    "price": 153.845,
     "prev": 154.5
   },
   "ver": "v62"
