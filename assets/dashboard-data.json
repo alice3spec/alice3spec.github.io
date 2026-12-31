@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:38:09.311771+09:00",
+  "updated": "2026-12-31T23:43:13.862943+09:00",
   "feeds": {
     "kabu": [
       {
@@ -20,7 +20,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-31T11:05:14+00:00"
+        "date": "2026-12-31T12:04:19+00:00"
       },
       {
         "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
@@ -261,14 +261,14 @@
         "date": "2026-12-31T14:07:03+00:00"
       },
       {
+        "title": "元日大雪予報 鉄道フライト情報",
+        "link": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
+        "date": "2026-12-31T14:16:45+00:00"
+      },
+      {
         "title": "カシミールで大規模雪崩 65人死亡",
         "link": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
         "date": "2026-12-31T13:58:06+00:00"
-      },
-      {
-        "title": "人の漢字は支え合う形 習氏が演説",
-        "link": "https://news.yahoo.co.jp/pickup/6608379?source=rss",
-        "date": "2026-12-31T14:17:00+00:00"
       },
       {
         "title": "病院内ユニクロ 想定外のニーズも",
@@ -276,9 +276,9 @@
         "date": "2026-12-31T13:30:56+00:00"
       },
       {
-        "title": "秋元強真が初一本負け 試合後号泣",
-        "link": "https://news.yahoo.co.jp/pickup/6608371?source=rss",
-        "date": "2026-12-31T13:43:49+00:00"
+        "title": "井岡一翔が引退表明 再起戦で敗北",
+        "link": "https://news.yahoo.co.jp/pickup/6608367?source=rss",
+        "date": "2026-12-31T12:52:09+00:00"
       },
       {
         "title": "吉田拓郎 テレビ「もう出ません」",
@@ -2945,11 +2945,11 @@
     ]
   },
   "fx": {
-    "price": 162.72,
+    "price": 162.736,
     "prev": 162.378
   },
   "topix": {
-    "price": 151.092,
+    "price": 151.11,
     "prev": 151.0
   },
   "ver": "v62"
