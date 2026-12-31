@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:38:08.145504+09:00",
+  "updated": "2026-12-31T14:43:10.061367+09:00",
   "feeds": {
     "kabu": [
       {
@@ -256,9 +256,9 @@
         "date": "2026-12-31T02:07:25+00:00"
       },
       {
-        "title": "年越しそば 物価高騰のあおりも",
-        "link": "https://news.yahoo.co.jp/pickup/6608292?source=rss",
-        "date": "2026-12-31T04:43:55+00:00"
+        "title": "中国車を2042年まで販売禁止 米国",
+        "link": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
+        "date": "2026-12-31T04:53:48+00:00"
       },
       {
         "title": "飛び降りに巻き込まれ 遺族の訴え",
@@ -271,14 +271,14 @@
         "date": "2026-12-31T05:02:13+00:00"
       },
       {
+        "title": "「初日の出暴走」監視と摘発の今",
+        "link": "https://news.yahoo.co.jp/pickup/6608290?source=rss",
+        "date": "2026-12-31T04:42:28+00:00"
+      },
+      {
         "title": "年末ジャンボ 当せん番号が決定",
         "link": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
         "date": "2026-12-31T04:04:22+00:00"
-      },
-      {
-        "title": "代表DF鈴木淳之介 結婚を発表",
-        "link": "https://news.yahoo.co.jp/pickup/6608282?source=rss",
-        "date": "2026-12-31T03:22:15+00:00"
       },
       {
         "title": "紅白歌合戦 21時からまるで別番組",
@@ -894,7 +894,7 @@
     ]
   },
   "fx": {
-    "price": 162.428,
+    "price": 162.429,
     "prev": 162.378
   },
   "topix": {
