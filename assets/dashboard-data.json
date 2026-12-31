@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:23:08.973397+09:00",
+  "updated": "2027-01-01T08:28:08.960854+09:00",
   "feeds": {
     "kabu": [
       {
@@ -251,14 +251,14 @@
     ],
     "yahoo": [
       {
-        "title": "天皇陛下 希望を持って歩める年に",
-        "link": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
-        "date": "2026-12-31T22:18:27+00:00"
-      },
-      {
         "title": "能登地震3年 復興住宅は完成5%",
         "link": "https://news.yahoo.co.jp/pickup/6608401?source=rss",
         "date": "2026-12-31T22:54:43+00:00"
+      },
+      {
+        "title": "天皇陛下 希望を持って歩める年に",
+        "link": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
+        "date": "2026-12-31T22:18:27+00:00"
       },
       {
         "title": "三が日 北海道～北陸で大雪の恐れ",
