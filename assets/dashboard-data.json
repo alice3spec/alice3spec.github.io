@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:03:13.486066+09:00",
+  "updated": "2026-12-31T21:08:13.243737+09:00",
   "feeds": {
     "kabu": [
       {
@@ -55,7 +55,7 @@
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-31T10:05:43+00:00"
+        "date": "2026-12-31T05:41:15+00:00"
       },
       {
         "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
@@ -281,9 +281,9 @@
         "date": "2026-12-31T11:46:26+00:00"
       },
       {
-        "title": "NHK紅白歌合戦 後半の曲順など",
-        "link": "https://news.yahoo.co.jp/pickup/6608350?source=rss",
-        "date": "2026-12-31T11:53:17+00:00"
+        "title": "紅白にVIVANT俳優陣 局垣根超え",
+        "link": "https://news.yahoo.co.jp/pickup/6608356?source=rss",
+        "date": "2026-12-31T12:00:34+00:00"
       },
       {
         "title": "趣里と三山凌輝が離婚を発表",
@@ -2441,7 +2441,7 @@
     ]
   },
   "fx": {
-    "price": 162.526,
+    "price": 162.534,
     "prev": 162.378
   },
   "topix": {
