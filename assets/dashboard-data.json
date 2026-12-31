@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-31T09:23:11.503878+09:00",
+  "updated": "2026-12-31T09:28:10.318116+09:00",
   "feeds": {
     "kabu": [
-      {
-        "title": "日本株週間展望：日経平均４年連続高、新年は逆三尊完成なるか(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEVZMmk4TFJpMzdHRVhPM1JydmhuTjBQMHZNRXJ0MnhZUGlzMDRQQWRKUVRkOXZLdU53TnpVaGhMaFBzMkpLWGZrU1ZJTklFSjlSd0U4Qjc5TzhDenZoSWQyVFNQaWVsZHd6V0R3SVd0c1VNc3lWUkFENTBSYk90Nm5YSy1MMVU?oc=5",
-        "date": "2026-12-30T07:00:14+00:00"
-      },
       {
         "title": "日経平均、229円55銭高の6万0985円36銭で終了＝東京株式前場(時事通信) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQVRPWWxSTm5aUnN6X2VCNXE2clF2UDVKanVMeWVUYnZOY0pYN2dPQkdLdDhMQjlYWlhDNDVqekNBQnRKVVZyNGdiZURyRXRMUV9LVkYwd2VKS244eVQyY1pCZElkUXRHYU1uMWdrS2RKd25SUjBGSHI5My1xTXlzTHJmN3doMVk?oc=5",
@@ -46,6 +41,11 @@
         "title": "３０日の東京株式市場見通し＝売り先行も下値堅いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlBRcmstSjVBLXhDb3YydGFEaGZKN2ItUWlKTnQzaDFWZWRNbUpJM1N1SC16UnJwbXFDeXpRY0lMVVctNVM5YldwSTRHWnVwSFJuZW0yeUZHVElfR2hNYXFtOXI0UEJDUjEtT0lPQnBpZUc5Z0NfS1dPaGFyVi0zMnlFNXl0LVE?oc=5",
         "date": "2026-12-29T22:47:33+00:00"
+      },
+      {
+        "title": "日本株週間展望：日経平均４年連続高、新年は逆三尊完成なるか(ウエルスアドバイザー) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEVZMmk4TFJpMzdHRVhPM1JydmhuTjBQMHZNRXJ0MnhZUGlzMDRQQWRKUVRkOXZLdU53TnpVaGhMaFBzMkpLWGZrU1ZJTklFSjlSd0U4Qjc5TzhDenZoSWQyVFNQaWVsZHd6V0R3SVd0c1VNc3lWUkFENTBSYk90Nm5YSy1MMVU?oc=5",
+        "date": "2026-12-30T07:00:14+00:00"
       },
       {
         "title": "27年相場を読む 株「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
@@ -621,7 +621,7 @@
     ]
   },
   "fx": {
-    "price": 162.339,
+    "price": 162.346,
     "prev": 162.378
   },
   "topix": {
