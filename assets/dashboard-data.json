@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-31T21:08:13.243737+09:00",
+  "updated": "2026-12-31T21:13:13.631825+09:00",
   "feeds": {
     "kabu": [
       {
         "title": "東証大引け 日経平均が続伸、6万1000円台回復 年間の上げ幅は過去最大 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aT2RGTzNPOHc1YThlc3pMQ3M4TDlvZXZWdjAzRnI1dWM0aGNoVnUzNVNmMW5za0FqZVZBd2FIZjVtSWYtZ1VPSWZFZEFkN3dLS2kxY01ZOC1hSVJxWkRwdlMxMkViZlk4SHlfXw?oc=5",
         "date": "2026-12-30T07:08:04+00:00"
+      },
+      {
+        "title": "【２０２６年株式市場総決算】日経平均６万１０６０円、年間２１．３％高、７万円台からの調整が映す日本株の変化 - 企業情報オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RU2plYUFEWFdUWlNfZDFvazJoU2NMSHVLemt6aGVodzNJZzh2X1o1c1hINVctaEtPQVhUZ1NQeDRJQ0ZxVjFjQlBnTlk0dXlFbjdHTA?oc=5",
+        "date": "2026-12-30T09:07:14+00:00"
       },
       {
         "title": "2026年【値上がり率】年間ランキング ベスト50 ＜年末特別企画＞ - 株探",
@@ -23,9 +28,24 @@
         "date": "2026-12-30T10:12:00+00:00"
       },
       {
+        "title": "日経平均株価は1万720円の値上がり 大納会には高市総理やスピードスケート･髙木美帆さんも 最終日は6万1060円46銭で取引終える - TBS NEWS DIG",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tOG9DRFNfd0pqTlNxS1kzRlE3RkhrS2ItaVRjamh1MGhKZEFyRHItU2dEZW9XYTU2VktDTktVcjB5aVprbzZ4cE1uMUdXak12cTB0NlFhdTVHNUJJUzBXSUpzaVVEUWdvZWVXa1FISXpqTFJX?oc=5",
+        "date": "2026-12-30T14:52:25+00:00"
+      },
+      {
+        "title": "（まとめ）半導体を中心に買いが優勢となった日経平均は808円高の60,755円で高値引け - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zQ1NwYTBUX3RzZ3FITjhRdWwyeF85OEVPR29YM2hFUHp6ZWdfNGlybk5QTTZ2My1FWUdvQzBEUFJ4OTdRS0pDdHpJcENMY2J5eERWZdIBV0FVX3lxTE9mYVVvQVQxcUhWNno5VGNvRlNGempQZHRoQTM4NmFQMmlaUnc0ckRMeHVGeDF5OXRIQ0J0VEVYa3hyTkExeGxvOFlsMW9FVXF6Tmk3QmplOA?oc=5",
+        "date": "2026-12-29T07:19:00+00:00"
+      },
+      {
         "title": "【1989（平成元）年12月29日】日経平均が史上最高値、バブル絶頂 - トウシル",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ia0FfdzB1WE1VeGR1M0I4TVBSMVVWZFRTQTJDRjRESXlDT3J3SWZHSHJXLUpwYnhOSXNrcFUwVC0wa2U3TzhGUEdYZW5xbE9Eb2xCUkxlaTZTZw?oc=5",
         "date": "2026-12-28T22:30:00+00:00"
+      },
+      {
+        "title": "日経平均株価は1万720円の値上がり　大納会には高市総理やスピードスケート･髙木美帆さんも　最終日は6万1060円46銭で取引終える - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MbF9majZ0UW1rall3azBkZWRpZFRqcW03V19JaWhMRjdKTmdkZ3g4RlRQWnU4N0FuY0d5Qk1Sc3g2WUdrOGZXU1Fsbnd5YUdTNWxHY0gtYmt2R1dCWEpqMDlEQVRtUHI4bjhDYmNFelliUdIBd0FVX3lxTE9PUVZxbV9uOW1ndUhyQlJ3N0o0TlNpZTZHX0thb2VsNndOeFJfWHdRNGdlcW9EalZNVDFYYVFuRnVYcm9JdmJ5NVRjc1drN29EWDBJWmtXZHBFV0NPaXBqNF9mbWtHMFJ0ZzZOSFl4VEVBRzVTSi1V?oc=5",
+        "date": "2026-12-30T14:52:00+00:00"
       },
       {
         "title": "来週の株式相場に向けて＝２７年は「ＡＩ活用」へ投資評価軸の変化なるか - 株探",
@@ -33,34 +53,14 @@
         "date": "2026-12-30T08:30:00+00:00"
       },
       {
-        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
-        "date": "2026-12-30T07:24:30+00:00"
-      },
-      {
         "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
         "date": "2026-12-29T23:09:52+00:00"
       },
       {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
-        "date": "2026-12-29T23:14:15+00:00"
-      },
-      {
-        "title": "2027年の日経平均 著名テクニカルアナリスト3氏、見通し分かれる - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWlZCbUg0LUMtZlFNT0pZbjQzTkVMS2hiZEJEaFZteks3RXdOMmZvRzVRem5vMGZGaWxqWFI4cm95ZmxnYldXWXhZRGdVMW0yZUZnamlzMjJpN2lYc05XWDhELWw4dUhiVmVseQ?oc=5",
-        "date": "2026-12-29T03:30:00+00:00"
-      },
-      {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
         "date": "2026-12-31T05:41:15+00:00"
-      },
-      {
-        "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rdlc2TzRBbDY3Um5oNEloYlhmaXZGX2I0SjdrVUZLNFJGNnpqMXZWZGg3OG5HSTBGNkFoZWNWZVdrcmt3MENJWFpIbHd6ZkRlT1lVdjFrN1RwTjgxbTM4YUVjd2NBQlE?oc=5",
-        "date": "2026-12-30T06:37:24+00:00"
       }
     ],
     "ai": [
@@ -2441,7 +2441,7 @@
     ]
   },
   "fx": {
-    "price": 162.534,
+    "price": 162.559,
     "prev": 162.378
   },
   "topix": {
