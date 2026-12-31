@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:43:16.942536+09:00",
+  "updated": "2027-01-01T02:48:12.767507+09:00",
   "feeds": {
     "kabu": [
       {
@@ -20,7 +20,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-31T15:58:01+00:00"
+        "date": "2026-12-31T14:01:30+00:00"
       },
       {
         "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
@@ -48,14 +48,14 @@
         "date": "2026-12-31T10:43:35+00:00"
       },
       {
-        "title": "波乱の日本株、陽はまた昇る 日経ヴェリタスで長期戦略 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wUDdxTG5zT2Nid2N0b0dIOVp3SFhXRXZIcjVRaHpRQ2piYWludzlCOW9MVVpHNmhHd2JFR1JBcUl5bS15V1psSWQtVWk4S2djbU12RU5DRnhrSGxFVmNUOWM2S09mOGg0TktHRQ?oc=5",
-        "date": "2026-12-31T15:00:00+00:00"
-      },
-      {
         "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5",
         "date": "2026-12-28T23:35:22+00:00"
+      },
+      {
+        "title": "波乱の日本株、陽はまた昇る 日経ヴェリタスで長期戦略 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wUDdxTG5zT2Nid2N0b0dIOVp3SFhXRXZIcjVRaHpRQ2piYWludzlCOW9MVVpHNmhHd2JFR1JBcUl5bS15V1psSWQtVWk4S2djbU12RU5DRnhrSGxFVmNUOWM2S09mOGg0TktHRQ?oc=5",
+        "date": "2026-12-31T15:00:00+00:00"
       },
       {
         "title": "東証大引け 日経平均は3日ぶり反発 米キューバ攻撃も先物買い - 日本経済新聞",
@@ -3446,11 +3446,11 @@
     ]
   },
   "fx": {
-    "price": 162.827,
+    "price": 162.858,
     "prev": 162.378
   },
   "topix": {
-    "price": 149.61,
+    "price": 149.96,
     "prev": 151.0
   },
   "ver": "v62"
