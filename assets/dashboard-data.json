@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:18:10.800328+09:00",
+  "updated": "2026-12-31T23:23:08.840960+09:00",
   "feeds": {
     "kabu": [
       {
@@ -20,7 +20,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-31T12:04:19+00:00"
+        "date": "2026-12-31T11:05:14+00:00"
       },
       {
         "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
@@ -2945,7 +2945,7 @@
     ]
   },
   "fx": {
-    "price": 162.723,
+    "price": 162.73,
     "prev": 162.378
   },
   "topix": {
