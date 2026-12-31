@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:08:07.378472+09:00",
+  "updated": "2027-01-01T08:13:09.734617+09:00",
   "feeds": {
     "kabu": [
       {
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "今、大分が宇宙でアツい。宇宙港を目指す熱気と課題",
+        "link": "https://www.gizmodo.jp/article/oita-spaceport-dream-chaser/",
+        "date": "2026-12-31T23:00:00+00:00"
+      },
+      {
         "title": "『Dune』のサンドワームが現実に？ 土を掘りながら地盤を「理解」する自律型プローブ",
         "link": "https://www.gizmodo.jp/article/dune-autonomous-soil-probing-robot/",
         "date": "2026-12-31T14:00:00+00:00"
@@ -242,11 +247,6 @@
         "title": "第二次大戦期の超難解暗号マシン「エニグマ」に現代のAIが挑んでみた",
         "link": "https://www.gizmodo.jp/article/2612-ai-defeats-enigma/",
         "date": "2026-12-31T07:00:00+00:00"
-      },
-      {
-        "title": "テスラの運転支援AI、慎重すぎて踏切を9分間渡れず。イーロン・マスク氏「修正中」",
-        "link": "https://www.gizmodo.jp/article/tesla-fsd-railroad-crossing-incident/",
-        "date": "2026-12-31T05:00:00+00:00"
       }
     ],
     "yahoo": [
