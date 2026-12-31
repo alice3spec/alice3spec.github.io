@@ -1,68 +1,7 @@
 {
-  "updated": "2027-01-01T01:03:14.136950+09:00",
+  "updated": "2027-01-01T01:08:10.237397+09:00",
   "feeds": {
-    "kabu": [
-      {
-        "title": "東証大引け 日経平均が続伸、6万1000円台回復 年間の上げ幅は過去最大 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aT2RGTzNPOHc1YThlc3pMQ3M4TDlvZXZWdjAzRnI1dWM0aGNoVnUzNVNmMW5za0FqZVZBd2FIZjVtSWYtZ1VPSWZFZEFkN3dLS2kxY01ZOC1hSVJxWkRwdlMxMkViZlk4SHlfXw?oc=5",
-        "date": "2026-12-30T07:08:04+00:00"
-      },
-      {
-        "title": "来週の株式相場に向けて＝２７年は「ＡＩ活用」へ投資評価軸の変化なるか - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mUjIxU2RWS2R1T1lGM2EwTUhMd0UwVEJtbkEzaURmYnQyRXFjVXVqVjRuWlV4bk1CdVNYSTZUbDhxXzFSaG1kUnc0WEtPQ21DZ2VHcWw0M1laWmR0VWdUeQ?oc=5",
-        "date": "2026-12-30T08:30:00+00:00"
-      },
-      {
-        "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
-        "date": "2026-12-29T23:09:52+00:00"
-      },
-      {
-        "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-31T12:04:19+00:00"
-      },
-      {
-        "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rdlc2TzRBbDY3Um5oNEloYlhmaXZGX2I0SjdrVUZLNFJGNnpqMXZWZGg3OG5HSTBGNkFoZWNWZVdrcmt3MENJWFpIbHd6ZkRlT1lVdjFrN1RwTjgxbTM4YUVjd2NBQlE?oc=5",
-        "date": "2026-12-30T06:37:24+00:00"
-      },
-      {
-        "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTldsWS1SNDBsT3FtMTdrYkttbXVWbGFTSGV2UDhNVldoXzh5VmhEOHR1V083aXBQWFNZZ3dva0FMZ2VkSWhIZ29oQlJOUzVxYzV1ZHVQUEVPQTZSUUp2VkhtWmlmZFl2ZWZyWQ?oc=5",
-        "date": "2026-12-27T22:47:34+00:00"
-      },
-      {
-        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-31T10:05:43+00:00"
-      },
-      {
-        "title": "(NEXT FUNDS)日経225連動型上場投信【1321】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83enVvUEFmamhtZHBSbkZoVC0xanlsQUp3NW5TRzJITTJucFRVVWZJOWE1T293TGt5ekMtcWh2YWw4c3NaVnRoYk9USFotcmZVVWc?oc=5",
-        "date": "2026-12-31T10:43:35+00:00"
-      },
-      {
-        "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5",
-        "date": "2026-12-28T23:35:22+00:00"
-      },
-      {
-        "title": "波乱の日本株、陽はまた昇る 日経ヴェリタスで長期戦略 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wUDdxTG5zT2Nid2N0b0dIOVp3SFhXRXZIcjVRaHpRQ2piYWludzlCOW9MVVpHNmhHd2JFR1JBcUl5bS15V1psSWQtVWk4S2djbU12RU5DRnhrSGxFVmNUOWM2S09mOGg0TktHRQ?oc=5",
-        "date": "2026-12-31T15:00:00+00:00"
-      },
-      {
-        "title": "東証大引け 日経平均は3日ぶり反発 米キューバ攻撃も先物買い - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VQU15ZmZ2emVyVGdwUEx1dWltaXVQN2NiT2hmNU9KdFQ5U1pzdjhJYUY2cWFjWkZXOENHTVZsZlEwdlBFYllhamRjTks4aDhONHFiODJQNHZrcGJfTFBrakxweDk3VEZ6aVBYNQ?oc=5",
-        "date": "2026-12-29T06:54:56+00:00"
-      },
-      {
-        "title": "日経平均終値808円高、キューバ攻撃に動じず 年末の危ういリスクオン - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyUS1QTllfLTRLSXp1VWdkM3hFNzhVWE41VEIzOW12VWE0QzNYTjZxZVRDNjIzVmFQeTRGMjhRblhIaVF5eWt1QlI1LWpwemVueC1Ha29UMEY0SkpMWjRiaXRXMmppVWJtRnBiRg?oc=5",
-        "date": "2026-12-29T02:43:47+00:00"
-      }
-    ],
+    "kabu": [],
     "ai": [
       {
         "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
@@ -281,9 +220,9 @@
         "date": "2026-12-31T14:45:45+00:00"
       },
       {
-        "title": "東山紀之 タレント活動を再開",
-        "link": "https://news.yahoo.co.jp/pickup/6608388?source=rss",
-        "date": "2026-12-31T15:20:09+00:00"
+        "title": "紅白歌合戦 心に残ったステージは",
+        "link": "https://news.yahoo.co.jp/pickup/6608387?source=rss",
+        "date": "2026-12-31T15:00:22+00:00"
       },
       {
         "title": "KingGnu 演奏途中で中継打ち切り",
@@ -3113,11 +3052,11 @@
     ]
   },
   "fx": {
-    "price": 162.763,
+    "price": 162.788,
     "prev": 162.378
   },
   "topix": {
-    "price": 149.678,
+    "price": 149.45,
     "prev": 151.0
   },
   "ver": "v62"
