@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:58:20.434413+09:00",
+  "updated": "2027-01-01T06:03:46.642858+09:00",
   "feeds": {
     "kabu": [
       {
@@ -20,7 +20,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-31T18:52:39+00:00"
+        "date": "2026-12-31T15:58:01+00:00"
       },
       {
         "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
@@ -35,7 +35,7 @@
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "2026-12-31T17:04:42+00:00"
+        "date": "2026-12-31T10:05:43+00:00"
       },
       {
         "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
@@ -43,9 +43,9 @@
         "date": "2026-12-27T22:47:34+00:00"
       },
       {
-        "title": "ＪＴ【2914】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5UUhPYTBxaTZ0ajlqTWhkOW1DTE9DeDA0aXRLTEg0LVJnbklQb2xRMXZDU0ZPcWJRNW9YQjFmM2YzR25aVUszeDNFUUpNdV95Z3c?oc=5",
-        "date": "2026-12-31T19:02:38+00:00"
+        "title": "(NEXT FUNDS)日経225連動型上場投信【1321】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83enVvUEFmamhtZHBSbkZoVC0xanlsQUp3NW5TRzJITTJucFRVVWZJOWE1T293TGt5ekMtcWh2YWw4c3NaVnRoYk9USFotcmZVVWc?oc=5",
+        "date": "2026-12-31T10:43:35+00:00"
       },
       {
         "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
@@ -3950,11 +3950,11 @@
     ]
   },
   "fx": {
-    "price": 162.967,
+    "price": 162.975,
     "prev": 162.378
   },
   "topix": {
-    "price": 152.435,
+    "price": 152.34,
     "prev": 151.0
   },
   "ver": "v62"
