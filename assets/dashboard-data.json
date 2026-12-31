@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:33:09.725818+09:00",
+  "updated": "2026-12-31T23:38:09.311771+09:00",
   "feeds": {
     "kabu": [
       {
@@ -38,11 +38,6 @@
         "date": "2026-12-31T10:05:43+00:00"
       },
       {
-        "title": "ＡＩ過熱、ジェットコースター相場 東証、３カ月で５．１万円から７．２万円に「行きすぎた」 - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ydHMxRm1fVHVLOUtJcGRUT0RZd2RYb21MeHNuNVJ4RWFINFQtbmNEaGJ3QkRhcUQ0MnNqUTA4bFNlWS1ZaHl1MnE0U3MxYkFmTjU0QUo4ekpyZWxs?oc=5",
-        "date": "2026-12-30T20:00:00+00:00"
-      },
-      {
         "title": "(NEXT FUNDS)日経225連動型上場投信【1321】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83enVvUEFmamhtZHBSbkZoVC0xanlsQUp3NW5TRzJITTJucFRVVWZJOWE1T293TGt5ekMtcWh2YWw4c3NaVnRoYk9USFotcmZVVWc?oc=5",
         "date": "2026-12-31T10:43:35+00:00"
@@ -61,6 +56,11 @@
         "title": "日経平均終値808円高、キューバ攻撃に動じず 年末の危ういリスクオン - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyUS1QTllfLTRLSXp1VWdkM3hFNzhVWE41VEIzOW12VWE0QzNYTjZxZVRDNjIzVmFQeTRGMjhRblhIaVF5eWt1QlI1LWpwemVueC1Ha29UMEY0SkpMWjRiaXRXMmppVWJtRnBiRg?oc=5",
         "date": "2026-12-29T02:43:47+00:00"
+      },
+      {
+        "title": "高市首相「株式市況の好調が予算増額に」 東証大納会の式典に出席 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZDRHVkhkRlh1VFZUSENnNkNXZ2FiOGg4ZlA3YkJ6Z3NYZmRXdXpvVk1iZzlVWlNNMjR0bVZLMDVrRG45RlNCMVpWdHliaDVoZ2hXNTRqaWgtbTNpTl9SZThSemhCOEZhelZsSA?oc=5",
+        "date": "2026-12-30T08:20:50+00:00"
       }
     ],
     "ai": [
@@ -2945,11 +2945,11 @@
     ]
   },
   "fx": {
-    "price": 162.759,
+    "price": 162.72,
     "prev": 162.378
   },
   "topix": {
-    "price": 152.06,
+    "price": 151.092,
     "prev": 151.0
   },
   "ver": "v62"
