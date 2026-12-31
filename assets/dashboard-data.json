@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:33:11.462545+09:00",
+  "updated": "2027-01-01T00:38:13.270713+09:00",
   "feeds": {
     "kabu": [
       {
@@ -20,7 +20,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-31T11:05:14+00:00"
+        "date": "2026-12-31T12:04:19+00:00"
       },
       {
         "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
@@ -266,14 +266,14 @@
         "date": "2026-12-31T14:07:03+00:00"
       },
       {
-        "title": "カシミールで大規模雪崩 65人死亡",
-        "link": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
-        "date": "2026-12-31T13:58:06+00:00"
-      },
-      {
         "title": "病院内ユニクロ 想定外のニーズも",
         "link": "https://news.yahoo.co.jp/pickup/6608372?source=rss",
         "date": "2026-12-31T13:30:56+00:00"
+      },
+      {
+        "title": "国内向けインプレッサ 生産終了へ",
+        "link": "https://news.yahoo.co.jp/pickup/6608391?source=rss",
+        "date": "2026-12-31T15:32:18+00:00"
       },
       {
         "title": "井岡が引退表明 これ以上できない",
@@ -3113,11 +3113,11 @@
     ]
   },
   "fx": {
-    "price": 162.748,
+    "price": 162.768,
     "prev": 162.378
   },
   "topix": {
-    "price": 150.4,
+    "price": 149.99,
     "prev": 151.0
   },
   "ver": "v62"
