@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:38:12.037368+09:00",
+  "updated": "2027-01-01T03:43:08.999254+09:00",
   "feeds": {
     "kabu": [
       {
@@ -20,7 +20,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2026-12-31T14:01:30+00:00"
+        "date": "2026-12-31T15:58:01+00:00"
       },
       {
         "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
@@ -293,47 +293,47 @@
     ]
   },
   "weather": {
-    "temp": 7.6,
+    "temp": 8.1,
     "code": 3,
     "max": 14.3,
-    "min": 5.3,
+    "min": 5.6,
     "hours": [
       {
         "time": "2027-01-01T03:00",
-        "temp": 7.2,
+        "temp": 7.8,
         "code": 3
       },
       {
         "time": "2027-01-01T04:00",
-        "temp": 8.0,
+        "temp": 8.4,
         "code": 3
       },
       {
         "time": "2027-01-01T05:00",
-        "temp": 8.4,
-        "code": 1
-      },
-      {
-        "time": "2027-01-01T06:00",
         "temp": 9.3,
         "code": 1
       },
       {
+        "time": "2027-01-01T06:00",
+        "temp": 10.1,
+        "code": 1
+      },
+      {
         "time": "2027-01-01T07:00",
-        "temp": 10.2,
+        "temp": 11.0,
         "code": 0
       }
     ],
     "hours3": [
       {
         "time": "2027-01-01T03:00",
-        "temp": 7.2,
+        "temp": 7.8,
         "code": 3,
         "mm": 0.0
       },
       {
         "time": "2027-01-01T06:00",
-        "temp": 9.3,
+        "temp": 10.1,
         "code": 1,
         "mm": 0.0
       },
@@ -345,25 +345,25 @@
       },
       {
         "time": "2027-01-01T12:00",
-        "temp": 13.5,
+        "temp": 13.6,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2027-01-01T15:00",
         "temp": 12.5,
-        "code": 2,
+        "code": 0,
         "mm": 0.0
       },
       {
         "time": "2027-01-01T18:00",
-        "temp": 7.3,
+        "temp": 7.4,
         "code": 0,
         "mm": 0.0
       },
       {
         "time": "2027-01-01T21:00",
-        "temp": 6.6,
+        "temp": 6.5,
         "code": 0,
         "mm": 0.0
       }
@@ -3614,11 +3614,11 @@
     ]
   },
   "fx": {
-    "price": 162.903,
+    "price": 162.892,
     "prev": 162.378
   },
   "topix": {
-    "price": 150.645,
+    "price": 150.859,
     "prev": 151.0
   },
   "ver": "v62"
