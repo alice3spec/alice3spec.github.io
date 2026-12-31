@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T11:58:19.601775+09:00",
+  "updated": "2026-12-31T12:03:13.620691+09:00",
   "feeds": {
     "kabu": [
       {
-        "title": "日経平均株価は1万720円の値上がり 大納会には高市総理やスピードスケート･髙木美帆さんも 最終日は6万1060円46銭で取引終える - TBS NEWS DIG",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tOG9DRFNfd0pqTlNxS1kzRlE3RkhrS2ItaVRjamh1MGhKZEFyRHItU2dEZW9XYTU2VktDTktVcjB5aVprbzZ4cE1uMUdXak12cTB0NlFhdTVHNUJJUzBXSUpzaVVEUWdvZWVXa1FISXpqTFJX?oc=5",
-        "date": "2026-12-30T14:52:25+00:00"
+        "title": "日経平均株価は続伸 終値は304円高の6万1060円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMEFqX3Z1b1dadWxHa19WMjVTRDhrZFQzeWVDTEdLNzVVTi12RnBSV2xLX0ZFOWp5STFKUGg1V1psTHFZNWg2eUFuRGwtUmNVeXJBYjNMZVpub2FHU3poMWt0TmE2bGZRVW5aSw?oc=5",
+        "date": "2026-12-30T00:05:47+00:00"
       },
       {
         "title": "来週の株式相場に向けて＝２７年は「ＡＩ活用」へ投資評価軸の変化なるか - 株探",
@@ -13,44 +13,24 @@
         "date": "2026-12-30T08:30:00+00:00"
       },
       {
-        "title": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念 - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQnkwcXlUdHFULUZsS1JOY0VEeG1tMm5OVTZHb0E4c25wY2YySC15OVlsYlNuajkzRnJVYWs0ZEUtWEY5dHkxUzk0RVgxZFpJc2VyYkM4WWl5TmhfMDVJ?oc=5",
-        "date": "2026-12-30T10:12:00+00:00"
-      },
-      {
-        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
-        "date": "2026-12-29T23:14:15+00:00"
-      },
-      {
-        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
-        "date": "2026-12-30T07:24:30+00:00"
-      },
-      {
         "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場） - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
         "date": "2026-12-29T23:09:52+00:00"
       },
       {
-        "title": "３０日の東京株式市場見通し＝売り先行も下値堅いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTlBRcmstSjVBLXhDb3YydGFEaGZKN2ItUWlKTnQzaDFWZWRNbUpJM1N1SC16UnJwbXFDeXpRY0lMVVctNVM5YldwSTRHWnVwSFJuZW0yeUZHVElfR2hNYXFtOXI0UEJDUjEtT0lPQnBpZUc5Z0NfS1dPaGFyVi0zMnlFNXl0LVE?oc=5",
-        "date": "2026-12-29T22:47:33+00:00"
+        "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rdlc2TzRBbDY3Um5oNEloYlhmaXZGX2I0SjdrVUZLNFJGNnpqMXZWZGg3OG5HSTBGNkFoZWNWZVdrcmt3MENJWFpIbHd6ZkRlT1lVdjFrN1RwTjgxbTM4YUVjd2NBQlE?oc=5",
+        "date": "2026-12-30T06:37:24+00:00"
       },
       {
-        "title": "日経平均は反落、ＴＯＰＩＸは３日続伸スタート＝３０日寄り付き(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkRXWlZUTjJVQ1NISnlXa0p2N0RFR0w3NW9lMWZ0UnNIVWhiR0FsSkFDbWlzaXotVmVaNHFWcXd4TDg0VVBIWG5lZV81aldQUjFOeHJsb3NJWVB6VzFwR1dLNFd0dVppcy1xTmw4dzhmMHBTQ3ZnMEF5R2pKcHBzanZEV2pVbDg?oc=5",
-        "date": "2026-12-30T00:12:30+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2026-12-30T21:48:07+00:00"
       },
       {
-        "title": "日本株週間展望：日経平均４年連続高、新年は逆三尊完成なるか(ウエルスアドバイザー) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVEVZMmk4TFJpMzdHRVhPM1JydmhuTjBQMHZNRXJ0MnhZUGlzMDRQQWRKUVRkOXZLdU53TnpVaGhMaFBzMkpLWGZrU1ZJTklFSjlSd0U4Qjc5TzhDenZoSWQyVFNQaWVsZHd6V0R3SVd0c1VNc3lWUkFENTBSYk90Nm5YSy1MMVU?oc=5",
-        "date": "2026-12-30T07:00:14+00:00"
-      },
-      {
-        "title": "日経平均、反落で始まる 米半導体株安で - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pamVvcnhnNU5PdS0zQjhyVFYtbm42UjJOd0NpTGZQQjdtWDFKRVZPNGFBcmQ5OXNDYTlfX3JtMy1vVUw2Vm43VFlEQ2lYWVA0TU0xX2l3dkIwVWZtc05rMXJzMGZQOXBVUHpMUw?oc=5",
-        "date": "2026-12-30T00:09:32+00:00"
+        "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTldsWS1SNDBsT3FtMTdrYkttbXVWbGFTSGV2UDhNVldoXzh5VmhEOHR1V083aXBQWFNZZ3dva0FMZ2VkSWhIZ29oQlJOUzVxYzV1ZHVQUEVPQTZSUUp2VkhtWmlmZFl2ZWZyWQ?oc=5",
+        "date": "2026-12-27T22:47:34+00:00"
       },
       {
         "title": "ＡＩ過熱、ジェットコースター相場 東証、３カ月で５．１万円から７．２万円に「行きすぎた」 - 朝日新聞",
@@ -58,9 +38,29 @@
         "date": "2026-12-30T20:00:00+00:00"
       },
       {
-        "title": "株式市場ゆく年くる年、振り返り＆2027年相場見通し ＜年末特別企画＞(株探ニュース) - Yahoo!ファイナンス",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3VHcDVTbE1kYVlTaF9TVHhEaFFFMHZSSjVvVndQWENaaW11WDZMR25YaG50ZmJ2aVRmeGd5NUc5d204WTQzWVR5eGVSM2V4eXM1NTFVWlZJQy0zNUtqUXREaHByajlpdGhKSDFNNGxUZVVjQi1JRWVZYVVQX3JkX0l6alZtSTA?oc=5",
-        "date": "2026-12-31T02:18:47+00:00"
+        "title": "高市首相「株式市況の好調が予算増額に」 東証大納会の式典に出席 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZDRHVkhkRlh1VFZUSENnNkNXZ2FiOGg4ZlA3YkJ6Z3NYZmRXdXpvVk1iZzlVWlNNMjR0bVZLMDVrRG45RlNCMVpWdHliaDVoZ2hXNTRqaWgtbTNpTl9SZThSemhCOEZhelZsSA?oc=5",
+        "date": "2026-12-30T08:20:50+00:00"
+      },
+      {
+        "title": "シカゴ日本株先物概況・30日 日経平均先物は25円安の6万0685円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0dFlldmx4V0NGR1oxc1pXa25NU0hoc1Y4WWZYblRDS1ZfY1ZRV0g5QzNybmFkS3dhZFZUY05FXzQ0T2M0MnpDN0dqRUpnMExyR2FEVTV1eUN4bjVneWQyR2hlSGxlWVMxb04yZw?oc=5",
+        "date": "2026-12-30T21:32:18+00:00"
+      },
+      {
+        "title": "日経平均株価、キューバ攻撃も米株下げ渋りで楽観も（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5",
+        "date": "2026-12-28T23:35:22+00:00"
+      },
+      {
+        "title": "［社説］東証の大納会 株価6万円は企業改革の持続力を問う - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MTWlxYThlbXZ2YUJfVHl6Nzk2TGFpS2pqeTdBaXFYTDNvRy1FT05zeTRSanZvZnE3dU01WWJodVNTWE5mcnJ5cXJSQ2tDdC1sQXBURzdrMm9kZE9HUzhlS0hEM1ZBa3U5WlhsWA?oc=5",
+        "date": "2026-12-30T10:05:00+00:00"
+      },
+      {
+        "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OU5EUGdTeWYtX25UVE95b3hHLTY5dC1MSDU1MGRzUmszWGx5TXZTWTNiM3NkU2JCbEFvTFE2TFBkUzNwOXVVY09vblRLU1E1dUdIbHVHTEloVmdNTFRKSWZJcXpzejdES2E3dQ?oc=5",
+        "date": "2026-12-30T07:30:29+00:00"
       }
     ],
     "ai": [
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "超レア種、100万匹に1匹？ 米ニューヨークで見つかった「金色の魚」",
+        "link": "https://www.gizmodo.jp/article/2612-golden-bourbot-new-york/",
+        "date": "2026-12-31T03:00:00+00:00"
+      },
+      {
         "title": "水筒は思い切って極少サイズ。「重いから置いていこ」が一切なくなった",
         "link": "https://www.gizmodo.jp/article/hydroflask-microhydro-bestbuy-review/",
         "date": "2026-12-31T00:00:00+00:00"
@@ -242,11 +247,6 @@
         "title": "有線イヤホンはかわいいだけじゃ結局ダメだ。Bose新作はEarPodsにならぶ選択肢",
         "link": "https://www.gizmodo.jp/article/bose-wired-earphones-review/",
         "date": "2026-12-30T08:00:00+00:00"
-      },
-      {
-        "title": "Pixelにしてよかった。目立たないけどありがたい4つの機能",
-        "link": "https://www.gizmodo.jp/article/2612-pixel-useful-features/",
-        "date": "2026-12-30T07:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -293,16 +293,11 @@
     ]
   },
   "weather": {
-    "temp": 8.1,
+    "temp": 8.2,
     "code": 1,
     "max": 9.9,
     "min": 4.9,
     "hours": [
-      {
-        "time": "2026-12-31T11:00",
-        "temp": 7.7,
-        "code": 1
-      },
       {
         "time": "2026-12-31T12:00",
         "temp": 8.2,
@@ -322,84 +317,89 @@
         "time": "2026-12-31T15:00",
         "temp": 9.5,
         "code": 2
+      },
+      {
+        "time": "2026-12-31T16:00",
+        "temp": 9.7,
+        "code": 1
       }
     ],
     "hours3": [
       {
-        "time": "2026-12-31T11:00",
-        "temp": 7.7,
+        "time": "2026-12-31T12:00",
+        "temp": 8.2,
         "code": 1,
         "mm": 0.0
       },
       {
-        "time": "2026-12-31T14:00",
-        "temp": 9.0,
+        "time": "2026-12-31T15:00",
+        "temp": 9.5,
         "code": 2,
         "mm": 0.0
       },
       {
-        "time": "2026-12-31T17:00",
-        "temp": 9.9,
+        "time": "2026-12-31T18:00",
+        "temp": 9.6,
         "code": 3,
         "mm": 0.0
       },
       {
-        "time": "2026-12-31T20:00",
-        "temp": 8.9,
-        "code": 61,
-        "mm": 2.1
+        "time": "2026-12-31T21:00",
+        "temp": 8.0,
+        "code": 63,
+        "mm": 3.7
       },
       {
-        "time": "2026-12-31T23:00",
+        "time": "2027-01-01T00:00",
         "temp": 7.1,
         "code": 63,
-        "mm": 4.1
+        "mm": 2.6
       },
       {
-        "time": "2027-01-01T02:00",
-        "temp": 7.3,
-        "code": 53,
-        "mm": 0.6
+        "time": "2027-01-01T03:00",
+        "temp": 7.6,
+        "code": 1,
+        "mm": 0.0
       },
       {
-        "time": "2027-01-01T05:00",
-        "temp": 8.2,
+        "time": "2027-01-01T06:00",
+        "temp": 9.0,
         "code": 0,
         "mm": 0.0
       }
     ],
     "pop3": [
       {
-        "time": "2026-12-31T11:00",
+        "time": "2026-12-31T12:00",
         "pop": 0
       },
       {
-        "time": "2026-12-31T14:00",
-        "pop": 0
-      },
-      {
-        "time": "2026-12-31T17:00",
-        "pop": 22
-      },
-      {
-        "time": "2026-12-31T20:00",
-        "pop": 69
-      },
-      {
-        "time": "2026-12-31T23:00",
-        "pop": 55
-      },
-      {
-        "time": "2027-01-01T02:00",
-        "pop": 29
-      },
-      {
-        "time": "2027-01-01T05:00",
-        "pop": 22
-      },
-      {
-        "time": "2027-01-01T08:00",
+        "time": "2026-12-31T15:00",
         "pop": 6
+      },
+      {
+        "time": "2026-12-31T18:00",
+        "pop": 35
+      },
+      {
+        "time": "2026-12-31T21:00",
+        "pop": 92
+      },
+      {
+        "time": "2027-01-01T00:00",
+        "pop": 86
+      },
+      {
+        "time": "2027-01-01T03:00",
+        "pop": 22
+      },
+      {
+        "time": "2027-01-01T06:00",
+        "pop": 12
+      },
+      {
+        "time": "2027-01-01T09:00",
+        "pop": 2
       }
     ],
     "tomorrow": {
@@ -409,7 +409,7 @@
     },
     "rain": {
       "time": "2026-12-31T19:00",
-      "pop": 52
+      "pop": 54
     }
   },
   "index": {
@@ -950,7 +950,7 @@
     ]
   },
   "fx": {
-    "price": 162.376,
+    "price": 162.388,
     "prev": 162.378
   },
   "topix": {
