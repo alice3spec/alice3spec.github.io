@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:08:21.948060+09:00",
+  "updated": "2027-01-01T16:13:11.796554+09:00",
   "feeds": {
     "kabu": [
       {
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "AI「間違って全データを消してしまいました。申し訳ありません」",
+        "link": "https://www.gizmodo.jp/article/2612-ai-agent-deletes-database/",
+        "date": "2027-01-01T07:00:00+00:00"
+      },
+      {
         "title": "オフロード車みたいなゴツさのモバ電、エレコムから出た",
         "link": "https://www.gizmodo.jp/article/elecom-nestout-series-b-outdoor-power-bank/",
         "date": "2027-01-01T03:00:00+00:00"
@@ -242,11 +247,6 @@
         "title": "AirPods3ユーザーは確認を。AirdPods Pro 3ファームウェアの数字桁を激しく間違え、大惨事",
         "link": "https://www.gizmodo.jp/article/2612-airpods-pro-3-firmware-bug-storage/",
         "date": "2026-12-31T09:30:00+00:00"
-      },
-      {
-        "title": "【和田ラヂヲ】Muse［ジャンピン ジャック ガジェット ep.74］",
-        "link": "https://www.gizmodo.jp/article/jumping-jacks-gadget-74/",
-        "date": "2026-12-31T09:00:00+00:00"
       }
     ],
     "yahoo": [
