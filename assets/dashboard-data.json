@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:03:10.252708+09:00",
+  "updated": "2027-01-02T05:08:13.810481+09:00",
   "feeds": {
     "kabu": [
       {
@@ -53,14 +53,14 @@
         "date": "2026-12-30T02:56:20+00:00"
       },
       {
-        "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
-        "date": "2026-12-29T23:09:52+00:00"
+        "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTldsWS1SNDBsT3FtMTdrYkttbXVWbGFTSGV2UDhNVldoXzh5VmhEOHR1V083aXBQWFNZZ3dva0FMZ2VkSWhIZ29oQlJOUzVxYzV1ZHVQUEVPQTZSUUp2VkhtWmlmZFl2ZWZyWQ?oc=5",
+        "date": "2026-12-27T22:47:34+00:00"
       },
       {
-        "title": "日経平均株価の最高値更新をけん引した「特定企業」と「先物買い戻し期待」 野村證券ストラテジストが解説 - 野村證券",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKdHF2Z092SEZxMGUtekxLWkhFN0JubFRWTHZXLVMwUWtDa0NHUFc0N2xHT3U3S2x0LTBYS3BZaWx5emprX1Q5SExEV0NvQ21fT1FMaFdxRnBQd2dQSEpn?oc=5",
-        "date": "2026-12-30T08:00:00+00:00"
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2027-01-01T15:19:00+00:00"
       }
     ],
     "ai": [
@@ -293,21 +293,11 @@
     ]
   },
   "weather": {
-    "temp": 4.3,
+    "temp": 6.9,
     "code": 0,
     "max": 8.7,
     "min": 3.7,
     "hours": [
-      {
-        "time": "2027-01-02T03:00",
-        "temp": 3.7,
-        "code": 0
-      },
-      {
-        "time": "2027-01-02T04:00",
-        "temp": 4.7,
-        "code": 0
-      },
       {
         "time": "2027-01-02T05:00",
         "temp": 6.9,
@@ -322,83 +312,93 @@
         "time": "2027-01-02T07:00",
         "temp": 6.5,
         "code": 0
-      }
-    ],
-    "hours3": [
-      {
-        "time": "2027-01-02T03:00",
-        "temp": 3.7,
-        "code": 0,
-        "mm": 0.0
       },
       {
-        "time": "2027-01-02T06:00",
-        "temp": 6.7,
-        "code": 0,
-        "mm": 0.0
+        "time": "2027-01-02T08:00",
+        "temp": 6.5,
+        "code": 0
       },
       {
         "time": "2027-01-02T09:00",
         "temp": 6.6,
+        "code": 0
+      }
+    ],
+    "hours3": [
+      {
+        "time": "2027-01-02T05:00",
+        "temp": 6.9,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-02T12:00",
-        "temp": 7.8,
+        "time": "2027-01-02T08:00",
+        "temp": 6.5,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-02T15:00",
-        "temp": 8.5,
+        "time": "2027-01-02T11:00",
+        "temp": 7.4,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-02T18:00",
-        "temp": 8.4,
+        "time": "2027-01-02T14:00",
+        "temp": 8.2,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-02T21:00",
-        "temp": 7.6,
+        "time": "2027-01-02T17:00",
+        "temp": 8.6,
+        "code": 0,
+        "mm": 0.0
+      },
+      {
+        "time": "2027-01-02T20:00",
+        "temp": 7.9,
+        "code": 0,
+        "mm": 0.0
+      },
+      {
+        "time": "2027-01-02T23:00",
+        "temp": 7.1,
         "code": 0,
         "mm": 0.0
       }
     ],
     "pop3": [
       {
-        "time": "2027-01-02T03:00",
+        "time": "2027-01-02T05:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T06:00",
+        "time": "2027-01-02T08:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T09:00",
+        "time": "2027-01-02T11:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T12:00",
+        "time": "2027-01-02T14:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T15:00",
+        "time": "2027-01-02T17:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T18:00",
-        "pop": 0
-      },
-      {
-        "time": "2027-01-02T21:00",
+        "time": "2027-01-02T20:00",
         "pop": 2
       },
       {
-        "time": "2027-01-03T00:00",
+        "time": "2027-01-02T23:00",
+        "pop": 1
+      },
+      {
+        "time": "2027-01-03T02:00",
         "pop": 0
       }
     ],
