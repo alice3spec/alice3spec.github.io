@@ -1,7 +1,68 @@
 {
-  "updated": "2027-01-01T22:58:25.903007+09:00",
+  "updated": "2027-01-01T23:03:09.082297+09:00",
   "feeds": {
-    "kabu": [],
+    "kabu": [
+      {
+        "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
+        "date": "2026-12-31T17:00:00+00:00"
+      },
+      {
+        "title": "来週の株式相場に向けて＝２７年は「ＡＩ活用」へ投資評価軸の変化なるか - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mUjIxU2RWS2R1T1lGM2EwTUhMd0UwVEJtbkEzaURmYnQyRXFjVXVqVjRuWlV4bk1CdVNYSTZUbDhxXzFSaG1kUnc0WEtPQ21DZ2VHcWw0M1laWmR0VWdUeQ?oc=5",
+        "date": "2026-12-30T08:30:00+00:00"
+      },
+      {
+        "title": "株式市場ゆく年くる年、振り返り＆2027年相場見通し ＜年末特別企画＞(株探ニュース) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3VHcDVTbE1kYVlTaF9TVHhEaFFFMHZSSjVvVndQWENaaW11WDZMR25YaG50ZmJ2aVRmeGd5NUc5d204WTQzWVR5eGVSM2V4eXM1NTFVWlZJQy0zNUtqUXREaHByajlpdGhKSDFNNGxUZVVjQi1JRWVZYVVQX3JkX0l6alZtSTA?oc=5",
+        "date": "2026-12-30T23:00:34+00:00"
+      },
+      {
+        "title": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念 - NHKニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQnkwcXlUdHFULUZsS1JOY0VEeG1tMm5OVTZHb0E4c25wY2YySC15OVlsYlNuajkzRnJVYWs0ZEUtWEY5dHkxUzk0RVgxZFpJc2VyYkM4WWl5TmhfMDVJ?oc=5",
+        "date": "2026-12-30T10:12:00+00:00"
+      },
+      {
+        "title": "東証大引け 日経平均が続伸、6万1000円台回復 年間の上げ幅は過去最大 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aT2RGTzNPOHc1YThlc3pMQ3M4TDlvZXZWdjAzRnI1dWM0aGNoVnUzNVNmMW5za0FqZVZBd2FIZjVtSWYtZ1VPSWZFZEFkN3dLS2kxY01ZOC1hSVJxWkRwdlMxMkViZlk4SHlfXw?oc=5",
+        "date": "2026-12-30T07:08:04+00:00"
+      },
+      {
+        "title": "（まとめ）半導体を中心に買いが優勢となった日経平均は808円高の60,755円で高値引け - マネクリ",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zQ1NwYTBUX3RzZ3FITjhRdWwyeF85OEVPR29YM2hFUHp6ZWdfNGlybk5QTTZ2My1FWUdvQzBEUFJ4OTdRS0pDdHpJcENMY2J5eERWZdIBV0FVX3lxTE9mYVVvQVQxcUhWNno5VGNvRlNGempQZHRoQTM4NmFQMmlaUnc0ckRMeHVGeDF5OXRIQ0J0VEVYa3hyTkExeGxvOFlsMW9FVXF6Tmk3QmplOA?oc=5",
+        "date": "2026-12-29T07:19:00+00:00"
+      },
+      {
+        "title": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdElNOGFpZGRHd3lYYjZObGtqLU43cFd6enVRbFJKTnc0T2NoelhrcGxuMnBtLUtQb0hMa1kxZFRkUGExOHZCVWlQdFBSdEtCLUhTWnViM0t1VmtuMWFOVS0tQURwd1pNSWt6cA?oc=5",
+        "date": "2026-12-31T21:49:24+00:00"
+      },
+      {
+        "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
+        "date": "2026-12-29T23:14:15+00:00"
+      },
+      {
+        "title": "世界株をAI革命が翻弄、熱狂→不安の26年 日経平均最高値から失速 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVEVpeE5NQ3BIQ3ZuUEZsa05veDRUSXVETFNPZ25Obk9GUm5iRFcwR3BnQ3RDNHFRTWtsaVVzdHJ5eEc3TnNJTUdUQXhydDktS1pqRXdLRmZzSDV2Q0hOLVpiaGwwcFlaNmZKQQ?oc=5",
+        "date": "2026-12-30T09:30:00+00:00"
+      },
+      {
+        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
+        "date": "2026-12-30T07:24:30+00:00"
+      },
+      {
+        "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
+        "date": "2027-01-01T11:13:49+00:00"
+      },
+      {
+        "title": "日経平均、年内最終日は6万1060円 年間1万円超上昇で過去最大 - 朝日新聞",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rdlc2TzRBbDY3Um5oNEloYlhmaXZGX2I0SjdrVUZLNFJGNnpqMXZWZGg3OG5HSTBGNkFoZWNWZVdrcmt3MENJWFpIbHd6ZkRlT1lVdjFrN1RwTjgxbTM4YUVjd2NBQlE?oc=5",
+        "date": "2026-12-30T06:37:24+00:00"
+      }
+    ],
     "ai": [
       {
         "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
@@ -190,9 +251,9 @@
     ],
     "yahoo": [
       {
-        "title": "日本海側 3日にかけ積雪急増恐れ",
-        "link": "https://news.yahoo.co.jp/pickup/6608476?source=rss",
-        "date": "2027-01-01T10:18:05+00:00"
+        "title": "日本海側で雪続く 交通の乱れ警戒",
+        "link": "https://news.yahoo.co.jp/pickup/6608498?source=rss",
+        "date": "2027-01-01T13:58:42+00:00"
       },
       {
         "title": "福岡県議会 海外視察4件報告漏れ",
@@ -215,9 +276,9 @@
         "date": "2027-01-01T12:41:35+00:00"
       },
       {
-        "title": "月光仮面名乗る人から 54回目寄付",
-        "link": "https://news.yahoo.co.jp/pickup/6608485?source=rss",
-        "date": "2027-01-01T11:35:14+00:00"
+        "title": "黒田朝日 強風で「夢消え去った」",
+        "link": "https://news.yahoo.co.jp/pickup/6608497?source=rss",
+        "date": "2027-01-01T13:47:11+00:00"
       },
       {
         "title": "オコエ瑠偉が現役引退を発表",
