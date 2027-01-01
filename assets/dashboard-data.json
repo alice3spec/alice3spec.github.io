@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:08:09.793591+09:00",
+  "updated": "2027-01-01T19:13:08.767227+09:00",
   "feeds": {
     "kabu": [
       {
@@ -33,11 +33,6 @@
         "date": "2026-12-29T07:19:00+00:00"
       },
       {
-        "title": "【1989（平成元）年12月29日】日経平均が史上最高値、バブル絶頂 - トウシル",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ia0FfdzB1WE1VeGR1M0I4TVBSMVVWZFRTQTJDRjRESXlDT3J3SWZHSHJXLUpwYnhOSXNrcFUwVC0wa2U3TzhGUEdYZW5xbE9Eb2xCUkxlaTZTZw?oc=5",
-        "date": "2026-12-28T22:30:00+00:00"
-      },
-      {
         "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
         "date": "2026-12-31T17:00:00+00:00"
@@ -51,6 +46,11 @@
         "title": "伊藤智洋が読む「日経平均株価・短期シナリオ」 (12月30日記） - 株探",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBbVJZMEdDLXo2WlhyZzVETGtiVlZGTzd3bklDdEVyRnZUc3lfSERsRUIxMGFacnlod0lWRDV1NnY3TWlEazN2X0VCVlNJNnV4R2VEVEp4eDZQSlVfbVQweA?oc=5",
         "date": "2026-12-29T23:14:15+00:00"
+      },
+      {
+        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
+        "date": "2026-12-30T07:24:30+00:00"
       },
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか",
+        "link": "https://www.gizmodo.jp/article/physical-ai-construction-robot/",
+        "date": "2027-01-01T10:00:00+00:00"
+      },
+      {
         "title": "今年こそ、バイブコーディングしませんか。ブラウザのページ（HTML）から始めるのがオススメ",
         "link": "https://www.gizmodo.jp/article/2612-vibe-coding-html-browser-start/",
         "date": "2027-01-01T09:00:00+00:00"
@@ -242,11 +247,6 @@
         "title": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
         "link": "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/",
         "date": "2026-12-31T12:00:00+00:00"
-      },
-      {
-        "title": "2026年を最初からやり直しても、この指輪は絶対買います：Pebble Index 01",
-        "link": "https://www.gizmodo.jp/article/2612-pebble-index-review/",
-        "date": "2026-12-31T11:00:00+00:00"
       }
     ],
     "yahoo": [
