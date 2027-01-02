@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T09:58:13.064994+09:00",
+  "updated": "2027-01-02T10:03:11.195905+09:00",
   "feeds": {
     "kabu": [
       {
@@ -60,7 +60,7 @@
       {
         "title": "TOPIXの指数情報・推移 - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DeFBMbTJZUmR2akJBZlhCYU12WGMyZ3U3TEVkTm5JOUZHenE2eWRfanNXb0Zvc3NYWFRZSTZSbWdvTDllbjcwejhfSGN3b0ZiUzJxXw?oc=5",
-        "date": "2027-01-01T21:25:00+00:00"
+        "date": "2027-01-01T22:23:08+00:00"
       }
     ],
     "ai": [
@@ -189,6 +189,11 @@
     ],
     "gadget": [
       {
+        "title": "水銀のような美しさ。オランダ発のiPhone Duoアルミ製バンパー",
+        "link": "https://www.gizmodo.jp/article/arc-pulse-iphone-duo-aluminum-bumper/",
+        "date": "2027-01-02T01:00:00+00:00"
+      },
+      {
         "title": "「ちょっと外でタブレット作業」の相棒。550円で手に入る中綿入りバッグ",
         "link": "https://www.gizmodo.jp/article/standard-products-cross-body-bag/",
         "date": "2027-01-02T00:00:00+00:00"
@@ -242,11 +247,6 @@
         "title": "万が一の災害に備えて水と食料、そして「Wi-Fiも備蓄」しておこう",
         "link": "https://www.gizmodo.jp/article/bosaiyo-mobile-wifi-ans117/",
         "date": "2027-01-01T01:00:00+00:00"
-      },
-      {
-        "title": "もっちり暖かい。デザイン・履き心地、両方グッドなGU×エンジニアド ガーメンツのフリースパンツ",
-        "link": "https://www.gizmodo.jp/article/gu-engineered-garments-fleece-pants/",
-        "date": "2027-01-01T00:00:00+00:00"
       }
     ],
     "yahoo": [
@@ -286,23 +286,18 @@
         "date": "2027-01-01T23:01:16+00:00"
       },
       {
-        "title": "箱根1区衝撃のスローペース なぜ",
-        "link": "https://news.yahoo.co.jp/pickup/6608516?source=rss",
-        "date": "2027-01-02T00:08:33+00:00"
+        "title": "箱根でPUMA急増 裏に青学元主将",
+        "link": "https://news.yahoo.co.jp/pickup/6608519?source=rss",
+        "date": "2027-01-02T00:55:13+00:00"
       }
     ]
   },
   "weather": {
-    "temp": 7.5,
+    "temp": 7.6,
     "code": 0,
     "max": 9.0,
     "min": 4.0,
     "hours": [
-      {
-        "time": "2027-01-02T09:00",
-        "temp": 7.1,
-        "code": 0
-      },
       {
         "time": "2027-01-02T10:00",
         "temp": 7.6,
@@ -322,47 +317,52 @@
         "time": "2027-01-02T13:00",
         "temp": 9.0,
         "code": 0
+      },
+      {
+        "time": "2027-01-02T14:00",
+        "temp": 8.7,
+        "code": 0
       }
     ],
     "hours3": [
       {
-        "time": "2027-01-02T09:00",
-        "temp": 7.1,
+        "time": "2027-01-02T10:00",
+        "temp": 7.6,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-02T12:00",
-        "temp": 8.6,
+        "time": "2027-01-02T13:00",
+        "temp": 9.0,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-02T15:00",
-        "temp": 8.6,
+        "time": "2027-01-02T16:00",
+        "temp": 8.7,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-02T18:00",
-        "temp": 8.5,
+        "time": "2027-01-02T19:00",
+        "temp": 8.1,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-02T21:00",
-        "temp": 7.5,
+        "time": "2027-01-02T22:00",
+        "temp": 7.2,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-03T00:00",
-        "temp": 6.8,
+        "time": "2027-01-03T01:00",
+        "temp": 6.7,
         "code": 0,
         "mm": 0.0
       },
       {
-        "time": "2027-01-03T03:00",
+        "time": "2027-01-03T04:00",
         "temp": 6.7,
         "code": 0,
         "mm": 0.0
@@ -370,35 +370,35 @@
     ],
     "pop3": [
       {
-        "time": "2027-01-02T09:00",
+        "time": "2027-01-02T10:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T12:00",
+        "time": "2027-01-02T13:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T15:00",
+        "time": "2027-01-02T16:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T18:00",
+        "time": "2027-01-02T19:00",
         "pop": 0
       },
       {
-        "time": "2027-01-02T21:00",
+        "time": "2027-01-02T22:00",
         "pop": 0
       },
       {
-        "time": "2027-01-03T00:00",
+        "time": "2027-01-03T01:00",
         "pop": 0
       },
       {
-        "time": "2027-01-03T03:00",
+        "time": "2027-01-03T04:00",
         "pop": 0
       },
       {
-        "time": "2027-01-03T06:00",
+        "time": "2027-01-03T07:00",
         "pop": 0
       }
     ],
