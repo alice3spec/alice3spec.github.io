@@ -1,12 +1,7 @@
 {
-  "updated": "2027-01-02T21:18:07.021536+09:00",
+  "updated": "2027-01-02T21:23:06.337215+09:00",
   "feeds": {
     "kabu": [
-      {
-        "title": "【２０２６年株式市場総決算】日経平均６万１０６０円、年間２１．３％高、７万円台からの調整が映す日本株の変化 - 企業情報オンライン",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RU2plYUFEWFdUWlNfZDFvazJoU2NMSHVLemt6aGVodzNJZzh2X1o1c1hINVctaEtPQVhUZ1NQeDRJQ0ZxVjFjQlBnTlk0dXlFbjdHTA?oc=5",
-        "date": "2026-12-30T09:07:14+00:00"
-      },
       {
         "title": "中東危機再燃、年明けの株式市場に高まる警戒 4日に東証が大発会 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVllqMXJmNE9pemEyT0ZEUDdqUzM5UHpLT2NMY0hqWXhDMC1yUEJ4cEFTOWk2aTQ1a3lMcWxlX0J3ZHF0SWJfU1JvZkl1LWlKYWo5dGprc1k2VENYNHpBeWpoaUJUaU1KWmQzag?oc=5",
@@ -33,6 +28,11 @@
         "date": "2026-12-30T14:52:25+00:00"
       },
       {
+        "title": "【２０２６年株式市場総決算】日経平均６万１０６０円、年間２１．３％高、７万円台からの調整が映す日本株の変化 - 企業情報オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RU2plYUFEWFdUWlNfZDFvazJoU2NMSHVLemt6aGVodzNJZzh2X1o1c1hINVctaEtPQVhUZ1NQeDRJQ0ZxVjFjQlBnTlk0dXlFbjdHTA?oc=5",
+        "date": "2026-12-30T09:07:14+00:00"
+      },
+      {
         "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
         "date": "2026-12-31T17:00:00+00:00"
@@ -53,8 +53,8 @@
         "date": "2026-12-30T23:00:34+00:00"
       },
       {
-        "title": "日経平均株価見通しを2026年末70,000円に上方修正 堅調な需給環境を反映 野村證券ストラテジストが解説 - 野村證券",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uZlNWMzJhQWQtbTBSdVJJLUpZZFUxNldnaW9FSW1PaWM3NjVJcjZjaXJTaVFHVy1TU0NjNllOdERBWkZQT3Y2dV93OFR2SkRtb2xmb3pNVlJwbzFVX0Qw?oc=5",
+        "title": "2040年の日経平均株価は「24万円」に到達する可能性があると予想 その根拠は？ 野村アセットマネジメント・石黒英之 - 野村證券",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjNUtSeTRZXzBWU1JWT2ZMUEVTOVk1empBOEdBck5QNktTU1dPcXhHdmpPWjFrdWU4WFppMkpqaHlBaHlEbG9aN3ZQc21NOGhpaWtFYV9PdkNBMG9qYkVN?oc=5",
         "date": "2026-12-30T08:00:00+00:00"
       },
       {
