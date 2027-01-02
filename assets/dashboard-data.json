@@ -1,7 +1,68 @@
 {
-  "updated": "2027-01-03T01:53:09.657595+09:00",
+  "updated": "2027-01-03T01:58:12.218355+09:00",
   "feeds": {
-    "kabu": [],
+    "kabu": [
+      {
+        "title": "【２０２６年株式市場総決算】日経平均６万１０６０円、年間２１．３％高、７万円台からの調整が映す日本株の変化 - 企業情報オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RU2plYUFEWFdUWlNfZDFvazJoU2NMSHVLemt6aGVodzNJZzh2X1o1c1hINVctaEtPQVhUZ1NQeDRJQ0ZxVjFjQlBnTlk0dXlFbjdHTA?oc=5",
+        "date": "2026-12-30T09:07:14+00:00"
+      },
+      {
+        "title": "中東危機再燃、年明けの株式市場に高まる警戒 4日に東証が大発会 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVllqMXJmNE9pemEyT0ZEUDdqUzM5UHpLT2NMY0hqWXhDMC1yUEJ4cEFTOWk2aTQ1a3lMcWxlX0J3ZHF0SWJfU1JvZkl1LWlKYWo5dGprc1k2VENYNHpBeWpoaUJUaU1KWmQzag?oc=5",
+        "date": "2027-01-02T08:31:17+00:00"
+      },
+      {
+        "title": "来週の株式相場に向けて＝２７年は「ＡＩ活用」へ投資評価軸の変化なるか - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mUjIxU2RWS2R1T1lGM2EwTUhMd0UwVEJtbkEzaURmYnQyRXFjVXVqVjRuWlV4bk1CdVNYSTZUbDhxXzFSaG1kUnc0WEtPQ21DZ2VHcWw0M1laWmR0VWdUeQ?oc=5",
+        "date": "2026-12-30T08:30:00+00:00"
+      },
+      {
+        "title": "株式市場ゆく年くる年、振り返り＆2027年相場見通し ＜年末特別企画＞(株探ニュース) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3VHcDVTbE1kYVlTaF9TVHhEaFFFMHZSSjVvVndQWENaaW11WDZMR25YaG50ZmJ2aVRmeGd5NUc5d204WTQzWVR5eGVSM2V4eXM1NTFVWlZJQy0zNUtqUXREaHByajlpdGhKSDFNNGxUZVVjQi1JRWVZYVVQX3JkX0l6alZtSTA?oc=5",
+        "date": "2026-12-30T23:00:34+00:00"
+      },
+      {
+        "title": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念 - NHKニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQnkwcXlUdHFULUZsS1JOY0VEeG1tMm5OVTZHb0E4c25wY2YySC15OVlsYlNuajkzRnJVYWs0ZEUtWEY5dHkxUzk0RVgxZFpJc2VyYkM4WWl5TmhfMDVJ?oc=5",
+        "date": "2026-12-30T10:12:00+00:00"
+      },
+      {
+        "title": "日経平均株価は1万720円の値上がり　大納会には高市総理やスピードスケート･髙木美帆さんも　最終日は6万1060円46銭で取引終える - ｄメニューニュース",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MbF9majZ0UW1rall3azBkZWRpZFRqcW03V19JaWhMRjdKTmdkZ3g4RlRQWnU4N0FuY0d5Qk1Sc3g2WUdrOGZXU1Fsbnd5YUdTNWxHY0gtYmt2R1dCWEpqMDlEQVRtUHI4bjhDYmNFelliUdIBd0FVX3lxTE9PUVZxbV9uOW1ndUhyQlJ3N0o0TlNpZTZHX0thb2VsNndOeFJfWHdRNGdlcW9EalZNVDFYYVFuRnVYcm9JdmJ5NVRjc1drN29EWDBJWmtXZHBFV0NPaXBqNF9mbWtHMFJ0ZzZOSFl4VEVBRzVTSi1V?oc=5",
+        "date": "2026-12-30T14:52:00+00:00"
+      },
+      {
+        "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
+        "date": "2026-12-31T17:00:00+00:00"
+      },
+      {
+        "title": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdElNOGFpZGRHd3lYYjZObGtqLU43cFd6enVRbFJKTnc0T2NoelhrcGxuMnBtLUtQb0hMa1kxZFRkUGExOHZCVWlQdFBSdEtCLUhTWnViM0t1VmtuMWFOVS0tQURwd1pNSWt6cA?oc=5",
+        "date": "2026-12-31T21:49:24+00:00"
+      },
+      {
+        "title": "【2027年相場を先読み】「日経平均は6万円をキープできれば上出来」テンバガー通算123銘柄の愛鷹さんが慎重な見通しの理由 7万円台回復は「米国の政治動向次第」(マネーポストWEB) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOTdRbGRRRy10LTdnQmhRU3EwbmFtdm5HUkVkQ21lcjJYZUZ0N0o3cl9XQU5nVWlzVHlPbC1oLTRLYlYxQTV1LWNUUUxmMVNmdW5KbUtsVXNtbTNDb1cyeWk3amlMU0M0eU40eEdpT09YWlhSZE42eEtEVC1faUJvZFZqNnhWcXc?oc=5",
+        "date": "2026-12-31T22:17:00+00:00"
+      },
+      {
+        "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OU5EUGdTeWYtX25UVE95b3hHLTY5dC1MSDU1MGRzUmszWGx5TXZTWTNiM3NkU2JCbEFvTFE2TFBkUzNwOXVVY09vblRLU1E1dUdIbHVHTEloVmdNTFRKSWZJcXpzejdES2E3dQ?oc=5",
+        "date": "2026-12-30T07:30:29+00:00"
+      },
+      {
+        "title": "2040年の日経平均株価は「24万円」に到達する可能性があると予想 その根拠は？ 野村アセットマネジメント・石黒英之 - 野村證券",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjNUtSeTRZXzBWU1JWT2ZMUEVTOVk1empBOEdBck5QNktTU1dPcXhHdmpPWjFrdWU4WFppMkpqaHlBaHlEbG9aN3ZQc21NOGhpaWtFYV9PdkNBMG9qYkVN?oc=5",
+        "date": "2026-12-30T08:00:00+00:00"
+      },
+      {
+        "title": "【日本株】2027年に株価上昇が見込める｢業種｣や｢テーマ｣を発表！｢情報通信｣や｢機械｣を有力視するアナリストが多いほか、｢防衛｣｢宇宙｣｢IP｣に期待する声も！(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUmFhZzAzMS1FelZ5V05tZnhIclBPV003dXUxa2RzcjJmZmZkSENVWmNXMm9IWGJTdE8zVlJ0UkViZUwzMzFwX0FzRTdPQUxsd1lFemdvVHE1b3Z0NjRqSkJSZ20xRm13WENCNWptR0VoelVOcGRTLTFrLTZDMnB1SVZ2X25ONHc?oc=5",
+        "date": "2027-01-02T12:20:31+00:00"
+      }
+    ],
     "ai": [
       {
         "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
