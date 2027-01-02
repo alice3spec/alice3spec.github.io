@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T13:38:07.140285+09:00",
+  "updated": "2027-01-02T13:43:07.149655+09:00",
   "feeds": {
     "kabu": [
       {
@@ -60,7 +60,7 @@
       {
         "title": "日経平均ベア2倍上場投信【1360】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqTENmZUFaNFdfSjNYNDdHREtlZU1HdGpsOXNNU3RIR0MxSlRxLTdrXzdmUlBiQ0l6U3BxWk00eDhncVVwR3BTV1A5TzlJSzExV2c?oc=5",
-        "date": "1970-01-01T00:00:00+00:00"
+        "date": "2027-01-02T03:00:19+00:00"
       }
     ],
     "ai": [
@@ -251,11 +251,6 @@
     ],
     "yahoo": [
       {
-        "title": "綾瀬はるか&ジェシー 結婚を発表",
-        "link": "https://news.yahoo.co.jp/pickup/6608544?source=rss",
-        "date": "2027-01-02T04:12:48+00:00"
-      },
-      {
         "title": "箱根駅伝 早大が往路優勝",
         "link": "https://news.yahoo.co.jp/pickup/6608546?source=rss",
         "date": "2027-01-02T04:36:14+00:00"
@@ -289,6 +284,11 @@
         "title": "失速の日大キップケメイ 救急搬送",
         "link": "https://news.yahoo.co.jp/pickup/6608530?source=rss",
         "date": "2027-01-02T02:09:30+00:00"
+      },
+      {
+        "title": "綾瀬はるか&ジェシー 結婚を発表",
+        "link": "https://news.yahoo.co.jp/pickup/6608544?source=rss",
+        "date": "2027-01-02T04:12:48+00:00"
       }
     ]
   },
