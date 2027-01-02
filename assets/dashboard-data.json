@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T16:28:12.385009+09:00",
+  "updated": "2027-01-02T16:33:08.659676+09:00",
   "feeds": {
     "kabu": [
       {
@@ -23,9 +23,9 @@
         "date": "2026-12-30T10:12:00+00:00"
       },
       {
-        "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OU5EUGdTeWYtX25UVE95b3hHLTY5dC1MSDU1MGRzUmszWGx5TXZTWTNiM3NkU2JCbEFvTFE2TFBkUzNwOXVVY09vblRLU1E1dUdIbHVHTEloVmdNTFRKSWZJcXpzejdES2E3dQ?oc=5",
-        "date": "2026-12-30T07:30:29+00:00"
+        "title": "日経平均寄与度ランキング（大引け）～日経平均は続伸、ファーストリテやリクルートHDが2銘柄で約60円分押し上げ - 株探",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10MTk4dUowbGZSM01pRG9vYmRIRlVtNFhVME12bXA1b0c5N3JpWW12SGZyZmQtVUh4d0VvTzRCQ09LMjNxeG9lT3RGM0RYTWw1OE9rYjRwMUc5RUpaVDdYbw?oc=5",
+        "date": "2026-12-30T07:48:39+00:00"
       },
       {
         "title": "シカゴ日本株先物概況・31日 日経平均先物は525円安の6万160円 - 日本経済新聞",
@@ -43,14 +43,14 @@
         "date": "2026-12-29T23:14:15+00:00"
       },
       {
+        "title": "NEC株が26年ぶり高値、サイバー攻撃懸念で買い 富士通も上昇（30日の株式市場） - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OU5EUGdTeWYtX25UVE95b3hHLTY5dC1MSDU1MGRzUmszWGx5TXZTWTNiM3NkU2JCbEFvTFE2TFBkUzNwOXVVY09vblRLU1E1dUdIbHVHTEloVmdNTFRKSWZJcXpzejdES2E3dQ?oc=5",
+        "date": "2026-12-30T07:30:29+00:00"
+      },
+      {
         "title": "世界株をAI革命が翻弄、熱狂→不安の26年 日経平均最高値から失速 - 日本経済新聞",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVEVpeE5NQ3BIQ3ZuUEZsa05veDRUSXVETFNPZ25Obk9GUm5iRFcwR3BnQ3RDNHFRTWtsaVVzdHJ5eEc3TnNJTUdUQXhydDktS1pqRXdLRmZzSDV2Q0hOLVpiaGwwcFlaNmZKQQ?oc=5",
         "date": "2026-12-30T09:30:00+00:00"
-      },
-      {
-        "title": "歴史的大商いの日本株 年間売買代金、首位キオクシアは372兆円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbVNmQ0c4cnJFakpjdFZRYS0xbTRXbGtoX2tSUDRNbTZwZExsczhZSGljeDl5UlpmbmZpSW50V0NzYnFCMDlWTkRhSHR5QnRkNGtZcFIyVEdyQ3lkMTc3TjV1ZFd4TV9UMDRTTA?oc=5",
-        "date": "2026-12-30T07:24:30+00:00"
       },
       {
         "title": "日経平均株価、手掛かり難 配当権利取りの買いは下支え（先読み株式相場） - 日本経済新聞",
@@ -189,11 +189,6 @@
     ],
     "gadget": [
       {
-        "title": "カラビナの弱点を220円で解決。ダイソーならどこにでも吊るせます",
-        "link": "https://www.gizmodo.jp/article/2612-daiso-hook-belt-carabiner-review/",
-        "date": "2027-01-02T07:00:00+00:00"
-      },
-      {
         "title": "驚きの3800円。「CMF Buds Neo」はノイキャン付き、デザイン良しでお値段以上のクオリティ",
         "link": "https://www.gizmodo.jp/article/cmf-buds-neo-review/",
         "date": "2027-01-02T03:00:00+00:00"
@@ -247,6 +242,11 @@
         "title": "AI「間違って全データを消してしまいました。申し訳ありません」",
         "link": "https://www.gizmodo.jp/article/2612-ai-agent-deletes-database/",
         "date": "2027-01-01T07:00:00+00:00"
+      },
+      {
+        "title": "オフロード車みたいなゴツさのモバ電、エレコムから出た",
+        "link": "https://www.gizmodo.jp/article/elecom-nestout-series-b-outdoor-power-bank/",
+        "date": "2027-01-01T03:00:00+00:00"
       }
     ],
     "yahoo": [
